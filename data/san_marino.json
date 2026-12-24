@@ -1,0 +1,6 @@
+[
+{"id":"node/5248534313","lat":43.93304,"lon":12.44937,"type":"defensive","cat":"unknown"},
+{"id":"way/59305144","lat":43.93522,"lon":12.44929,"name":"Castello della Guaita","others":["Guaita Castle"],"type":"defensive","cat":"unknown","wiki":"it:Prima Torre","wikidata":"Q2711604","file":"Guaita Fortress - San Marino - 2024 02 13 - GT 02 (details).jpg","web":"https://www.sanmarinosite.com/"},
+{"id":"way/59329675","lat":43.92999,"lon":12.45247,"name":"Torre del Montale","type":"other","cat":"unknown","wiki":"it:Terza Torre","wikidata":"Q2224877","year":"before 1320"},
+{"id":"way/59329686","lat":43.93263,"lon":12.45138,"name":"Castello De La Fratta","others":["De La Fratta Castle","Castello Cesta"],"type":"other","cat":"unknown","wiki":"it:Seconda Torre","wikidata":"Q2592701"}
+]

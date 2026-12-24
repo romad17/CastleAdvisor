@@ -1,0 +1,6689 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:37Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10154591289",
+    "alt_name": "Batizovský barokový kaštieľ;Kaštieľ Máriássyovcov",
+    "amenity": "social_facility",
+    "architecture": "baroque",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Centrum sociálnych služieb Domov pod Tatrami",
+    "phone": "+421 52 78 49 712",
+    "social_facility": "nursing_home",
+    "social_facility:for": "senior;disabled",
+    "start_date": "1756",
+    "website": "https://cssbatizovce.sk/",
+    "wikipedia": "sk:Kaštieľ v Batizovciach"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18638,
+     49.074684
+    ]
+   },
+   "id": "node/10154591289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11043979925",
+    "historic": "ruins",
+    "name": "Kaplnka Šarišského hradu",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.176204,
+     49.052232
+    ]
+   },
+   "id": "node/11043979925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11085248272",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Hrad Šípkov",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.298571,
+     48.853568
+    ]
+   },
+   "id": "node/11085248272"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11155456388",
+    "historic": "castle",
+    "name": "Gemerský hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/gemer",
+    "wikidata": "Q12018119",
+    "wikipedia": "cs:Gemerský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.314679,
+     48.454569
+    ]
+   },
+   "id": "node/11155456388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11282816232",
+    "historic": "castle",
+    "name": "Zabaštie",
+    "ruins": "yes",
+    "source": "ÚGKK SR DMR 5.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.902401,
+     48.577532
+    ]
+   },
+   "id": "node/11282816232"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11309049340",
+    "castle_type": "defensive",
+    "historic": "ruins",
+    "name": "Hrad Hodejov",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/hodejov/",
+    "wikidata": "Q112091148"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.98308,
+     48.29821
+    ]
+   },
+   "id": "node/11309049340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11364278841",
+    "check_date": "2023-10-15",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Šivetický hrad",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.262922,
+     48.594588
+    ]
+   },
+   "id": "node/11364278841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11382361797",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Ozdín",
+    "ruins": "yes",
+    "url": "https://www.ozdin.sk/-historia",
+    "wikidata": "Q112092058"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.673326,
+     48.484022
+    ]
+   },
+   "id": "node/11382361797"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11383177228",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Brazovica",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/brezovica",
+    "wikidata": "Q112097110"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.849959,
+     49.146743
+    ]
+   },
+   "id": "node/11383177228"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11385042546",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hradisko Hradec",
+    "ruins": "yes",
+    "url": "http://www.hradiska.sk/2012/02/hradec-prievidza.html",
+    "wikidata": "Q112102570"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.68357,
+     48.759181
+    ]
+   },
+   "id": "node/11385042546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11473947171",
+    "castle_type": "defensive",
+    "charge": "2.50 EUR",
+    "contact:facebook": "https://www.facebook.com/hradlednica/",
+    "email": "kastelan@hradlednica.sk",
+    "fee": "yes",
+    "historic": "castle",
+    "mobile": "+421 904 040 830",
+    "name": "Lednica",
+    "name:de": "Burg Lednitz",
+    "name:hu": "Lednic vára",
+    "name:sk": "Lednica",
+    "opening_hours": "Mo-Fr 08:00-14:00; Sa-Su,PH 10:00-17:00",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/lednica/",
+    "wikidata": "Q12032859",
+    "wikipedia": "sk:Lednica (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.211291,
+     49.11049
+    ]
+   },
+   "id": "node/11473947171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1189905293",
+    "alt_name": "Parustan",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Braničev",
+    "official_name": "Braničev",
+    "ruins": "yes",
+    "source:official_name": "skgeodesy.sk",
+    "url": "https://www.keturist.sk/info/hrad-braniaev-paruaayan/",
+    "wikidata": "Q13397584",
+    "wikipedia": "sk:Braničevský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.562938,
+     48.782154
+    ]
+   },
+   "id": "node/1189905293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11931128722",
+    "access": "permissive",
+    "historic": "ruins",
+    "historic:civilization": "modern",
+    "name": "Vodná píla",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.302728,
+     48.856575
+    ]
+   },
+   "id": "node/11931128722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12104224285",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "inscription": "Turecké útoky boli dôvodom výstavby pevnostnej stavby – zámku – nad Veľkými Uhercami. Doteraz poznať štvorcový základ tejto pevnosti.",
+    "name": "Pevnosť Veľké Uherce",
+    "ruins": "castle",
+    "url": "https://www.slovenskehrady.sk/pevnost-velke-uherce",
+    "website": "https://www.hrady.sk/velke-uherce"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.444636,
+     48.611509
+    ]
+   },
+   "id": "node/12104224285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1211650092",
+    "historic": "ruins",
+    "name": "Hrad Šaštín",
+    "ruins": "castle",
+    "website": "http://www.slovenskehrady.sk/hrad-sastin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.144078,
+     48.641109
+    ]
+   },
+   "id": "node/1211650092"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1219422339",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kuchyňa",
+    "ruins": "yes",
+    "source": "survey",
+    "url": "https://www.hrady-zamky.sk/kuchynsky-hrad/",
+    "wikidata": "Q108195799",
+    "wikipedia": "en:Kuchyňa Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.197314,
+     48.421234
+    ]
+   },
+   "id": "node/1219422339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12387696970",
+    "historic": "castle",
+    "name": "Hrad Hamborek - Brezovička",
+    "ruins": "yes",
+    "url": "https://www.brezovicka.sk/statut-obce-o-obci/pamiatky/",
+    "wikidata": "Q125156546"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.83085,
+     49.12373
+    ]
+   },
+   "id": "node/12387696970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12880266938",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "image": "https://backend.freemap.sk/gallery/pictures/638826/image",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.925262,
+     48.925492
+    ]
+   },
+   "id": "node/12880266938"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1298495342",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Sivý Kameň",
+    "name:hu": "Keselőkő vára",
+    "ruins": "yes",
+    "source": "Bing",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/sivy-kamen/",
+    "wikidata": "Q9386553"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.63917,
+     48.685774
+    ]
+   },
+   "id": "node/1298495342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1383440576",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kazimír",
+    "ruins": "yes",
+    "source": "survey",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/kazimir/",
+    "wikidata": "Q112093419"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.582674,
+     48.525098
+    ]
+   },
+   "id": "node/1383440576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1403747149",
+    "alt_name:sk": "Nový hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "import_ref": "kapor_names",
+    "name": "Hanigovský hrad",
+    "name:hu": "Hőnig vára",
+    "name:sk": "Hanigovský hrad",
+    "official_name": "Nový hrad",
+    "ruins": "yes",
+    "source:official_name": "skgeodesy.sk",
+    "tourism": "attraction",
+    "url": "https://www.severovychod.sk/vylet/hanigovsky-hrad",
+    "wikidata": "Q15905735",
+    "wikipedia": "sk:Hanigovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.039435,
+     49.190014
+    ]
+   },
+   "id": "node/1403747149"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1418404130",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Košeca",
+    "note": "poloha podla GPS, ruiny, zvysky hradu",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/koseca/",
+    "wikidata": "Q19724882",
+    "wikipedia": "sk:Košeca (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.307425,
+     48.976007
+    ]
+   },
+   "id": "node/1418404130"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1467328023",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Šebeš",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/sebes/",
+    "website": "https://www.severovychod.sk/vylet/hrad-sebes",
+    "wikidata": "Q13371390",
+    "wikipedia": "sk:Šebeš (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.356251,
+     49.001594
+    ]
+   },
+   "id": "node/1467328023"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1693888748",
+    "access": "yes",
+    "alt_name:sk": "Teplica;Sklenoteplický hrad;Červený hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Pustý hrad",
+    "ruins": "yes",
+    "website": "https://hradteplica.estranky.sk/",
+    "wikidata": "Q12774897",
+    "wikipedia": "sk:Pustý hrad (Sklené Teplice)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.847353,
+     48.532998
+    ]
+   },
+   "id": "node/1693888748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1713245355",
+    "access": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Nitriansky hrad",
+    "name:it": "Castello di Nitra",
+    "website": "https://nitrianskyhrad.sk/",
+    "wikidata": "Q577021",
+    "wikipedia": "sk:Nitriansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.086758,
+     48.318138
+    ]
+   },
+   "id": "node/1713245355"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1864094384",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100077508132267",
+    "historic": "castle",
+    "name": "Čierny hrad",
+    "ruins": "yes",
+    "website": "https://www.ciernyhrad.sk/",
+    "wikidata": "Q12781301",
+    "wikipedia": "sk:Čierny hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.292512,
+     48.473633
+    ]
+   },
+   "id": "node/1864094384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1864166287",
+    "alt_name:sk": "Chlmecký hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Čonkavár",
+    "name:hu": "Csonkavár",
+    "name:sk": "Čonkavár",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/kralovsky-chlmec/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.974701,
+     48.424023
+    ]
+   },
+   "id": "node/1864166287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1864185708",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/Grs4CMFsnS7vWPzb6",
+    "name": "Veľký Kamenec",
+    "ruins": "yes",
+    "source": "survey",
+    "source:name": "skgeodesy.sk",
+    "url": "https://youtu.be/dtNX3TP_Bbs?si=z_j-h4MLV0tnQIcv",
+    "url:0": "https://www.hrady-zamky.sk/velky-kamenec/",
+    "url:1": "https://youtu.be/iRBGlQkwvYg?si=7uDpZMzFS0pU-9aU",
+    "url:2": "https://www.kosiceregion.com/sk/poi/hrad-velky-kamenec/",
+    "url:3": "https://youtu.be/TvhNeTVAfUY?si=cqw7m-7moh1iQRjS",
+    "wikidata": "Q12778435",
+    "wikipedia": "sk:Veľký Kamenec (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.808054,
+     48.358736
+    ]
+   },
+   "id": "node/1864185708"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1865397931",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Parič",
+    "ruins": "yes",
+    "source": "kapor2",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/paric/",
+    "wikidata": "Q12043827",
+    "wikipedia": "sk:Parič"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.727494,
+     48.621337
+    ]
+   },
+   "id": "node/1865397931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1865485260",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Skároš",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/skaros"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.401545,
+     48.582458
+    ]
+   },
+   "id": "node/1865485260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1865535795",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Lipovec",
+    "ruins": "yes",
+    "source": "survey",
+    "url": "https://spoznajslovensko.eu/zaniknuty-hrad-lipovec",
+    "wikidata": "Q119168511"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.462328,
+     48.837349
+    ]
+   },
+   "id": "node/1865535795"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1865542296",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrádok Choňkovce",
+    "ruins": "yes",
+    "url": "http://www.slovenskehrady.sk/hrad-chonkovce",
+    "wikidata": "Q134561207"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.268154,
+     48.796162
+    ]
+   },
+   "id": "node/1865542296"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1900260930",
+    "castle_type": "defensive",
+    "description:en": "Remains of 13th century castle, probably abandoned C16th. The \"tower\" is actually a modern water tower.",
+    "historic": "castle",
+    "name": "Čeklís",
+    "name:en": "Čeklís Castle",
+    "ref:pusr": "11553",
+    "ruins": "yes",
+    "start_date": "C13",
+    "website": "https://hradceklis.webnode.com/",
+    "wikidata": "Q12781216",
+    "wikipedia": "sk:Čeklís (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.288165,
+     48.199939
+    ]
+   },
+   "id": "node/1900260930"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/206244311",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Brekov",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/brekov/",
+    "wikidata": "Q11335233",
+    "wikipedia": "sk:Brekovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.832102,
+     48.902312
+    ]
+   },
+   "id": "node/206244311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2331025033",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Litava (Cerovo)",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/litava/",
+    "wikidata": "Q12763844",
+    "wikipedia": "sk:Cerovo (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.132921,
+     48.230451
+    ]
+   },
+   "id": "node/2331025033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/245427386",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Súča",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/suca/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.014639,
+     48.960474
+    ]
+   },
+   "id": "node/245427386"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/245430397",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Lipovce",
+    "ruins": "yes",
+    "url": "https://spoznajslovensko.eu/lipovsky-hrad",
+    "wikidata": "Q23072117",
+    "wikipedia": "sk:Lipovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.935392,
+     49.057283
+    ]
+   },
+   "id": "node/245430397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/245833838",
+    "castle_type": "defensive",
+    "description:en": "Ruined 13th century castle. Blown up by Napolean's army in 1809.",
+    "historic": "castle",
+    "name": "Pajštún",
+    "name:en": "Pajštún Castle",
+    "name:hu": "Borostyánkő vára",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/pajstun/",
+    "wheelchair": "no",
+    "wikidata": "Q12773302",
+    "wikipedia": "sk:Pajštún"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.082871,
+     48.275419
+    ]
+   },
+   "id": "node/245833838"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2551440103",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Sučiansky hrad",
+    "ruins": "yes",
+    "tourism": "information",
+    "url": "https://www.hrady-zamky.sk/suciansky-hrad/",
+    "wikidata": "Q20736807",
+    "wikipedia": "sk:Sučiansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.068334,
+     49.072204
+    ]
+   },
+   "id": "node/2551440103"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2638040716",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Michalov hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/michalov-hrad",
+    "website": "https://www.hrady.sk/michalov-hrad",
+    "wikidata": "Q112102138"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.409347,
+     48.560808
+    ]
+   },
+   "id": "node/2638040716"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/265932131",
+    "alt_name": "Brezový, Pustý",
+    "historic": "ruins",
+    "name": "Žakýlsky hrad",
+    "ruins": "castle",
+    "wikidata": "Q849573",
+    "wikipedia": "sk:Žakýlsky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.935927,
+     48.508389
+    ]
+   },
+   "id": "node/265932131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/271030573",
+    "alt_name": "Hrad Košice",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Košický hrad",
+    "name:hu": "Kassai vár",
+    "name:sk": "Košický hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/kosicky-hrad/",
+    "website": "https://kosickyhrad.sk/",
+    "wikidata": "Q12769652",
+    "wikimedia_commons": "Category:Košice Castle",
+    "wikipedia": "sk:Košický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.236499,
+     48.761994
+    ]
+   },
+   "id": "node/271030573"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/293390040",
+    "alt_name": "Jasenovský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Jasenov",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/jasenov/",
+    "wikidata": "Q13419881",
+    "wikipedia": "sk:Jasenovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.910761,
+     48.890947
+    ]
+   },
+   "id": "node/293390040"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/302428961",
+    "access": "yes",
+    "castle_type": "defensive",
+    "description:en": "Ruined 13th century castle. (Source: Wikipedia:sk)",
+    "historic": "castle",
+    "name": "Dračí hrádok",
+    "name:en": "Dračí hrádok",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/draci-hradok/",
+    "wheelchair": "no",
+    "wikidata": "Q12764903",
+    "wikipedia": "sk:Dračí hrádok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.111237,
+     48.254856
+    ]
+   },
+   "id": "node/302428961"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3138278678",
+    "alt_name": "Holumnický hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Panské sídlo Holumnica",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/holumnicky-hrad/",
+    "wikidata": "Q15974996",
+    "wikipedia": "sk:Holumnický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.526997,
+     49.233118
+    ]
+   },
+   "id": "node/3138278678"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3171086388",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Veratín",
+    "ruins": "yes",
+    "url": "http://www.slovenskehrady.sk/hradok-veratin-liptovsky-jan",
+    "wikidata": "Q112105295"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.659805,
+     49.042236
+    ]
+   },
+   "id": "node/3171086388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3255164828",
+    "access": "yes",
+    "alt_name": "Hrádok",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Hrad Čierna Lehota",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.327825,
+     48.877108
+    ]
+   },
+   "id": "node/3255164828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3295164775",
+    "alt_name": "Hrad Zborov;Zborovský hrad;hrad Makovica;Makovický hrad",
+    "castle_type": "defensive",
+    "castle_type:de": "burg",
+    "historic": "castle",
+    "name": "Zborov",
+    "ruins": "yes",
+    "source": "https://sk.wikipedia.org/wiki/Zborov_(hrad)",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/zborov/",
+    "website": "https://hradzborov.sk/",
+    "wikidata": "Q2254381",
+    "wikipedia": "sk:Zborovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.298543,
+     49.353245
+    ]
+   },
+   "id": "node/3295164775"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/331848003",
+    "alt_name:en": "Thurzo Castle",
+    "alt_name:sk": "Gelnický hrad;Thurzov hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Gelnica",
+    "name:en": "Gelnica",
+    "name:sk": "Gelnica",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/gelnica/",
+    "wikidata": "Q12766284",
+    "wikipedia": "sk:Gelnica (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.931006,
+     48.85043
+    ]
+   },
+   "id": "node/331848003"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/347715808",
+    "castle_type": "defensive",
+    "fixme": "according to wikidata, this is a city gate, not a castle",
+    "historic": "castle",
+    "name": "Barbakan",
+    "name:hu": "Barbakán",
+    "website": "https://www.visitbanskabystrica.sk/art/mestsky-hrad/",
+    "wikidata": "Q112089754",
+    "wikimedia_commons": "Category:Banská Bystrica - Barbakan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.146458,
+     48.736721
+    ]
+   },
+   "id": "node/347715808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3526490898",
+    "alt_name": "Kamenický hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kamenica",
+    "name:hu": "Tarkő vára",
+    "name:sk": "Kamenica",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/kamenica/",
+    "wikidata": "Q12768822",
+    "wikipedia": "sk:Kamenický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.970059,
+     49.195891
+    ]
+   },
+   "id": "node/3526490898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/410269028",
+    "alt_name:sk": "Soľnohrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Zbojnícky hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/solnohrad/",
+    "website": "https://www.severovychod.sk/vylet/solnohrad-zbojnicky-hrad",
+    "wikidata": "Q2377875",
+    "wikipedia": "sk:Zbojnícky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.346516,
+     48.974714
+    ]
+   },
+   "id": "node/410269028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4344977060",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrad Svidník",
+    "ruins": "yes",
+    "url": "http://www.slovenskehrady.sk/hrad-svidnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.587795,
+     49.282624
+    ]
+   },
+   "id": "node/4344977060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/442720666",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Liptovský hrad",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/liptovsky-hrad/",
+    "wikidata": "Q763904",
+    "wikipedia": "sk:Liptovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.430035,
+     49.147586
+    ]
+   },
+   "id": "node/442720666"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4585813649",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Jasov",
+    "name:de": "Jossau",
+    "name:en": "Jasov",
+    "name:fr": "Jasov",
+    "name:hu": "Jászó vára",
+    "name:sk": "Jasov",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.jasov.sk/-jasovsky-hrad",
+    "wikidata": "Q119164766"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.974812,
+     48.677627
+    ]
+   },
+   "id": "node/4585813649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4726185222",
+    "alt_name": "Znievsky hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Zniev",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/zniev/",
+    "website": "https://spoznajslovensko.eu/hrad-zniev",
+    "wikidata": "Q3493812",
+    "wikipedia": "sk:Znievsky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.772829,
+     48.968359
+    ]
+   },
+   "id": "node/4726185222"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5163974176",
+    "alt_name:sk": "Kameniansky hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Rákoš",
+    "name:sk": "Rákoš",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.najkrajsikraj.sk/rakos-hrad-zrucanina/",
+    "wikidata": "Q60234649",
+    "wikipedia": "sk:Rákoš (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.144401,
+     48.611163
+    ]
+   },
+   "id": "node/5163974176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5407482702",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Bodoň",
+    "ruins": "yes",
+    "url": "https://www.sarisskahradnacesta.sk/pamiatka/hradok-bodon/",
+    "wikidata": "Q12763324",
+    "wikipedia": "sk:Bodoň (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.400257,
+     48.936933
+    ]
+   },
+   "id": "node/5407482702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5609667635",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/TrencianskyHrad",
+    "email": "hrad@muzeumtn.sk",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/5ReM74HJGYp51ZLR7",
+    "mobile": "+421 901 918 825",
+    "name": "Trenčiansky hrad",
+    "name:cs": "Trenčínský hrad",
+    "name:de": "Burg Trentschin",
+    "name:en": "Trenčín Castle",
+    "name:es": "Castillo de Trenčín",
+    "name:hu": "Trencséni vár",
+    "name:ru": "Тренчьянский Град",
+    "opening_hours": "May-Jun Mo-Fr 09:00-18:45; May-Jun Sa,Su 09:00-19:00; Jul 01-Oct 13 09:00-19:00; Oct 14-Mar 31 09:00-17:00; Apr Mo-Su 09:00-18:00",
+    "source": "kapor2",
+    "tourism": "museum",
+    "url": "https://youtu.be/__0v-n7ka9w?si=lPWArOJwew21q9C0",
+    "website": "https://trencianskyhrad.sk",
+    "wheelchair": "limited",
+    "wikidata": "Q678465",
+    "wikipedia": "sk:Trenčiansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.045065,
+     48.894614
+    ]
+   },
+   "id": "node/5609667635"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/582116373",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Čabraď",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/cabrad/",
+    "wikidata": "Q2584510",
+    "wikipedia": "sk:Čabraď (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.106147,
+     48.24402
+    ]
+   },
+   "id": "node/582116373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/639177768",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Obišovský hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/obisovsky-hrad/",
+    "wikidata": "Q23072119",
+    "wikipedia": "sk:Obišovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.226956,
+     48.872015
+    ]
+   },
+   "id": "node/639177768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/639181302",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kysacký hrad",
+    "ruins": "yes",
+    "url": "https://www.keturist.sk/info/kysacky-hrad/",
+    "wikidata": "Q23072123",
+    "wikipedia": "sk:Kysacký hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.206319,
+     48.859224
+    ]
+   },
+   "id": "node/639181302"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/701862887",
+    "alt_name": "Tibavský Hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Tibava",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/tibava/",
+    "wikidata": "Q21296341",
+    "wikipedia": "sk:Tibava (hrad, Podhoroď)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.303703,
+     48.821751
+    ]
+   },
+   "id": "node/701862887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7263784909",
+    "alt_name:sk": "Hričovský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrad Hričov",
+    "name:cs": "Hrad Hričov",
+    "name:de": "Burg Hričov",
+    "name:en": "Castle Hričov",
+    "name:sk": "Hrad Hričov",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "website": "https://www.hradhricov.sk/",
+    "wikidata": "Q12020705",
+    "wikipedia": "sk:Hričovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.619744,
+     49.211638
+    ]
+   },
+   "id": "node/7263784909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7264206830",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Tisovec",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://muranskaplanina.com/project/tisovsky-hrad/",
+    "wikidata": "Q16618852"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.924568,
+     48.681812
+    ]
+   },
+   "id": "node/7264206830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7264260978",
+    "alt_name:sk": "Šariš",
+    "castle_type": "defensive",
+    "contact:website": "https://www.hradsaris.sk/",
+    "historic": "castle",
+    "name": "Šarišský hrad",
+    "name:de": "Burg Scharosch",
+    "name:pl": "Zamek Szaryski",
+    "name:sk": "Šarišský hrad",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/sarissky-hrad/",
+    "website": "https://www.hradsaris.sk/",
+    "wikidata": "Q743012",
+    "wikipedia": "sk:Šarišský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.176149,
+     49.05233
+    ]
+   },
+   "id": "node/7264260978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7265843699",
+    "alt_name": "Slanský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Slanec",
+    "name:hu": "Szalánc vára",
+    "name:sk": "Slanec",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/slanec/",
+    "website": "https://www.hradslanec.sk/",
+    "wikidata": "Q1014006",
+    "wikipedia": "sk:Slanecký hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.470955,
+     48.637233
+    ]
+   },
+   "id": "node/7265843699"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7266376298",
+    "alt_name:sk": "Hrad Jelšava;Jelšavský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Starý Jelšavský hrad",
+    "name:sk": "Starý Jelšavský hrad",
+    "ruins": "yes",
+    "url": "https://spoznajslovensko.eu/stary-jelsavsky-hrad",
+    "website": "https://www.regiongemer.sk/objavuj/jelsavsky-stary-hrad/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.200479,
+     48.630167
+    ]
+   },
+   "id": "node/7266376298"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7903716145",
+    "addr:city": "Prešov",
+    "addr:housenumber": "11421",
+    "addr:postcode": "08005",
+    "addr:street": "Pod Hrádkom",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "inscription": "Castrum Salis",
+    "name": "Castrum Salis - Soľný hrad",
+    "website": "http://www.solivar.wbl.sk/Castrum-Salis.html",
+    "wikidata": "Q112099780"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.267634,
+     48.975045
+    ]
+   },
+   "id": "node/7903716145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7911459266",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Rákocziho palác",
+    "name:en": "Rákoczi Palace",
+    "website": "https://www.gopresov.sk/zaujimavosti/pamiatky-v-meste/rakociho-palac/",
+    "wikidata": "Q112099959"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.240661,
+     48.998134
+    ]
+   },
+   "id": "node/7911459266"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7976084336",
+    "access": "yes",
+    "historic": "ruins",
+    "name": "Hrádok Púch",
+    "ruins": "castle",
+    "source": "https://www.spyridos.com/hradok-puch-v-herlanoch/",
+    "url": "https://spoznajslovensko.eu/zaniknuty-hradok-puch/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.504922,
+     48.798458
+    ]
+   },
+   "id": "node/7976084336"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8016489371",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Bukovecký hrad",
+    "ruins": "yes",
+    "website": "https://www.keturist.sk/info/kam-za-pamiatkami/kam-za-pamiatkami-smer-volovske-vrchy/hrad-bukovec/",
+    "wikidata": "Q134331630"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.128396,
+     48.715371
+    ]
+   },
+   "id": "node/8016489371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8495065610",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Sokolí kameň",
+    "ruins": "yes",
+    "url": "https://www.slovensky-kras.eu/info/kam-za-pamiatkami/hrad-sokoli-kamen/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.565913,
+     48.545871
+    ]
+   },
+   "id": "node/8495065610"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/876972638",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrušov",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/hrusov/",
+    "wikidata": "Q2969407",
+    "wikipedia": "sk:Hrušovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.426052,
+     48.478662
+    ]
+   },
+   "id": "node/876972638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8956483495",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "ruins",
+    "name": "Marcelov hrad",
+    "phone": "+421 903 895 155",
+    "ruins": "ruins",
+    "website": "https://www.hrabusice.sk/obec/pamiatky/",
+    "wikidata": "Q123246016"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.407933,
+     48.95911
+    ]
+   },
+   "id": "node/8956483495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9123882274",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Medziansky hrádok",
+    "ruins": "yes",
+    "url": "https://www.hrady-zamky.sk/medzianky/",
+    "wikidata": "Q112098864"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.484988,
+     49.039446
+    ]
+   },
+   "id": "node/9123882274"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9482792982",
+    "alt_name": "Hrad Turňa",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://osm.memg.eu/RuineTurna.jpg",
+    "name": "Turniansky hrad",
+    "name:de": "Turnaer Burg (Ruine)",
+    "name:sk": "Turniansky hrad",
+    "ruins": "yes",
+    "url": "https://www.slovensky-kras.eu/info/kam-za-pamiatkami/turniansky-hrad/",
+    "wikidata": "Q248269",
+    "wikipedia": "sk:Turniansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.874623,
+     48.610945
+    ]
+   },
+   "id": "node/9482792982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9505377999",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Zemplínska Teplica",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/zemplinska-teplica"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.549633,
+     48.653768
+    ]
+   },
+   "id": "node/9505377999"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9533495287",
+    "historic": "castle",
+    "ruins": "yes",
+    "source": "ÚGKK SR DMR 5.0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.497025,
+     48.621665
+    ]
+   },
+   "id": "node/9533495287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9734424803",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.098468,
+     48.530603
+    ]
+   },
+   "id": "node/9734424803"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9734424804",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.098404,
+     48.528795
+    ]
+   },
+   "id": "node/9734424804"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9952362182",
+    "access": "yes",
+    "fortification_type": "hill_fort",
+    "historic": "archaeological_site",
+    "historic:civilization": "medieval",
+    "inscription": "stredoveké opevnenie poznačené ťažbou dolomitov. Predpokladajú sa 2 fázy existencie hradu: v 11.–12. stor. drevo-zemnú a v 13. stor. doplnenie kamennej stavby. Predpokladá sa i osídlenie púchovskou kultúrou.",
+    "name": "Hrádok Šiance",
+    "ruins": "castle",
+    "source": "survey, GPS",
+    "website": "https://sketchfab.com/3d-models/slovenske-pravno-hradok-siance-e310954bcc234da8b5949d91e0f6a7b6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.763715,
+     48.917445
+    ]
+   },
+   "id": "node/9952362182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10737382",
+    "alt_name": "Vodný hrad;Dolný hrad;Kaštieľ Hronsek",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Géczyovský kaštieľ",
+    "name:hu": "Garamszegi kastély",
+    "name:sk": "Géczyovský kaštieľ",
+    "site": "building",
+    "source": "https://www.pamiatky.sk/nkp-a-po/register-po/?inNkp=5425",
+    "type": "site",
+    "url": "http://www.slovenskehrady.sk/kastiel-hronsek",
+    "website": "https://www.vodnyhradhronsek.sk/",
+    "wikidata": "Q112091286"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1574135,
+     48.6480475
+    ]
+   },
+   "id": "relation/10737382"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10811261",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Čákiho palác",
+    "name:hu": "Csáky palota",
+    "old_name": "Csákyho palác",
+    "type": "multipolygon",
+    "wikidata": "Q13371022",
+    "wikipedia": "sk:Čákiho palác (Panská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.105899,
+     48.141386
+    ]
+   },
+   "id": "relation/10811261"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10811262",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Eszterházyho palác",
+    "name:de": "Palais Esterhazy",
+    "name:fr": "Palais Esterhazy",
+    "name:hu": "Esterházy palota",
+    "type": "multipolygon",
+    "wikidata": "Q3919243",
+    "wikipedia": "sk:Esterháziho palác (Panská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1081045,
+     48.142265
+    ]
+   },
+   "id": "relation/10811262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11978938",
+    "alt_name:sk": "Šášovský hrad",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/hradsasov/",
+    "historic": "castle",
+    "name": "Šášov",
+    "ruins": "yes",
+    "source": "kapor2",
+    "source:name": "skgeodesy.sk",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/sasov/",
+    "website": "https://www.zahoramizadolami.sk/hrad-sasov/",
+    "wikidata": "Q9386782",
+    "wikipedia": "sk:Šášov (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.9000265,
+     48.579078
+    ]
+   },
+   "id": "relation/11978938"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1231166",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "3224",
+    "addr:country": "SK",
+    "addr:housenumber": "3224/1",
+    "addr:postcode": "08001",
+    "addr:street": "Svätoplukova",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Prešov",
+    "alt_name:sk": "Bergerova kaviareň/Verchovina",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Hôtel Berger Szálloda",
+    "ref:minvskaddress": "25544112",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "type": "multipolygon",
+    "website": "https://divadelneprechadzky.theatre.sk/presov/4qL2KlvPGY/eogX5ZmElG/",
+    "wikidata": "Q112100178"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.242804,
+     48.9953355
+    ]
+   },
+   "id": "relation/1231166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1231167",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2939",
+    "addr:country": "SK",
+    "addr:housenumber": "2939/137",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "137",
+    "addr:suburb": "Prešov",
+    "alt_name:sk": "Evanjelické lýceum",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Evanjelické kolégium",
+    "name:en": "Evangelical College in Prešov",
+    "ref:minvskaddress": "25540856",
+    "source:addr": "minvskaddress 2024-02",
+    "start_date": "1667",
+    "type": "multipolygon",
+    "url": "https://www.severovychod.sk/vylet/evanjelicke-kolegium",
+    "website": "https://www.gopresov.sk/zaujimavosti/pamiatky-v-meste/evanjelicke-kolegium/",
+    "wikidata": "Q17151310",
+    "wikipedia": "sk:Evanjelické kolégium"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2395735,
+     48.9988955
+    ]
+   },
+   "id": "relation/1231167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1231168",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2953",
+    "addr:country": "SK",
+    "addr:housenumber": "2953/22",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "22",
+    "addr:suburb": "Prešov",
+    "alt_name:sk": "Reprezentačný neskorobarokový palác mestského typu",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác Klobušických",
+    "name:en": "Klobušický Palace",
+    "ref:minvskaddress": "25541659",
+    "source:addr": "minvskaddress 2024-02",
+    "type": "multipolygon",
+    "website": "https://www.sarisskahradnacesta.sk/pamiatka/palac-klobusickych-presov/",
+    "wikidata": "Q112099890"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2433925,
+     48.9950425
+    ]
+   },
+   "id": "relation/1231168"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12595737",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "265",
+    "addr:country": "SK",
+    "addr:housenumber": "265/9",
+    "addr:postcode": "81101",
+    "addr:street": "Ventúrska",
+    "addr:streetnumber": "9",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Zičiho palác",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Zichyho palác",
+    "name:de": "Palais Zichy",
+    "name:hu": "Zichy palota",
+    "name:uk": "Палац Зічиго",
+    "ref:minvskaddress": "5972703",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1770",
+    "type": "multipolygon",
+    "wikidata": "Q2047232",
+    "wikipedia": "sk:Zičiho palác",
+    "year_of_construction": "1770..1780"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.106124,
+     48.143097
+    ]
+   },
+   "id": "relation/12595737"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14503754",
+    "addr:city": "Strečno",
+    "addr:conscriptionnumber": "1",
+    "addr:housenumber": "1",
+    "addr:postcode": "013 24",
+    "addr:street": "Hradná",
+    "alt_name": "Strečniansky hrad",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "https://sonnige-pfade.de/wp-content/uploads/2019/10/MalaFatra_Strecny_Hrad.jpg",
+    "name": "Strečno",
+    "name:be": "Стрэчнянскі замак",
+    "name:cs": "Strečno",
+    "name:de": "Burg Strečno",
+    "name:en": "Strečno Castle",
+    "name:eo": "Burgo Strečno",
+    "name:fr": "Château de Strečno",
+    "name:hu": "Sztrecsény vára",
+    "name:pl": "Zamek Strečno",
+    "name:pt": "Castelo de Strečno",
+    "name:ru": "Стречньянский Град",
+    "name:sk": "Strečno",
+    "name:sr": "Стречнијански замак",
+    "name:uk": "Стречньянський Град",
+    "opening_hours": "Apr-Sep 09:00-17:00, Oct 09:00-15:00, Nov Sa-Su 09:00-15:00",
+    "operator": "Považské múzeum v Žiline",
+    "phone": "+421 415 697 400",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "type": "multipolygon",
+    "website": "https://www.pmza.sk/hrad-strecno",
+    "wheelchair": "no",
+    "wikidata": "Q1014197",
+    "wikipedia": "sk:Strečniansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8621385,
+     49.17457
+    ]
+   },
+   "id": "relation/14503754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14582786",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Plavecký hrad",
+    "name:hu": "Detrekő vára",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/plavecky-hrad/",
+    "wikidata": "Q1011083",
+    "wikipedia": "sk:Plavecký hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2686635,
+     48.493981
+    ]
+   },
+   "id": "relation/14582786"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1462306",
+    "addr:city": "Nitra",
+    "addr:conscriptionnumber": "962",
+    "addr:country": "SK",
+    "addr:housenumber": "962/3",
+    "addr:postcode": "94901",
+    "addr:street": "Župné námestie",
+    "addr:streetnumber": "3",
+    "addr:suburb": "Staré Mesto",
+    "building": "public",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Župný dom",
+    "ref:minvskaddress": "18472465",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "source:addr": "minvskaddress 2024-02",
+    "start_date": "1823",
+    "type": "multipolygon",
+    "url": "https://www.nitra.eu/8976/zupny-dom",
+    "wikidata": "Q21809805",
+    "wikipedia": "sk:Župný dom (Nitra)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.085529,
+     48.316022
+    ]
+   },
+   "id": "relation/1462306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14656908",
+    "alt_name:sk": "Hrad Fiľakovo",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "ele": "245",
+    "email": "info@hradfilakovo.sk",
+    "historic": "castle",
+    "name": "Fiľakovský hrad",
+    "name:de": "Burg Fileck",
+    "name:hu": "Fülek vára",
+    "name:sk": "Fiľakovský hrad",
+    "phone": "+421 907 640 700",
+    "ruins": "yes",
+    "source": "kapor2",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/filakovo/",
+    "website": "https://www.hradfilakovo.sk/",
+    "wikidata": "Q767948",
+    "wikipedia": "sk:Fiľakovský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8252,
+     48.271547
+    ]
+   },
+   "id": "relation/14656908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14661357",
+    "alt_name:sk": "Kremnický mestský hrad;Kramnický hrad, Hrad Kremnica",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Mestský hrad v Kremnici",
+    "name:en": "Kremnica Town Castle",
+    "name:ru": "Замок Кремница",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.muzeumkremnica.sk/",
+    "wikidata": "Q12771428",
+    "wikipedia": "sk:Mestský hrad v Kremnici"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.917339,
+     48.706148
+    ]
+   },
+   "id": "relation/14661357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1492213",
+    "addr:city": "Nitra",
+    "addr:conscriptionnumber": "1012",
+    "addr:country": "SK",
+    "addr:housenumber": "1012/7",
+    "addr:postcode": "94901",
+    "addr:street": "Námestie Jána Pavla II.",
+    "addr:streetnumber": "7",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Biskupský palác",
+    "ref:minvskaddress": "18472311",
+    "source:addr": "minvskaddress 2024-02",
+    "type": "multipolygon",
+    "website": "https://nitrianskyhrad.sk/",
+    "wikidata": "Q21475223",
+    "wikipedia": "sk:Biskupský palác (Nitra)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.086587,
+     48.318414
+    ]
+   },
+   "id": "relation/1492213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15256967",
+    "alt_name": "Beckov",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/hradbeckov/",
+    "historic": "castle",
+    "name": "Beckov",
+    "name:hu": "Beckó vára",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/beckov/",
+    "website": "https://www.hrad-beckov.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q1010951",
+    "wikipedia": "sk:Beckov (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8985515,
+     48.790687
+    ]
+   },
+   "id": "relation/15256967"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1561764",
+    "alt_name": "Muráňsky hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Muráň",
+    "name:hu": "Murányvár",
+    "name:sk": "Muráň",
+    "ruins": "yes",
+    "source": "kapor2",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/muran/",
+    "wikidata": "Q573241",
+    "wikipedia": "sk:Muráň (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0583625,
+     48.7587135
+    ]
+   },
+   "id": "relation/1561764"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1580379",
+    "addr:city": "Krásnohorské Podhradie",
+    "addr:conscriptionnumber": "600",
+    "addr:country": "SK",
+    "addr:housenumber": "600",
+    "addr:place": "Krásnohorské Podhradie",
+    "addr:postcode": "04941",
+    "building": "yes",
+    "castle_type": "defensive",
+    "email": "info@muzeumbetliar.sk",
+    "historic": "castle",
+    "name": "Krásna Hôrka",
+    "name:hu": "Krasznahorka vára",
+    "name:it": "Castello di Krásna Hôrka",
+    "name:sk": "Krásna Hôrka",
+    "opening_hours": "off",
+    "phone": "+421 58 798 3118",
+    "ref:minvskaddress": "36914449",
+    "source:addr": "minvskaddress 2023-02",
+    "source:name": "skgeodesy.sk",
+    "type": "multipolygon",
+    "website": "http://muzeumbetliar.sk/hrad/o-hrade/",
+    "wikidata": "Q592319",
+    "wikipedia": "sk:Krásna Hôrka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6004515,
+     48.658273
+    ]
+   },
+   "id": "relation/1580379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1591681",
+    "building": "yes",
+    "castle_type": "stately",
+    "contact:facebook": "https://www.facebook.com/zamoktopolcianky.sk/",
+    "historic": "castle",
+    "name": "Zámok Topoľčianky",
+    "source": "kapor2",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/topolcianky/",
+    "website": "https://www.zamok-topolcianky.sk/main.php?lang=sk",
+    "wikidata": "Q12769068",
+    "wikipedia": "sk:Kaštieľ v Topoľčiankach"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.41289,
+     48.4215775
+    ]
+   },
+   "id": "relation/1591681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1593472",
+    "access": "customers",
+    "addr:city": "Halič",
+    "addr:conscriptionnumber": "392",
+    "addr:country": "SK",
+    "addr:housenumber": "392/7",
+    "addr:postcode": "98511",
+    "addr:street": "Zámocká",
+    "addr:streetnumber": "7",
+    "building": "yes",
+    "castle_type": "stately",
+    "heritage": "2",
+    "heritage:operator": "pusr",
+    "historic": "castle",
+    "name": "Haličský zámok",
+    "name:cs": "Haličský zámek",
+    "name:hu": "Gácsi várkastély",
+    "ref:minvskaddress": "16583094",
+    "ref:pusr": "444/1",
+    "source:addr": "minvskaddress 2023-11",
+    "type": "multipolygon",
+    "website": "https://zamockyhotelgalicianueva.sk/",
+    "wikidata": "Q2376031",
+    "wikipedia": "sk:Haličský zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.575296,
+     48.356808
+    ]
+   },
+   "id": "relation/1593472"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1593584",
+    "addr:city": "Humenné",
+    "addr:conscriptionnumber": "1",
+    "addr:country": "SK",
+    "addr:housenumber": "1/1",
+    "addr:postcode": "06601",
+    "addr:street": "Námestie slobody",
+    "addr:streetnumber": "1",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Kaštieľ v Humennom",
+    "ref:minvskaddress": "11007557",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-01",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/humenne/",
+    "website": "https://www.muzeumhumenne.sk/",
+    "wikidata": "Q12028880",
+    "wikipedia": "sk:Kaštieľ v Humennom"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.907324,
+     48.939008
+    ]
+   },
+   "id": "relation/1593584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/161665",
+    "addr:postcode": "81101",
+    "building": "yes",
+    "building:levels": "7",
+    "castle_type": "palace",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Palác Motešických",
+    "name:hu": "Motesiczky palota",
+    "start_date": "1840",
+    "type": "multipolygon",
+    "wikidata": "Q2047119",
+    "wikipedia": "sk:Palác Motešických"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1103745,
+     48.1430565
+    ]
+   },
+   "id": "relation/161665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/189440",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "494",
+    "addr:country": "SK",
+    "addr:housenumber": "494/2",
+    "addr:postcode": "81101",
+    "addr:street": "Primaciálne námestie",
+    "addr:streetnumber": "2",
+    "addr:suburb": "Staré Mesto",
+    "architect": "Melchior Hefele",
+    "building": "civic",
+    "building:architecture": "neoclassical",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Primaciálny palác",
+    "name:cs": "Primaciální palác",
+    "name:de": "Primatialpalais",
+    "name:en": "Primate's Palace",
+    "name:es": "Palacio del Primado",
+    "name:fr": "palais primatial",
+    "name:hu": "Prímási palota",
+    "name:pl": "Pałac Prymasowski",
+    "name:ru": "Дворец Примаса",
+    "name:sk": "Primaciálny palác",
+    "name:uk": "Прімаціальний палац",
+    "ref:minvskaddress": "5974474",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1778",
+    "type": "multipolygon",
+    "url": "https://www.visitbratislava.com/sk/miesta/primacialny-palac/",
+    "wikidata": "Q938516",
+    "wikipedia": "sk:Primaciálny palác",
+    "year_of_construction": "1778..1781"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.109801,
+     48.143746
+    ]
+   },
+   "id": "relation/189440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/195681",
+    "building": "yes",
+    "building:architecture": "rococo",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Erdődyho palác",
+    "name:hu": "Erdődy palota",
+    "name:uk": "Ердеді палац",
+    "roof:levels": "1",
+    "start_date": "1770",
+    "type": "multipolygon",
+    "wikidata": "Q12765427",
+    "wikipedia": "sk:Erdődyho palác (Ventúrska)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1060975,
+     48.142073
+    ]
+   },
+   "id": "relation/195681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/195682",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "266",
+    "addr:country": "SK",
+    "addr:housenumber": "266/7",
+    "addr:postcode": "81101",
+    "addr:street": "Ventúrska",
+    "addr:streetnumber": "7",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Ilešháziho palác",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Illésházyho palác",
+    "name:hu": "Illésházy palota",
+    "ref:minvskaddress": "5972714",
+    "source:addr": "minvskaddress 2025-01",
+    "type": "multipolygon",
+    "wikidata": "Q23015288",
+    "wikipedia": "sk:Ilešháziho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.106077,
+     48.1428615
+    ]
+   },
+   "id": "relation/195682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/206740",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "274",
+    "addr:country": "SK",
+    "addr:housenumber": "274/10",
+    "addr:postcode": "81101",
+    "addr:street": "Ventúrska",
+    "addr:streetnumber": "10",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Pálfiho palác",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pálffyho palác",
+    "name:hu": "Pálffy Lipót-palota",
+    "start_date": "before 1747",
+    "type": "multipolygon",
+    "wikidata": "Q873832",
+    "wikipedia": "sk:Pálffyho palác (Ventúrska)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1067885,
+     48.1427415
+    ]
+   },
+   "id": "relation/206740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/206789",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "278",
+    "addr:country": "SK",
+    "addr:housenumber": "278/18",
+    "addr:postcode": "81101",
+    "addr:street": "Ventúrska",
+    "addr:streetnumber": "18",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Péterffiho palác",
+    "name:hu": "Péterffy palota",
+    "ref:minvskaddress": "5972857",
+    "source:addr": "minvskaddress 2025-01",
+    "type": "multipolygon",
+    "wikidata": "Q23015318",
+    "wikipedia": "sk:Péterffiho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.106727,
+     48.143333
+    ]
+   },
+   "id": "relation/206789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/207100",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Kutscherfeldov palác",
+    "name:de": "Palais Kutscherfeld",
+    "name:fr": "Palais Kutscherfeld",
+    "name:hu": "Kutscherfeld palota",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "start_date": "1762",
+    "type": "multipolygon",
+    "url": "https://www.ssdz.sk/ssdz/properties/kutscherfeldov-palac/",
+    "wikidata": "Q2047055",
+    "wikipedia": "sk:Kutscherfeldov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.10763,
+     48.143698
+    ]
+   },
+   "id": "relation/207100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/207101",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "359",
+    "addr:country": "SK",
+    "addr:housenumber": "359/8",
+    "addr:postcode": "81101",
+    "addr:street": "Hlavné námestie",
+    "addr:streetnumber": "8",
+    "addr:suburb": "Staré Mesto",
+    "building": "apartments",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Miestodržiteľský palác",
+    "ref:minvskaddress": "5973088",
+    "roof:levels": "1",
+    "source:addr": "minvskaddress 2025-01",
+    "type": "multipolygon",
+    "wikidata": "Q4177820",
+    "wikipedia": "sk:Miestodržiteľský palác (Bratislava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.107904,
+     48.1437825
+    ]
+   },
+   "id": "relation/207101"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/207207",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "416",
+    "addr:country": "SK",
+    "addr:housenumber": "416/11",
+    "addr:postcode": "81101",
+    "addr:street": "Františkánske námestie",
+    "addr:streetnumber": "11",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:architecture": "rococo",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:Bratislava_Mirbach_Palace.jpg",
+    "name": "Mirbachov palác",
+    "name:de": "Palais Mirbach",
+    "name:fr": "Palais Mirbach",
+    "name:hu": "Mirbach palota",
+    "name:uk": "Мірбахів палац",
+    "ref:minvskaddress": "5973737",
+    "roof:levels": "2",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1768",
+    "type": "multipolygon",
+    "wikidata": "Q752582",
+    "wikipedia": "sk:Mirbachov palác",
+    "year_of_construction": "1768..1770"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1075695,
+     48.1448085
+    ]
+   },
+   "id": "relation/207207"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/207553",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "581",
+    "addr:country": "SK",
+    "addr:housenumber": "581/3",
+    "addr:postcode": "81101",
+    "addr:street": "Michalská",
+    "addr:streetnumber": "3",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Jeszenákov palác",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Jesenákov palác",
+    "name:hu": "Jeszenák palota",
+    "name:sk": "Jesenákov palác",
+    "ref:minvskaddress": "5975937",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1730",
+    "type": "multipolygon",
+    "url": "http://www.bratislava-travel.sk/pamiatky/category/d71e2f5b0e63f1ffc0ab/article/dfbec276b9f50ff05c216ce9ec18e727.xhtml",
+    "wikidata": "Q13420787",
+    "wikipedia": "sk:Jesenákov palác (Michalská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1062635,
+     48.1442625
+    ]
+   },
+   "id": "relation/207553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21717474",
+    "area": "yes",
+    "castle_type": "defensive",
+    "description": "Informace jsou z Encyklopedie Slovenských hradů vydaných Libri 2007.",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "material": "stone",
+    "name": "Drienok",
+    "razed": "yes",
+    "ruins": "castle",
+    "start_date": "C14",
+    "type": "multipolygon",
+    "website": "https://www.hrady.sk/drienok",
+    "wikidata": "Q27866266",
+    "wikipedia": "sk:Drienok (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.097237,
+     48.5278365
+    ]
+   },
+   "id": "relation/21717474"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21996513",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "577",
+    "addr:country": "SK",
+    "addr:housenumber": "577/1",
+    "addr:postcode": "81101",
+    "addr:street": "Radničná",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Aponiho palác",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Apponyiho palác",
+    "name:hu": "Apponyi palota",
+    "ref:minvskaddress": "5975904",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-12",
+    "type": "multipolygon",
+    "website": "https://muzeumbratislava.sk/apponyiho-palac",
+    "wikidata": "Q774080",
+    "wikimedia_commons": "Category:Apponyi Palace in Bratislava",
+    "wikipedia": "sk:Aponiho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1091255,
+     48.1434185
+    ]
+   },
+   "id": "relation/21996513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/22180338",
+    "access": "yes",
+    "bicycle": "no",
+    "castle_type": "defensive",
+    "dog": "no",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "kick_scooter": "no",
+    "name": "Bratislavský hrad",
+    "name:de": "Burg Bratislava",
+    "name:en": "Bratislava Castle",
+    "name:es": "Castillo de Bratislava",
+    "name:fi": "Bratislavan linna",
+    "name:fr": "Château de Bratislava",
+    "name:hu": "Pozsonyi vár",
+    "name:it": "Castello di Bratislava",
+    "name:pl": "Zamek Bratysławski",
+    "name:pt": "Castelo de Bratislava",
+    "name:ru": "Братиславский град",
+    "name:sk": "Bratislavský hrad",
+    "name:sv": "Bratislava slott",
+    "name:zh": "布拉迪斯拉发城堡",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "operator": "Kancelária Národnej Rady SR",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "url": "https://www.visitbratislava.com/sk/miesta/bratislavsky-hrad/",
+    "website": "http://www.bratislava-hrad.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q593311",
+    "wikimedia_commons": "File:Bratislava, Hrad, Slovensko.jpg",
+    "wikipedia": "sk:Bratislavský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1004605,
+     48.142672
+    ]
+   },
+   "id": "relation/22180338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/22180341",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "6724",
+    "addr:country": "SK",
+    "addr:housenumber": "6724",
+    "addr:place": "Staré Mesto",
+    "addr:postcode": "81101",
+    "building": "castle",
+    "fixme": "pocet poschodi?",
+    "historic": "city_gate",
+    "name": "Leopoldova brána",
+    "name:en": "Leopold's gate",
+    "name:hu": "Lipót kapu",
+    "ref:minvskaddress": "7100915173",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2023-01",
+    "type": "multipolygon",
+    "wikidata": "Q112086195"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.099672,
+     48.1413505
+    ]
+   },
+   "id": "relation/22180341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/397312",
+    "addr:city": "Častá",
+    "addr:conscriptionnumber": "62",
+    "addr:country": "SK",
+    "addr:housenumber": "62",
+    "addr:place": "Červený Kameň",
+    "addr:postcode": "90089",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Červený Kameň",
+    "ref:minvskaddress": "7002078633",
+    "roof:levels": "2",
+    "roof:shape": "gabled",
+    "source:addr": "minvskaddress 2021-12",
+    "type": "multipolygon",
+    "website": "https://hradcervenykamen.sk/",
+    "wikidata": "Q1014752",
+    "wikipedia": "sk:Červený Kameň (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3355325,
+     48.391584
+    ]
+   },
+   "id": "relation/397312"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/448127",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "citadela",
+    "type": "multipolygon",
+    "wikidata": "Q112090303"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8910015,
+     48.459586
+    ]
+   },
+   "id": "relation/448127"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4686767",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "667",
+    "addr:country": "SK",
+    "addr:housenumber": "667/15",
+    "addr:postcode": "81103",
+    "addr:street": "Panenská",
+    "addr:streetnumber": "15",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Habermayerov palác",
+    "name:hu": "Habermayer palota",
+    "ref:minvskaddress": "5976784",
+    "source:addr": "minvskaddress 2025-01",
+    "type": "multipolygon",
+    "wikidata": "Q12766648",
+    "wikipedia": "sk:Habermayerov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.103996,
+     48.1481465
+    ]
+   },
+   "id": "relation/4686767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/558198",
+    "addr:city": "Pezinok",
+    "addr:conscriptionnumber": "1114",
+    "addr:country": "SK",
+    "addr:housenumber": "1114/5",
+    "addr:postcode": "90201",
+    "addr:street": "Mladoboleslavská",
+    "addr:streetnumber": "5",
+    "addr:suburb": "Pezinok",
+    "alt_name:sk": "Pezinský zámok",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Šimák Zámok Pezinok",
+    "name:cs": "Pezinský zámek",
+    "ref:minvskaddress": "5851395",
+    "source:addr": "minvskaddress 2023-02",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/pezinsky-zamok/",
+    "website": "https://www.palacearthotel.sk/sk/",
+    "wikidata": "Q12045245",
+    "wikipedia": "sk:Pezinský zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.268278,
+     48.290996
+    ]
+   },
+   "id": "relation/558198"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/593785",
+    "building": "residential",
+    "building:levels": "5",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Csomov palác",
+    "name:hu": "Csoma palota",
+    "roof:levels": "2",
+    "roof:shape": "half-hipped",
+    "type": "multipolygon",
+    "wikidata": "Q12781359",
+    "wikipedia": "sk:Čomov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.107448,
+     48.1410255
+    ]
+   },
+   "id": "relation/593785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5943885",
+    "alt_name": "Hrad Bystrica",
+    "building": "yes",
+    "castle_type": "defensive",
+    "castle_type:de": "burg",
+    "historic": "castle",
+    "name": "Považský hrad",
+    "name:hu": "Beszterce vára",
+    "name:sk": "Považský hrad",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/povazsky-hrad/",
+    "website": "http://hradbystrica.sk/",
+    "wikidata": "Q2093950",
+    "wikipedia": "sk:Považský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.458064,
+     49.1454785
+    ]
+   },
+   "id": "relation/5943885"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/595748",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "33",
+    "addr:country": "SK",
+    "addr:housenumber": "33/4",
+    "addr:postcode": "81102",
+    "addr:street": "Námestie Ľudovíta Štúra",
+    "addr:streetnumber": "4",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Esterházyho palác",
+    "name:de": "Palais Esterházy",
+    "name:hu": "Esterházy-palota",
+    "ref:minvskaddress": "5969623",
+    "roof:levels": "1",
+    "roof:shape": "pyramidal",
+    "source:addr": "minvskaddress 2025-01",
+    "type": "multipolygon",
+    "website": "https://www.sng.sk/sk/bratislava/navsteva/kde-nas-najdete/esterhazyho-palac",
+    "wikidata": "Q991467",
+    "wikipedia": "en:Esterházy Palace (Bratislava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1093025,
+     48.140183
+    ]
+   },
+   "id": "relation/595748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/69079",
+    "addr:city": "Zvolen",
+    "addr:conscriptionnumber": "594",
+    "addr:country": "SK",
+    "addr:housenumber": "594/1",
+    "addr:postcode": "96001",
+    "addr:street": "Námestie SNP",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Zvolen",
+    "building": "yes",
+    "castle_type": "defensive;stately",
+    "historic": "castle",
+    "name": "Zvolenský zámok",
+    "name:eo": "Kastelo de Zvolen",
+    "name:hu": "Zólyomi Vár",
+    "name:sk": "Zvolenský zámok",
+    "opening_hours": "We-Su 10:00-17:30",
+    "ref:minvskaddress": "33826342",
+    "roof:shape": "skillion",
+    "source:addr": "minvskaddress 2023-05",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "url": "https://www.hrady-zamky.sk/zvolensky-hrad/",
+    "website": "https://zvolenskyzamok.sk/",
+    "wikidata": "Q1315015",
+    "wikipedia": "sk:Zvolenský hrad (nový)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1273655,
+     48.5729155
+    ]
+   },
+   "id": "relation/69079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7245594",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác Uhorskej kráľovskej komory",
+    "name:de": "Palais der Ungarischen Königlichen Kammer",
+    "name:hu": "Magyar Királyi Kamara",
+    "start_date": "1753",
+    "type": "multipolygon",
+    "wikidata": "Q12773339",
+    "wikipedia": "sk:Palác Uhorskej kráľovskej komory",
+    "year_of_construction": "1753..1756"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1062555,
+     48.143922
+    ]
+   },
+   "id": "relation/7245594"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7245595",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "263",
+    "addr:country": "SK",
+    "addr:housenumber": "263/11",
+    "addr:postcode": "81101",
+    "addr:street": "Ventúrska",
+    "addr:streetnumber": "11",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác Leopolda de Pauliho",
+    "name:de": "Palais Leopold de Pauli",
+    "name:hu": "Wittmann–Pauli palota",
+    "name:sk": "Palác Leopolda de Pauliho",
+    "name:uk": "Палац Леопольда де Паулі",
+    "ref:minvskaddress": "5972692",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1775",
+    "type": "multipolygon",
+    "url": "https://www.visitbratislava.com/sk/miesta/palac-leopolda-de-pauliho/",
+    "wikidata": "Q12773330",
+    "wikipedia": "sk:Palác Leopolda de Pauliho"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1061835,
+     48.1434895
+    ]
+   },
+   "id": "relation/7245595"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/10117977",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "2899",
+    "addr:country": "SK",
+    "addr:housenumber": "2899/1",
+    "addr:postcode": "81106",
+    "addr:street": "Námestie slobody",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Letný arcibiskupský palác",
+    "alt_name:cs": "Letní arcibiskupský palác",
+    "alt_name:de": "Erzbischöfliches Sommerpalais",
+    "alt_name:en": "Summer Archbishop's Palace",
+    "alt_name:pl": "Letni pałac arcybiskupi",
+    "alt_name:sk": "Letný arcibiskupský palác",
+    "building": "office",
+    "building:colour": "white",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "government": "government",
+    "historic": "castle",
+    "name": "Úrad vlády Slovenskej republiky",
+    "name:cs": "Úřad vlády Slovenské republiky",
+    "name:de": "Regierungsamt der Slowakischen Republik",
+    "name:en": "Office of the Government of the Slovak Republic",
+    "name:pl": "Siedziba Rządu Słowacji",
+    "name:sk": "Úrad vlády Slovenskej republiky",
+    "name:uk": "Уряд Словацької Республіки",
+    "office": "government",
+    "ref:minvskaddress": "5998707",
+    "roof:colour": "paleturquoise",
+    "roof:levels": "1",
+    "roof:shape": "mansard",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-10",
+    "website": "http://www.government.gov.sk",
+    "wheelchair": "limited",
+    "wikidata": "Q921212",
+    "wikipedia": "sk:Letný arcibiskupský palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.109504,
+     48.152447
+    ]
+   },
+   "id": "way/10117977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/106110863",
+    "castle_type": "defensive",
+    "charge": "3 EUR/day",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Tematín",
+    "ruins": "yes",
+    "source": "Bing",
+    "website": "https://www.tematin.eu/",
+    "wheelchair": "no",
+    "wikidata": "Q3488750",
+    "wikipedia": "sk:Tematín"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9291375,
+     48.677246
+    ]
+   },
+   "id": "way/106110863"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/10700582",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrad Divín",
+    "name:de": "Burg Diwein",
+    "name:en": "Castle Divín",
+    "name:hu": "Divény vára",
+    "name:sk": "Hrad Divín",
+    "ruins": "yes",
+    "source": "kapor2",
+    "source:name": "skgeodesy.sk",
+    "url": "http://www.hrady.sk/divin",
+    "website": "https://www.divin.sk/hrad-divin.html",
+    "wikidata": "Q3496942",
+    "wikipedia": "sk:Divín (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.533141,
+     48.448102
+    ]
+   },
+   "id": "way/10700582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111989326",
+    "alt_name": "Blatnický hrad",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Blatnica",
+    "ruins": "yes",
+    "source": "kapor2, survey, GPS, ZBgis",
+    "url": "https://www.hrady-zamky.sk/blatnica/",
+    "wikidata": "Q1011118",
+    "wikipedia": "sk:Blatnický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.94709,
+     48.9471945
+    ]
+   },
+   "id": "way/111989326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/112580209",
+    "alt_name:sk": "Hrad Markušovce;Hrad rodu Máriássy",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/hradmarkusovce/",
+    "email": "castle.markusovce@gmail.com",
+    "historic": "castle",
+    "name": "Markušovský hrad",
+    "phone": "+421907 136 070",
+    "ruins": "yes",
+    "source": "kapor2",
+    "website": "https://hradmarkusovce.sk/",
+    "wikidata": "Q105046010"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6202985,
+     48.915831
+    ]
+   },
+   "id": "way/112580209"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/112595489",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Plešivský hrad",
+    "ruins": "yes",
+    "url": "https://www.hrady.sk/plesivsky-hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.401853,
+     48.547204
+    ]
+   },
+   "id": "way/112595489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114666421",
+    "access": "yes",
+    "alt_name": "Hrad Oponice",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Oponický hrad",
+    "ruins": "yes",
+    "source": "Bing",
+    "url": "https://www.hrady-zamky.sk/oponicky-hrad/",
+    "wikidata": "Q25108087",
+    "wikipedia": "sk:Oponický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.156406,
+     48.4482355
+    ]
+   },
+   "id": "way/114666421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114694508",
+    "castle_type": "defensive",
+    "fixme": "Align to the latest Ortofotomozaika SR imagery",
+    "historic": "castle",
+    "name": "Šomoška",
+    "name:hu": "Somoskői vár",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "http://varak.hu/latnivalo/index/383-Somoskoujfalu-Somosko/",
+    "website": "http://somoskoivar.5mp.eu/web.php?a=somoskoivar&o=sWZN7YUK1B",
+    "wikidata": "Q748687",
+    "wikipedia": "sk:Šomoška (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8569235,
+     48.1714105
+    ]
+   },
+   "id": "way/114694508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1148916067",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Kaštieľ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.872957,
+     48.5996595
+    ]
+   },
+   "id": "way/1148916067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114931596",
+    "alt_name": "Čičava",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/PDHXLjTkwAPyceSp6",
+    "name": "Čičva",
+    "ruins": "yes",
+    "source": "kapor2",
+    "url": "https://www.hrady-zamky.sk/cicva/",
+    "url:0": "https://youtu.be/ZzY8ie-EVaI?si=icpK5j6ozJklQikc",
+    "url:1": "https://youtu.be/x53wwftNLlU?si=dPvAlcTZYtkfgDGD",
+    "wikidata": "Q1014742",
+    "wikipedia": "sk:Čičava (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.738412,
+     48.9143895
+    ]
+   },
+   "id": "way/114931596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114931905",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Dobrá Niva",
+    "name:hu": "Dobronya vára",
+    "ruins": "yes",
+    "source": "kapor2",
+    "url": "https://www.hrady-zamky.sk/dobra-niva/",
+    "website": "https://www.zahoramizadolami.sk/hrad-dobra-niva/",
+    "wikidata": "Q13407102",
+    "wikipedia": "sk:Dobrá Niva (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.103703,
+     48.5031455
+    ]
+   },
+   "id": "way/114931905"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114935632",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Korlátka",
+    "ruins": "yes",
+    "source": "Bing",
+    "url": "https://www.hrady-zamky.sk/korlatka/",
+    "wikidata": "Q12769484",
+    "wikipedia": "sk:Korlátka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.386156,
+     48.575208
+    ]
+   },
+   "id": "way/114935632"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1163885597",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "15827",
+    "addr:country": "SK",
+    "addr:housenumber": "15827/77B",
+    "addr:postcode": "08001",
+    "addr:street": "Jarková",
+    "addr:streetnumber": "77B",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác Pulských",
+    "name:en": "Pulsk's Palace",
+    "ref:minvskaddress": "7103093910",
+    "source:addr": "minvskaddress 2024-02",
+    "website": "https://divadelneprechadzky.theatre.sk/presov/xV9E0lJEpn/G1VXklzEpR/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.23786,
+     48.9975795
+    ]
+   },
+   "id": "way/1163885597"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/117683843",
+    "addr:city": "Bojnice",
+    "addr:conscriptionnumber": "1",
+    "addr:country": "SK",
+    "addr:housenumber": "1/1",
+    "addr:postcode": "97201",
+    "addr:street": "Zámok a okolie",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Bojnice",
+    "castle_type": "stately",
+    "historic": "castle",
+    "int_name": "Bojnice Castle",
+    "name": "Bojnický zámok",
+    "name:de": "Schloss Weinitz",
+    "name:it": "Castello di Bojnice",
+    "name:sk": "Bojnický zámok",
+    "opening_hours": "May Tu-Su 09:00-12:00,12:30-17:00; Jun-Sep Mo-Su 09:00-12:00,12:30-17:00; Oct-Apr Tu-Su 10:00-12:00,12:30-15:00",
+    "ref:minvskaddress": "25684791",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-08",
+    "tourism": "attraction",
+    "virtual_tour": "https://bojnicecastle.sk/panoramy/",
+    "website": "https://www.bojnicecastle.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q1520849",
+    "wikipedia": "sk:Bojnický zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.577753,
+     48.7798905
+    ]
+   },
+   "id": "way/117683843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1259514429",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2928",
+    "addr:country": "SK",
+    "addr:housenumber": "2928/115",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "115",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Wierdtov dom",
+    "ref:minvskaddress": "25540735",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099979"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.238824,
+     48.999667
+    ]
+   },
+   "id": "way/1259514429"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1259514435",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2907",
+    "addr:country": "SK",
+    "addr:housenumber": "2907/73",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "73",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Historická mestská radnica",
+    "name:en": "Town Hall in Prešov",
+    "ref:minvskaddress": "25541186",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "website": "https://www.gopresov.sk/zaujimavosti/pamiatky-v-meste/radnica/",
+    "wikidata": "Q112099802"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2397245,
+     48.9972525
+    ]
+   },
+   "id": "way/1259514435"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1340064328",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Breznický hrad",
+    "ruins": "yes",
+    "url": "https://www.pohronskehrady.sk/hrad-breznica/",
+    "website": "https://sketchfab.com/3d-models/hrad-tekovska-breznica-64b0d090084441e5a68c1ac1772b6e6f",
+    "wikidata": "Q12763518",
+    "wikipedia": "sk:Breznický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.626868,
+     48.378689
+    ]
+   },
+   "id": "way/1340064328"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1340089882",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrad Rudno",
+    "ruins": "yes",
+    "url": "https://www.pohronskehrady.sk/hrad-breznica/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6953565,
+     48.42199
+    ]
+   },
+   "id": "way/1340089882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1378187241",
+    "access": "yes",
+    "castle_type": "defensive",
+    "fee": "no",
+    "historic": "castle",
+    "name": "Levický hrad",
+    "opening_hours": "Nov-Mar,Apr-May,Oct Mo-Fr 09:00-16:00; Nov-Mar Su 10:00-16:00; Apr-May,Oct Sa,Su 10:00-16:00; Jun-Sep Mo-Fr 09:00-18:00; Jun-Sep Sa,Su 10:00-18:00",
+    "operator": "Tekovské múzeum v Leviciach",
+    "start_date": "1318",
+    "website": "https://www.muzeumlevice.sk/",
+    "wikidata": "Q8419287",
+    "wikipedia": "sk:Levický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6016465,
+     48.221635
+    ]
+   },
+   "id": "way/1378187241"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1490512231",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Starý zámok",
+    "name:hu": "Óvár",
+    "url": "https://www.hrady-zamky.sk/stary-zamok/",
+    "website": "https://www.muzeumbs.sk/sk/stary-zamok",
+    "wikidata": "Q12771430",
+    "wikipedia": "sk:Mestský hrad v Banskej Štiavnici"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.890983,
+     48.4596075
+    ]
+   },
+   "id": "way/1490512231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150644741",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/Hrad_Biely_Kamen",
+    "historic": "castle",
+    "name": "Biely Kameň",
+    "ruins": "yes",
+    "website": "https://www.hradbielykamen.sk/",
+    "wikidata": "Q3502157",
+    "wikipedia": "sk:Biely Kameň"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1965695,
+     48.261147
+    ]
+   },
+   "id": "way/150644741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1547428454",
+    "alt_name:sk": "Lietavský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Hrad Lietava",
+    "name:cs": "Hrad Lietava",
+    "name:de": "Burg Lietava",
+    "name:en": "Castle Lietava",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "https://hradlietava.sk/",
+    "wikidata": "Q248735",
+    "wikipedia": "sk:Lietavský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6847875,
+     49.160766
+    ]
+   },
+   "id": "way/1547428454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/219698596",
+    "building": "no",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/spisskyhradsk",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "layer": "1",
+    "name": "Spišský hrad",
+    "name:de": "Zipser Burg",
+    "name:en": "Spiš Castle",
+    "name:hu": "Szepesi vár",
+    "name:it": "Castello di Spiš",
+    "name:pl": "Zamek Spiski",
+    "name:sk": "Spišský hrad",
+    "tourism": "attraction",
+    "virtual_tour": "https://sp-hrad.3-d.sk/",
+    "website": "https://www.snm.sk/muzea-snm/spisske-muzeum/spissky-hrad",
+    "wheelchair": "no",
+    "wikidata": "Q205558",
+    "wikipedia": "sk:Spišský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7673715,
+     48.9994505
+    ]
+   },
+   "id": "way/219698596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23103643",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Ostrý Kameň",
+    "ruins": "yes",
+    "source": "Bing",
+    "url": "https://www.hrady-zamky.sk/ostry-kamen/",
+    "wikidata": "Q12773203",
+    "wikipedia": "sk:Ostrý Kameň"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3723555,
+     48.5223075
+    ]
+   },
+   "id": "way/23103643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234164950",
+    "addr:city": "Likavka",
+    "addr:conscriptionnumber": "2000",
+    "addr:country": "SK",
+    "addr:housenumber": "2000",
+    "addr:place": "Likavka",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "description": "Closed for reconstruction as of 2026-05.",
+    "historic": "castle",
+    "name": "Likava",
+    "ruins": "yes",
+    "source": "kapor2",
+    "source:conscriptionnumber": "kapor2",
+    "tourism": "attraction",
+    "website": "https://liptovskemuzeum.sk/expozicia/likava/",
+    "wikidata": "Q1012967",
+    "wikipedia": "sk:Likava (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.312148,
+     49.1052385
+    ]
+   },
+   "id": "way/234164950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241338526",
+    "addr:city": "Uhrovské Podhradie",
+    "addr:conscriptionnumber": "100",
+    "addr:country": "SK",
+    "addr:housenumber": "100",
+    "addr:place": "Uhrovské Podhradie",
+    "addr:postcode": "95641",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "material": "stone",
+    "name": "Uhrovec",
+    "ref:minvskaddress": "7102494872",
+    "source": "LIDAR:ÚGKK SR DMR 5.0, survey",
+    "source:addr": "minvskaddress 2023-12",
+    "website": "https://www.hraduhrovec.sk/",
+    "wikidata": "Q15402967",
+    "wikipedia": "sk:Uhrovec (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3914465,
+     48.754298
+    ]
+   },
+   "id": "way/241338526"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26283203",
+    "access": "no",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "900",
+    "addr:country": "SK",
+    "addr:housenumber": "900/1",
+    "addr:postcode": "04001",
+    "addr:street": "Štefánikova",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Jakabov palác",
+    "name:hu": "Jakab-palota",
+    "name:sk": "Jakabov palác",
+    "ref:minvskaddress": "13498925",
+    "source:addr": "minvskaddress 2023-11",
+    "start_date": "1899",
+    "url": "https://www.kosice.sk/mesto/jakabov-palac",
+    "wikidata": "Q3360878",
+    "wikimedia_commons": "Category:Jakabov palác",
+    "wikipedia": "sk:Jakabov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.262735,
+     48.72195
+    ]
+   },
+   "id": "way/26283203"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/270422171",
+    "addr:city": "Dobrá Voda",
+    "addr:conscriptionnumber": "513",
+    "addr:country": "SK",
+    "addr:housenumber": "513",
+    "addr:place": "Dobrá Voda",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Dobrá voda",
+    "ruins": "yes",
+    "source:conscriptionnumber": "kapor2",
+    "url": "https://www.hrady-zamky.sk/dobra-voda/",
+    "wikidata": "Q7269803",
+    "wikipedia": "sk:Dobrá Voda (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5287145,
+     48.609317
+    ]
+   },
+   "id": "way/270422171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/318759553",
+    "addr:city": "Bytča",
+    "addr:conscriptionnumber": "107",
+    "addr:country": "SK",
+    "addr:housenumber": "107/4",
+    "addr:postcode": "01401",
+    "addr:street": "Zámok",
+    "addr:streetnumber": "4",
+    "addr:suburb": "Veľká Bytča",
+    "building": "office",
+    "building:colour": "white",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "email": "sobasnypalac@pmza.sk",
+    "historic": "castle",
+    "name": "Sobášny palác",
+    "phone": "+421 41 5523 027",
+    "ref:minvskaddress": "3887499",
+    "roof:colour": "gray",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "hipped",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "tourism": "museum",
+    "url": "http://www.slovenskehrady.sk/kastiel-zamok-hrad-bytca",
+    "website": "https://pmza.sk/expozicie/sobasny-palac/",
+    "wikidata": "Q125200816"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5582925,
+     49.2206075
+    ]
+   },
+   "id": "way/318759553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/35102292",
+    "alt_name": "Hrad Branč",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "check_date:opening_hours": "2026-05-28",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Branč",
+    "opening_hours:signed": "no",
+    "ruins": "yes",
+    "source": "kapor2",
+    "url": "https://www.hrady-zamky.sk/branc/",
+    "wheelchair": "no",
+    "wikidata": "Q11246764",
+    "wikipedia": "sk:Branč (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4671955,
+     48.733325
+    ]
+   },
+   "id": "way/35102292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354337655",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100063018769751",
+    "historic": "castle",
+    "name": "Pustý (horný) hrad",
+    "name:hu": "Pusztavár",
+    "ruins": "yes",
+    "website": "http://www.pustyhrad.com/",
+    "wikidata": "Q1583234",
+    "wikipedia": "sk:Pustý hrad (Zvolen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.108915,
+     48.556867
+    ]
+   },
+   "id": "way/354337655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/35956773",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Topoľčiansky hrad",
+    "ruins": "yes",
+    "source": "Bing",
+    "url": "https://www.hrady-zamky.sk/topolciansky-hrad/",
+    "website": "https://topolcianskyhrad.sk/",
+    "wikidata": "Q12777633",
+    "wikipedia": "sk:Topoľčiansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.049061,
+     48.6582355
+    ]
+   },
+   "id": "way/35956773"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/367113080",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Sitno",
+    "name:hu": "Szitnya vára",
+    "name:sk": "Sitno",
+    "ruins": "yes",
+    "source": "Bing 2015",
+    "url": "https://www.hrady-zamky.sk/sitno/",
+    "wikidata": "Q2663843",
+    "wikipedia": "sk:Sitniansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8869405,
+     48.401529
+    ]
+   },
+   "id": "way/367113080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/36862482",
+    "addr:city": "Kežmarok",
+    "addr:conscriptionnumber": "64",
+    "addr:country": "SK",
+    "addr:housenumber": "64/42",
+    "addr:postcode": "06001",
+    "addr:street": "Hradné námestie",
+    "addr:streetnumber": "42",
+    "building": "yes",
+    "castle_type": "stately",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Kežmarský zámok",
+    "name:cs": "Kežmarský zámek",
+    "ref:minvskaddress": "22802362",
+    "source:addr": "minvskaddress 2021-12",
+    "tourism": "museum",
+    "url": "https://www.hrady-zamky.sk/kezmarsky-hrad/",
+    "website": "https://www.kezmarok.com/?Kezmarsky-hrad",
+    "wikidata": "Q4218914",
+    "wikipedia": "sk:Kežmarský zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.433412,
+     49.139863
+    ]
+   },
+   "id": "way/36862482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37409846",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "6725",
+    "addr:country": "SK",
+    "addr:housenumber": "6725",
+    "addr:place": "Staré Mesto",
+    "addr:postcode": "81101",
+    "building": "castle",
+    "building:levels": "2",
+    "layer": "1",
+    "ref:minvskaddress": "710091524A",
+    "roof:colour": "#99654D",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "gabled",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2023-01",
+    "wikidata": "Q112086191",
+    "wikimedia_commons": "Category:House in south bastion of Bratislava Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.100423,
+     48.141202
+    ]
+   },
+   "id": "way/37409846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37492947",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "261",
+    "addr:country": "SK",
+    "addr:housenumber": "261/19",
+    "addr:postcode": "81101",
+    "addr:street": "Panská",
+    "addr:streetnumber": "19",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pálffyho palác",
+    "name:hu": "Pálffy palota",
+    "ref:minvskaddress": "597266A",
+    "source:addr": "minvskaddress 2021-10",
+    "wikidata": "Q662825",
+    "wikimedia_commons": "Category:Pálffy Palace (Panská), Bratislava",
+    "wikipedia": "sk:Pálffyho palác (Panská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1071625,
+     48.142127
+    ]
+   },
+   "id": "way/37492947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37492953",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "175",
+    "addr:country": "SK",
+    "addr:housenumber": "175/18",
+    "addr:postcode": "81102",
+    "addr:street": "Hviezdoslavovo námestie",
+    "addr:streetnumber": "18",
+    "addr:suburb": "Staré Mesto",
+    "architect": "V. Rumpelmayer",
+    "building": "university",
+    "building:architecture": "baroque",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pálffyho palác",
+    "ref:minvskaddress": "5971251",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1885",
+    "wikidata": "Q13538829",
+    "wikipedia": "sk:Pálffyho palác (Hviezdoslavovo námestie)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1073585,
+     48.141862
+    ]
+   },
+   "id": "way/37492953"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37492957",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "244",
+    "addr:country": "SK",
+    "addr:housenumber": "244/15",
+    "addr:postcode": "81101",
+    "addr:street": "Panská",
+    "addr:streetnumber": "15",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "6",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Balašov palác",
+    "name:hu": "Balassa palota",
+    "old_name": "Balassov palác",
+    "ref:minvskaddress": "5971911",
+    "source:addr": "minvskaddress 2025-01",
+    "wikidata": "Q11034158",
+    "wikipedia": "sk:Balašov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1077055,
+     48.142337
+    ]
+   },
+   "id": "way/37492957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37860987",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Gýmeš",
+    "name:hu": "Gímes vára",
+    "name:sk": "Gýmeš",
+    "ruins": "yes",
+    "source": "kapor2",
+    "url": "https://www.hrady-zamky.sk/gymes/",
+    "website": "https://www.gymes.sk/",
+    "wikidata": "Q1031394",
+    "wikipedia": "sk:Gýmeš"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.222666,
+     48.411455
+    ]
+   },
+   "id": "way/37860987"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38145212",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "258",
+    "addr:country": "SK",
+    "addr:housenumber": "258/27",
+    "addr:postcode": "81101",
+    "addr:street": "Panská",
+    "addr:streetnumber": "27",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Keglevičov palác",
+    "name:hu": "Keglevich palota",
+    "ref:minvskaddress": "5972648",
+    "source:addr": "minvskaddress 2021-10",
+    "wikidata": "Q13421959",
+    "wikimedia_commons": "Category:Keglevičov palác",
+    "wikipedia": "sk:Keglevičov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1064895,
+     48.1418035
+    ]
+   },
+   "id": "way/38145212"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38145225",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "170",
+    "addr:country": "SK",
+    "addr:housenumber": "170/13",
+    "addr:postcode": "81102",
+    "addr:street": "Hviezdoslavovo námestie",
+    "addr:streetnumber": "13",
+    "addr:suburb": "Staré Mesto",
+    "building": "residential",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Maldeghemov palác",
+    "name:hu": "Maldeghem palota",
+    "ref:minvskaddress": "5971185",
+    "roof:levels": "1",
+    "roof:shape": "gabled",
+    "source:addr": "minvskaddress 2021-10",
+    "wikidata": "Q13440572",
+    "wikipedia": "sk:Maldeghemov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1056935,
+     48.1411215
+    ]
+   },
+   "id": "way/38145225"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38975518",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "321",
+    "addr:country": "SK",
+    "addr:housenumber": "321/19",
+    "addr:postcode": "81101",
+    "addr:street": "Kapitulská",
+    "addr:streetnumber": "19",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Prepoštský palác",
+    "name:hu": "Préposti palota",
+    "ref:minvskaddress": "5973385",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-12",
+    "wikidata": "Q12774507",
+    "wikipedia": "sk:Prepoštský palác (Bratislava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1054845,
+     48.142422
+    ]
+   },
+   "id": "way/38975518"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/39183378",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "355",
+    "addr:country": "SK",
+    "addr:housenumber": "355/4",
+    "addr:postcode": "81101",
+    "addr:street": "Hlavné námestie",
+    "addr:streetnumber": "4",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Jesenákov palác",
+    "name:hu": "Jeszenák palota",
+    "ref:minvskaddress": "5973033",
+    "roof:levels": "1",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-10",
+    "wikidata": "Q12024552",
+    "wikimedia_commons": "Category:Jesenákov palác (Hlavné námestie, Bratislava)",
+    "wikipedia": "sk:Jesenákov palác (Hlavné námestie)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1085445,
+     48.14317
+    ]
+   },
+   "id": "way/39183378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/39236507",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palugyaiho palác",
+    "name:de": "Palugyay-Palast",
+    "name:fr": "Palais Palugyay",
+    "name:hu": "Palugyay palota",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "roof:shape": "mansard",
+    "source": "kapor2",
+    "wikidata": "Q12773329",
+    "wikimedia_commons": "Category:House of Palugyay (Bratislava)",
+    "wikipedia": "sk:Paluďaiho palác (Hlavné námestie)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1077615,
+     48.1432015
+    ]
+   },
+   "id": "way/39236507"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/39236512",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "356",
+    "addr:country": "SK",
+    "addr:housenumber": "356/5",
+    "addr:postcode": "81101",
+    "addr:street": "Hlavné námestie",
+    "addr:streetnumber": "5",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Palác Roland",
+    "building": "yes",
+    "building:levels": "5",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:Bratislava_Roland_Palace.jpg",
+    "name": "Palác Uhorskej eskontnej a zmenárenskej banky",
+    "name:hu": "A Magyar Leszámítoló és Pénzváltó Bank palotája",
+    "ref:minvskaddress": "5973055",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "roof:shape": "mansard",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "start_date": "1911",
+    "wikidata": "Q12773334",
+    "wikimedia_commons": "Category:Roland Palace (Bratislava)",
+    "wikipedia": "sk:Palác Uhorskej eskontnej a zmenárenskej banky"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.107986,
+     48.143045
+    ]
+   },
+   "id": "way/39236512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446293531",
+    "alt_name:cs": "Starhrad",
+    "alt_name:sk": "Starhrad",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/groups/473209179377207/",
+    "height": "10",
+    "historic": "castle",
+    "image": "https://sonnige-pfade.de/wp-content/uploads/2019/10/MalaFatra_StaryHrad.jpg",
+    "material": "stone",
+    "name": "Starý hrad",
+    "name:cs": "Starý hrad",
+    "name:de": "Alte Burg",
+    "name:en": "Old Castle",
+    "name:hu": "Óvár",
+    "name:sk": "Starý hrad",
+    "ruins": "yes",
+    "source": "survey;GPS;Ortofotomozaika SR;ÚGKK SR DMR 5.0",
+    "url": "https://www.strecno.sk/stary-hrad/",
+    "wall": "castle_wall",
+    "wheelchair": "no",
+    "wikidata": "Q3566075",
+    "wikipedia": "sk:Starhrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8907685,
+     49.1780345
+    ]
+   },
+   "id": "way/446293531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449942931",
+    "alt_name:sk": "Sklabinský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Sklabiňa",
+    "ruins": "yes",
+    "source": "survey",
+    "url": "https://www.hrady-zamky.sk/sklabina/",
+    "wikidata": "Q3493661",
+    "wikipedia": "sk:Sklabinský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.019112,
+     49.0545175
+    ]
+   },
+   "id": "way/449942931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463259100",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=100063018769751",
+    "historic": "castle",
+    "name": "Pustý (Dolný) hrad",
+    "ruins": "castle",
+    "website": "http://www.pustyhrad.com/",
+    "wikidata": "Q1583234",
+    "wikipedia": "sk:Pustý hrad (Zvolen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.11469,
+     48.5614365
+    ]
+   },
+   "id": "way/463259100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/474149050",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "302",
+    "addr:country": "SK",
+    "addr:housenumber": "302/6",
+    "addr:postcode": "81101",
+    "addr:street": "Kapitulská",
+    "addr:streetnumber": "6",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Eszterházyho palác",
+    "name:de": "Palais Esterhazy",
+    "name:fr": "Palais Esterhazy",
+    "ref:minvskaddress": "5972439",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "wikidata": "Q12765471",
+    "wikipedia": "sk:Esterháziho palác (Kapitulská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.104464,
+     48.143557
+    ]
+   },
+   "id": "way/474149050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/476230005",
+    "alt_name": "Banskobystrický hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Banská Bystrica",
+    "name:hu": "Várnegyed",
+    "official_name:sk": "Banská Bystrica",
+    "url": "https://www.hrady-zamky.sk/banska-bystrica/",
+    "website": "https://www.visitbanskabystrica.sk/art/mestsky-hrad/",
+    "wikidata": "Q186672",
+    "wikimedia_commons": "Category:Banská Bystrica Castle",
+    "wikipedia": "sk:Mestský hrad v Banskej Bystrici"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.146547,
+     48.737203
+    ]
+   },
+   "id": "way/476230005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47704740",
+    "access": "private",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "1047",
+    "addr:country": "SK",
+    "addr:housenumber": "1047/16",
+    "addr:postcode": "04001",
+    "addr:street": "Moyzesova",
+    "addr:streetnumber": "16",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Tostov palác",
+    "ref:minvskaddress": "13500641",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-04",
+    "website": "https://tostovpalac.sk/",
+    "wikidata": "Q112093923"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.251917,
+     48.7241055
+    ]
+   },
+   "id": "way/47704740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48286797",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "8",
+    "addr:country": "SK",
+    "addr:housenumber": "8/10",
+    "addr:postcode": "04001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "10",
+    "addr:suburb": "Staré Mesto",
+    "building": "civic",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pongrácovsko-forgáčovský palác",
+    "name:hu": "Forgách-palota",
+    "name:sk": "Pongrácovsko-forgáčovský palác",
+    "operator": "Štátna vedecká knižnica",
+    "ref:minvskaddress": "13489025",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-05",
+    "url": "https://www.kosice.sk/mesto/pongracovsko-forgacovsky-palac",
+    "wikidata": "Q3360863",
+    "wikipedia": "sk:Pongrácovsko-forgáčovský palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.258538,
+     48.7184185
+    ]
+   },
+   "id": "way/48286797"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48286949",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "679",
+    "addr:country": "SK",
+    "addr:housenumber": "679/14",
+    "addr:postcode": "04001",
+    "addr:street": "Alžbetina",
+    "addr:streetnumber": "14",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Péchyho palác",
+    "ref:minvskaddress": "1349578A",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-04",
+    "url": "https://kosice.guide/miesto/zichyho-palac-pechyho-palac/",
+    "wikidata": "Q112094029"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.25595,
+     48.71949
+    ]
+   },
+   "id": "way/48286949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48286973",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "17",
+    "addr:country": "SK",
+    "addr:housenumber": "17/28",
+    "addr:postcode": "04001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "28",
+    "addr:suburb": "Staré Mesto",
+    "building": "residential",
+    "castle_type": "palace",
+    "denomination": "catholic",
+    "historic": "castle",
+    "name": "Arcibiskupský palác",
+    "name:hu": "Érseki palota",
+    "name:sk": "Arcibiskupský palác",
+    "ref:minvskaddress": "13489124",
+    "religion": "christian",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-04",
+    "url": "https://kosice.guide/miesto/biskupsky-palac-arcibiskupsky-palac/",
+    "wikidata": "Q51585856",
+    "wikipedia": "sk:Arcibiskupský palác (Košice)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.257208,
+     48.7197705
+    ]
+   },
+   "id": "way/48286973"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48358437",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Hadik-Barkóciho palác",
+    "name:hu": "Barkóczy-palota",
+    "name:sk": "Hadik-Barkóciho palác",
+    "source": "kataster",
+    "url": "https://www.kosice.sk/mesto/hadik-barkocziho-palac",
+    "wikidata": "Q51585915",
+    "wikipedia": "sk:Hadik-Barkóciho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2566965,
+     48.7211485
+    ]
+   },
+   "id": "way/48358437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48358446",
+    "access": "yes",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "37",
+    "addr:country": "SK",
+    "addr:housenumber": "37/68",
+    "addr:postcode": "04001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "68",
+    "addr:suburb": "Staré Mesto",
+    "building": "office",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác Spišskej komory",
+    "name:hu": "Szepesi Kamara egykori székháza",
+    "name:sk": "Palác Spišskej komory",
+    "ref:minvskaddress": "7100924732",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q13538043",
+    "wikipedia": "sk:Palác Spišskej komory"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2561475,
+     48.7225745
+    ]
+   },
+   "id": "way/48358446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48358449",
+    "access": "yes",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/D3t96dV1vsbQPNba6",
+    "name": "Čákiho-Dezőfiho palác",
+    "name:hu": "Csáky–Dessewfy-palota",
+    "name:sk": "Čákiho-Dezőfiho palác",
+    "source": "kataster",
+    "start_date": "1807",
+    "url": "https://www.kosice.sk/mesto/csaky-dezofiho-palac",
+    "wikidata": "Q3360851",
+    "wikipedia": "sk:Čákiho-Dezőfiho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.256015,
+     48.7229955
+    ]
+   },
+   "id": "way/48358449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48358460",
+    "access": "yes",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "47",
+    "addr:country": "SK",
+    "addr:housenumber": "47/88",
+    "addr:postcode": "04001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "88",
+    "addr:suburb": "Staré Mesto",
+    "building": "residential",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác hornouhorského generálneho kapitanátu",
+    "name:hu": "Kapitányi palota (Rákóczi-palota)",
+    "name:sk": "Palác hornouhorského generálneho kapitanátu",
+    "ref:minvskaddress": "13488728",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-04",
+    "start_date": "1899",
+    "wikidata": "Q64097132",
+    "wikipedia": "sk:Palác hornouhorského generálneho kapitanátu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.255753,
+     48.7241225
+    ]
+   },
+   "id": "way/48358460"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48379564",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "83",
+    "addr:country": "SK",
+    "addr:housenumber": "83/81",
+    "addr:postcode": "04001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "81",
+    "addr:suburb": "Staré Mesto",
+    "building": "apartments",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/JqoRX1zHDusTL34F8",
+    "loc_name": "Dom potravín",
+    "name": "Andrášiho palác",
+    "name:hu": "Andrássy-palota",
+    "ref:minvskaddress": "13489905",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2024-02",
+    "url": "https://www.kosice.sk/mesto/andrassyho-palac",
+    "wikidata": "Q3360816",
+    "wikipedia": "sk:Andrášiho palác (Košice)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2573045,
+     48.723536
+    ]
+   },
+   "id": "way/48379564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/485578750",
+    "alt_name": "Paluďaiho dom",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Paluďaiho palác",
+    "name:hu": "Palugyay palota",
+    "name:sk": "Paluďaiho palác",
+    "old_name": "Palugyayov palác",
+    "operator": "Ministerstvo zahraničných vecí Slovenskej republiky",
+    "start_date": "1879",
+    "url": "https://www.mzv.sk/documents/10182/2369491/Publik%C3%A1cia+Palugyayov+pal%C3%A1c+SK/d139d11d-ce89-4088-b2ec-79642b6995de",
+    "website": "https://www.mzv.sk/",
+    "wikidata": "Q5422018",
+    "wikimedia_commons": "Category:Palugyay Palace (Pražská)",
+    "wikipedia": "sk:Paluďaiho palác (Pražská)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1052015,
+     48.1552555
+    ]
+   },
+   "id": "way/485578750"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48911188",
+    "access": "private",
+    "addr:city": "Košice",
+    "addr:conscriptionnumber": "902",
+    "addr:country": "SK",
+    "addr:housenumber": "902/4",
+    "addr:postcode": "04001",
+    "addr:street": "Štefánikova",
+    "addr:streetnumber": "4",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Jeneyho palác",
+    "ref:minvskaddress": "13498947",
+    "source": "kataster",
+    "source:addr": "minvskaddress 2023-04",
+    "wikidata": "Q112093801",
+    "wikipedia": "sk:Jeneyho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.262011,
+     48.722123
+    ]
+   },
+   "id": "way/48911188"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50175685",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://osm.memg.eu/CachticeBurg.jpg",
+    "name": "Čachtický hrad",
+    "name:de": "Burg Schächtitz",
+    "ruins": "yes",
+    "source": "kapor2",
+    "website": "https://cachtickyhrad.eu/",
+    "wheelchair": "no",
+    "wikidata": "Q612364",
+    "wikipedia": "sk:Čachtický hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7611865,
+     48.724897
+    ]
+   },
+   "id": "way/50175685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/512612224",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kapušiansky hrad",
+    "ruins": "yes",
+    "source": "Ortofotomozaika SR",
+    "url": "https://www.severovychod.sk/vylet/kapusiansky-hrad",
+    "website": "https://www.hrady-zamky.sk/kapusiansky-hrad/",
+    "wikidata": "Q13421736",
+    "wikipedia": "sk:Kapušiansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3204155,
+     49.0548725
+    ]
+   },
+   "id": "way/512612224"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/52128919",
+    "addr:city": "Banská Štiavnica",
+    "addr:conscriptionnumber": "149",
+    "addr:country": "SK",
+    "addr:housenumber": "149/22",
+    "addr:postcode": "96901",
+    "addr:street": "Novozámocká",
+    "addr:streetnumber": "22",
+    "addr:suburb": "Banská Štiavnica",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Nový zámok",
+    "name:en": "New castle",
+    "name:hu": "Leányvár (Újvár)",
+    "name:sk": "Nový zámok",
+    "ref:minvskaddress": "3398537A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2023-10",
+    "tourism": "museum",
+    "website": "https://www.muzeumbs.sk/",
+    "wikidata": "Q4175884",
+    "wikipedia": "sk:Nový zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8961585,
+     48.455766
+    ]
+   },
+   "id": "way/52128919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/56305171",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "18",
+    "addr:country": "SK",
+    "addr:housenumber": "18/16",
+    "addr:postcode": "81102",
+    "addr:street": "Štúrova",
+    "addr:streetnumber": "16",
+    "addr:suburb": "Staré Mesto",
+    "building": "apartments",
+    "building:levels": "3",
+    "building:levels:underground": "1",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Csákyho Palác",
+    "name:hu": "Csáky palota",
+    "ref:minvskaddress": "597013A",
+    "roof:levels": "1",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2022-12",
+    "wikidata": "Q12781371",
+    "wikipedia": "sk:Čákiho palác (Štúrova)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.114719,
+     48.141995
+    ]
+   },
+   "id": "way/56305171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/56341135",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "192",
+    "addr:country": "SK",
+    "addr:housenumber": "192/10",
+    "addr:postcode": "81102",
+    "addr:street": "Hviezdoslavovo námestie",
+    "addr:streetnumber": "10",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Nesterov palác",
+    "name:hu": "Nester palota",
+    "ref:minvskaddress": "5972054",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-10",
+    "start_date": "1856",
+    "wikidata": "Q11130781",
+    "wikipedia": "sk:Nesterov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1066825,
+     48.1408115
+    ]
+   },
+   "id": "way/56341135"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/56341178",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "32",
+    "addr:country": "SK",
+    "addr:housenumber": "32/2",
+    "addr:postcode": "81102",
+    "addr:street": "Námestie Ľudovíta Štúra",
+    "addr:streetnumber": "2",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Dessewffyho palác",
+    "name:de": "Palais Dessewffy",
+    "name:en": "Dessewffy Palace",
+    "name:hu": "Dessewffy-palota",
+    "ref:minvskaddress": "5969612",
+    "roof:levels": "1",
+    "roof:shape": "pyramidal",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-10",
+    "start_date": "1870",
+    "website": "https://www.palaceoffice.sk/",
+    "wikidata": "Q13406950",
+    "wikipedia": "sk:Dežőfiho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1093105,
+     48.1404435
+    ]
+   },
+   "id": "way/56341178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/57363893",
+    "addr:city": "Partizánske",
+    "addr:conscriptionnumber": "92",
+    "addr:country": "SK",
+    "addr:housenumber": "92/33",
+    "addr:postcode": "95803",
+    "addr:street": "Šimonovianska",
+    "addr:streetnumber": "33",
+    "addr:suburb": "Partizánske",
+    "alt_name": "Šimonoviansky kaštiel",
+    "building": "yes",
+    "building:architecture": "neo-gothic",
+    "castle_type": "defensive",
+    "email": "vodnyhrad@muap.sk",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Vodný hrad Šimonovany",
+    "phone": "+421 908 199 703",
+    "ref:minvskaddress": "30264146",
+    "source": "kapor2;https://www.pamiatky.sk/nkp-a-po/register-po/objekt-detail/?idObjekt=4520",
+    "source:addr": "minvskaddress 2024-03",
+    "start_date": "C13",
+    "website": "https://muap.sk/index.php/vodny-hrad/",
+    "wikidata": "Q112102441"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3909745,
+     48.6311055
+    ]
+   },
+   "id": "way/57363893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58373517",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "2128",
+    "addr:country": "SK",
+    "addr:housenumber": "2128/47",
+    "addr:postcode": "81101",
+    "addr:street": "Zámocká",
+    "addr:streetnumber": "47",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Pálffyho palác",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pálfiho palác",
+    "name:en": "Palffy palace",
+    "name:hu": "Pálffy palota",
+    "ref:minvskaddress": "7100839933",
+    "source:addr": "minvskaddress 2022-12",
+    "url": "https://en.wikipedia.org/wiki/P%C3%A1lffy_ab_Erd%C3%B6d",
+    "wikidata": "Q7264050",
+    "wikipedia": "sk:Pálfiho palác (Zámocká)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.100984,
+     48.144986
+    ]
+   },
+   "id": "way/58373517"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58376727",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "659",
+    "addr:country": "SK",
+    "addr:housenumber": "659/11",
+    "addr:postcode": "81103",
+    "addr:street": "Panenská",
+    "addr:streetnumber": "11",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "import": "budovy201004",
+    "name": "Georgievitsov palác",
+    "name:hu": "Georgievits palota",
+    "name:sk": "Georgievitsov palác",
+    "ref:minvskaddress": "5976707",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "url": "https://www.bratislavskenoviny.sk/historia/2961-georgievitsov-palac-na-panenskej-ulici",
+    "wikidata": "Q12766318",
+    "wikimedia_commons": "Category:Georgievitsov palác",
+    "wikipedia": "sk:Georgievitsov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1027505,
+     48.1479545
+    ]
+   },
+   "id": "way/58376727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58499929",
+    "access": "no",
+    "addr:city": "Ilava",
+    "addr:conscriptionnumber": "955",
+    "addr:country": "SK",
+    "addr:housenumber": "955/45",
+    "addr:postcode": "01901",
+    "addr:street": "Mierové námestie",
+    "addr:streetnumber": "45",
+    "addr:suburb": "Ilava",
+    "alt_name:sk": "Ilavský hrad",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hrad Ilava",
+    "name:cs": "Hrad Ilava",
+    "name:de": "Burg Ilava",
+    "name:en": "Castle Ilava",
+    "name:sk": "Hrad Ilava",
+    "ref:minvskaddress": "7100065390",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "url": "https://www.ilava.sk/mesto/kultura-a-sport-1/kultura-1/kulturne-pamiatky/ilavsky-hrad/",
+    "wikidata": "Q119104098",
+    "wikimedia_commons": "Category:Ilava Castle",
+    "wikipedia": "de:Festung Ilava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2319115,
+     48.9984985
+    ]
+   },
+   "id": "way/58499929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59242227",
+    "access": "customers",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "email": "hrad@hradlubovna.sk",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Ľubovniansky hrad",
+    "name:hu": "Lubló vára",
+    "name:sk": "Ľubovniansky hrad",
+    "phone": "+421 52 432 20 30",
+    "source": "kapor2",
+    "tourism": "attraction",
+    "url": "https://youtu.be/OoCIwzkIJPw?feature=shared&t=156",
+    "website": "https://www.hradlubovna.sk/sk/home-sk/",
+    "wikidata": "Q1072570",
+    "wikipedia": "sk:Ľubovniansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6994125,
+     49.3152125
+    ]
+   },
+   "id": "way/59242227"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/60846884",
+    "access": "customers",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Horný hrad",
+    "name:de": "Obere Burg",
+    "name:en": "Upper Castle",
+    "name:pl": "Zamek Górny",
+    "name:sk": "Horný hrad",
+    "ruins": "yes",
+    "website": "https://muzeumbratislava.sk/hrad-devin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9773315,
+     48.174333
+    ]
+   },
+   "id": "way/60846884"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/60846890",
+    "access": "customers",
+    "alt_name": "Palác Gorjanskovcov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác pánov z Gary",
+    "name:sk": "Palác pánov z Gary",
+    "ruins": "yes",
+    "source": "kapor2",
+    "url": "https://www.hrady-zamky.sk/devin/",
+    "website": "https://muzeumbratislava.sk/hrad-devin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.978338,
+     48.1731905
+    ]
+   },
+   "id": "way/60846890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/61372840",
+    "addr:city": "Trenčín",
+    "addr:conscriptionnumber": "100",
+    "addr:country": "SK",
+    "addr:housenumber": "100/27",
+    "addr:postcode": "91101",
+    "addr:street": "Palackého",
+    "addr:streetnumber": "27",
+    "addr:suburb": "Trenčín",
+    "building": "yes",
+    "building:architecture": "neo-baroque",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "import": "budovy201004",
+    "name": "Maršovského palác",
+    "ref:minvskaddress": "31022728",
+    "source": "kapor2;https://www.pamiatky.sk/nkp-a-po/register-po/objekt-detail/?idObjekt=5509",
+    "source:addr": "minvskaddress 2022-04",
+    "start_date": "1889",
+    "website": "https://www.gmab.sk/",
+    "wikidata": "Q116449153"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0421065,
+     48.8961205
+    ]
+   },
+   "id": "way/61372840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/61939612",
+    "addr:city": "Podolínec",
+    "addr:conscriptionnumber": "3",
+    "addr:country": "SK",
+    "addr:housenumber": "3/3",
+    "addr:postcode": "06503",
+    "addr:street": "Námestie Mariánske",
+    "addr:streetnumber": "3",
+    "alt_name": "Hradný palác Ratúš",
+    "building": "public",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Radnica",
+    "ref:minvskaddress": "2854906A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "website": "https://www.podolinec.eu/mestsky-dom-ratus/",
+    "wikidata": "Q112099574"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.5327525,
+     49.2566295
+    ]
+   },
+   "id": "way/61939612"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/62177836",
+    "addr:city": "Slovenská Ľupča",
+    "addr:conscriptionnumber": "531",
+    "addr:country": "SK",
+    "addr:housenumber": "531",
+    "addr:place": "Slovenská Ľupča",
+    "addr:postcode": "97613",
+    "building": "yes",
+    "castle_type": "defensive;stately",
+    "contact:facebook": "https://www.facebook.com/hradlupca",
+    "historic": "castle",
+    "name": "Ľupčiansky hrad",
+    "opening_hours": "Tu-Su 10:00-15:30",
+    "phone": "+421484187429",
+    "ref:minvskaddress": "4574724",
+    "source": "ZBGIS",
+    "source:addr": "minvskaddress 2023-12",
+    "website": "https://www.hradlupca.sk/",
+    "wikidata": "Q13371261",
+    "wikipedia": "sk:Ľupčiansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2810395,
+     48.7723735
+    ]
+   },
+   "id": "way/62177836"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/722938329",
+    "access": "customers",
+    "alt_name": "Hrad Devín;Devínsky hrad",
+    "area": "yes",
+    "castle_type": "defensive",
+    "charge:conditional": "8 EUR/person @ Apr-Oct; 4 EUR/child @ Apr-Oct; 6 EUR/person @ Nov-Mar; 3 EUR/child @ Nov-Mar",
+    "contact:facebook": "https://www.facebook.com/hraddevin/",
+    "email": "hrad.devin@bratislava.sk",
+    "historic": "castle",
+    "name": "Devín",
+    "name:de": "Burgruine Theben",
+    "name:en": "Devín Castle",
+    "name:es": "Castillo de Devín",
+    "name:fr": "Château de Devín",
+    "name:hu": "Dévény vára",
+    "name:ru": "Замок Девин",
+    "name:sk": "Devín",
+    "name:zh": "杰温城堡",
+    "opening_hours": "Apr,May,Sep Tu-Su 10:00-18:00; Jun-Aug Tu-Su 10:00-19:00; Mar,Oct Tu-Su 10:00-17:00; Nov-Feb Tu-Su 10:00-16:00",
+    "phone": "+421 2 657 301 05",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "website": "https://muzeumbratislava.sk/hrad-devin",
+    "wikidata": "Q830976",
+    "wikimedia_commons": "Category:Devín Castle",
+    "wikipedia": "sk:Devín (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9794275,
+     48.173116
+    ]
+   },
+   "id": "way/722938329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/723072065",
+    "access": "customers",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Stredný hrad",
+    "name:de": "Mittlere Burg",
+    "name:en": "Middle castle",
+    "name:pl": "Zamek Średni",
+    "name:sk": "Stredný hrad",
+    "ruins": "yes",
+    "website": "https://muzeumbratislava.sk/hrad-devin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.978323,
+     48.1733665
+    ]
+   },
+   "id": "way/723072065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/73765911",
+    "alt_name:sk": "Vinné",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Viniansky hrad",
+    "name:hu": "Vinna vára",
+    "name:sk": "Viniansky hrad",
+    "ruins": "yes",
+    "source": "kapor2",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/viniansky-hrad/",
+    "wikidata": "Q12778566",
+    "wikipedia": "sk:Viniansky hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.9499765,
+     48.820007
+    ]
+   },
+   "id": "way/73765911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/75128763",
+    "addr:city": "Žilina",
+    "addr:conscriptionnumber": "1",
+    "addr:housenumber": "1/14",
+    "addr:postcode": "01003",
+    "addr:street": "Topoľová",
+    "addr:streetnumber": "14",
+    "alt_name:sk": "Zámok Budatín;Hrad Budatín;Budatínsky hrad",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Budatínsky zámok",
+    "name:cs": "Budatínský zámek",
+    "name:sk": "Budatínsky zámok",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "ref:minvskaddress": "3641869",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-03",
+    "url": "http://www.slovenskehrady.sk/budatinsky-zamok",
+    "website": "https://pmza.sk/budatinsky-hrad/",
+    "wikidata": "Q1804836",
+    "wikipedia": "sk:Budatínsky zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.734829,
+     49.236289
+    ]
+   },
+   "id": "way/75128763"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/770071422",
+    "castle_type": "stately",
+    "historic": "castle",
+    "image": "http://grandviglas.com/wp-content/uploads/2017/04/Hotel-The-Grand-V%C3%ADg%C4%BEa%C5%A1.jpg",
+    "name": "Zámok Vígľaš",
+    "name:hu": "Végles vára",
+    "name:sk": "Zámok Vígľaš",
+    "operator": "ZÁMOK VÍGĽAŠ, s.r.o.",
+    "url": "http://www.hrady.sk/viglas",
+    "website": "https://grandviglas.com/",
+    "wikidata": "Q15975002",
+    "wikipedia": "sk:Vígľašský zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2996975,
+     48.5554075
+    ]
+   },
+   "id": "way/770071422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778861128",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Hajnáčka",
+    "name:de": "Burg Pirsenstein",
+    "name:hu": "Ajnácskő vára",
+    "name:sk": "Hajnáčka",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/hajnacka/",
+    "wikidata": "Q12018873",
+    "wikipedia": "sk:Hajnáčka (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9553535,
+     48.218249
+    ]
+   },
+   "id": "way/778861128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778864549",
+    "access": "yes",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/hradreviste/",
+    "fee": "no",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Revište",
+    "name:hu": "Revistye vára",
+    "old_name:hu": "Ricse vára",
+    "ruins": "yes",
+    "start_date": "C13",
+    "tourism": "attraction",
+    "url": "https://spoznajslovensko.eu/hrad-reviste",
+    "website": "https://www.hradreviste.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q4179076",
+    "wikipedia": "sk:Revište"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.722668,
+     48.521456
+    ]
+   },
+   "id": "way/778864549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/77937443",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "2216",
+    "addr:country": "SK",
+    "addr:housenumber": "2216/24",
+    "addr:postcode": "81372",
+    "addr:street": "Špitálska",
+    "addr:streetnumber": "24",
+    "addr:suburb": "Staré Mesto",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "heritage": "2",
+    "heritage:operator": "pusr",
+    "historic": "castle",
+    "name": "Aspremontov letný palác",
+    "name:hu": "Aspremont nyári palota",
+    "ref:minvskaddress": "5991128",
+    "ref:pusr": "263/1",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "wikidata": "Q3360956",
+    "wikimedia_commons": "Category:Aspremont Palace (Bratislava)",
+    "wikipedia": "sk:Aspremontov letný palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1180945,
+     48.1503925
+    ]
+   },
+   "id": "way/77937443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/78068599",
+    "access": "no",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "2978",
+    "addr:country": "SK",
+    "addr:housenumber": "2978/1",
+    "addr:postcode": "81106",
+    "addr:street": "Hodžovo námestie",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Prezidentský palác",
+    "alt_name:cs": "Prezidentský palác",
+    "alt_name:de": "Präsidentenpalais",
+    "alt_name:en": "Presidential Palace",
+    "alt_name:sk": "Prezidentský palác",
+    "architect": "Andrej Mayerhofer",
+    "building": "office",
+    "building:architecture": "rococo",
+    "building:colour": "white",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "government": "presidency",
+    "heritage": "2",
+    "heritage:operator": "pusr",
+    "historic": "castle",
+    "name": "Grasalkovičov palác",
+    "name:cs": "Grasalkovičův palác",
+    "name:de": "Palais Grassalkovich",
+    "name:en": "Grassalkovich Palace",
+    "name:fr": "Palais Grassalkovitch",
+    "name:hr": "Palača Grasalković",
+    "name:hu": "Grassalkovich-kastély",
+    "name:ru": "Дворец Грассалковичей",
+    "name:sk": "Grasalkovičov palác",
+    "name:uk": "Грасалковичів палац",
+    "name:zh": "总统府",
+    "office": "government",
+    "old_name": "Ústredný dom pionierov a mládeže Klementa Gottwalda",
+    "ref:minvskaddress": "5998883",
+    "ref:pusr": "32/1",
+    "roof:colour": "darkslategrey",
+    "roof:levels": "2",
+    "roof:shape": "mansard",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2021-10",
+    "start_date": "1760",
+    "wheelchair": "limited",
+    "wikidata": "Q568640",
+    "wikimedia_commons": "Category:Grassalkovich Palace, Bratislava",
+    "wikipedia": "sk:Grasalkovičov palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1077855,
+     48.1491925
+    ]
+   },
+   "id": "way/78068599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/78147568",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "834",
+    "addr:country": "SK",
+    "addr:housenumber": "834/25",
+    "addr:postcode": "81105",
+    "addr:street": "Štefánikova",
+    "addr:streetnumber": "25",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Pistoriho palác",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pisztoryho palác",
+    "name:hu": "Pisztory palota",
+    "old_name": "Leninovo múzeum",
+    "ref:minvskaddress": "5978522",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "wikidata": "Q12773881",
+    "wikimedia_commons": "Category:Pisztory Palace",
+    "wikipedia": "sk:Pistoriho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.106235,
+     48.152287
+    ]
+   },
+   "id": "way/78147568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/785542971",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/snm.mbkh.hradmodrykamen",
+    "contact:instagram": "https://www.instagram.com/muzeum.modry.kamen/",
+    "contact:website": "https://hradmodrykamen.sk/",
+    "historic": "castle",
+    "name": "Modrý Kameň",
+    "source:name": "skgeodesy.sk",
+    "url": "https://www.hrady-zamky.sk/modry-kamen/",
+    "wikidata": "Q13402886",
+    "wikipedia": "sk:Modrý Kameň (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.333216,
+     48.243653
+    ]
+   },
+   "id": "way/785542971"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795227633",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Nová pevnosť",
+    "start_date": "1557",
+    "website": "https://pevnost.komarno.eu/",
+    "wikidata": "Q112118605"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.13555,
+     47.754528
+    ]
+   },
+   "id": "way/795227633"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795227634",
+    "castle_type": "fortress",
+    "charge": "7 EUR/person; 4 EUR/child",
+    "contact:facebook": "https://www.facebook.com/pevnost.KOM.erod/",
+    "contact:instagram": "https://www.instagram.com/pevnost_komarno__komaromi_erod/",
+    "email": "pevnost@komarno.sk",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Protiturecká pevnosť",
+    "name:hu": "Fort Comorra",
+    "opening_hours": "Jan,Feb,Dec Th-Fr 11:00,14:00; Mar-May,Sep-Nov Mo-Fr 09:00,11:00,14:00; Mar-May,Sep-Nov Sa 11:00,14:00; May,Sep Su 11:00,14:00; Jun-Aug Mo-Fr 09:00,11:00,14:00; Jun-Aug Sa 11:00,14:00,16:00; Jun-Aug Su 11:00,14:00",
+    "operator": "Pro Castello Comaromiensi, n.o.",
+    "phone": "+421 35 2851 250",
+    "website": "https://pevnost.komarno.eu/",
+    "wikidata": "Q18667360",
+    "wikipedia": "sk:Protiturecká pevnosť (Komárno)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1362415,
+     47.753752
+    ]
+   },
+   "id": "way/795227634"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/8160490",
+    "access": "customers",
+    "castle_type": "stately",
+    "description": "Massive rectangular, 4-towered castle dating from 15th century and later.",
+    "historic": "castle",
+    "name": "Kráľovský palác na Bratislavskom hrade",
+    "url": "https://www.visitbratislava.com/sk/miesta/bratislavsky-hrad/",
+    "wikidata": "Q13425656",
+    "wikimedia_commons": "File:Bratislava, Hrad, Slovensko.jpg",
+    "wikipedia": "sk:Kráľovský palác na Bratislavskom hrade"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1001165,
+     48.142319
+    ]
+   },
+   "id": "way/8160490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82142660",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "5663",
+    "addr:country": "SK",
+    "addr:housenumber": "5663/10",
+    "addr:postcode": "08001",
+    "addr:street": "Vajanského",
+    "addr:streetnumber": "10",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Švajčiarsky konzulát",
+    "ref:minvskaddress": "25578036",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2472525,
+     48.994718
+    ]
+   },
+   "id": "way/82142660"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82142814",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2973",
+    "addr:country": "SK",
+    "addr:housenumber": "2973/62",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "62",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Ruský dom",
+    "ref:minvskaddress": "25541868",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099932"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2415465,
+     48.996973
+    ]
+   },
+   "id": "way/82142814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82142871",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2982",
+    "addr:country": "SK",
+    "addr:housenumber": "2982/80",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "80",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Sedria",
+    "ref:minvskaddress": "25541296",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099819",
+    "wikimedia_commons": "Category:Sedria (Prešov)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2411145,
+     48.997737
+    ]
+   },
+   "id": "way/82142871"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82142962",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "3325",
+    "addr:country": "SK",
+    "addr:housenumber": "3325/19",
+    "addr:postcode": "08001",
+    "addr:street": "Konštantínova",
+    "addr:streetnumber": "19",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Weberov dom",
+    "ref:minvskaddress": "25544486",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112100169"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2427935,
+     49.000427
+    ]
+   },
+   "id": "way/82142962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82142972",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2981",
+    "addr:country": "SK",
+    "addr:housenumber": "2981/78",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "78",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Dom rodiny Kriegerovcov",
+    "ref:minvskaddress": "25541285",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099948"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.241334,
+     48.997695
+    ]
+   },
+   "id": "way/82142972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82143106",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2729",
+    "addr:country": "SK",
+    "addr:housenumber": "2729/4",
+    "addr:postcode": "08001",
+    "addr:street": "Námestie legionárov",
+    "addr:streetnumber": "4",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Justičný palác",
+    "name:en": "Palace of Justice",
+    "ref:minvskaddress": "25538502",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2455565,
+     48.992733
+    ]
+   },
+   "id": "way/82143106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82143138",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "3279",
+    "addr:country": "SK",
+    "addr:housenumber": "3279/40",
+    "addr:postcode": "08001",
+    "addr:street": "Slovenská",
+    "addr:streetnumber": "40",
+    "addr:suburb": "Prešov",
+    "alt_name:sk": "Rokokovo-klasicistický palác Šarišskej župy z r. 1790",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Župný palác",
+    "name:en": "The Comitat House",
+    "ref:minvskaddress": "25544662",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112100023"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2425215,
+     48.9984375
+    ]
+   },
+   "id": "way/82143138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82143195",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "3318",
+    "addr:country": "SK",
+    "addr:housenumber": "3318/5",
+    "addr:postcode": "08001",
+    "addr:street": "Konštantínova",
+    "addr:streetnumber": "5",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Neologická židovská škola",
+    "ref:minvskaddress": "2554441A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112100132"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.243357,
+     48.999383
+    ]
+   },
+   "id": "way/82143195"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82410934",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2893",
+    "addr:country": "SK",
+    "addr:housenumber": "2893/45",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "45",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "pôvodný Palác Szentandrássyiovcov, (19. stor.).",
+    "historic": "castle",
+    "name": "Palác Szentandrássyiovcov",
+    "name:en": "Szentandrássy Palace",
+    "ref:minvskaddress": "25541043",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099915"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.241007,
+     48.996098
+    ]
+   },
+   "id": "way/82410934"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82411770",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2895",
+    "addr:country": "SK",
+    "addr:housenumber": "2895/49",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "49",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palác baróna Wécseya",
+    "ref:minvskaddress": "25541065",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099920"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2407795,
+     48.9962795
+    ]
+   },
+   "id": "way/82411770"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82411994",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2906",
+    "addr:country": "SK",
+    "addr:housenumber": "2906/71",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "71",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "description": "Gotický dom z 15. storočia, prestavaný koncom 16. storočia na reprezentačné patricijské sídlo rodiny Hutterovcov. Na prízemí je zachovaná sieň s renesančným schodiskom a sedíliami.",
+    "historic": "castle",
+    "name": "Hutterov dom",
+    "name:en": "Hutter's house",
+    "ref:minvskaddress": "25541175",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099942"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2398475,
+     48.9971145
+    ]
+   },
+   "id": "way/82411994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82412150",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2870",
+    "addr:country": "SK",
+    "addr:housenumber": "2870/1",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Gréckokatolícky biskupský palác",
+    "name:cs": "Řeckokatolický biskupský palác",
+    "name:de": "Griechisch-katholischer Bischofspalast",
+    "name:en": "Greek Catholic Bishop's Palace",
+    "ref:minvskaddress": "25540053",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "website": "https://www.regionsaris.sk/historia/greckokatolicky-biskupsky-palac/",
+    "wikidata": "Q112099865"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.243198,
+     48.9938545
+    ]
+   },
+   "id": "way/82412150"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82412164",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2877",
+    "addr:country": "SK",
+    "addr:housenumber": "2877/13",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "13",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "Začiatok 20. storočia, prevládajúci sloh secesia",
+    "historic": "castle",
+    "name": "De Rossiho dom",
+    "ref:minvskaddress": "2554012A",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099880"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.242463,
+     48.9945605
+    ]
+   },
+   "id": "way/82412164"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82412240",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2903",
+    "addr:country": "SK",
+    "addr:housenumber": "2903/65",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "65",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "Gotický dom z 15. storočia, na prelome 16.-17. storočia renesančne prestavaný a na hlavnej fasáde zvýraznený sgrafitovou atikou na kamenných konzolách. Dom obýval kamenár Hans Colin, neskôr prešovský richtár Tomáš Plawniczer a obchodník Thrór. Býval v ňom",
+    "historic": "castle",
+    "name": "Gotický dom",
+    "ref:minvskaddress": "25541142",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099934"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.240158,
+     48.996815
+    ]
+   },
+   "id": "way/82412240"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82412653",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "6114",
+    "addr:country": "SK",
+    "addr:housenumber": "6114/1",
+    "addr:postcode": "08001",
+    "addr:street": "Levočská",
+    "addr:streetnumber": "1",
+    "addr:suburb": "Prešov",
+    "architect": "Viliam Glasz",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "http://www.vypadni.sk/Img/dee8d619-2442-4d78-b972-adc418081cfa/800/600",
+    "name": "Bosákova banka",
+    "name:en": "Bosak's Bank",
+    "ref:minvskaddress": "25582117",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "website": "https://www.regionsaris.sk/historia/bosakova-banka/",
+    "wikidata": "Q112100033"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2388105,
+     49.001468
+    ]
+   },
+   "id": "way/82412653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82412861",
+    "addr:city": "Prešov",
+    "addr:conscriptionnumber": "2901",
+    "addr:country": "SK",
+    "addr:housenumber": "2901/61",
+    "addr:postcode": "08001",
+    "addr:street": "Hlavná",
+    "addr:streetnumber": "61",
+    "addr:suburb": "Prešov",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Tauthov dom",
+    "name:en": "Tauth's house",
+    "ref:minvskaddress": "25541120",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2024-02",
+    "wikidata": "Q112099929"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.24027,
+     48.996643
+    ]
+   },
+   "id": "way/82412861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/848764318",
+    "alt_name:sk": "Súľovský hrad",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Súľov",
+    "name:sk": "Súľov",
+    "old_name:sk": "Tvrdza Roháč;Katarínin hrad",
+    "opening_hours": "24/7",
+    "reservation": "no",
+    "ruins": "yes",
+    "source:name": "skgeodesy.sk",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/sulov/",
+    "website": "http://www.hradsulov.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q12058079",
+    "wikipedia": "sk:Súľov (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5834505,
+     49.1747055
+    ]
+   },
+   "id": "way/848764318"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/867122537",
+    "addr:city": "Plaveč",
+    "addr:conscriptionnumber": "1000",
+    "addr:country": "SK",
+    "addr:housenumber": "1000",
+    "addr:place": "Podzámok",
+    "addr:postcode": "06544",
+    "alt_name": "Hrad Plaveč;Plavečský hrad",
+    "castle_type": "defensive",
+    "conservation": "ruinous",
+    "historic": "castle",
+    "name": "Plaveč",
+    "name:hu": "Palocsa vára",
+    "name:sk": "Plaveč",
+    "ref:minvskaddress": "7100336826",
+    "ruins": "yes",
+    "source:addr": "minvskaddress 2023-01",
+    "url": "https://www.hrady-zamky.sk/plavec/",
+    "wikidata": "Q9386550",
+    "wikipedia": "sk:Plaveč (hrad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.84768,
+     49.255345
+    ]
+   },
+   "id": "way/867122537"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/881997852",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "email": "rezervacie@oravskemuzeum.sk",
+    "historic": "castle",
+    "name": "Oravský hrad",
+    "name:de": "Arwaburg",
+    "name:en": "Orava Castle",
+    "name:he": "טירה עתיקה",
+    "name:hu": "Árva vára",
+    "name:pl": "Zamek Orawski",
+    "opening_hours": "Jan 01-Mar 31 10:00-15:00; Apr off; May 1-Jun 30 08:30-17:00; Jul 01-Aug 31 08:30-18:00; Sep 08:30-17:00; Oct 08:30-16:00; Nov 01-Dec 23 10:00-15:00; Dec 24-31 off",
+    "operator": "Oravské múzeum P.O. Hviezdoslava",
+    "phone": "+421 43 481 61 51",
+    "source": "kapor2",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/oravsky-hrad/",
+    "website": "https://www.oravskemuzeum.sk/#",
+    "wheelchair": "no",
+    "wikidata": "Q29894",
+    "wikipedia": "sk:Oravský hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.358857,
+     49.262065
+    ]
+   },
+   "id": "way/881997852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/905860073",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Vršatec",
+    "name:de": "Burg Löwenstein",
+    "name:hu": "Oroszlánkő vára",
+    "note": "hruby odhad povodneho hradu",
+    "opening_hours": "24/7",
+    "reservation": "no",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "url": "https://www.hrady-zamky.sk/vrsatec/",
+    "website": "http://www.vrsateckyhrad.sk/",
+    "wikidata": "Q15643990",
+    "wikipedia": "sk:Vršatecký hrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.150838,
+     49.0658865
+    ]
+   },
+   "id": "way/905860073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/909302707",
+    "castle_type": "stately",
+    "castle_type:de": "schloss",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Smolenický zámok",
+    "name:cs": "Smolenický zámek",
+    "opening_hours": "Jul-Aug 10:00-18:00; Mar-Jun,Sep-Oct Sa,Su 11:00-17:00; Nov-Feb Mo-Fr off; Nov-Feb Sa,Su 11:00-16:00",
+    "operator": "Centrum spoločných činností SAV",
+    "tourism": "attraction",
+    "website": "https://smolenickyzamok.sav.sk/",
+    "wheelchair": "no",
+    "wikidata": "Q2034304",
+    "wikipedia": "sk:Smolenický zámok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4324205,
+     48.5134835
+    ]
+   },
+   "id": "way/909302707"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/90959701",
+    "addr:city": "Bratislava",
+    "addr:conscriptionnumber": "863",
+    "addr:country": "SK",
+    "addr:housenumber": "863/2",
+    "addr:postcode": "81105",
+    "addr:street": "Štefánikova",
+    "addr:streetnumber": "2",
+    "addr:suburb": "Staré Mesto",
+    "alt_name": "Karáčoniho palác",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Karácsonyiho palác",
+    "name:hu": "Karácsonyi palota",
+    "ref:minvskaddress": "5978907",
+    "source": "kapor2",
+    "source:addr": "minvskaddress 2025-01",
+    "wikidata": "Q13421879",
+    "wikimedia_commons": "Category:Karácsonyiho palác, Bratislava",
+    "wikipedia": "sk:Karáčoniho palác"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1071095,
+     48.151128
+    ]
+   },
+   "id": "way/90959701"
+  }
+ ]
+}

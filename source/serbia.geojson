@@ -1,0 +1,1917 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:36Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10181998908",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Grad Sokolica",
+    "name": "Град Соколица"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.519517,
+     43.934374
+    ]
+   },
+   "id": "node/10181998908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10614274998",
+    "historic": "ruins",
+    "int_name": "Jerinin grad",
+    "name": "Јеринин град",
+    "name:sr": "Јеринин град",
+    "name:sr-Latn": "Jerinin grad",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.560868,
+     43.026032
+    ]
+   },
+   "id": "node/10614274998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1345934683",
+    "castle_type": "fortress",
+    "description": "Споменик од великог значаја",
+    "description:en": "Monument of culture of great importance",
+    "ele": "920",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1982-04-05",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Краљево",
+    "heritage:RS:name": "Средњовековни град Козник",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=106374",
+    "historic": "castle",
+    "historic:period": "medieval",
+    "int_name": "Tvrdjava Koznik",
+    "name": "Тврђава Козник",
+    "name:de": "Burg Koznik",
+    "name:en": "Fortress Koznik",
+    "name:fr": "Château fort de Koznik",
+    "name:ru": "Крепость Козник",
+    "name:sr": "Тврђава Козник",
+    "name:sr-Latn": "Tvrđava Koznik",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK172",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "website": "http://spomenicikulture.mi.sanu.ac.rs/spomenik.php?id=737",
+    "wikidata": "Q3395571",
+    "wikipedia": "sr:Тврђава Козник"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.940702,
+     43.455106
+    ]
+   },
+   "id": "node/1345934683"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1345934687",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00012",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Milesevac",
+    "name": "Милешевац",
+    "name:sr": "Милешевац",
+    "name:sr-Latn": "Mileševac",
+    "ref:RS:nkd": "SK164",
+    "ruins": "yes",
+    "wikidata": "Q115190",
+    "wikipedia": "sr:Милешевац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.728016,
+     43.36243
+    ]
+   },
+   "id": "node/1345934687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1345934690",
+    "historic": "ruins",
+    "int_name": "Ostrvica",
+    "name": "Острвица",
+    "name:sr": "Острвица",
+    "name:sr-Latn": "Ostrvica",
+    "ruins": "castle",
+    "wikidata": "Q12756859",
+    "wikipedia": "sr:Острвица (тврђава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.460384,
+     44.168828
+    ]
+   },
+   "id": "node/1345934690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1363128004",
+    "castle_type": "castrum",
+    "historic": "castle",
+    "int_name": "Carska palata Sarkamen",
+    "name": "Царска палата Шаркамен",
+    "name:sr": "Царска палата Шаркамен",
+    "name:sr-Latn": "Carska palata Šarkamen",
+    "source": "GPS OSMUser:Kotoj",
+    "wikimedia_commons": "Category:Vrelo Šarkamen",
+    "wikipedia": "sr:Шаркамен"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.297,
+     44.261911
+    ]
+   },
+   "id": "node/1363128004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2205890623",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.778253,
+     43.948979
+    ]
+   },
+   "id": "node/2205890623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2306977248",
+    "communication:amateur_radio:wca": "YU-00013",
+    "historic": "castle",
+    "int_name": "Niska tvrdjava",
+    "name": "Нишка тврђава",
+    "name:bg": "Нишка крепост",
+    "name:el": "Φρούριο Νις",
+    "name:en": "Niš Fortress",
+    "name:pl": "Twierdza Nisz",
+    "name:ru": "Нишская крепость",
+    "name:sr": "Нишка тврђава",
+    "name:sr-Latn": "Niška tvrđava",
+    "wikidata": "Q1907852",
+    "wikipedia": "en:Niš Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.895447,
+     43.325772
+    ]
+   },
+   "id": "node/2306977248"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2747166801",
+    "historic": "castle",
+    "name": "Royal Winery"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.688092,
+     44.241563
+    ]
+   },
+   "id": "node/2747166801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4071497936",
+    "alt_name": "Курвинград",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1982-06-21",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Курвин град",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109377",
+    "historic": "castle",
+    "int_name": "Koprijan",
+    "name": "Копријан",
+    "name:sr": "Копријан",
+    "name:sr-Latn": "Koprijan",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK205",
+    "wikidata": "Q12754361",
+    "wikipedia": "sr:Средњовековни град Копријан (Курвинград)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.84497,
+     43.221387
+    ]
+   },
+   "id": "node/4071497936"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/464621706",
+    "communication:amateur_radio:wca": "YU-00001",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:RS:inscription_date": "1997-12-30",
+    "heritage:RS:jurisdiction": "Републички завод за заштиту споменика културе – Београд",
+    "heritage:RS:name": "Тврђава Бач",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109191",
+    "historic": "castle",
+    "int_name": "Backa tvrdjava",
+    "name": "Бачка тврђава",
+    "name:en": "Bač Fortress",
+    "name:hr": "Bačka tvrđava",
+    "name:hu": "Bácsi vár",
+    "name:sr": "Бачка тврђава",
+    "name:sr-Latn": "Bačka tvrđava",
+    "phone": "+381(0)21 77 00 75",
+    "protect_class": "22",
+    "ref:RS:nkd": "PKIC52",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "https://www.bac.rs",
+    "wikidata": "Q2629582",
+    "wikipedia": "sr:Бачка тврђава"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.221606,
+     45.393074
+    ]
+   },
+   "id": "node/464621706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5209725580",
+    "castle_type": "fortified_church",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.191497,
+     44.740625
+    ]
+   },
+   "id": "node/5209725580"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6705165986",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Svrljig",
+    "name": "Сврљиг",
+    "ruins": "yes",
+    "wikidata": "Q12758716",
+    "wikipedia": "sr:Сврљиг (тврђава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.094508,
+     43.47406
+    ]
+   },
+   "id": "node/6705165986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7264297350",
+    "access": "yes",
+    "castle_type": "fortress",
+    "ele": "599",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "1995-02-23",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Краљево",
+    "heritage:RS:name": "Средњовековни град Брвеник са црквом Св. Николе",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=106105",
+    "historic": "castle",
+    "historic:period": "medieval",
+    "int_name": "Tvrdjava Brvenik",
+    "name": "Тврђава Брвеник",
+    "name:en": "Fortress Brvenik",
+    "name:sr": "Тврђава Брвеник",
+    "name:sr-Latn": "Tvrđava Brvenik",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK1080",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q12749374",
+    "wikipedia": "sr:Брвеник (тврђава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.639537,
+     43.358359
+    ]
+   },
+   "id": "node/7264297350"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7425372944",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "sanac",
+    "name": "шанац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.909932,
+     43.35485
+    ]
+   },
+   "id": "node/7425372944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7457658421",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Karadjordjev grad",
+    "name": "Карађорђев град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.677823,
+     44.252478
+    ]
+   },
+   "id": "node/7457658421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7518188043",
+    "alt_name": "Кулина",
+    "alt_name:sr": "Кулина",
+    "alt_name:sr-Latn": "Kulina",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Srebrnica",
+    "name": "Сребрница",
+    "name:sr": "Сребрница",
+    "name:sr-Latn": "Srebrnica",
+    "ruins": "yes",
+    "wikidata": "Q16761457",
+    "wikipedia": "sr:Средњовековни град Сребрница"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.614552,
+     44.127631
+    ]
+   },
+   "id": "node/7518188043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738274754",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Bovan",
+    "name": "Бован",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.694118,
+     43.622378
+    ]
+   },
+   "id": "node/7738274754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738481304",
+    "alt_name": "Бишћански град, Заклон Бишћански, Прибон",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "1986-03-18",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Краљево",
+    "heritage:RS:name": "Средњовековни град Јагат",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=106293",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Jagat",
+    "name": "Јагат",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK672",
+    "ruins": "yes",
+    "wikidata": "Q97278860",
+    "wikipedia": "sr:Јагат"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5066,
+     43.579541
+    ]
+   },
+   "id": "node/7738481304"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738483691",
+    "alt_name": "Jerinin grad",
+    "alt_name:sr": "Јеринин град",
+    "alt_name:sr-Latn": "Kovin",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Kovin",
+    "name": "Ковин",
+    "name:sr": "Ковин",
+    "name:sr-Latn": "Kovin",
+    "ref:RS:nkd": "SK163",
+    "ruins": "yes",
+    "wikidata": "Q3409873",
+    "wikipedia": "sr:Ковин (тврђава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.63615,
+     43.455797
+    ]
+   },
+   "id": "node/7738483691"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738504557",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Klak (Klek)",
+    "name": "Клак (Клек)",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.721176,
+     43.543031
+    ]
+   },
+   "id": "node/7738504557"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738504560",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Bris",
+    "name": "Брис",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.735338,
+     43.278519
+    ]
+   },
+   "id": "node/7738504560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738536329",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Tvrdjava Sjeverin",
+    "name": "Тврђава Сјеверин",
+    "name:sr-Latn": "Tvrđava Sjeverin",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.36474,
+     43.585542
+    ]
+   },
+   "id": "node/7738536329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7738544798",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Оштрик",
+    "name:en": "Oštrik",
+    "name:sr": "Оштрик",
+    "name:sr-Latn": "Oštrik",
+    "ruins": "yes",
+    "wikidata": "Q12759950",
+    "wikipedia": "sr:Тврђава Оштрик"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.65575,
+     43.503411
+    ]
+   },
+   "id": "node/7738544798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7782367903",
+    "amenity": "monastery",
+    "castle_type": "fortified_church",
+    "denomination": "serbian_orthodox",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "historic": "castle",
+    "int_name": "Manastir Mileseva",
+    "name": "Манастир Милешева",
+    "ref:RS:nkd": "SK161",
+    "religion": "christian",
+    "wikidata": "Q1266152",
+    "wikipedia": "sr:Манастир Милешева"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.709469,
+     43.371833
+    ]
+   },
+   "id": "node/7782367903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8048142070",
+    "archaeological_site": "fortification",
+    "castle_type": "fortification",
+    "historic": "archaeological_site",
+    "int_name": "Kulina",
+    "name": "Кулина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.593064,
+     43.986794
+    ]
+   },
+   "id": "node/8048142070"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8048777001",
+    "castle_type": "archaeological_site",
+    "description": "Roman age",
+    "historic": "fort",
+    "int_name": "Liska cava",
+    "name": "Лишка ћава",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19029,
+     43.802826
+    ]
+   },
+   "id": "node/8048777001"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8048801862",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval_serbian",
+    "int_name": "Gradina (Tresnjevica)",
+    "name": "Градина (Трешњевица)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.116854,
+     43.663862
+    ]
+   },
+   "id": "node/8048801862"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8070177672",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Velimirovi dvori",
+    "name": "Велимирови двори",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.046733,
+     44.231709
+    ]
+   },
+   "id": "node/8070177672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11114156",
+    "building": "yes",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1983-10-24",
+    "heritage:RS:jurisdiction": "Регионални завод за заштиту споменика културе Смедерево",
+    "heritage:RS:name": "Тврђава Рам",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108690",
+    "historic": "castle",
+    "int_name": "Tvrdjava Ram",
+    "name": "Тврђава Рам",
+    "name:en": "Ram Fortress",
+    "name:sr": "Тврђава Рам",
+    "name:sr-Latn": "Tvrđava Ram",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK541",
+    "ruins": "yes",
+    "start_date": "C12",
+    "type": "multipolygon",
+    "wikidata": "Q3396212",
+    "wikipedia": "sr:Тврђава Рам"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.330254,
+     44.8127245
+    ]
+   },
+   "id": "relation/11114156"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11264657",
+    "addr:city": "Сомбор",
+    "addr:housenumber": "1",
+    "addr:postcode": "25000",
+    "addr:street": "Трг цара Уроша",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "manor",
+    "historic": "castle",
+    "int_name": "Zgrada Backo-bodroske zupanije",
+    "loc_name": "Жупанија",
+    "name": "Зграда Бачко-бодрошке жупаније",
+    "name:en": "Bács-Bodrog County Palace",
+    "name:sr": "Зграда Бачко-бодрошке жупаније",
+    "name:sr-Latn": "Zgrada Bačko-bodroške županije",
+    "type": "multipolygon",
+    "wikidata": "Q20434542",
+    "wikipedia": "sr:Зграда Бачко-бодрошке жупаније у Сомбору"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.118251,
+     45.769495
+    ]
+   },
+   "id": "relation/11264657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19837327",
+    "access": "private",
+    "building": "palace",
+    "castle_type": "palace",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Краљевски двор",
+    "name:en": "Kraljevski dvor",
+    "name:ru": "Королевский дворец",
+    "name:sr": "Краљевски двор",
+    "name:sr-Latn": "Kraljevski dvor",
+    "name:tr": "Kraliyet Sarayı",
+    "start_date": "1929",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q1520647",
+    "wikimedia_commons": "Category:Royal Palace (Belgrade)",
+    "wikipedia": "sr:Краљевски двор"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4491175,
+     44.770117
+    ]
+   },
+   "id": "relation/19837327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9440629",
+    "communication:amateur_radio:wca": "YU-00065",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1986-03-18",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Марково кале",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=107035",
+    "historic": "ruins",
+    "int_name": "Markovo kale",
+    "name": "Марково кале",
+    "name:sr-Cyrl": "Марково кале",
+    "name:sr-Latn": "Markovo kale",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK659",
+    "ruins": "castle",
+    "type": "multipolygon",
+    "wikidata": "Q12754984",
+    "wikipedia": "sr:Марково Кале (Врање)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8883715,
+     42.5816105
+    ]
+   },
+   "id": "relation/9440629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1108257759",
+    "access": "yes",
+    "addr:housenumber": "15c",
+    "addr:street": "Пролетерска",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://vojvodina.travel/media/2014/07/dvorac-i-park-dunderski-celarevo-1-1094x547.jpg",
+    "name": "Dvorac Dunđerski",
+    "name:en": "Dunđerski Palace",
+    "name:sr": "Дворац Дунђерски",
+    "ref:RS:kucni_broj": "4433208"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5190315,
+     45.2726855
+    ]
+   },
+   "id": "way/1108257759"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1156369731",
+    "addr:housenumber": "38",
+    "addr:street": "Бранка Металца",
+    "building": "yes",
+    "historic": "castle",
+    "int_name": "Vila Dzervin",
+    "name": "Вила Џервин",
+    "name:en": "Džervin Villa",
+    "name:sr": "Вила Џервин",
+    "name:sr-Latn": "Vila Džervin",
+    "ref:RS:kucni_broj": "4151311"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2450095,
+     43.5681395
+    ]
+   },
+   "id": "way/1156369731"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1245842695",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "historic": "castle",
+    "int_name": "Novopazarska tvrdjava",
+    "name": "Новопазарска тврђава",
+    "name:de": "Festung von Novi Pazar",
+    "name:fr": "Forteresse de Novi Pazar",
+    "name:ru": "Новипазарская крепость",
+    "name:sr": "Новопазарска тврђава",
+    "name:sr-Latn": "Novopazarska tvrđava",
+    "ref:RS:nkd": "SK165",
+    "wikidata": "Q133709",
+    "wikipedia": "sr:Новопазарска тврђава"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.517233,
+     43.13881
+    ]
+   },
+   "id": "way/1245842695"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301174068",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00003",
+    "heritage": "2",
+    "heritage:RS:importance": "great",
+    "heritage:RS:inscription_date": "1982-12-23",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Тврђава Фетислам",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=107897",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Roman_fortress_Diana_-_panoramio.jpg",
+    "int_name": "Tvrdjava Fetislam",
+    "name": "Тврђава Фетислам",
+    "name:de": "Festung Fetislam",
+    "name:en": "Fetislam Fortress",
+    "name:es": "Fortaleza de Fetislam",
+    "name:fr": "Forteresse de Fetislam",
+    "name:sh": "Tврђава Фетислам",
+    "name:sr": "Тврђава Фетислам",
+    "name:sr-Latn": "Tvrđava Fetislam",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK284",
+    "start_date": "1524",
+    "tourism": "attraction",
+    "wikidata": "Q3560923",
+    "wikipedia": "sr:Фетислам"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.601742,
+     44.615747
+    ]
+   },
+   "id": "way/1301174068"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/144803154",
+    "addr:housenumber": "1",
+    "addr:street": "Заселак Капетаново",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1995-12-08",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Панчево",
+    "heritage:RS:name": "Дворац \"Капетаново\" код Старог Леца",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=104790",
+    "historic": "castle",
+    "int_name": "Kapetanovo",
+    "name": "Капетаново",
+    "name:sr": "Капетаново",
+    "name:sr-Latn": "Kapetanovo",
+    "name:sv": "Kapetanovo slott",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "6318767",
+    "ref:RS:nkd": "SK1138",
+    "tourism": "attraction",
+    "wikidata": "Q10543435",
+    "wikipedia": "sr:Дворац Капетаново у Старом Лецу"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9370765,
+     45.272675
+    ]
+   },
+   "id": "way/144803154"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145048376",
+    "addr:housenumber": "4",
+    "addr:postcode": "21102",
+    "addr:street": "Антона Чехова",
+    "building": "public",
+    "castle_type": "stately",
+    "historic": "castle",
+    "int_name": "Edjseg",
+    "name": "Еђшег",
+    "name:sr": "Еђшег",
+    "name:sr-Latn": "Eđšeg",
+    "ref:RS:kucni_broj": "5467611",
+    "sport": "shooting",
+    "wikidata": "Q5423495",
+    "wikipedia": "sr:Еђшег"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8300085,
+     45.248136
+    ]
+   },
+   "id": "way/145048376"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/152795360",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00015",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1997-11-10",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе града Новог Сада",
+    "heritage:RS:name": "Горња и доња Петроварадинска тврђава са подграђем",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109328",
+    "historic": "castle",
+    "int_name": "Petrovaradinska tvrdjava",
+    "name": "Петроварадинска тврђава",
+    "name:de": "Petrovaradiner Festung",
+    "name:en": "Petrovaradin Fortress",
+    "name:hu": "Péterváradi erőd",
+    "name:sr": "Петроварадинска тврђава",
+    "name:sr-Latn": "Petrovaradinska tvrđava",
+    "protect_class": "22",
+    "ref:RS:nkd": "PKIC41",
+    "tourism": "attraction",
+    "wikidata": "Q2586088",
+    "wikipedia": "en:Petrovaradin Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8661475,
+     45.252082
+    ]
+   },
+   "id": "way/152795360"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165020627",
+    "3dmr": "25",
+    "alt_name": "Стари град:Ужичка тврђава",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00023",
+    "description": "Време настанка ужичке тврђаве није познато. Најранији њен помен се односи на 1373. годину кад се завршила владавина великог жупана Николе Алтомановића и када је град већ био установљен као један од центара његове власти.",
+    "heritage:RS:criteria": "great",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Uzicki grad",
+    "loc_name": "Stari grad Užice",
+    "name": "Ужички град",
+    "name:en": "Uzice medieval fortress",
+    "name:sr": "Ужички град",
+    "name:sr-Latn": "Užički grad",
+    "ref:RS:nkd": "SK367",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q83166",
+    "wikipedia": "sr:Ужички Град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.828591,
+     43.851796
+    ]
+   },
+   "id": "way/165020627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/174929135",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00010",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:operator": "zzskkv",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Маглич",
+    "name:en": "Maglič",
+    "name:pl": "Twierdza Maglic",
+    "name:ru": "Маглич",
+    "name:sr": "Маглич",
+    "name:sr-Latn": "Maglič",
+    "ref:RS:nkd": "SK168",
+    "tourism": "attraction",
+    "wikidata": "Q959733",
+    "wikipedia": "en:Maglič"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.552374,
+     43.6137125
+    ]
+   },
+   "id": "way/174929135"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/182923803",
+    "addr:city": "Vrnjačka Banja",
+    "addr:country": "RS",
+    "addr:housenumber": "7",
+    "addr:street": "7. јули",
+    "building": "civic",
+    "castle_type": "stately",
+    "description": "Споменик од великог значаја",
+    "description:en": "Monument of culture of great importance",
+    "email": "zamuzej@ptt.rs",
+    "fax": "+381 36 612144",
+    "fee": "no",
+    "historic": "castle",
+    "int_name": "Zamak Belimarkovic",
+    "name": "Замак Белимарковић",
+    "name:de": "Chateau Belimarković",
+    "name:en": "Chateau Belimarković",
+    "name:fr": "Château Belimarković",
+    "name:ru": "Шато Белимаркович",
+    "name:sr": "Замак Белимарковић",
+    "name:sr-Latn": "Zamak Belimarković",
+    "opening_hours": "Mo-Fr 07:00-20:00; Su 08:00-14:00; Sa 08:00-18:00",
+    "phone": "+381 36 612144",
+    "ref:RS:kucni_broj": "6556044",
+    "tourism": "museum",
+    "website": "http://spomenicikulture.mi.sanu.ac.rs/spomenik.php?id=871",
+    "wikidata": "Q20434495",
+    "wikipedia": "sr:Дворац Белимарковића у Врњачкој Бањи"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.898085,
+     43.618404
+    ]
+   },
+   "id": "way/182923803"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/255495680",
+    "building": "house",
+    "castle_type": "palace",
+    "historic:civilization": "modern"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.452998,
+     44.7693465
+    ]
+   },
+   "id": "way/255495680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/255495685",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "int_name": "Beli dvor",
+    "name": "Бели двор",
+    "name:en": "White Palace",
+    "name:sr": "Бели двор",
+    "name:sr-Latn": "Beli dvor",
+    "start_date": "1937",
+    "tourism": "attraction",
+    "wikidata": "Q815579",
+    "wikimedia_commons": "Category:Beli dvor",
+    "wikipedia": "sr:Бели двор"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4533435,
+     44.7657035
+    ]
+   },
+   "id": "way/255495685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/296411271",
+    "addr:housenumber": "2",
+    "addr:street": "Солунских бораца",
+    "building": "yes",
+    "historic": "castle",
+    "int_name": "Dvorac Redl Lajosa",
+    "name": "Дворац Редл Лајоша",
+    "name:hu": "Rédl-kastély",
+    "name:sr": "Дворац Редл Лајоша",
+    "name:sr-Latn": "Dvorac Redl Lajoša",
+    "ref:RS:kucni_broj": "5190157"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.031957,
+     45.9614135
+    ]
+   },
+   "id": "way/296411271"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/296459443",
+    "addr:housenumber": "63a",
+    "addr:street": "Светог Саве",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "int_name": "Dvorac porodice Kovac",
+    "name": "Дворац породице Ковач",
+    "name:hu": "Kovách-kastély",
+    "name:sr": "Дворац породице Ковач",
+    "name:sr-Latn": "Dvorac porodice Kovač",
+    "ref:RS:kucni_broj": "5182738"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1070095,
+     45.993531
+    ]
+   },
+   "id": "way/296459443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332864771",
+    "addr:city": "Novo Miloševo",
+    "addr:housenumber": "102a",
+    "addr:postcode": "23273",
+    "addr:street": "Маршала Тита",
+    "building": "castle",
+    "building:levels": "1",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1997-12-30",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Зрењанин",
+    "heritage:RS:name": "Дворац Карачоњи у Новом Милошеву",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=104424",
+    "int_name": "Dvorac Karaconji",
+    "name": "Дворац Карачоњи",
+    "name:cs": "Zámek Karačonji v Novém Miloševu",
+    "name:sr": "Дворац Карачоњи",
+    "name:sr-Latn": "Dvorac Karačonji",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "6262067",
+    "ref:RS:nkd": "SK1457",
+    "wikidata": "Q20434507",
+    "wikipedia": "sr:Дворац Карачоњи у Новом Милошеву"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.29562,
+     45.7083215
+    ]
+   },
+   "id": "way/332864771"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406162520",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1982-06-21",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Соко Град",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109135",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Соко Град",
+    "name:en": "Soko Grad",
+    "name:sr": "Соко Град",
+    "name:sr-Latn": "Soko Grad",
+    "opening_hours": "24/7",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK211",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q839031",
+    "wikipedia": "sr:Соко Град (бањски)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8931615,
+     43.6349195
+    ]
+   },
+   "id": "way/406162520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/450824126",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00005",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:operator": "rzzsk",
+    "historic": "castle",
+    "int_name": "Beogradska tvrdjava",
+    "name": "Београдска тврђава",
+    "name:ar": "قلعة بلغراد",
+    "name:de": "Festung von Belgrad",
+    "name:en": "Belgrade Fortress",
+    "name:fa": "قلعه بلگراد",
+    "name:fr": "Forteresse de Belgrade",
+    "name:it": "Fortezza di Belgrado",
+    "name:sr": "Београдска тврђава",
+    "name:sr-Latn": "Beogradska tvrđava",
+    "name:zh": "贝尔格莱德堡垒",
+    "operator": "ЈП „Београдска тврђава“",
+    "ref:RS:nkd": "SK3",
+    "website": "https://www.beogradskatvrdjava.co.rs/",
+    "wikidata": "Q1409017",
+    "wikipedia": "sr:Београдска тврђава"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4499395,
+     44.823514
+    ]
+   },
+   "id": "way/450824126"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/466972605",
+    "building": "house",
+    "castle_type": "palace",
+    "historic": "castle",
+    "int_name": "Dom Garde",
+    "name": "Дом Гарде",
+    "start_date": "1926",
+    "wikidata": "Q110047527",
+    "wikipedia": "sr:Дом гарде у Топчидеру",
+    "year_of_construction": "1926"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4423025,
+     44.7758055
+    ]
+   },
+   "id": "way/466972605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/467487348",
+    "building": "yes",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00030",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Солотник",
+    "name:en": "Solotnik",
+    "name:sr": "Солотник",
+    "name:sr-Latn": "Solotnik",
+    "ruins": "yes",
+    "wikidata": "Q3406662",
+    "wikipedia": "sr:Солотник"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.6041005,
+     43.897627
+    ]
+   },
+   "id": "way/467487348"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502495376",
+    "addr:housenumber": "1",
+    "addr:postcode": "23203",
+    "addr:street": "Маршала Тита",
+    "building": "castle",
+    "castle_type": "stately",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "2007-09-03",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Зрењанин",
+    "heritage:RS:jurisdiction:ref": "zzskz",
+    "heritage:RS:name": "Дворац ,,Каштел\" у Ечки",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=44305",
+    "historic": "castle",
+    "int_name": "Dvorac „Kastel”",
+    "name": "Дворац „Каштел”",
+    "name:en": "Ečka Castle",
+    "name:fr": "Château Kaštel",
+    "name:sr": "Дворац „Каштел”",
+    "name:sr-Latn": "Dvorac „Kaštel”",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "6409149",
+    "ref:RS:nkd": "SK1984",
+    "wikidata": "Q12750715",
+    "wikipedia": "sr:Дворац „Каштел“ у Ечки"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4344915,
+     45.3214625
+    ]
+   },
+   "id": "way/502495376"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/504417025",
+    "addr:city": "Ариље",
+    "addr:housenumber": "1",
+    "addr:postcode": "31230",
+    "addr:street": "Трг партизана",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "castle_type": "fortified_church",
+    "denomination": "serbian_orthodox",
+    "heritage:RS:criteria": "exceptional",
+    "historic": "church",
+    "int_name": "Crkva Svetog Ahilija",
+    "name": "Црква Светог Ахилија",
+    "name:en": "Church of St. Achillius",
+    "ref:RS:kucni_broj": "5755617",
+    "ref:RS:nkd": "SK162",
+    "religion": "christian",
+    "wikidata": "Q3580792",
+    "wikipedia": "sr:Црква Светог Ахилија у Ариљу"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0964325,
+     43.753724
+    ]
+   },
+   "id": "way/504417025"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/538799363",
+    "alt_name": "Тврђава Купиник",
+    "alt_name:sr": "Тврђава Купиник",
+    "alt_name:sr-Latn": "Tvrđava Kupinik",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:operator": "zzsksm",
+    "historic": "archaeological_site",
+    "int_name": "Kupinik",
+    "name": "Купиник",
+    "name:sr": "Купиник",
+    "name:sr-Latn": "Kupinik",
+    "ref:RS:nkd": "SK1264",
+    "ruins": "yes",
+    "wikidata": "Q20437778",
+    "wikipedia": "sr:Тврђава \"Купиник\" у Купинову"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.034282,
+     44.6977285
+    ]
+   },
+   "id": "way/538799363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/540621005",
+    "addr:housenumber": "2",
+    "addr:postcode": "23101",
+    "addr:street": "Житни трг",
+    "building": "castle",
+    "castle_type": "palace",
+    "historic": "castle",
+    "int_name": "Palata Dundjerski",
+    "name": "Палата Дунђерски",
+    "name:sr": "Палата Дунђерски",
+    "name:sr-Latn": "Palata Dunđerski",
+    "ref:RS:kucni_broj": "6426809",
+    "wikidata": "Q85997531",
+    "wikipedia": "sr:Палата Дунђерски"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3973575,
+     45.3784365
+    ]
+   },
+   "id": "way/540621005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/617376591",
+    "castle_type": "fortress",
+    "communication:amateur_radio:wca": "YU-00071",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1982-06-21",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Пиротска тврђава-Град",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108538",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "int_name": "Pirotski grad",
+    "name": "Пиротски град",
+    "name:sr": "Пиротски град",
+    "name:sr-Latn": "Pirotski grad",
+    "name:tr": "Pirot Kalesi",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK226",
+    "tourism": "attraction",
+    "wikidata": "Q6594081",
+    "wikipedia": "sr:Пиротски град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.581509,
+     43.1591225
+    ]
+   },
+   "id": "way/617376591"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/643233179",
+    "archaeological_site": "fortification",
+    "building": "ruins",
+    "castle_type": "tower",
+    "height": "19",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1997-12-29",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Сремска Митровица",
+    "heritage:RS:name": "Кула у Врднику",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=107161",
+    "historic": "archaeological_site;castle",
+    "historic:civilization": "medieval",
+    "int_name": "Vrdnicka kula",
+    "name": "Врдничка кула",
+    "name:en": "Tower of Vrdnik",
+    "name:sr": "Врдничка кула",
+    "name:sr-Latn": "Vrdnička kula",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK1289",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q12749999",
+    "wikipedia": "sr:Врдничка кула"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.775252,
+     45.143991
+    ]
+   },
+   "id": "way/643233179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/703111616",
+    "addr:housenumber": "6",
+    "addr:street": "Алексе Шантића - 9. мај",
+    "building": "yes",
+    "castle_type": "manor",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "2005-02-16",
+    "heritage:RS:jurisdiction": "Покрајински завод за заштиту споменика културе Петроварадин",
+    "heritage:RS:name": "Дворац у Алекси Шантићу",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=103366",
+    "historic": "manor",
+    "int_name": "Fernbahov dvorac",
+    "loc_name": "Баба Пуста",
+    "name": "Фернбахов дворац",
+    "name:en": "Fernbach Castle",
+    "name:sr": "Фернбахов дворац",
+    "name:sr-Latn": "Fernbahov dvorac",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "5178328",
+    "ref:RS:nkd": "SK1890",
+    "wikidata": "Q27554423",
+    "wikipedia": "sr:Фернбахов дворац у Алекси Шантићу"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.346787,
+     45.875522
+    ]
+   },
+   "id": "way/703111616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/709316521",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:institution": "zzskgb",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=107693",
+    "historic": "castle",
+    "int_name": "Zemunska tvrdjava",
+    "name": "Земунска тврђава",
+    "name:en": "Zemun Fortress",
+    "name:sr": "Земунска тврђава",
+    "name:sr-Latn": "Zemunska tvrđava",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK15",
+    "ruins": "yes",
+    "wikidata": "Q3078449",
+    "wikimedia_commons": "Category:Zemun Fortress",
+    "wikipedia": "sr:Земунска тврђава"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4097645,
+     44.8483095
+    ]
+   },
+   "id": "way/709316521"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/764377945",
+    "addr:housenumber": "63",
+    "addr:postcode": "23270",
+    "addr:street": "Боре Микина",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "2018-04-10",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Зрењанин",
+    "heritage:RS:jurisdiction:ref": "zzskz",
+    "heritage:RS:name": "Бибићева кућа у Меленцима",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109036",
+    "historic": "castle",
+    "int_name": "Bibiceva kuca",
+    "name": "Бибићева кућа",
+    "name:sr": "Бибићева кућа",
+    "name:sr-Latn": "Bibićeva kuća",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "6414038",
+    "ref:RS:nkd": "SK2199",
+    "website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109036"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.314508,
+     45.516143
+    ]
+   },
+   "id": "way/764377945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/790521839",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:RS:inscription_date": "1983-10-24",
+    "heritage:RS:jurisdiction": "Републички завод за заштиту споменика културе – Београд",
+    "heritage:RS:name": "Смедеревска тврђава",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109278",
+    "historic": "castle",
+    "int_name": "Smederevska tvrdjava",
+    "name": "Смедеревска тврђава",
+    "name:el": "Φρούριο Σμεντέρεβο",
+    "name:en": "Smederevo Fortress",
+    "name:hu": "Szendrő vára",
+    "name:pl": "Twierdza Smederevo",
+    "name:sr": "Смедеревска тврђава",
+    "name:sr-Latn": "Smederevska tvrđava",
+    "opening_hours": "Mo-Su 06:00-23:00",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK538",
+    "wikidata": "Q2588696",
+    "wikipedia": "sr:Смедеревска тврђава"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9271105,
+     44.6698295
+    ]
+   },
+   "id": "way/790521839"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/793805020",
+    "historic": "fortress",
+    "int_name": "Soko grad",
+    "name": "Соко град",
+    "name:sr": "Соко град",
+    "name:sr-Latn": "Soko grad",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.429346,
+     44.2704595
+    ]
+   },
+   "id": "way/793805020"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/806426988",
+    "alt_name": "Зелен-град",
+    "barrier": "city_wall",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:RS:inscription_date": "1990-02-11",
+    "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Ниш",
+    "heritage:RS:name": "Средњовековно насеље \"Скобаљић град\"",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=107038",
+    "historic": "fortress",
+    "int_name": "Skobaljic Grad",
+    "material": "stone",
+    "name": "Скобаљић Град",
+    "name:sr": "Скобаљић Град",
+    "name:sr-Latn": "Skobaljić Grad",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK875",
+    "wikidata": "Q3406667",
+    "wikipedia": "sr:Зелен-град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.911531,
+     42.850177
+    ]
+   },
+   "id": "way/806426988"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/80903500",
+    "addr:city": "Суботица",
+    "addr:housenumber": "5",
+    "addr:postcode": "24000",
+    "addr:street": "Парк Ференца Рајхла",
+    "building": "yes",
+    "building:architecture": "art_nouveau",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "heritage": "2",
+    "heritage:RS:criteria": "great",
+    "heritage:RS:inscription_date": "1997-12-15",
+    "heritage:RS:jurisdiction": "Међуопштински завод за заштиту споменика културе Суботица",
+    "heritage:RS:name": "Палата Рајхл у Суботици",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=105813",
+    "historic": "castle",
+    "int_name": "Palata Rajhl",
+    "name": "Палата Рајхл",
+    "name:de": "Reichl Palast",
+    "name:en": "Reichl Palace",
+    "name:hu": "Raichle-palota",
+    "name:sr": "Палата Рајхл",
+    "name:sr-Latn": "Palata Rajhl",
+    "protect_class": "22",
+    "ref:RS:kucni_broj": "5428171",
+    "ref:RS:nkd": "SK1218",
+    "wikidata": "Q12639217",
+    "wikipedia": "sr:Палата Рајхл"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.668646,
+     46.101517
+    ]
+   },
+   "id": "way/80903500"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/812521986",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Tvrdjava Morovic",
+    "name": "Тврђава Моровић",
+    "name:sr-Latn": "Tvrđava Morović",
+    "wikidata": "Q20437784",
+    "wikipedia": "sr:Тврђава Моровић"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.217734,
+     45.0067785
+    ]
+   },
+   "id": "way/812521986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/828774765",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "int_name": "Bortanj",
+    "name": "Бортањ",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.996256,
+     45.807245
+    ]
+   },
+   "id": "way/828774765"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/877802551",
+    "castle_type": "defensive",
+    "communication:amateur_radio:wca": "YU-00004",
+    "fee": "no",
+    "heritage": "2",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:RS:inscription_date": "1993-03-05",
+    "heritage:RS:jurisdiction": "Републички завод за заштиту споменика културе – Београд",
+    "heritage:RS:name": "Средњовековна тврђава Голубац",
+    "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=109272",
+    "historic": "castle",
+    "historic:civilization": "medieval_christianity",
+    "int_name": "Golubacki Grad",
+    "name": "Голубачки Град",
+    "name:de": "Festung Golubac",
+    "name:en": "Golubac Fortress",
+    "name:hr": "Golubački Grad",
+    "name:hu": "Galambóc vára",
+    "name:sr": "Голубачки Град",
+    "name:sr-Latn": "Golubački Grad",
+    "protect_class": "22",
+    "ref:RS:nkd": "SK977",
+    "tourism": "attraction",
+    "wikidata": "Q2625461",
+    "wikipedia": "sr:Голубачки Град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6783835,
+     44.6611605
+    ]
+   },
+   "id": "way/877802551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/949703006",
+    "addr:housenumber": "293",
+    "addr:street": "Тополски пут",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "yes",
+    "int_name": "Dvorac Gombos",
+    "name": "Дворац Гомбош",
+    "name:sr": "Дворац Гомбош",
+    "name:sr-Latn": "Dvorac Gomboš",
+    "ref:RS:kucni_broj": "4252123",
+    "website": "https://www.dvorcisrbije.rs/dvorac-gombos-becej/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.896191,
+     45.6775925
+    ]
+   },
+   "id": "way/949703006"
+  }
+ ]
+}

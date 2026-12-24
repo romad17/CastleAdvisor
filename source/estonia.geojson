@@ -1,0 +1,697 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:59Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1949682064",
+    "access": "customers",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Vastseliina Piiskopilinnus",
+    "name:de": "Ruinen der Bischofsburg Neuhausen",
+    "name:en": "Vastseliina Bishop Castle",
+    "name:et": "Vastseliina Piiskopilinnus",
+    "name:vro": "Vahtsõliina piiskobikants",
+    "ruins": "castle",
+    "website": "http://www.vastseliina.ee/linnus/",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.361628,
+     57.730443
+    ]
+   },
+   "id": "node/1949682064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/687056785",
+    "address": "Lossiplats 3, 90502 Haapsalu",
+    "historic": "castle",
+    "name": "Haapsalu piiskopilinnus",
+    "name:en": "Haapsalu Episcopal Castle",
+    "opening_hours": "Sep 1-May 30 Fr-Su 11:00-16:00; May 1-Aug 30 Mo-Su 10:00-18:00",
+    "operator": "SA Haapsalu ja Läänemaa Muuseumid",
+    "phone": "+372 4725346",
+    "source": "http://www.muuseum.ee/et/muuseumid",
+    "tourism": "attraction",
+    "url": "http://www.haapsalulinnus.ee",
+    "wheelchair": "yes",
+    "wikidata": "Q866154"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.539473,
+     58.947019
+    ]
+   },
+   "id": "node/687056785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7464551548",
+    "castle_type": "hillfort",
+    "historic": "castle",
+    "name": "Rosma linnamägi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.069342,
+     58.038337
+    ]
+   },
+   "id": "node/7464551548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7806803062",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Mädara linnamägi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.204129,
+     58.668866
+    ]
+   },
+   "id": "node/7806803062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/965862920",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "germanic",
+    "image": "http://de.wikipedia.org/w/index.php?title=Datei:Viljandi_Castle.svg&filetimestamp=20090320211559",
+    "name": "Viljandi ordulinnus",
+    "name:de": "Ordensburg Viljandi",
+    "name:en": "Viljandi Castle",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q373326",
+    "wikipedia": "et:Viljandi ordulinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.595193,
+     58.359003
+    ]
+   },
+   "id": "node/965862920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9891450247",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kassinurme linnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.452667,
+     58.701115
+    ]
+   },
+   "id": "node/9891450247"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1127159",
+    "addr:city": "Koluvere küla",
+    "addr:country": "EE",
+    "addr:housename": "Auguste",
+    "addr:postcode": "90702",
+    "building": "yes",
+    "historic": "castle",
+    "maaamet:ETAK": "2623",
+    "name": "Koluvere loss",
+    "name:de": "Schloss Lode",
+    "name:en": "Koluvere Castle",
+    "name:fi": "Koluveren piispanlinna",
+    "name:lv": "Koluveres pils",
+    "name:pl": "Zamek w Koluvere",
+    "name:ru": "Замок Лоде",
+    "name:sv": "Koluvere slott",
+    "name:uk": "Фортеця Колувере",
+    "source:addr": "Maa-amet 2023",
+    "type": "multipolygon",
+    "url": "http://www.koluvere.com/",
+    "wikidata": "Q1767946"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1038115,
+     58.90558
+    ]
+   },
+   "id": "relation/1127159"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15904464",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Paide ordulinnuse varemed",
+    "name:en": "Paide Order Castle",
+    "type": "multipolygon",
+    "wikidata": "Q16412691"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.571756,
+     58.889243
+    ]
+   },
+   "id": "relation/15904464"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502552",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "1a",
+    "addr:postcode": "15165",
+    "addr:street": "Lossi plats",
+    "alt_name": "Riigikogu hoone",
+    "alt_name:en": "Riigikogu Building",
+    "building": "yes",
+    "historic": "castle",
+    "int_name": "Toompea Castle",
+    "maaamet:ETAK": "577797",
+    "name": "Toompea loss",
+    "name:be": "Замак Таампеа",
+    "name:de": "Burg Tallinn",
+    "name:en": "Toompea Castle",
+    "name:et": "Toompea loss",
+    "name:fi": "Viron eduskunta",
+    "name:fr": "Château de Toompea",
+    "name:it": "Castello di Toompea",
+    "name:la": "Castrum Danorum",
+    "name:ru": "замок Тоомпеа",
+    "source:addr": "Maa-amet 2012",
+    "start_date": "1227",
+    "type": "multipolygon",
+    "wikidata": "Q859010",
+    "wikipedia": "et:Toompea loss"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.737393,
+     59.435752
+    ]
+   },
+   "id": "relation/3502552"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/414356",
+    "addr:city": "Kuressaare",
+    "addr:country": "EE",
+    "addr:housenumber": "1",
+    "addr:place": "Lossihoov",
+    "addr:postcode": "93810",
+    "building": "yes",
+    "height": "25",
+    "historic": "castle",
+    "maaamet:ETAK": "181243",
+    "name": "Kuressaare piiskopilinnus",
+    "name:de": "Bischofsburg Arensburg",
+    "name:en": "Kuressaare Castle",
+    "name:sv": "Kuressaare biskopsborg",
+    "name:uk": "Фортеця Курессааре",
+    "note": "Height is only approximated. There is a source for the height of the northern tower and the rest of the building height is eye-ball-approximated from that. Please enter correct values later if found.",
+    "old_addr:street": "Lossihoov",
+    "source:addr": "Maa-amet 2023",
+    "type": "multipolygon",
+    "wikidata": "Q1768091",
+    "wikipedia": "sv:Kuressaare biskopsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.479323,
+     58.2468965
+    ]
+   },
+   "id": "relation/414356"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4164857",
+    "alt_name:de": "Burg Wierland",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Rakvere ordulinnus",
+    "name:de": "Burg Wesenberg",
+    "name:et": "Rakvere ordulinnus",
+    "name:fr": "Château de Wesenberg",
+    "name:pl": "Zamek Rakvere",
+    "operator": "SA Virumaa Muuseumid",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q478335"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3519245,
+     59.347699
+    ]
+   },
+   "id": "relation/4164857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5434279",
+    "alt_name": "Narva linnus",
+    "alt_name:en": "Narva Castle",
+    "alt_name:et": "Narva linnus",
+    "alt_name:fi": "Narvan linna",
+    "alt_name:ru": "Нарвский замок",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "danes",
+    "name": "Hermanni linnus",
+    "name:de": "Hermannsfeste",
+    "name:en": "Hermann Castle",
+    "name:et": "Hermanni linnus",
+    "name:fi": "Hermannin linna",
+    "name:fr": "Fort d'Hermann",
+    "name:id": "Kastil Hermann",
+    "name:lv": "Hermaņa pils",
+    "name:nl": "Hermansburcht",
+    "name:pl": "Zamek Hermanna",
+    "name:pt": "Castelo de Hermann",
+    "name:ru": "замок Германа",
+    "name:sv": "Hermannsborg",
+    "name:zh": "赫爾曼城堡",
+    "type": "multipolygon",
+    "wikidata": "Q660001",
+    "wikipedia": "et:Narva Hermanni linnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2004805,
+     59.375557
+    ]
+   },
+   "id": "relation/5434279"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5434281",
+    "addr:city": "Narva",
+    "addr:country": "EE",
+    "addr:housenumber": "2",
+    "addr:postcode": "20308",
+    "addr:street": "Peterburi mnt",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "maaamet:ETAK": "635013",
+    "name": "Hermann Castle",
+    "source:addr": "Maa-amet 2023",
+    "start_date": "1370",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2017185,
+     59.3757695
+    ]
+   },
+   "id": "relation/5434281"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1183967830",
+    "access": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7387295,
+     59.0039745
+    ]
+   },
+   "id": "way/1183967830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/151554389",
+    "addr:city": "Purtse küla",
+    "addr:country": "EE",
+    "addr:housename": "Purtse kindlus",
+    "addr:postcode": "43302",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "maaamet:ETAK": "507532",
+    "name": "Purtse kindlus",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "start_date": "XVI sajand",
+    "wikidata": "Q12372947"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.01299,
+     59.419059
+    ]
+   },
+   "id": "way/151554389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165218771",
+    "access": "yes",
+    "address": "Toolse küla, 45401 Vihula vald, Lääne-Virumaa",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Toolse ordulinnus",
+    "name:en": "Toolse Order Castle",
+    "opening_hours": "24/7",
+    "operator": "SA Virumaa Muuseumid",
+    "phone": "+372 3225500",
+    "source": "http://www.muuseum.ee/et/muuseumid",
+    "tourism": "attraction",
+    "url": "http://www.svm.ee",
+    "wheelchair": "no",
+    "wikipedia": "et:Toolse ordulinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4683665,
+     59.534644
+    ]
+   },
+   "id": "way/165218771"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/223502981",
+    "addr:city": "Vao küla",
+    "addr:country": "EE",
+    "addr:housename": "Tornlinnuse",
+    "addr:postcode": "46230",
+    "building": "yes",
+    "historic": "castle",
+    "maaamet:ETAK": "492815",
+    "man_made": "tower",
+    "name": "Vao tornlinnus",
+    "old_addr:street": "Oru",
+    "phone": "+372 326 1625",
+    "source": "Maa-amet 2023",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "wikidata": "Q3744122"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.193308,
+     59.100757
+    ]
+   },
+   "id": "way/223502981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/250088120",
+    "addr:city": "Taaliku küla",
+    "addr:country": "EE",
+    "addr:housename": "Taaliku mõis",
+    "addr:postcode": "94637",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "manor",
+    "maaamet:ETAK": "186192",
+    "name": "Taaliku mõisa peahoone",
+    "source": "Maa-amet 2013",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "wikidata": "Q131471534"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.938006,
+     58.5936175
+    ]
+   },
+   "id": "way/250088120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/338560983",
+    "alt_name": "Põltsamaa loss",
+    "historic": "castle",
+    "name": "Põltsamaa linnus",
+    "name:de": "Schloss Oberpahlen",
+    "old_name": "Põltsamaa ordulinnus",
+    "wikidata": "Q1592677",
+    "wikipedia": "et:Põltsamaa ordulinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9675775,
+     58.6545965
+    ]
+   },
+   "id": "way/338560983"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/370051616",
+    "historic": "castle",
+    "name": "Laiuse ordulinnuse varemed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.544403,
+     58.8118855
+    ]
+   },
+   "id": "way/370051616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/559017480",
+    "historic": "castle",
+    "name": "Tarvastu ordulinnuse varemed",
+    "name:en": "Tarvastu Castle Ruins",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q2029115"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9013705,
+     58.2355855
+    ]
+   },
+   "id": "way/559017480"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/611868310",
+    "historic": "ruins",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8391435,
+     58.694394
+    ]
+   },
+   "id": "way/611868310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/61731013",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Keila väikelinnuse varemed",
+    "name:en": "Ruins of Keila fortress-manor",
+    "ruins": "yes",
+    "source": "maaameti ortofoto seisuga 05.2010",
+    "wikidata": "Q3744999"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.437512,
+     59.3040955
+    ]
+   },
+   "id": "way/61731013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/632789706",
+    "access": "yes",
+    "building": "ruins",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "name": "Vasknarva ordulinnuse varemed",
+    "name:de": "Neuschloss",
+    "name:et": "Vasknarva ordulinnuse varemed",
+    "name:nds": "Nyslott",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "website": "https://www.burgenwelt.org/estland/vasknarva/object.php",
+    "wikidata": "Q12378319"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7386305,
+     59.003913
+    ]
+   },
+   "id": "way/632789706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/784633916",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Otepää piiskopilinnus",
+    "name:en": "Otepää Bishop's Castle",
+    "name:et": "Otepää piiskopilinnus",
+    "ruins": "yes",
+    "wikipedia": "et:Otepää piiskopilinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.504077,
+     58.0572515
+    ]
+   },
+   "id": "way/784633916"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/8073278",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "37",
+    "addr:postcode": "10127",
+    "addr:street": "August Weizenbergi",
+    "alt_name": "Екатериненталь",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "The constraction of the Kadriorg Palace was started by the Tsar Peter the Great of Russia in 1718. It was named Kadriorg (in German Catharinenthal) in honour of his wife Catherine I.",
+    "fee": "yes",
+    "height": "15",
+    "historic": "castle",
+    "int_name": "Kadriorg Palace",
+    "maaamet:ETAK": "581171",
+    "name": "Kadrioru loss",
+    "name:de": "Schloss Katharinental",
+    "name:en": "Kadriorg Palace",
+    "name:et": "Kadrioru loss",
+    "name:fi": "Kadriorgin palatsi",
+    "name:fr": "Château de Kadriorg",
+    "name:ru": "Кадриорг",
+    "name_1": "Kadrioru kunstimuuseum",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tourism": "museum",
+    "wheelchair": "yes",
+    "wikidata": "Q7722735",
+    "wikipedia": "en:Kadriorg Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.791016,
+     59.4384915
+    ]
+   },
+   "id": "way/8073278"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/83494412",
+    "addr:city": "Alatskivi alevik",
+    "addr:country": "EE",
+    "addr:housenumber": "6",
+    "addr:postcode": "60201",
+    "addr:street": "Lossi",
+    "building": "yes",
+    "height": "20",
+    "historic": "castle",
+    "maaamet:ETAK": "353041",
+    "name": "Alatskivi loss",
+    "name:en": "Alatskivi Castle",
+    "old_addr:housenumber": "10",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "wikidata": "Q723577",
+    "wikipedia": "et:Alatskivi loss"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.129673,
+     58.603837
+    ]
+   },
+   "id": "way/83494412"
+  }
+ ]
+}

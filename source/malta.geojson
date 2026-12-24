@@ -1,0 +1,577 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:10Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1513452539",
+    "historic": "castle",
+    "name": "Couvre de Porte"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.522544,
+     35.885455
+    ]
+   },
+   "id": "node/1513452539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1513473056",
+    "historic": "castle",
+    "name": "Bastion Castille"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524468,
+     35.887607
+    ]
+   },
+   "id": "node/1513473056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5309120256",
+    "access": "permissive",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Batterija Ta' Wolseley",
+    "name:en": "Wolseley Battery",
+    "name:mt": "Batterija Ta' Wolseley",
+    "wikidata": "Q20949768",
+    "wikimedia_commons": "Category:Wolseley Battery",
+    "wikipedia": "en:Wolseley Battery"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.557937,
+     35.835735
+    ]
+   },
+   "id": "node/5309120256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3968465",
+    "addr:city": "Valletta",
+    "building": "house",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Il-Palazz tal-Arċisqof",
+    "name:ar": "قصر رئيس الأساقفة",
+    "name:en": "Archbishop's Palace",
+    "name:it": "Palazzo Arcivescovile",
+    "name:mt": "Il-Palazz tal-Arċisqof",
+    "start_date": "1624",
+    "type": "multipolygon",
+    "wikidata": "Q114269861",
+    "wikimedia_commons": "Category:Archbishop's Palace (Valletta)",
+    "wikipedia": "en:Archbishop's Palace, Valletta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5131425,
+     35.9007255
+    ]
+   },
+   "id": "relation/3968465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4434917",
+    "building": "yes",
+    "castle_type": "palace",
+    "check_date": "2025-07-30",
+    "fee": "yes",
+    "fee:members": "no",
+    "government": "presidency",
+    "graffiti": "ship;swastika;human",
+    "graffiti:wikimedia_commons": "Category:Graffiti at the Grandmaster's Palace",
+    "historic": "castle",
+    "name": "Grand Master's Palace",
+    "name:ar": "قصر السيد الأكبر",
+    "name:de": "Großmeisterpalast",
+    "name:en": "Grandmaster's Palace",
+    "name:es": "Palacio del Gran Maestre",
+    "name:fr": "Palais magistral",
+    "name:it": "Palazzo del Grande Maestro",
+    "name:mt": "Palazz tal-Gran Mastru",
+    "name:nl": "Grootmeesterspaleis",
+    "name:no": "Stormesterens palass",
+    "name:pl": "Pałac Wielkiego Mistrza",
+    "name:pt": "Palácio do Grão-Mestre",
+    "name:uk": "Палац Великого Магістра",
+    "name:zh": "大教长宫",
+    "office": "government",
+    "operator": "Heritage Malta",
+    "operator:type": "government",
+    "operator:wikidata": "Q3785211",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://www.heritagemalta.org/",
+    "wikidata": "Q1368885",
+    "wikipedia": "en:Grandmaster's Palace, Valletta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.514109,
+     35.8986045
+    ]
+   },
+   "id": "relation/4434917"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/133605358",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "De Redin Tower",
+    "heritage": "2",
+    "historic": "castle",
+    "int_name": "Madliena Tower",
+    "name": "Torri tal-Madliena",
+    "name:mt": "Torri tal-Madliena",
+    "ref:nicpmi": "00050",
+    "start_date": "1658",
+    "wikidata": "Q1331011",
+    "wikimedia_commons": "Category:Madliena Tower",
+    "wikipedia": "en:Madliena Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.473061,
+     35.936543
+    ]
+   },
+   "id": "way/133605358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136701522",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort San Luċjan",
+    "name:ar": "حصن سانت لوسيان",
+    "name:en": "Saint Lucian's Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5432915,
+     35.830451
+    ]
+   },
+   "id": "way/136701522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/153030272",
+    "building": "yes",
+    "castle_type": "fortress",
+    "name": "Il-Batterija tas-Sliema",
+    "name:en": "Sliema Point Battery",
+    "name:mt": "Il-Batterija tas-Sliema",
+    "tourism": "attraction",
+    "wikidata": "Q2294164",
+    "wikimedia_commons": "Category:Sliema Point Battery",
+    "wikipedia": "en:Sliema Point Battery"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5071175,
+     35.9141105
+    ]
+   },
+   "id": "way/153030272"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/223433104",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Il-Palazz ta' Montekristo",
+    "name:en": "Montekristo Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.462563,
+     35.855463
+    ]
+   },
+   "id": "way/223433104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23738672",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Torri ta' Sopu",
+    "name:en": "Sopu Tower",
+    "wikidata": "Q18208825",
+    "wikimedia_commons": "Category:Isopu Tower",
+    "wikipedia": "en:Sopu Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.309134,
+     36.0554505
+    ]
+   },
+   "id": "way/23738672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24062834",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Il-Palazz Verdala",
+    "name:en": "Verdala Palace",
+    "wikidata": "Q991665",
+    "wikimedia_commons": "Category:Verdala Palace",
+    "wikipedia": "en:Verdala Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.400633,
+     35.8615015
+    ]
+   },
+   "id": "way/24062834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275735479",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.517861,
+     35.892245
+    ]
+   },
+   "id": "way/275735479"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33684627",
+    "access": "permissive",
+    "addr:city": "In-Naxxar",
+    "addr:country": "MT",
+    "addr:housenumber": "29",
+    "addr:postcode": "NXR 1700",
+    "addr:street": "Victory Square",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "The original palace was built in 1733. After it was acquired by the Parisio family, it iwas used as their summer residence until the 1850s. It was rebuilt and decorated in the beginning of the 1900s by the Marquis Giuseppe Scicluna.",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Palazzo Parisio & Gardens",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+356 2141 2461",
+    "start_date": "1900",
+    "website": "https://www.palazzoparisio.com/",
+    "wikidata": "Q20949684",
+    "wikimedia_commons": "Category:Palazzo Parisio (Naxxar)",
+    "wikipedia": "en:Palazzo Parisio (Naxxar)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.444263,
+     35.91499
+    ]
+   },
+   "id": "way/33684627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339459510",
+    "access": "no",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "construction": "yes",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Fort Tigné",
+    "name:ar": "حصن تيني",
+    "name:mt": "Forti Tigné",
+    "ref:nicpmi": "01345",
+    "tourism": "attraction",
+    "wall": "castle_wall",
+    "wikimedia_commons": "Category:Fort Tigné",
+    "wikipedia": "en:Fort Tigné"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5133015,
+     35.9066305
+    ]
+   },
+   "id": "way/339459510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339503922",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Delimara",
+    "name:ar": "حصن ديليمارا",
+    "tourism": "attraction",
+    "wikidata": "Q3021660",
+    "wikimedia_commons": "Category:Fort Delimara",
+    "wikipedia": "en:Fort Delimara"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5573265,
+     35.824046
+    ]
+   },
+   "id": "way/339503922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/340414450",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Pembroke",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q19429024",
+    "wikimedia_commons": "Category:Fort Pembroke",
+    "wikipedia": "en:Fort Pembroke"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.48096,
+     35.9270755
+    ]
+   },
+   "id": "way/340414450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/345259664",
+    "building": "yes",
+    "castle_type": "palace",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Palazz ta' Sant'Anton",
+    "name:en": "San Anton Palace",
+    "ref:nicpmi": "01152",
+    "start_date": "1623",
+    "website": "https://president.gov.mt/palazz-ta-santanton/",
+    "wikidata": "Q1549852",
+    "wikimedia_commons": "Category:San Anton Palace",
+    "wikipedia": "mt:Palazz ta' Sant'Anton"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.446321,
+     35.8965385
+    ]
+   },
+   "id": "way/345259664"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/376190514",
+    "addr:housename": "Palazzo Pescatore",
+    "addr:street": "Triq San Pawl",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palazzo Pescatore",
+    "name:it": "Palazzo Pescatore",
+    "wikidata": "Q20949686",
+    "wikimedia_commons": "Category:Palazzo Pescatore",
+    "wikipedia": "en:Palazzo Pescatore"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3981195,
+     35.9482915
+    ]
+   },
+   "id": "way/376190514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48396747",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "wall": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4266,
+     35.922595
+    ]
+   },
+   "id": "way/48396747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/54896162",
+    "access": "customers",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Forti Sant'Anġlu",
+    "name:ar": "حصن سانت أنجلو",
+    "name:en": "Fort Saint Angelo",
+    "name:it": "Forte Sant' Angelo",
+    "name:mt": "Forti Sant' Anġlu",
+    "name:pl": "Fort św. Anioła",
+    "name:ru": "Форт Сант-Анджело",
+    "operator": "Heritage Malta",
+    "operator:type": "government",
+    "operator:wikidata": "Q3785211",
+    "tourism": "museum",
+    "website": "https://heritagemalta.mt/explore/fort-st-angelo/",
+    "wikidata": "Q2207146",
+    "wikipedia": "en:Fort St. Angelo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5182065,
+     35.89182
+    ]
+   },
+   "id": "way/54896162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/549408049",
+    "access": "permissive",
+    "castle_type": "fortress",
+    "fortification_type": "ringfort",
+    "historic": "castle",
+    "military": "abandoned",
+    "name": "Fortizza Tas-Silġ",
+    "name:en": "Tas-Silġ Fortress",
+    "name:mt": "Fortizza Tas-Silġ",
+    "wikidata": "Q5472163"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.557069,
+     35.840265
+    ]
+   },
+   "id": "way/549408049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/555548559",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "yes",
+    "name": "Il-Batterija ta' Pembroke",
+    "name:en": "Pembroke Battery",
+    "name:mt": "Il-Batterija ta' Pembroke"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.483916,
+     35.9272525
+    ]
+   },
+   "id": "way/555548559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691542011",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Forti Rikażli",
+    "name:ar": "حصن ريكاسولي",
+    "name:en": "Fort Ricasoli",
+    "name:it": "Forte Ricasoli",
+    "ruins": "yes",
+    "start_date": "1698",
+    "wikidata": "Q1431801",
+    "wikimedia_commons": "Category:Fort Ricasoli",
+    "wikipedia": "en:Fort Ricasoli"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526926,
+     35.8967515
+    ]
+   },
+   "id": "way/691542011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/904266946",
+    "building": "residential",
+    "castle_type": "palace",
+    "description": "The name of this palace \"Aegis Daniels\" translates as \"The House of Daniel\". In the middle of the facade there is a large niche with the stone figure of the Prophet Daniel. This palace was built by the Testaferrata Bonniċi family. Girgor Bonniċi, the rule",
+    "historic": "castle",
+    "name": "Aedis Danielis",
+    "start_date": "1659"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5320655,
+     35.8534775
+    ]
+   },
+   "id": "way/904266946"
+  }
+ ]
+}

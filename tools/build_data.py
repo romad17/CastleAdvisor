@@ -94,7 +94,22 @@ def castle_type(p):
     for part in p.get("castle_type", "").lower().split(";"):
         if part.strip() in TYPES:
             return TYPES[part.strip()]
-    return "fortress" if p.get("historic") in ("fortress", "fort", "citadel") else "other"
+    if p.get("historic") in ("fortress", "fort", "citadel"):
+        return "fortress"
+    if "palace" in (p.get("historic"), p.get("building")):
+        return "palace"
+    return "other"
+
+
+def only_building(p):
+    """True for castles that are not tagged as historic, only as a building."""
+    historic = ("castle", "fortress", "palace")
+    return (
+        p.get("building") in ("castle", "palace")
+        and p.get("historic") not in historic
+        and "castle_type" not in p
+        and p.get("ruins") not in historic
+    )
 
 
 def access_category(p):
@@ -232,8 +247,16 @@ def main():
     for source in sorted(SOURCE.glob("*.geojson")):
         key = source.stem
         features = json.loads(source.read_text(encoding="utf-8-sig"))["features"]
+        known = {
+            f["properties"].get("wikidata")
+            for f in features
+            if not only_building(f["properties"])
+        }
         castles = []
         for feature in features:
+            p = feature["properties"]
+            if only_building(p) and p.get("wikidata") in known:
+                continue  # the castle is also mapped as a whole
             castle, city = convert(feature, key)
             if castle["id"] in seen:  # border castles can be in two exports
                 continue
@@ -246,6 +269,7 @@ def main():
                     castle.get("others", []),
                     len(countries),
                     city,
+                    int("wiki" in castle or "wikidata" in castle),
                 ]
             )
         if not castles:

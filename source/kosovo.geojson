@@ -1,0 +1,824 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:24:19Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202021899",
+    "historic": "castle",
+    "name": "Kalaja e antikitetit të vonë në Keqekollë",
+    "note": "Aset i mbrojtur sipas Listës së aseteve të Trashëgimisë Kulturore për Mbrojtje të përherëshme"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.333014,
+     42.736627
+    ]
+   },
+   "id": "node/10202021899"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11035236806",
+    "historic": "castle",
+    "name": "Guri Merthincit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.749307,
+     42.108023
+    ]
+   },
+   "id": "node/11035236806"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11773342572",
+    "access": "yes",
+    "castle_type": "castle",
+    "description": "Rreth 1 km në jug të Kaçanikut, në pjesën e ngritur në lartësinë prej 684 metrash mbi nivelin e detit, në lokalitetin Vranjak janë identifikuar rrënoja të një fortese ku dallohet qartë muri i trashë rreth 1.7 m, me lartësi relative 2.5-3m (të ruajtur), të",
+    "historic": "castle",
+    "name": "Kalaja e Llanishtës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.260862,
+     42.21385
+    ]
+   },
+   "id": "node/11773342572"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13844899775",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Kaçanikut"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.255936,
+     42.228369
+    ]
+   },
+   "id": "node/13844899775"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3762037371",
+    "historic": "castle",
+    "name": "Kulla e Koshit",
+    "name:en": "Koshi Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.426983,
+     42.381658
+    ]
+   },
+   "id": "node/3762037371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4366895090",
+    "addr:housenumber": "1",
+    "addr:postcode": "30000",
+    "email": "januzaj1988@gmail.com",
+    "historic": "castle",
+    "name": "Januzaj",
+    "name:en": "Januzaj",
+    "name:sq": "Januzaj",
+    "name:sr": "Januzaj",
+    "phone": "+38344421934"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.398489,
+     42.687489
+    ]
+   },
+   "id": "node/4366895090"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4371300812",
+    "historic": "castle",
+    "name": "Castle of Azem Bejta",
+    "name:sq": "Kulla e Azem Bejtes",
+    "name:sr": "Castle of Azem Bejta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.877825,
+     42.772871
+    ]
+   },
+   "id": "node/4371300812"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4371301100",
+    "historic": "castle",
+    "name": "Lubovec",
+    "name:sq": "Kulla e Lubovecit",
+    "name:sr": "Љубовац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.85909,
+     42.793374
+    ]
+   },
+   "id": "node/4371301100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4679023276",
+    "alt_name": "Градиште",
+    "castle_type": "fortress",
+    "description": "Затрич (Градиште) је из периода пре Немањића (900/1400 г.).  Тврђава се састоји од горњег града, смештеног на самом врху, око кога се ширило подграђе. ",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Rrënojat e Vendbanimit të Fortifikuar të Zatriqit",
+    "name:sr": "Затрич",
+    "wikipedia": "sq:Gërmadhat e Gjytetit në Zatriq"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.634664,
+     42.445957
+    ]
+   },
+   "id": "node/4679023276"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4716174091",
+    "historic": "castle",
+    "name": "Shtabi UÇK-së",
+    "name:sq": "Shtabi UÇK-së"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.880363,
+     42.742737
+    ]
+   },
+   "id": "node/4716174091"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4817909022",
+    "historic": "castle",
+    "name": "Kalaja e Qikes",
+    "name:el": "Βίσεγραντ",
+    "name:en": "Girl's fortress",
+    "name:sq": "Kalaja e qikës",
+    "name:sr": "Душанов град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.761892,
+     42.199571
+    ]
+   },
+   "id": "node/4817909022"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5027988730",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.367232,
+     42.707265
+    ]
+   },
+   "id": "node/5027988730"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5337602928",
+    "castle_type": "fortress",
+    "description": "Краљ Милутин је у Врхлабу 14/27. септембра 1302. , o Крстовдану, свечано примио дубровачке поклисаре и са њима закључио мир, дајући им извесне повластице. У околини се налазило рударско место Брвеник, познато од 1280. године.",
+    "historic": "castle",
+    "historic:civilization": "serbian",
+    "name": "Maja e Llapit",
+    "name:el": "Βρχλαμπ",
+    "name:en": "Llapi's Peak",
+    "name:sq": "Maja e Llapit",
+    "name:sr": "Врхлаб (Кула крања Милутина)",
+    "name:sr-Latn": "Vrhlab (Kula Kralja Milutina)",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.000757,
+     43.124352
+    ]
+   },
+   "id": "node/5337602928"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5596277821",
+    "castle_type": "fortress",
+    "description": "Aset i mbrojtur sipas Listës së aseteve të Trashëgimisë Kulturore për Mbrojtje të përherëshme",
+    "historic": "castle",
+    "historic:civilization": "serbian",
+    "name": "Kalaja e Veletinit",
+    "name:sq": "Kalaja e Veletinit",
+    "name:sr": "Велетин",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.237359,
+     42.58368
+    ]
+   },
+   "id": "node/5596277821"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5799770854",
+    "historic": "castle",
+    "name": "Bjeshka Strellcit",
+    "name:en": "Strellc mountain",
+    "name:sr": "Streoc Planina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.233531,
+     42.577154
+    ]
+   },
+   "id": "node/5799770854"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6507417285",
+    "addr:postcode": "30090",
+    "addr:street": "ozdrim",
+    "historic": "castle",
+    "name": "Gzim Gashi",
+    "phone": "+38349151211"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.372728,
+     42.704407
+    ]
+   },
+   "id": "node/6507417285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/701522945",
+    "historic": "castle",
+    "name": "Kështjella në Rrasen e Koshares"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.214177,
+     42.45636
+    ]
+   },
+   "id": "node/701522945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7140829907",
+    "access": "private",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Rilind Bekteshi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.455332,
+     42.428502
+    ]
+   },
+   "id": "node/7140829907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7816054540",
+    "castle_type": "fortress",
+    "description": "Градиште или Градеш (некад римски град Gabueleum). је утврђење из IX ili X века.  Сматра се да би могло бити остатак прве престонице Србије Достинике. У непосредној близини налазе се остаци насеља из праисторијског доба (VIII век пне).",
+    "historic": "castle",
+    "name": "Gradište",
+    "name:sr": "Градиште",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.540581,
+     42.357825
+    ]
+   },
+   "id": "node/7816054540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7816076664",
+    "access": "yes",
+    "castle_type": "fortress",
+    "description": "Kalaja e Pogragjës gjendet 10 kilometra në juglindje të Gjilanit, përkatësisht rreth 1 km larg prej fshatit Pogragjë. Është e pozicionuar në grykën e Llapushnicës, në lartësi mbidetare prej 567 m dhe poshtë te këmbët e kodrës rrjedh lumi i Moravës së Binç",
+    "historic": "castle",
+    "historic:civilization": "serbian",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS0n0-ns7Xks-JTiPF5DxJ3qvKynhYRZvrXVffWIjtHQ&s",
+    "name": "Kalaja e Pogragjës",
+    "name:sq": "Kalaja e Pogragjës",
+    "name:sr": "Тврђава Подграђе",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q12750429",
+    "wikimedia_commons": "Category:Podgrađe Castle",
+    "wikipedia": "sq:Kalaja e Pogragjës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.553845,
+     42.427326
+    ]
+   },
+   "id": "node/7816076664"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8105210617",
+    "addr:postcode": "30000",
+    "addr:street": "Halil Shabi",
+    "email": "flordian92@hotmail.com",
+    "historic": "castle",
+    "name": "Shabaj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.394952,
+     42.676144
+    ]
+   },
+   "id": "node/8105210617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8105210618",
+    "addr:postcode": "30000",
+    "addr:street": "Halil Shabi",
+    "historic": "castle",
+    "name": "Muriqi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.398296,
+     42.675093
+    ]
+   },
+   "id": "node/8105210618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8105210717",
+    "addr:postcode": "30000",
+    "addr:street": "Halil Shabi",
+    "email": "halilshabi1@outlook.com",
+    "historic": "castle",
+    "name": "Shabaj",
+    "opening_hours": "24/7"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.394825,
+     42.676446
+    ]
+   },
+   "id": "node/8105210717"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8251185660",
+    "historic": "castle",
+    "name": "Kalaja e Vuçakut",
+    "wikidata": "Q26776864",
+    "wikimedia_commons": "Category:Kalaja e Vuçakut",
+    "wikipedia": "en:Vuçak Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.824846,
+     42.606537
+    ]
+   },
+   "id": "node/8251185660"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21300679",
+    "alt_name": "Kalaja e Artanës",
+    "building": "yes",
+    "castle_type": "fortress",
+    "heritage:RS:criteria": "exceptional",
+    "historic": "castle",
+    "name": "Kalaja e Artanës",
+    "name:sq": "Kalaja e Novo Bërdës",
+    "name:sr": "Тврђава Ново Брдо",
+    "name:sr-Latn": "Tvrđava Novo Brdo",
+    "ref:RS:nkd": "SK1393",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q674536",
+    "wikimedia_commons": "Category:Cathedral of Artana (Novo Brdo)",
+    "wikipedia": "sq:Kalaja e Artanës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4171875,
+     42.61509
+    ]
+   },
+   "id": "relation/21300679"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115500921",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.8143405,
+     42.252801
+    ]
+   },
+   "id": "way/1115500921"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136001313",
+    "alt_name:mk": "Призренско кале",
+    "alt_name:sr": "Калаја",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/2874zZutHzdRogjb9",
+    "landuse": "grass",
+    "name": "Kalaja e Prizrenit",
+    "name:de": "Festung von Prizren",
+    "name:el": "Καλιάγια",
+    "name:en": "Fortress of Prizren",
+    "name:mk": "Призренска тврдина",
+    "name:sq": "Kalaja e Prizrenit",
+    "name:sr": "Душанов град (Каљаја)",
+    "name:tr": "Prizren Kalesi",
+    "tourism": "attraction",
+    "wikidata": "Q3078443",
+    "wikipedia": "sq:Kalaja e Prizrenit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.74556,
+     42.209495
+    ]
+   },
+   "id": "way/136001313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1423069668",
+    "building": "yes",
+    "construction_date": "2020",
+    "historic": "castle",
+    "name": "Sun Castle",
+    "source:construction_date": "Half-remembered information plaque"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0798175,
+     42.7145265
+    ]
+   },
+   "id": "way/1423069668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904446",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2556175,
+     42.2282065
+    ]
+   },
+   "id": "way/1514904446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904447",
+    "area": "yes",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.255937,
+     42.228373
+    ]
+   },
+   "id": "way/1514904447"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904448",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2561745,
+     42.228184
+    ]
+   },
+   "id": "way/1514904448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177641522",
+    "addr:postcode": "43000",
+    "castle_type": "fortress",
+    "ele": "797",
+    "heritage:RS:criteria": "exceptional",
+    "historic": "castle",
+    "historic:civilization": "serbian",
+    "name": "Tvrđava Zvečan",
+    "name:el": "Φρούριο Σβέτσαν",
+    "name:en": "Zvečan Fortress",
+    "name:mk": "Звечанска Тврдина",
+    "name:pl": "Twierdza Zvecan",
+    "name:sq": "Kalaja e Zveçanit",
+    "name:sr": "Тврђава Звечан",
+    "name:sr-Latn": "Tvrđava Zvečan",
+    "ref:RS:nkd": "SK1416",
+    "ruin": "yes",
+    "wikipedia": "sr:Средњовековни град Звечан"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.847729,
+     42.904589
+    ]
+   },
+   "id": "way/177641522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229433373",
+    "alt_name": "Kalaja e Harilaçit",
+    "historic": "castle",
+    "name": "Kalaja e Harilaqit",
+    "tourism": "attraction",
+    "wikidata": "Q16084763",
+    "wikimedia_commons": "Category:Harilaq Fortress",
+    "wikipedia": "en:Harilaq Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.99763,
+     42.578374
+    ]
+   },
+   "id": "way/229433373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234123545",
+    "access": "yes",
+    "addr:city": "Gjakovë",
+    "addr:postcode": "50000",
+    "addr:street": "Fan Stilian Noli",
+    "building": "house",
+    "building:levels": "2",
+    "building:material": "brick",
+    "fee": "no",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Kulla e Sylejman Vokshit",
+    "roof:levels": "0",
+    "roof:shape": "hipped",
+    "start_date": "XVlll"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.4294165,
+     42.382208
+    ]
+   },
+   "id": "way/234123545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/440293287",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Shkodranit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6559995,
+     42.4187405
+    ]
+   },
+   "id": "way/440293287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463344072",
+    "historic": "castle",
+    "name": "Fortesa e Bellaçecit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.0111045,
+     42.633756
+    ]
+   },
+   "id": "way/463344072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/760904648",
+    "amenity": "monastery",
+    "castle_type": "fortified_church",
+    "community:gender": "male",
+    "denomination": "serbian_orthodox",
+    "fortification_type": "defensive",
+    "heritage": "1",
+    "heritage:RS:criteria": "exceptional",
+    "heritage:operator": "whc",
+    "historic": "castle",
+    "name": "Manastir Visoki Dečani",
+    "name:bg": "Манастирът Високи Дечани",
+    "name:el": "Μονή Βισόκι Ντέτσανι",
+    "name:hu": "Visoki Dečani kolostor",
+    "name:ro": "Mănăstirea de la Visoki Dečani",
+    "name:ru": "Монастырь Высокие Дечаны",
+    "name:sq": "Manastiri i Deçanit",
+    "name:sr": "Манастир Високи Дечани",
+    "note": "Српско културно наслеђе Serbian cultural heritage",
+    "opening_hours": "Mo-Su 09:30-17:30",
+    "ref:RS:nkd": "SK1368",
+    "ref:whc": "724-001",
+    "religion": "christian",
+    "website": "https://www.decani.org/en/",
+    "wikidata": "Q849517",
+    "wikimedia_commons": "Category:Visoki Dečani",
+    "wikipedia": "en:Visoki Dečani"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.2691645,
+     42.546425
+    ]
+   },
+   "id": "way/760904648"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/796431139",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Kulinës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5612375,
+     42.5933785
+    ]
+   },
+   "id": "way/796431139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/919783176",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "fortification_type": "tower",
+    "heritage:RS:criteria": "exceptional",
+    "historic": "castle",
+    "name": "Kalaja e Vushtrrise",
+    "name:sq": "Kalaja e Vjeter e Vushtrrisë",
+    "name:sr": "Војиновића кула",
+    "name:sr-Latn": "Vojinovića kula",
+    "ref:RS:nkd": "SK1374",
+    "wikidata": "Q3065751",
+    "wikimedia_commons": "Category:Vushtrri Castle",
+    "wikipedia": "sq:Kalaja e Vushtrrisë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.9674885,
+     42.8222365
+    ]
+   },
+   "id": "way/919783176"
+  }
+ ]
+}

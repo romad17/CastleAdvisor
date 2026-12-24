@@ -1,0 +1,2031 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:24:20Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10593609094",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Vainižu viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.908723,
+     57.452842
+    ]
+   },
+   "id": "node/10593609094"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12182331461",
+    "access": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Cesvaines viduslaiku pils",
+    "name:de": "Burg Sesswegen",
+    "name:en": "Cesvaine Castle",
+    "name:et": "Cesvaine piiskopilinnus",
+    "name:lv": "Cesvaines viduslaiku pils",
+    "ruins": "yes",
+    "wikidata": "Q16408593",
+    "wikipedia": "lv:Cesvaines viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.312058,
+     56.969423
+    ]
+   },
+   "id": "node/12182331461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1340401007",
+    "historic": "castle",
+    "name": "Rozulas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.978963,
+     57.418383
+    ]
+   },
+   "id": "node/1340401007"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14395404838",
+    "historic": "castle",
+    "name": "Alūksnes Jaunā pils",
+    "name:en": "Alūksne New Palace",
+    "name:lv": "Alūksnes Jaunā pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.054648,
+     57.422804
+    ]
+   },
+   "id": "node/14395404838"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1544292357",
+    "access": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Limbažu pilsdrupas",
+    "start_date": "C14"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.713526,
+     57.516076
+    ]
+   },
+   "id": "node/1544292357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1700867962",
+    "access": "customers",
+    "addr:city": "Bauska",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housename": "Pilskalns",
+    "addr:postcode": "LV-3901",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Bauskas pils muzejs",
+    "name:ca": "Museu del Castell de Bauskas",
+    "name:en": "Bauska castle museum",
+    "name:es": "Museo del Castillo de Bauskas",
+    "name:lt": "Bauskės pilies muziejus",
+    "name:lv": "Bauskas pils muzejs",
+    "name:pl": "Muzeum zamku Bowskiego",
+    "ref:LV:addr": "101099331",
+    "tourism": "museum",
+    "wikidata": "Q645898",
+    "wikipedia": "lv:Bauskas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.174835,
+     56.403499
+    ]
+   },
+   "id": "node/1700867962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1707178364",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Daugavpils cietoksnis",
+    "name:de": "Zitadelle Dünaburg",
+    "name:en": "Daugavpils Fortress",
+    "name:lt": "Daugpilio tvirtovė",
+    "name:lv": "Daugavpils cietoksnis",
+    "name:pl": "Twierdza Dyneburg",
+    "name:ru": "Даугавпилсская крепость",
+    "wikidata": "Q2666994",
+    "wikipedia": "lv:Daugavpils cietoksnis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.495011,
+     55.886451
+    ]
+   },
+   "id": "node/1707178364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2039646588",
+    "historic": "castle",
+    "name": "Livonijas Ordeņa pilsdrupas",
+    "name:en": "Livonian Order Castle Ruins",
+    "name:lv": "Livonijas Ordeņa pilsdrupas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052119,
+     57.429058
+    ]
+   },
+   "id": "node/2039646588"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2591809256",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ropažu pilsdrupas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.630808,
+     56.97896
+    ]
+   },
+   "id": "node/2591809256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3727662670",
+    "historic": "castle",
+    "name": "Grobiņas pilsdrupas",
+    "name:de": "Ruine der Ordensburg Grobin",
+    "name:lv": "Grobiņas pilsdrupas",
+    "ruins": "yes",
+    "wikidata": "Q4150015"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.16264,
+     56.534473
+    ]
+   },
+   "id": "node/3727662670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4341143962",
+    "castle_type": "manor",
+    "name": "Lielstraupes pils",
+    "name:de": "Schloss Groß-Roop",
+    "name:lv": "Lielstraupes pils",
+    "ruins": "no",
+    "tourism": "attraction",
+    "wikidata": "Q5764690",
+    "wikipedia": "en:Lielstraupe Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.947754,
+     57.347272
+    ]
+   },
+   "id": "node/4341143962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4485064022",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Marienhauzenas pils drupas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.688757,
+     57.193962
+    ]
+   },
+   "id": "node/4485064022"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/471384830",
+    "historic": "castle",
+    "name": "Ērģemes pils",
+    "ruins": "yes",
+    "wikidata": "Q12364157"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.830586,
+     57.812641
+    ]
+   },
+   "id": "node/471384830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5257943276",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Daugavgrīvas cietoksnis",
+    "name:de": "Dünamünder Schanze",
+    "name:lv": "Daugavgrīvas cietoksnis",
+    "name:pl": "Twierdza Dynemun",
+    "name:ru": "Даугавгривская крепость",
+    "opening_hours": "Sa-Su 10:00-16:00",
+    "start_date": "C17",
+    "wikidata": "Q640775",
+    "wikipedia": "lv:Daugavgrīvas cietoksnis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.039351,
+     57.04518
+    ]
+   },
+   "id": "node/5257943276"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5920081270",
+    "access": "yes",
+    "historic": "archaeological_site",
+    "name": "Vecdoles pilsdrupas",
+    "name:en": "Ruins of Alt-Dole castle (AD 1226)",
+    "name:lv": "Vecdoles pilsdrupas",
+    "opening_hours": "24/7",
+    "ruins": "castle",
+    "start_date": "C13",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.251736,
+     56.860519
+    ]
+   },
+   "id": "node/5920081270"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5920610685",
+    "historic": "castle",
+    "name": "Gaujienas viduslaiku pils",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.397138,
+     57.515399
+    ]
+   },
+   "id": "node/5920610685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6279489582",
+    "historic": "castle",
+    "name": "Alsungas pils",
+    "wikidata": "Q4735891"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.567533,
+     56.981882
+    ]
+   },
+   "id": "node/6279489582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6391887571",
+    "alt_name": "Valmieras Livonijas ordeņa pils",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Valmieras pils",
+    "name:de": "Schloß Wolmar",
+    "name:lv": "Valmieras pils",
+    "ruins": "yes",
+    "wikidata": "Q12378888"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.427977,
+     57.539024
+    ]
+   },
+   "id": "node/6391887571"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6430863531",
+    "heritage:website": "https://mantojums.lv/327",
+    "historic": "castle",
+    "name": "Kamardes pilskalns",
+    "website": "https://www.latvijas-pilskalni.lv/kamardes-pilskalns/",
+    "wikimedia_commons": "File:Kamardes_pilskalna_3D_modelis.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.28229,
+     56.30247
+    ]
+   },
+   "id": "node/6430863531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6525417037",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Kroņvircavas muižas Kavalieru nams"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.774544,
+     56.558085
+    ]
+   },
+   "id": "node/6525417037"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6779656927",
+    "alt_name": "Hofcumberges pilsdrupas",
+    "fixme": "name",
+    "historic": "castle",
+    "name": "Tērvetes pilsdrupas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.38671,
+     56.481304
+    ]
+   },
+   "id": "node/6779656927"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6779978409",
+    "historic": "castle",
+    "name": "Dundagas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.356124,
+     57.510341
+    ]
+   },
+   "id": "node/6779978409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6804909751",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Mazmežotnes muiža"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.04853,
+     56.431244
+    ]
+   },
+   "id": "node/6804909751"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6985737267",
+    "access": "yes",
+    "castle_type": "castle",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Siguldas viduslaiku pils",
+    "name:de": "Die mittelalterliche Burg von Sigulda",
+    "name:fr": "Ruine du château de l'ordre de Livonie",
+    "name:lv": "Siguldas viduslaiku pils",
+    "start_date": "1207..1209",
+    "wheelchair": "limited",
+    "wikidata": "Q2089479",
+    "wikipedia": "lv:Siguldas viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.849273,
+     57.166623
+    ]
+   },
+   "id": "node/6985737267"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6985763609",
+    "access": "customers",
+    "castle_type": "fortification",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Āraišu ordeņa pils",
+    "name:de": "Steinburg Arrasch",
+    "name:et": "Arraske ordulinnus",
+    "name:lv": "Āraišu ordeņa pils",
+    "ruins": "yes",
+    "wikidata": "Q20828803"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.283854,
+     57.250382
+    ]
+   },
+   "id": "node/6985763609"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7019198778",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Skrundas viduslaiku pilskalns",
+    "wikidata": "Q16352493",
+    "wikimedia_commons": "File:Skrundas pilskalna vietas 3D modelis.jpg",
+    "wikipedia": "lv:Skrundas viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.025086,
+     56.673458
+    ]
+   },
+   "id": "node/7019198778"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7140980058",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Daugavpils cietokšņa 7. lunete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.476432,
+     55.88133
+    ]
+   },
+   "id": "node/7140980058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7141018118",
+    "castle_type": "fortress",
+    "defensive_works": "redoubt",
+    "historic": "castle",
+    "name": "Daugavpils cietokšņa 1. reduts"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.47811,
+     55.887351
+    ]
+   },
+   "id": "node/7141018118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7141024262",
+    "castle_type": "fortress",
+    "defensive_works": "redoubt",
+    "historic": "castle",
+    "name": "Daugavpils cietokšņa 3. roduts"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.509629,
+     55.891248
+    ]
+   },
+   "id": "node/7141024262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7141033882",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Daugavpils cietokšņa 4. lunete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.493115,
+     55.896372
+    ]
+   },
+   "id": "node/7141033882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7340363441",
+    "historic": "castle",
+    "name": "Smiltenes pils",
+    "old_name:de": "Schloss Smilten",
+    "old_name:la": "castrum Smilteselle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.911128,
+     57.427984
+    ]
+   },
+   "id": "node/7340363441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7344691240",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Ludzas pils",
+    "ruins": "yes",
+    "start_date": "C15",
+    "wikidata": "Q6111771"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.728366,
+     56.548803
+    ]
+   },
+   "id": "node/7344691240"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7549960062",
+    "access": "yes",
+    "castle_type": "castle",
+    "fee": "no",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Krimuldas pilsdrupas",
+    "name:ca": "Castell de Krimuldas",
+    "name:de": "Burgruine Krimulda",
+    "name:en": "Krimuldas castle",
+    "name:fr": "Château de Krimulda",
+    "name:lv": "Krimuldas pilsdrupas",
+    "start_date": "C14",
+    "wheelchair": "no",
+    "wikidata": "Q13642169",
+    "wikipedia": "lv:Krimuldas viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.832307,
+     57.170859
+    ]
+   },
+   "id": "node/7549960062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8419176835",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Zviedru skansts"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.757164,
+     56.616319
+    ]
+   },
+   "id": "node/8419176835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8450168757",
+    "heritage:website": "https://mantojums.lv/2482",
+    "historic": "castle",
+    "name": "Rūjienas pilsdrupas",
+    "wikimedia_commons": "File:R%C5%ABjienas_pilskalna_3D_modelis.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.369399,
+     57.881952
+    ]
+   },
+   "id": "node/8450168757"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8553479998",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Mujānu viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278825,
+     57.523395
+    ]
+   },
+   "id": "node/8553479998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9209350296",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Bluķu skansts"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.769196,
+     56.703703
+    ]
+   },
+   "id": "node/9209350296"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9507882238",
+    "historic": "castle",
+    "name": "Trikātas viduslaiku pils",
+    "name:de": "Burg Trikaten",
+    "name:lv": "Trikātas viduslaiku pils",
+    "note": "https://turisms.beverina.lv/katalogs/params/category/142369/item/759098/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.708915,
+     57.540746
+    ]
+   },
+   "id": "node/9507882238"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/967057690",
+    "historic": "castle",
+    "name": "Aizputes ordeņa pils",
+    "official_name": "Aizputes pils ar nocietinājuma mūri",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "wikidata": "Q4699438"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.595208,
+     56.721002
+    ]
+   },
+   "id": "node/967057690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/971940860",
+    "castle_type": "manor",
+    "name": "Vadakstes muiža",
+    "name:en": "Vadakste manor",
+    "name:lt": "Vadaksties dvaras",
+    "name:lv": "Vadakstes muiža",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.748413,
+     56.37343
+    ]
+   },
+   "id": "node/971940860"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9795345533",
+    "historic": "castle",
+    "name": "Heiligenbergas pils vieta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.382294,
+     56.48493
+    ]
+   },
+   "id": "node/9795345533"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1067400",
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Pils laukums",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Cēsu pilsdrupas",
+    "name:de": "Schloß Wenden",
+    "name:en": "Cēsis Castle",
+    "name:et": "Cēsis loss",
+    "name:fi": "Cēsisin linna",
+    "name:fr": "Château de Wenden",
+    "name:lt": "Cėsio pilis",
+    "name:lv": "Cēsu pilsdrupas",
+    "name:pl": "Zamek Kieś",
+    "old_addr:street": "Pils iela",
+    "phone": "+371 26576111;+371 64121815",
+    "ref:LV:addr": "105681581",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "website": "https://www.cesupils.lv/",
+    "wikidata": "Q2512369",
+    "wikipedia": "lv:Cēsu viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.270467,
+     57.3134875
+    ]
+   },
+   "id": "relation/1067400"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10961004",
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "216B",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Rīgas iela",
+    "alt_name:be": "замак Крустпілс",
+    "alt_name:pl": "Zamek Kryżborg;Zamek Krustpils",
+    "building": "yes",
+    "heritage": "yes",
+    "heritage:operator": "vkpai",
+    "historic": "castle",
+    "name": "Krustpils pils",
+    "name:be": "замак Крыжборк",
+    "name:de": "Schloß Kreutzburg",
+    "name:en": "Krustpils Castle",
+    "name:et": "Krustpilsi piiskopilinnus",
+    "name:it": "Castello di Krustpils",
+    "name:lt": "Krustpilio pilis",
+    "name:lv": "Krustpils pils",
+    "name:pl": "Zamek Kryżbork",
+    "ref:LV:addr": "102601983",
+    "source": "Bing",
+    "start_date": "1212",
+    "type": "multipolygon",
+    "website": "https://www.jekabpilsmuzejs.lv/lv/krustpils-pils-192461",
+    "website:en": "http://www.ambermarks.com/_Pieminekli/GarieApraksti/JekabpilsRaj/Jekabpils/EKrustpils_vid_pils.htm",
+    "wikidata": "Q6439442",
+    "wikimedia_commons": "File:Krustpils pils.jpg",
+    "wikipedia": "lv:Krustpils pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.859013,
+     56.5111295
+    ]
+   },
+   "id": "relation/10961004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13472946",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Lielvārdes pils",
+    "ruins": "castle",
+    "start_date": "C13",
+    "type": "multipolygon",
+    "wikidata": "Q6544145"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.838248,
+     56.7114705
+    ]
+   },
+   "id": "relation/13472946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1393926",
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-1050",
+    "addr:street": "Pils laukums",
+    "building": "castle",
+    "building:colour": "#a0a070",
+    "building:material": "plaster",
+    "heritage": "2",
+    "heritage:operator": "vkpai",
+    "heritage:website": "https://mantojums.lv/cultural-objects/6594",
+    "historic": "castle",
+    "layer": "0",
+    "name": "Rīgas Pils",
+    "name:be": "Рыжскі замак",
+    "name:de": "Rigaer Schloss",
+    "name:en": "Riga Castle",
+    "name:fr": "Château de Riga",
+    "name:it": "Castello di Riga",
+    "name:lv": "Rīgas Pils",
+    "name:ru": "Рижский замок",
+    "ref:LV:addr": "106306366",
+    "roof:material": "roof_tiles",
+    "roof:shape": "hipped",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q322183",
+    "wikipedia": "lv:Rīgas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1006725,
+     56.9510385
+    ]
+   },
+   "id": "relation/1393926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/167760",
+    "addr:city": "Dundaga",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-3270",
+    "addr:street": "Pils iela",
+    "addr:subdistrict": "Dundagas pagasts",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "stately",
+    "castle_type:de": "schloss",
+    "historic": "castle",
+    "name": "Dundagas pils",
+    "name:de": "Schloss Dondangen",
+    "name:en": "Dundaga Castle",
+    "name:lv": "Dundagas pils",
+    "ref:LV:addr": "101249590",
+    "roof:shape": "hipped",
+    "tourism": "hostel",
+    "type": "multipolygon",
+    "wheelchair": "no",
+    "wikidata": "Q5314718",
+    "wikipedia": "lv:Dundagas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.3559175,
+     57.510382
+    ]
+   },
+   "id": "relation/167760"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1774729",
+    "addr:city": "Ēdole",
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housename": "Ēdoles pils",
+    "addr:postcode": "LV-3310",
+    "addr:subdistrict": "Ēdoles pagasts",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Ēdoles pils",
+    "name:de": "Schloss Edwahlen",
+    "name:lv": "Ēdoles pils",
+    "old_addr:housenumber": "1",
+    "ref:LV:addr": "103098907",
+    "type": "multipolygon",
+    "wikidata": "Q4992817",
+    "wikipedia": "da:Ēdole Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6969185,
+     57.0176925
+    ]
+   },
+   "id": "relation/1774729"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1809433",
+    "access": "permissive",
+    "addr:city": "Jelgava",
+    "addr:country": "LV",
+    "addr:housenumber": "2",
+    "addr:postcode": "LV-3001",
+    "addr:street": "Lielā iela",
+    "architect": "Frančesko Bartolomeo Rastrelli",
+    "architect:wikidata": "Q299687",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:levels": "4",
+    "building:min_level": "0",
+    "castle_type": "palace",
+    "email": "muzejs@llu.lv",
+    "heritage": "yes",
+    "heritage:operator": "vkpai",
+    "historic": "castle",
+    "name": "Jelgavas Pils",
+    "name:de": "Schloß Mitau",
+    "name:et": "Jelgava loss",
+    "name:lt": "Jelgavo rūmai",
+    "name:lv": "Jelgavas Pils",
+    "name:pl": "Pałac w Jełgawie",
+    "name:ru": "Елгавский дворец",
+    "phone": "+371 63005617",
+    "ref:LV:addr": "102636791",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1508013",
+    "wikipedia": "lv:Jelgavas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7331625,
+     56.655852
+    ]
+   },
+   "id": "relation/1809433"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2110278",
+    "addr:city": "Bauska",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housename": "Pilskalns",
+    "addr:postcode": "LV-3901",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bauskas pils",
+    "name:be": "Баўскі замак",
+    "name:ca": "Castell de Bauskas",
+    "name:da": "Bauska Slot",
+    "name:de": "Schloss Bauska",
+    "name:en": "Bauska Castle",
+    "name:es": "Castillo de Bauska",
+    "name:et": "Bauska ordulinnus",
+    "name:fr": "Château de Bauska",
+    "name:lt": "Bauskės pilis",
+    "name:lv": "Bauskas pils",
+    "name:nl": "Kasteel van Bauska",
+    "name:pl": "Zamek Bowski",
+    "name:pt": "Castelo de Bauska",
+    "name:ru": "Бауский замок",
+    "ref:LV:addr": "101099331",
+    "type": "multipolygon",
+    "wikidata": "Q645898",
+    "wikipedia": "lv:Bauskas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.174395,
+     56.403601
+    ]
+   },
+   "id": "relation/2110278"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3365396",
+    "addr:city": "Jaunpils",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housename": "Jaunpils pils",
+    "addr:postcode": "LV-3145",
+    "addr:subdistrict": "Jaunpils pagasts",
+    "building": "yes",
+    "email": "info@jaunpilspils.lv",
+    "historic": "castle",
+    "name": "Jaunpils pils",
+    "ref:LV:addr": "105688746",
+    "type": "multipolygon",
+    "wikidata": "Q3798865"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.021365,
+     56.7304485
+    ]
+   },
+   "id": "relation/3365396"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8885620",
+    "access": "customers",
+    "building": "yes",
+    "castle_type": "defensive",
+    "email": "pasts@tmr.gov.lv",
+    "fee": "5 / 3 € (summer / winter)",
+    "historic": "castle",
+    "historic:civilization": "livs",
+    "layer": "1",
+    "name": "Turaidas mūra pils",
+    "name:be": "Турайдскі замак",
+    "name:ca": "Castell de Turaida",
+    "name:de": "Schloss Treiden",
+    "name:en": "Turaida Castle",
+    "name:es": "Castillo de Turaida",
+    "name:et": "Turaida piiskopilinnus",
+    "name:fi": "Turaidan linna",
+    "name:fr": "Château de Turaida",
+    "name:it": "Castello di Turaida",
+    "name:lt": "Turaidos pilis",
+    "name:lv": "Turaidas mūra pils",
+    "name:pl": "Zamek w Turaidzie",
+    "name:ru": "Турайдский замок",
+    "name:uk": "Турайдський замок",
+    "phone": "+37163500001",
+    "start_date": "1214",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://tmr.gov.lv/en/turaida-stone-castle",
+    "wikidata": "Q2075107",
+    "wikipedia": "lv:Turaidas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.850438,
+     57.1824615
+    ]
+   },
+   "id": "relation/8885620"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1006457825",
+    "alt_name": "Bruņinieku pils",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Mednieku namiņš"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8577695,
+     57.405906
+    ]
+   },
+   "id": "way/1006457825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076539123",
+    "contact:draugiem": "https://www.draugiem.lv/slokenbekasmuiza/",
+    "contact:facebook": "https://www.facebook.com/SlokenbekasMuiza",
+    "contact:twitter": "https://twitter.com/Slokenbeka",
+    "email": "info@slokenbeka.lv",
+    "historic": "castle",
+    "name": "Šlokenbeka",
+    "name:de": "Schlokenbeck",
+    "name:lv": "Šlokenbeka",
+    "phone": "+371 29904147",
+    "website": "https://slokenbeka.lv/",
+    "wikidata": "Q8082831",
+    "wikipedia": "lv:Šlokenbekas pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.2267035,
+     56.975182
+    ]
+   },
+   "id": "way/1076539123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1124396409",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Cēsu pils komplekss",
+    "name:it": "Castello di Cēsis",
+    "name:lv": "Cēsu pils komplekss",
+    "phone": "+371 26576111;+371 64121815",
+    "source": "https://turisms.cesis.lv/ko-redzet/top-objekti/cesu-viduslaiku-pils/",
+    "website": "https://www.cesupils.lv/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2701915,
+     57.313069
+    ]
+   },
+   "id": "way/1124396409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/115858136",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "height": "3",
+    "historic": "castle",
+    "old_name:1941-1943": "Daugavpils geto",
+    "old_name:de:1941-1943": "Ghetto Dünaburg",
+    "old_name:en:1941-1943": "Daugavpils Ghetto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4899705,
+     55.8795505
+    ]
+   },
+   "id": "way/115858136"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116883938",
+    "addr:city": "Nītaure",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housename": "Nītaures Skola",
+    "addr:postcode": "LV-4112",
+    "addr:subdistrict": "Nītaures pagasts",
+    "building": "school",
+    "building:levels": "3",
+    "historic": "castle",
+    "name": "Nītaures pils",
+    "ref:LV:addr": "103918493"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.18635,
+     57.0685535
+    ]
+   },
+   "id": "way/116883938"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131221335",
+    "access": "private",
+    "addr:city": "Mežotne",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housename": "Mazā Mežotnes pils",
+    "addr:postcode": "LV-3918",
+    "addr:subdistrict": "Mežotnes pagasts",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Mazā Mežotnes pils",
+    "name:lv": "Mazā Mežotnes pils",
+    "name:ru": "Малый замок Межотне",
+    "old_addr:housename": "Selekcija 6",
+    "ref:LV:addr": "103438897"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0504215,
+     56.4394
+    ]
+   },
+   "id": "way/131221335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/160706027",
+    "addr:city": "Cesvaine",
+    "addr:country": "LV",
+    "addr:district": "Madonas novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-4871",
+    "addr:street": "Pils iela",
+    "building": "castle",
+    "email": "pils@cesvaine.lv",
+    "heritage": "2",
+    "heritage:operator": "vkpai",
+    "historic": "manor",
+    "name": "Cesvaines pils",
+    "name:en": "Cesvaine Palace",
+    "name:lv": "Cesvaines pils",
+    "ref:LV:addr": "102663456",
+    "ref:LV:vkpai": "6472",
+    "tourism": "attraction",
+    "wikidata": "Q2970697",
+    "wikipedia": "lv:Cesvaines pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.312586,
+     56.9693155
+    ]
+   },
+   "id": "way/160706027"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161569442",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.849992,
+     57.166443
+    ]
+   },
+   "id": "way/161569442"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171491867",
+    "historic": "castle",
+    "name": "Piebalgas pilsdrupas",
+    "name:de": "Schloss Pebalg",
+    "name:en": "Vecpiebalga Castle",
+    "name:lv": "Piebalgas pilsdrupas",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8207265,
+     57.0550165
+    ]
+   },
+   "id": "way/171491867"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/180804125",
+    "addr:city": "Zante",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "14",
+    "addr:postcode": "LV-3134",
+    "addr:street": "Skolas iela",
+    "addr:subdistrict": "Zantes pagasts",
+    "building": "school",
+    "historic": "castle",
+    "name": "Zantes pils",
+    "old_addr:housename": "Zantes pamatskola",
+    "ref:LV:addr": "103657062"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.7318715,
+     56.8359425
+    ]
+   },
+   "id": "way/180804125"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/215806904",
+    "addr:city": "Kandava",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-3120",
+    "addr:street": "Pils iela",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Pulvertornis",
+    "ref:LV:addr": "104374382",
+    "source": "Kandavas novada terplāns 2011-2023"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.7791835,
+     57.0355755
+    ]
+   },
+   "id": "way/215806904"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/227342471",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Embūtes viduslaiku pils pilsdrupas",
+    "name:de": "Ruinen der Ordensburg Amboten",
+    "name:lv": "Embūtes viduslaiku pils pilsdrupas",
+    "ruins": "yes",
+    "wikidata": "Q20855904",
+    "wikipedia": "lv:Embūtes pilsdrupas"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.819265,
+     56.5046305
+    ]
+   },
+   "id": "way/227342471"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/248351069",
+    "historic": "castle",
+    "name": "Dobeles Livonijas ordeņa pilsdrupas",
+    "source": "Dobeles novada teritorijas plānojums 2013. - 2025. gadam."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.272291,
+     56.6222065
+    ]
+   },
+   "id": "way/248351069"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/261968782",
+    "addr:city": "Veselava",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housename": "Viesturi",
+    "addr:postcode": "LV-4116",
+    "addr:subdistrict": "Veselavas pagasts",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Veselavas muiža",
+    "ref:LV:addr": "102988000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.47742,
+     57.290121
+    ]
+   },
+   "id": "way/261968782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305731106",
+    "addr:city": "Vadakste",
+    "addr:country": "LV",
+    "addr:district": "Saldus novads",
+    "addr:housename": "Skola",
+    "addr:postcode": "LV-3895",
+    "addr:subdistrict": "Vadakstes pagasts",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vadakstes muižas pils",
+    "name:en": "Vadakste manor",
+    "name:lt": "Vadaksties dvaro rūmai",
+    "name:lv": "Vadakstes muižas pils",
+    "ref:LV:addr": "103209747"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.7485665,
+     56.3728795
+    ]
+   },
+   "id": "way/305731106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305886792",
+    "addr:city": "Alūksne",
+    "addr:country": "LV",
+    "addr:district": "Alūksnes novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-4301",
+    "addr:street": "Ozolu iela",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Helēnas pils",
+    "ref:LV:addr": "102338082"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.096442,
+     57.4305005
+    ]
+   },
+   "id": "way/305886792"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/30787442",
+    "addr:city": "Krāslava",
+    "addr:country": "LV",
+    "addr:district": "Krāslavas novads",
+    "addr:housenumber": "6",
+    "addr:postcode": "LV-5601",
+    "addr:street": "Pils iela",
+    "alt_name": "Krāslavas jaunā pils",
+    "alt_name:en": "Krāslava New Palace",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Krāslavas Grāfu Plāteru pils",
+    "name:de": "Schloss Kreslau",
+    "name:en": "Krāslava Plater Palace",
+    "name:lt": "Kraslavos Grafų Pliaterių rūmai.",
+    "name:lv": "Krāslavas Grāfu Plāteru pils",
+    "name:pl": "Pałac Platerów w Krasławiu",
+    "name:ru": "Замок графов Платеров",
+    "ref:LV:addr": "103427972",
+    "tourism": "attraction",
+    "website": "http://www.kraslavaspils.lv/",
+    "wikidata": "Q6440551",
+    "wikimedia_commons": "File:Krāslava Palace.jpg",
+    "wikipedia": "lv:Krāslavas pils",
+    "wikipedia:en": "Krāslava New Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1596835,
+     55.899614
+    ]
+   },
+   "id": "way/30787442"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33138665",
+    "addr:city": "Mežotne",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housenumber": "1",
+    "addr:postcode": "LV-3918",
+    "addr:street": "Pils iela",
+    "addr:subdistrict": "Mežotnes pagasts",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Mežotnes pils",
+    "name:it": "Palazzo di Mežotne",
+    "name:lv": "Mežotnes pils",
+    "old_addr:housename": "Mežotnes pils",
+    "ref:LV:addr": "101146030",
+    "wikimedia_commons": "File:Palais de Mezotne.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.052935,
+     56.4382425
+    ]
+   },
+   "id": "way/33138665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/351453650",
+    "addr:country": "LV",
+    "addr:district": "Limbažu novads",
+    "addr:housename": "Igates Atpūtas",
+    "addr:postcode": "LV-4013",
+    "addr:subdistrict": "Vidrižu pagasts",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Igates pils",
+    "ref:LV:addr": "104109526",
+    "website": "https://www.igatespils.lv/",
+    "wikidata": "Q5991530",
+    "wikipedia": "lv:Igates pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.6863175,
+     57.3799685
+    ]
+   },
+   "id": "way/351453650"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/436236970",
+    "addr:city": "Straupe",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housename": "Lielstraupes pils",
+    "addr:postcode": "LV-4152",
+    "addr:subdistrict": "Straupes pagasts",
+    "building": "yes",
+    "historic": "castle",
+    "old_addr:housename": "Straupes pils",
+    "ref:LV:addr": "105095572"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9476775,
+     57.3473655
+    ]
+   },
+   "id": "way/436236970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/442106419",
+    "historic": "castle",
+    "name": "Bērzaunes pilsdrupas",
+    "name:en": "Bērzaune castle ruins",
+    "name:lv": "Bērzaunes pilsdrupas",
+    "name:pl": "ruiny zamku Berson",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0314555,
+     56.8082565
+    ]
+   },
+   "id": "way/442106419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/503324987",
+    "addr:city": "Straupe",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housename": "Mazstraupes pils",
+    "addr:postcode": "LV-4152",
+    "addr:subdistrict": "Straupes pagasts",
+    "alt_name": "Straupes pamatskola",
+    "building": "yes",
+    "building:levels": "3",
+    "fixme": "name, amenity=school?",
+    "historic": "castle",
+    "name": "Mazstraupes pils",
+    "ref:LV:addr": "105376260"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.951465,
+     57.3543645
+    ]
+   },
+   "id": "way/503324987"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/527789177",
+    "addr:country": "LV",
+    "addr:district": "Dobeles novads",
+    "addr:housename": "Alejas",
+    "addr:postcode": "LV-3713",
+    "addr:subdistrict": "Bikstu pagasts",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Bikstu muižas pils",
+    "old_addr:housename": "Bikstu pamatskola",
+    "ref:LV:addr": "101102551",
+    "website": "https://mantojums.lv/cultural-objects/4893"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.971348,
+     56.694098
+    ]
+   },
+   "id": "way/527789177"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539428805",
+    "addr:city": "Pelči",
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housename": "Pelču pils",
+    "addr:postcode": "LV-3322",
+    "addr:subdistrict": "Pelču pagasts",
+    "architect": "Vilhelms Neimanis",
+    "architect:wikidata": "Q536669",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "manor",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Pelču muiža",
+    "ref:LV:addr": "103313504",
+    "start_date": "1904",
+    "wikidata": "Q7161828",
+    "wikipedia": "lv:Pelču muiža"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.968244,
+     56.918744
+    ]
+   },
+   "id": "way/539428805"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/546833990",
+    "addr:country": "LV",
+    "addr:district": "Limbažu novads",
+    "addr:housename": "Nabes pils",
+    "addr:postcode": "LV-4011",
+    "addr:subdistrict": "Limbažu pagasts",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Napes pils tornis",
+    "ref:LV:addr": "106360925"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.665921,
+     57.430692
+    ]
+   },
+   "id": "way/546833990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/629097201",
+    "building": "yes",
+    "castle_type": "tower",
+    "historic:civilization": "Livs",
+    "man_made": "tower",
+    "name": "Ziemeļu vārtu tornis",
+    "name:en": "Northern gate tower",
+    "name:lv": "Ziemeļu vārtu tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.849603,
+     57.183349
+    ]
+   },
+   "id": "way/629097201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/694338604",
+    "addr:city": "Jaunauce",
+    "addr:country": "LV",
+    "addr:district": "Saldus novads",
+    "addr:housename": "Jaunauces muiža",
+    "addr:postcode": "LV-3893",
+    "addr:subdistrict": "Jaunauces pagasts",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Jaunauces pils",
+    "old_addr:housename": "Jaunauces skola",
+    "ref:LV:addr": "104825696"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.689927,
+     56.4442965
+    ]
+   },
+   "id": "way/694338604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/722721072",
+    "historic": "ruins",
+    "name": "Rēzeknes fogta pils drupas",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.334254,
+     56.502458
+    ]
+   },
+   "id": "way/722721072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/803099358",
+    "addr:city": "Dižstende",
+    "addr:country": "LV",
+    "addr:district": "Talsu novads",
+    "addr:housename": "Bruņinieki",
+    "addr:postcode": "LV-3258",
+    "addr:subdistrict": "Lībagu pagasts",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bruņinieku pils",
+    "ref:LV:addr": "102887764",
+    "website": "https://visittalsi.com/ko-redzet/pilis-un-muizas/dizstendes-muizas-bruninieku-pils/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.554916,
+     57.191256
+    ]
+   },
+   "id": "way/803099358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/812868477",
+    "addr:city": "Jumurda",
+    "addr:country": "LV",
+    "addr:district": "Madonas novads",
+    "addr:housename": "Jumurdas pils",
+    "addr:postcode": "LV-4844",
+    "addr:subdistrict": "Jumurdas pagasts",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Jumurdas pils",
+    "ref:LV:addr": "105015405"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7385035,
+     56.944119
+    ]
+   },
+   "id": "way/812868477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907063596",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ērgļu viduslaiku pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6411605,
+     56.8947575
+    ]
+   },
+   "id": "way/907063596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94464587",
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-3601",
+    "addr:street": "Jāņa iela",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Ventspils viduslaiku pils",
+    "name:en": "Ventspils Castle",
+    "name:lv": "Ventspils viduslaiku pils",
+    "ref:LV:addr": "102367868",
+    "source": "Ventspils pilsētas teritorijas plānojums: Topogrāfiskā karte (http://www.ventspils.lv/NR/PubliskieDokumenti/download.asp?FileID=3046)",
+    "wheelchair": "yes",
+    "wikidata": "Q7920355"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5586955,
+     57.39615
+    ]
+   },
+   "id": "way/94464587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95669928",
+    "addr:city": "Pilsrundāle",
+    "addr:country": "LV",
+    "addr:district": "Bauskas novads",
+    "addr:housename": "Rundāles pils",
+    "addr:postcode": "LV-3921",
+    "addr:subdistrict": "Rundāles pagasts",
+    "architect": "Francesco Bartolomeo Rastrelli;Johann Gottfried Zeidel;Severin Jensen",
+    "architect:wikidata": "Q299687;Q36981114",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "castle_type": "stately",
+    "heritage": "yes",
+    "heritage:operator": "vkpai",
+    "heritage:website": "https://mantojums.lv/cultural-objects/6181",
+    "historic": "castle",
+    "name": "Rundāles pils",
+    "name:be": "Рундальскі палац",
+    "name:de": "Schloss Ruhenthal",
+    "name:en": "Rundāle Palace",
+    "name:es": "Palacio de Rundāle",
+    "name:et": "Rundāle loss",
+    "name:fi": "Rundālen palatsi",
+    "name:fr": "Palais de Rundāle",
+    "name:it": "Palazzo di Rundāle",
+    "name:lt": "Rundalės rūmai",
+    "name:lv": "Rundāles pils",
+    "name:pl": "Pałac w Rundāle",
+    "name:pt": "Palácio de Rundāle",
+    "name:ru": "Рундальский дворец",
+    "name:zh": "朗德尔宫",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "phone": "+371 639 62197",
+    "ref:LV:addr": "106050572",
+    "ref:vkpai": "6181",
+    "tourism": "attraction",
+    "website": "https://rundale.net",
+    "wikidata": "Q1123987",
+    "wikipedia": "lv:Rundāles pils",
+    "year_of_construction": "1736...1767"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.025063,
+     56.4136565
+    ]
+   },
+   "id": "way/95669928"
+  }
+ ]
+}

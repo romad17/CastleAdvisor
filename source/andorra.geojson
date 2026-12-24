@@ -1,0 +1,55 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:50Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/208595135",
+    "building": "ruins",
+    "building:levels": "3",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Castell de les Bons (Torre dels Moros)",
+    "name:ca": "Castell de les Bons (Torre dels Moros)",
+    "website": "https://www.burgenwelt.org/andorra/les_bons/object.php",
+    "wikidata": "Q28710886",
+    "wikipedia": "ca:Castell de les Bons"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5871255,
+     42.539331
+    ]
+   },
+   "id": "way/208595135"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/512803160",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Casa de la Vall",
+    "name:ca": "Casa de la Vall",
+    "start_date": "1580",
+    "website": "https://www.casadelavall.ad/",
+    "wikidata": "Q1046548",
+    "wikipedia": "ca:Casa de la Vall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.5205085,
+     42.506608
+    ]
+   },
+   "id": "way/512803160"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:02Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5248534313",
+    "castle_type": "defensive",
+    "disused:shop": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449366,
+     43.933042
+    ]
+   },
+   "id": "node/5248534313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59305144",
+    "alt_name:it": "Prima Torre",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/cnwhwKeyya9EmmYe7",
+    "name": "Castello della Guaita",
+    "name:en": "Guaita Castle",
+    "name:pl": "Zamek Guaita",
+    "name:ru": "Башня Гуаита",
+    "name:uk": "Гуаїта",
+    "url": "https://youtu.be/iROwj8osbSE?si=CM42sVp08pNnXVms",
+    "website": "https://www.sanmarinosite.com/",
+    "wikidata": "Q2711604",
+    "wikimedia_commons": "File:Guaita Fortress - San Marino - 2024 02 13 - GT 02 (details).jpg",
+    "wikipedia": "it:Prima Torre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449286,
+     43.935224
+    ]
+   },
+   "id": "way/59305144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59329675",
+    "building": "yes",
+    "description": "Terza Torre",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/DoMxsqubRAb34hfF8",
+    "name": "Torre del Montale",
+    "name:pl": "Wieża Montale",
+    "name:uk": "Монтале",
+    "start_date": "before 1320",
+    "wikidata": "Q2224877",
+    "wikipedia": "it:Terza Torre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.452474,
+     43.92999
+    ]
+   },
+   "id": "way/59329675"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59329686",
+    "alt_name": "Castello Cesta",
+    "alt_name:en": "Cesta Castle",
+    "alt_name:it": "Seconda Torre",
+    "alt_name:pl": "Zamek De La Fratta",
+    "building": "yes",
+    "description": "Seconda Torre",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/HtBVFRzcWGQwAuu89",
+    "name": "Castello De La Fratta",
+    "name:en": "De La Fratta Castle",
+    "name:pl": "Zamek Cesta",
+    "name:ru": "Башня Честа",
+    "name:uk": "Честа",
+    "wikidata": "Q2592701",
+    "wikipedia": "it:Seconda Torre"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4513835,
+     43.932629
+    ]
+   },
+   "id": "way/59329686"
+  }
+ ]
+}

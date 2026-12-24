@@ -1,0 +1,6752 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:26:21Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10036250818",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.824937,
+     45.098845
+    ]
+   },
+   "id": "node/10036250818"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10036250917",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.825628,
+     45.098478
+    ]
+   },
+   "id": "node/10036250917"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1005065807",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Крепость Фуна",
+    "name:uk": "Фортеця Фуна",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q4493365",
+    "wikipedia": "uk:Фуна (фортеця)",
+    "wikipedia:ru": "Фуна"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.388934,
+     44.751414
+    ]
+   },
+   "id": "node/1005065807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10148944017",
+    "historic": "castle",
+    "name": "Секрет",
+    "name:uk": "Секрет"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.806682,
+     47.950677
+    ]
+   },
+   "id": "node/10148944017"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10539968807",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Бронецький замок",
+    "name:uk": "Бронецький замок",
+    "ruins": "castle",
+    "wikidata": "Q790193",
+    "wikipedia": "uk:Бронецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.287863,
+     48.410764
+    ]
+   },
+   "id": "node/10539968807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10654447949",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Чоргуньский Исар",
+    "name:uk": "Чоргунський Ісар",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.698498,
+     44.531308
+    ]
+   },
+   "id": "node/10654447949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10671278366",
+    "addr:city": "Скалат",
+    "addr:postcode": "47851",
+    "historic": "castle",
+    "name": "Скалатський замок",
+    "name:pl": "Zamek w Skałacie",
+    "name:uk": "Скалатський замок",
+    "wikidata": "Q4421467",
+    "wikipedia": "uk:Скалатський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.972838,
+     49.426018
+    ]
+   },
+   "id": "node/10671278366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10814228359",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Володимирський дитинець",
+    "name:uk": "Володимирський дитинець",
+    "wikidata": "Q65172296",
+    "wikipedia": "uk:Володимирський дитинець"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.31772,
+     50.843322
+    ]
+   },
+   "id": "node/10814228359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10836547166",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Кучук-Мускомский Исар (Кала-Фатлар)",
+    "name:uk": "Кучук-Мускомський Ісар (Кала-Фатлар)",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.641277,
+     44.463597
+    ]
+   },
+   "id": "node/10836547166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10857799035",
+    "historic": "castle",
+    "name": "Вілла Ґражина",
+    "name:uk": "Вілла Ґражина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.996708,
+     49.827142
+    ]
+   },
+   "id": "node/10857799035"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11010292284",
+    "historic": "castle",
+    "name": "Палац",
+    "name:ru": "Дворец",
+    "name:uk": "Палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.27584,
+     48.218909
+    ]
+   },
+   "id": "node/11010292284"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11165352992",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Резиденція Мавки",
+    "name:uk": "Резиденція Мавки"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.480949,
+     50.379778
+    ]
+   },
+   "id": "node/11165352992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11215452737",
+    "historic": "castle",
+    "name": "Дом Пачаджи (бывший ЗАГС)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.878134,
+     44.749973
+    ]
+   },
+   "id": "node/11215452737"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11251611338",
+    "historic": "castle",
+    "name": "частная территория",
+    "name:en": "private"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.876419,
+     44.586841
+    ]
+   },
+   "id": "node/11251611338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11365261674",
+    "historic": "ruins",
+    "name": "Брацлавська фортеця",
+    "name:uk": "Брацлавська фортеця",
+    "ruins": "castle",
+    "wikidata": "Q12084679",
+    "wikipedia": "uk:Брацлавська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.945529,
+     48.828696
+    ]
+   },
+   "id": "node/11365261674"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11904717369",
+    "historic": "castle",
+    "name:ru": "дом"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.085228,
+     49.943631
+    ]
+   },
+   "id": "node/11904717369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11906606292",
+    "castle_type": "stately",
+    "historic": "castle",
+    "image": "https://pl.wikipedia.org/wiki/Plik:JezupolPalace1.JPG",
+    "name": "Палац Войцеха Дідушицького",
+    "name:uk": "Палац Войцеха Дідушицького"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.785396,
+     49.040944
+    ]
+   },
+   "id": "node/11906606292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11930293969",
+    "historic": "castle",
+    "opening_hours": "24/7"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.604981,
+     49.864448
+    ]
+   },
+   "id": "node/11930293969"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11971594733",
+    "description": "https://www.youtube.com/watch?v=EtNcUujKS0c",
+    "email": "svirzhcastle@gmail.com",
+    "historic": "castle",
+    "name": "Свірзький замок",
+    "name:en": "Svirz Castle",
+    "name:fr": "Château de Svirj",
+    "name:pl": "Zamek w Świrzu",
+    "name:uk": "Свірзький замок",
+    "phone": "+380 96 721 8868",
+    "tourism": "attraction",
+    "website": "https://svirzhcastle.org",
+    "wikidata": "Q1979628",
+    "wikipedia": "uk:Свірзький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.432564,
+     49.652577
+    ]
+   },
+   "id": "node/11971594733"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1238064415",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "name": "Крепость Алустон",
+    "name:uk": "Фортеця Алустон",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q4240274",
+    "wikipedia": "ru:Крепость Алустон"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.412114,
+     44.67215
+    ]
+   },
+   "id": "node/1238064415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13391085960",
+    "historic": "castle",
+    "name": "Введенский замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.014766,
+     45.597935
+    ]
+   },
+   "id": "node/13391085960"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1342580383",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Галаганів",
+    "name:uk": "Палац Галаганів",
+    "wikidata": "Q139594714"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.768095,
+     50.695318
+    ]
+   },
+   "id": "node/1342580383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13532438213",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "inscription": "Руины крепости 12-13 вв. (местное средневековое православное население)",
+    "name": "Алупка-Исар",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.0551,
+     44.432568
+    ]
+   },
+   "id": "node/13532438213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13656892774",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Развалины укрепления Ай-Тодор II",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.357902,
+     44.617518
+    ]
+   },
+   "id": "node/13656892774"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13688920561",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "loc_name": "Руїни фортеції",
+    "name": "Стародавня руїна форту"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.166031,
+     50.631014
+    ]
+   },
+   "id": "node/13688920561"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1375769548",
+    "historic": "castle",
+    "name": "Генуэзская крепость (Крепость Кафа)",
+    "name:ru": "Генуэзская крепость (Крепость Кафа)",
+    "name:uk": "Генуезька фортеця",
+    "wikidata": "Q4135566",
+    "wikipedia": "ru:Генуэзская крепость (Феодосия)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.400078,
+     45.022298
+    ]
+   },
+   "id": "node/1375769548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13947029801",
+    "addr:housenumber": "8",
+    "addr:postcode": "06569",
+    "addr:street": "Марсельская",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.778537,
+     46.575841
+    ]
+   },
+   "id": "node/13947029801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13967684701",
+    "addr:street": "дачный кооператив киоск у дороги",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.481609,
+     49.565244
+    ]
+   },
+   "id": "node/13967684701"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14289971308",
+    "addr:housenumber": "66",
+    "addr:street": "вулиця 9-а Озерна",
+    "historic": "castle",
+    "name": "Мой дом"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.222901,
+     50.44265
+    ]
+   },
+   "id": "node/14289971308"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1774446504",
+    "historic": "castle",
+    "name": "Сидорівський замок",
+    "name:uk": "Сидорівський замок",
+    "tourism": "attraction",
+    "wikidata": "Q1977679",
+    "wikipedia": "uk:Сидорівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.17021,
+     49.00739
+    ]
+   },
+   "id": "node/1774446504"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1804905344",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Мур_Губківського_замку_у_променях_ранкового_сонця.jpg",
+    "name": "Губківський замок",
+    "name:uk": "Губківський замок",
+    "ruins": "yes",
+    "start_date": "1400-1500",
+    "wikidata": "Q12098260",
+    "wikipedia": "uk:Губківський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.045058,
+     50.825865
+    ]
+   },
+   "id": "node/1804905344"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1826851459",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Червоногородський замок",
+    "name:de": "Schloss Tscherwonohrod",
+    "name:en": "Chervonohorod Castle",
+    "name:fr": "Château de Tchervonohorod",
+    "name:nl": "Kasteel van Chervonohrod",
+    "name:pl": "Zamek w Czerwonogrodzie",
+    "name:ru": "Червоноградский замок",
+    "name:uk": "Червоногородський замок",
+    "tourism": "attraction",
+    "wikidata": "Q16618914",
+    "wikipedia": "uk:Червоногородський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596743,
+     48.804067
+    ]
+   },
+   "id": "node/1826851459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1872014172",
+    "addr:city": "Колиндяни",
+    "addr:postcode": "48552",
+    "historic": "castle",
+    "name": "Колиндянський палац-замок",
+    "name:pl": "Zamek Wołodyjowskich w Kolędzianach",
+    "name:uk": "Колиндянський палац-замок",
+    "wikidata": "Q16618983",
+    "wikipedia": "uk:Колиндянський палац-замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.954168,
+     48.962665
+    ]
+   },
+   "id": "node/1872014172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1932726289",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.561914,
+     49.604326
+    ]
+   },
+   "id": "node/1932726289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2177231568",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.054321,
+     44.419753
+    ]
+   },
+   "id": "node/2177231568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2206877720",
+    "historic": "castle",
+    "name": "УВП-31",
+    "name:uk": "УВП-31"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.257605,
+     52.011149
+    ]
+   },
+   "id": "node/2206877720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2285800265",
+    "historic": "castle",
+    "name": "Черн",
+    "name:uk": "Черн"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.893876,
+     48.33525
+    ]
+   },
+   "id": "node/2285800265"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2458343903",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%B2%D0%B6%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA.jpg",
+    "name": "Довжанський замок",
+    "name:uk": "Сільська садиба оборонного типу графів Телекі",
+    "wikidata": "Q12101678",
+    "wikipedia": "uk:Довжанський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.282509,
+     48.366861
+    ]
+   },
+   "id": "node/2458343903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2914782138",
+    "addr:city": "Кривче",
+    "addr:postcode": "48741",
+    "alt_name": "Замок Концких",
+    "historic": "castle",
+    "name": "Кривченський замок",
+    "name:pl": "Zamek w Krzywczach",
+    "name:uk": "Кривченський замок",
+    "wikidata": "Q12114730",
+    "wikipedia": "uk:Кривченський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.100747,
+     48.700179
+    ]
+   },
+   "id": "node/2914782138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/295138831",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Мангуп Кале",
+    "name:tr": "Mangup Kale",
+    "name:uk": "Мангуп Кале",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.807933,
+     44.594398
+    ]
+   },
+   "id": "node/295138831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3727560522",
+    "historic": "castle",
+    "name": "Олеський замок",
+    "name:en": "Olesko castle",
+    "name:ru": "Олеский замок",
+    "name:uk": "Олеський замок",
+    "opening_hours": "Tu-Fr 09:00-17:00; Sa-Su 11:00-17:00",
+    "tourism": "museum",
+    "wikidata": "Q785544",
+    "wikipedia": "uk:Олеський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.900941,
+     49.968383
+    ]
+   },
+   "id": "node/3727560522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3758525722",
+    "historic": "castle",
+    "name": "Раковецький замок",
+    "name:ru": "Раковецький замок",
+    "name:uk": "Раковецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.29278,
+     48.7965
+    ]
+   },
+   "id": "node/3758525722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3859034343",
+    "addr:city": "Висічка",
+    "addr:postcode": "48764",
+    "historic": "castle",
+    "name": "Руїни замку",
+    "name:pl": "Zamek w Wysuczce",
+    "name:uk": "Руїни замку",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q12105756",
+    "wikipedia": "uk:Замок у селі Висічка"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.987194,
+     48.787142
+    ]
+   },
+   "id": "node/3859034343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3954003801",
+    "addr:city": "Нагірянка",
+    "addr:postcode": "48543",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Замок Лянцкоронських",
+    "name:pl": "Zamek Lanckorońskich w Nagórzance",
+    "name:uk": "Замок Лянцкоронських",
+    "wikidata": "Q12173372",
+    "wikipedia": "uk:Ягільницький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.741894,
+     48.937313
+    ]
+   },
+   "id": "node/3954003801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4198377989",
+    "access": "yes",
+    "historic": "castle",
+    "name": "Руїни Зіньківського замку",
+    "name:uk": "Руїни Зіньківського замку"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.071519,
+     49.091511
+    ]
+   },
+   "id": "node/4198377989"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4198377990",
+    "historic": "castle",
+    "name": "Руїни Шаргородського замку",
+    "name:pl": "Zamek w Szarogrodzie",
+    "name:uk": "Руїни Шаргородського замку",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.084635,
+     48.733028
+    ]
+   },
+   "id": "node/4198377990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4198377991",
+    "historic": "castle",
+    "name": "Руїни замкових укріплень",
+    "name:ru": "Руины замковых укреплений",
+    "name:uk": "Руїни замкових укріплень"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.521736,
+     48.724036
+    ]
+   },
+   "id": "node/4198377991"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4198378189",
+    "historic": "castle",
+    "name": "Дерешівське городище",
+    "name:uk": "Дерешівське городище"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.536798,
+     48.766946
+    ]
+   },
+   "id": "node/4198378189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4242794671",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Садиба Лозинських",
+    "name:uk": "Садиба Лозинських",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.812265,
+     49.055894
+    ]
+   },
+   "id": "node/4242794671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4270133089",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.315917,
+     50.848349
+    ]
+   },
+   "id": "node/4270133089"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4271740982",
+    "addr:city": "Отроків",
+    "addr:housenumber": "21-А",
+    "addr:street": "вулиця Івана Франка",
+    "historic": "castle",
+    "name": "Маєток графа Сцибор Мархоцького",
+    "name:pl": "Pałac Ścibor-Marchockiego",
+    "name:uk": "Маєток графа Сцибор Мархоцького",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.112283,
+     48.799427
+    ]
+   },
+   "id": "node/4271740982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4271854008",
+    "access": "yes",
+    "addr:housenumber": "3",
+    "addr:postcode": "77181",
+    "addr:street": "Галицька",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Руїни Замку Яблоновських",
+    "name:en": "Castle in Mariampil",
+    "name:pl": "ruiny zamku Jabłonowskich",
+    "name:uk": "Руїни Замку Яблоновських",
+    "wikidata": "Q22019081",
+    "wikipedia": "uk:Маріямпільський замок (дендропарк)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.848916,
+     49.028236
+    ]
+   },
+   "id": "node/4271854008"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4280556917",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Янівський замок",
+    "name:uk": "Янівський замок",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.726266,
+     49.213021
+    ]
+   },
+   "id": "node/4280556917"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4294836034",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепость Горзувиты",
+    "name:uk": "Фортеця Горзувіти"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.283355,
+     44.542994
+    ]
+   },
+   "id": "node/4294836034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4295150465",
+    "access": "yes",
+    "alt_name": "Замок Гербуртів",
+    "alt_name:uk": "Замок Гербуртів",
+    "historic": "castle",
+    "name": "Добромильський замок",
+    "name:en": "Herburt Castle",
+    "name:pl": "Zamek Herburt koło Dobromila",
+    "name:uk": "Добромильський замок",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q4163719",
+    "wikipedia": "uk:Добромильський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.78238,
+     49.544863
+    ]
+   },
+   "id": "node/4295150465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4309547289",
+    "alt_name:en": "Akkerman fortress",
+    "alt_name:ru": "Аккерманская крепость",
+    "alt_name:uk": "Аккерманська фортеця",
+    "historic": "castle",
+    "name": "Білгород-Дністровська фортеця",
+    "name:en": "Bilhorod-Dnistrovskyi fortress",
+    "name:ru": "Белгород-Днестровская крепость",
+    "name:uk": "Білгород-Дністровська фортеця",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "wikidata": "Q1968086",
+    "wikipedia": "uk:Аккерманська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.349102,
+     46.20051
+    ]
+   },
+   "id": "node/4309547289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4395858689",
+    "historic": "castle",
+    "name": "Будівля панського маєтку",
+    "name:ru": "Барская усадьба",
+    "name:uk": "Будівля панського маєтку"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.604662,
+     49.805774
+    ]
+   },
+   "id": "node/4395858689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4407828089",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Садиба графині Параскеви Штеричевої",
+    "name:ru": "Усадьба графини Параскевы Штеричевой",
+    "name:uk": "Садиба графині Параскеви Штеричевої",
+    "tourism": "attraction",
+    "wikidata": "Q84597542",
+    "wikipedia": "uk:Головний будинок садиби Штеричевої (Суми)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.817956,
+     50.875744
+    ]
+   },
+   "id": "node/4407828089"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4409400990",
+    "historic": "castle",
+    "name": "Садиба Комара",
+    "name:ru": "усадьба Комара",
+    "name:uk": "Садиба Комара"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.522459,
+     48.724049
+    ]
+   },
+   "id": "node/4409400990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4411585889",
+    "historic": "castle",
+    "name": "Бушанський замок",
+    "name:ru": "Бушанский замок",
+    "name:uk": "Бушанський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.12006,
+     48.332368
+    ]
+   },
+   "id": "node/4411585889"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4412753290",
+    "historic": "ruins",
+    "name": "Костел святого Лаврентія",
+    "name:ru": "Костёл Св. Лаврентия",
+    "name:uk": "Костел Святого Лаврентія",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.37003,
+     50.530458
+    ]
+   },
+   "id": "node/4412753290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4412807490",
+    "castle_type": "defensive",
+    "description": "На кошти князя в Тайкурах будується кам’яний замок, який став основною оборонною спорудою місцевості того часу. Замок був захищений глибоким ровом, через який протікала річка Сорока, та високим муром з чотирма сторожовими вежами.",
+    "historic": "castle",
+    "name": "Руїни Замку Вишневецьких (фрамент стіни №1)",
+    "name:uk": "Руїни Замку Вишневецьких (фрамент стіни №1)",
+    "note": "https://mp.ostvytsya.com.ua/controldots/ruyiny-tajkurivskogo-zamku/",
+    "start_date": "1517"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.367779,
+     50.529132
+    ]
+   },
+   "id": "node/4412807490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4435956305",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.960851,
+     50.744122
+    ]
+   },
+   "id": "node/4435956305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4454416492",
+    "addr:housenumber": "2",
+    "addr:street": "Набережна вулиця",
+    "historic": "castle",
+    "name": "Панський Маєток",
+    "name:uk": "Панський Маєток"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.739041,
+     49.243732
+    ]
+   },
+   "id": "node/4454416492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4459477191",
+    "addr:postcode": "77018",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Садиба Реїв",
+    "name:ru": "Усадьба Реев",
+    "name:uk": "Садиба Реїв",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.45106,
+     49.420135
+    ]
+   },
+   "id": "node/4459477191"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4569357793",
+    "historic": "castle",
+    "name": "Квартира 3",
+    "name:en": "Apartment 3",
+    "name:uk": "Квартира 3"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.911312,
+     48.388697
+    ]
+   },
+   "id": "node/4569357793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4611541490",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.52435,
+     47.744346
+    ]
+   },
+   "id": "node/4611541490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4802211528",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/%D0%A0%D1%83%D1%97%D0%BD%D0%B8_%D1%86%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%96.jpg",
+    "name": "Надвірнянський замок",
+    "name:ru": "Надворнянский замок",
+    "name:uk": "Надвірнянський замок",
+    "wikipedia": "uk:Надвірнянський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.573988,
+     48.63239
+    ]
+   },
+   "id": "node/4802211528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4828124929",
+    "alt_name": "П'ятничанський замок",
+    "historic": "castle",
+    "name": "Палац Грохольських",
+    "name:pl": "Pałac Grocholskich",
+    "name:uk": "Палац Грохольських",
+    "wikipedia": "uk:П'ятничанський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.456033,
+     49.24834
+    ]
+   },
+   "id": "node/4828124929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4876066894",
+    "historic": "palace",
+    "name": "Палац Сангушків-Потоцьких",
+    "name:uk": "Палац Сангушків-Потоцьких",
+    "tourism": "attraction",
+    "wikidata": "Q12078696",
+    "wikipedia": "uk:Антонінський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.870825,
+     49.807518
+    ]
+   },
+   "id": "node/4876066894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4936215328",
+    "historic": "castle",
+    "name": "Кловський палац",
+    "name:de": "Klow-Palast",
+    "name:en": "Klov Palace",
+    "name:uk": "Кловський палац",
+    "wikidata": "Q966924",
+    "wikipedia": "uk:Кловський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.532584,
+     50.442023
+    ]
+   },
+   "id": "node/4936215328"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4942944021",
+    "addr:housenumber": "3а",
+    "addr:street": "Чернівецька вулиця",
+    "historic": "castle",
+    "name": "Влада",
+    "name:ru": "Влада",
+    "name:uk": "Влада"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.707676,
+     47.961038
+    ]
+   },
+   "id": "node/4942944021"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4968524921",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.825613,
+     47.977185
+    ]
+   },
+   "id": "node/4968524921"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5278412033",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.811798,
+     48.978006
+    ]
+   },
+   "id": "node/5278412033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/529738584",
+    "historic": "castle",
+    "name": "Залишки Черленківського замку",
+    "name:uk": "Залишки Черленківського замку",
+    "ruins": "yes",
+    "wikidata": "Q12169854",
+    "wikipedia": "uk:Черленківський замок",
+    "wikipedia:ru": "Черленковский замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.357293,
+     49.135255
+    ]
+   },
+   "id": "node/529738584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5300368522",
+    "addr:housenumber": "1",
+    "addr:street": "Суворівська алея",
+    "historic": "castle",
+    "name": "Сторожева вежа",
+    "name:ru": "Сторожевая башня",
+    "name:uk": "Сторожева вежа"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.759542,
+     46.480463
+    ]
+   },
+   "id": "node/5300368522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5992692204",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Любомирського",
+    "name:uk": "Палац Любомирського",
+    "wikidata": "Q25405212",
+    "wikipedia": "uk:Палац (Ходорів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.308785,
+     49.397874
+    ]
+   },
+   "id": "node/5992692204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6405254145",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Летичівський замок",
+    "name:uk": "Летичівський замок",
+    "phone": "+380 3857 20 453",
+    "tourism": "attraction",
+    "wikidata": "Q6533891",
+    "wikipedia": "uk:Летичівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.618876,
+     49.381497
+    ]
+   },
+   "id": "node/6405254145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6551656095",
+    "historic": "castle",
+    "name": "Дача Архітектора Миколи Хляпатури",
+    "name:uk": "Дача Архітектора Миколи Хляпатури",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.437954,
+     48.60277
+    ]
+   },
+   "id": "node/6551656095"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6591714587",
+    "historic": "castle",
+    "name": "Дворец",
+    "name:en": "Palace",
+    "name:uk": "Палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.80072,
+     44.592825
+    ]
+   },
+   "id": "node/6591714587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6681778685",
+    "addr:housenumber": "23",
+    "addr:street": "Березнева вулиця",
+    "historic": "castle",
+    "name": "Sanek Ssob",
+    "name:uk": "Sanek Ssob",
+    "opening_hours": "24/7",
+    "tourism": "guest_house"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.83841,
+     47.828251
+    ]
+   },
+   "id": "node/6681778685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6873213387",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.138161,
+     50.586923
+    ]
+   },
+   "id": "node/6873213387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6939842116",
+    "historic": "castle",
+    "name": "Вежа Беатка",
+    "name:uk": "Вежа Беатка",
+    "old_name": "Дівоча вежа",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.747128,
+     50.420997
+    ]
+   },
+   "id": "node/6939842116"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6953874486",
+    "addr:street": "Речная улица",
+    "historic": "castle",
+    "name": "Замок Славича, Кайнаут",
+    "name:en": "Kaynaut",
+    "name:uk": "Кайнаут"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.402896,
+     44.98816
+    ]
+   },
+   "id": "node/6953874486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/707093056",
+    "addr:housenumber": "2",
+    "addr:street": "Партизанська вулиця",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Цитадель Батуринської фортеці",
+    "name:en": "Baturyn fortress;Baturyn Fortress Citadel",
+    "name:pl": "Twierdza Baturyn",
+    "name:uk": "Цитадель Батуринської фортеці",
+    "opening_hours": "Mo-Su 09:00-17:30",
+    "phone": "+380 4635 48 008",
+    "website": "https://baturin-capital.gov.ua/",
+    "wikidata": "Q95950899",
+    "wikipedia": "uk:Цитадель Батуринської фортеці"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.886913,
+     51.342633
+    ]
+   },
+   "id": "node/707093056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7475506486",
+    "historic": "castle",
+    "name": "Палац пана Чорноминського",
+    "name:uk": "Палац пана Чорноминського"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.012249,
+     48.218757
+    ]
+   },
+   "id": "node/7475506486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7475520285",
+    "historic": "castle",
+    "name": "Маєток Ярошинського",
+    "name:uk": "Маєток Ярошинського"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.877284,
+     48.261013
+    ]
+   },
+   "id": "node/7475520285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7605984381",
+    "castle_type": "defensive",
+    "description": "На кошти князя в Тайкурах будується кам’яний замок, який став основною оборонною спорудою місцевості того часу. Замок був захищений глибоким ровом, через який протікала річка Сорока, та високим муром з чотирма сторожовими вежами.",
+    "historic": "castle",
+    "name": "Руїни Замку Вишневецьких (фрамент стіни №2)",
+    "name:uk": "Руїни Замку Вишневецьких (фрамент стіни №2)",
+    "note": "https://mp.ostvytsya.com.ua/controldots/ruyiny-tajkurivskogo-zamku/",
+    "start_date": "1517"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.368002,
+     50.528821
+    ]
+   },
+   "id": "node/7605984381"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7831974313",
+    "historic": "ruins",
+    "name": "Троїцький костел (храм Святої Трійці і Святого Архангела Михаїла)",
+    "name:uk": "Троїцький костел (храм Святої Трійці і Святого Архангела Михаїла)",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.570418,
+     50.701967
+    ]
+   },
+   "id": "node/7831974313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7846627624",
+    "historic": "ruins",
+    "name": "Залишки фортеці Звягель",
+    "name:uk": "Залишки фортеці Звягель",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.623777,
+     50.593274
+    ]
+   },
+   "id": "node/7846627624"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8033228485",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.790259,
+     46.751412
+    ]
+   },
+   "id": "node/8033228485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8225568720",
+    "historic": "ruins",
+    "name": "Городок Пісочний",
+    "name:uk": "Городок Пісочний",
+    "ruins": "castle",
+    "start_date": "1026",
+    "wikidata": "Q16696778",
+    "wikipedia": "uk:Городок Пісочний"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.574929,
+     50.509297
+    ]
+   },
+   "id": "node/8225568720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8300929117",
+    "addr:street": "СТ Нечаево",
+    "historic": "castle",
+    "name": "ДАЧА",
+    "name:ru": "ДАЧА",
+    "name:uk": "ДАЧА"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.753011,
+     46.58591
+    ]
+   },
+   "id": "node/8300929117"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8383928663",
+    "access": "yes",
+    "description": "https://explorer.lviv.ua/forum/index.php?topic=5703.0",
+    "historic": "ruins",
+    "historic:civilization": "Руїни_родинного_костелу_пана_Ярушинського",
+    "image": "https://ibb.co/ScXxzBn",
+    "name": "Католицька церква (руїни)",
+    "name:uk": "Католицька церква (руїни)",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.642255,
+     49.113938
+    ]
+   },
+   "id": "node/8383928663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8427959817",
+    "historic": "castle",
+    "name": "Вілла Кшечуновича",
+    "name:uk": "Вілла Кшечуновича"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.997223,
+     49.827323
+    ]
+   },
+   "id": "node/8427959817"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8435747417",
+    "historic": "castle",
+    "name": "Особняк княгини Барятинской Уч-Чам",
+    "name:uk": "Особняк княгині Барятинської Уч-Чам"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.176672,
+     44.507211
+    ]
+   },
+   "id": "node/8435747417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8723055221",
+    "historic": "castle",
+    "name": "Садиба Нафтули Когана",
+    "name:uk": "Садиба Нафтули Когана"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.686563,
+     48.725986
+    ]
+   },
+   "id": "node/8723055221"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8733453295",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Плятнера",
+    "name:uk": "Палац Плятнера"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.913854,
+     48.978814
+    ]
+   },
+   "id": "node/8733453295"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8819975917",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.359238,
+     44.589983
+    ]
+   },
+   "id": "node/8819975917"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8930414127",
+    "historic": "ruins",
+    "name": "Руїни замку",
+    "name:uk": "Руїни замку",
+    "ruins": "castle",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.014473,
+     50.427956
+    ]
+   },
+   "id": "node/8930414127"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9248458217",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.77176,
+     50.194481
+    ]
+   },
+   "id": "node/9248458217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10246242",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Підгорецький замок",
+    "name:pl": "Zamek w Podhorcach",
+    "name:uk": "Підгорецький замок",
+    "phone": "+380 3266 30 740",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q943794",
+    "wikipedia": "uk:Підгорецький замок",
+    "wikipedia:pl": "Zamek w Podhorcach"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9836095,
+     49.943343
+    ]
+   },
+   "id": "relation/10246242"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11036902",
+    "building": "ruins",
+    "historic": "ruins",
+    "name": "Руїни замку",
+    "name:uk": "Руїни замку",
+    "ruins": "castle",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.421247,
+     48.6470825
+    ]
+   },
+   "id": "relation/11036902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11639831",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Пнівський замок",
+    "name:uk": "Пнівський замок",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q12141168",
+    "wikipedia": "uk:Пнівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.5548425,
+     48.62266
+    ]
+   },
+   "id": "relation/11639831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13590430",
+    "addr:street": "вулиця Замкова Гора",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Замок Паланок",
+    "name:de": "Burg Palanok",
+    "name:en": "Palanok Castle",
+    "name:es": "Castillo Palanok",
+    "name:hu": "Munkács vára",
+    "name:pl": "Zamek Palanka",
+    "name:ru": "Замок Паланок",
+    "name:uk": "Замок Паланок",
+    "nohousenumber": "yes",
+    "old_name:de": "Plankenburg;Munkatscher Burg",
+    "opening_hours": "Tu-Su 09:00-18:00",
+    "protect_class": "22",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1013472",
+    "wikipedia": "uk:Замок Паланок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.6873535,
+     48.4314765
+    ]
+   },
+   "id": "relation/13590430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13812655",
+    "addr:city": "Жовква",
+    "addr:housenumber": "2",
+    "addr:street": "Вічева площа",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Жовківський замок",
+    "name:pl": "Zamek w Żółkwi",
+    "name:ru": "Жолковский замок",
+    "name:uk": "Жовківський замок",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2425762",
+    "wikipedia": "uk:Жовківський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.968873,
+     50.0544775
+    ]
+   },
+   "id": "relation/13812655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14184857",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Невицький замок",
+    "name:en": "Nevytsky Castle",
+    "name:hu": "Nevickei vár",
+    "name:pl": "Zamek Newycki",
+    "name:ru": "Невицкий замок",
+    "name:uk": "Невицький замок",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q722107",
+    "wikipedia": "uk:Невицький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4091515,
+     48.680995
+    ]
+   },
+   "id": "relation/14184857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15053407",
+    "addr:housenumber": "5-А",
+    "addr:street": "вулиця Михайла Грушевського",
+    "building": "public",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "height": "10",
+    "historic": "castle",
+    "name": "Маріїнський палац",
+    "name:cs": "Mariinsky palác",
+    "name:de": "Marienpalast",
+    "name:en": "Mariyinsky Palace",
+    "name:es": "Mariyinsky Palace",
+    "name:fr": "Palais Maryinsky",
+    "name:it": "Palazzo Mariinskij",
+    "name:ja": "マリア宮殿",
+    "name:pl": "Pałac Maryński",
+    "name:ro": "Palatul Mariinsky",
+    "name:tr": "Mariinsky Sarayı",
+    "name:uk": "Маріїнський палац",
+    "roof:shape": "hipped",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q732489",
+    "wikipedia": "uk:Маріїнський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5379845,
+     50.448128
+    ]
+   },
+   "id": "relation/15053407"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15762897",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Ужгородський замок",
+    "name:cs": "Užhorodský hrad",
+    "name:de": "Burg",
+    "name:en": "Uzhhorod Castle",
+    "name:es": "Castillo Uzhhorod",
+    "name:fr": "Forteresse d'Oujhorod",
+    "name:hu": "Ungvári vár",
+    "name:it": "Castello di Užhorod",
+    "name:pl": "Zamek w Użhorodzie",
+    "name:ru": "Ужгородский замок",
+    "name:uk": "Ужгородський замок",
+    "ruins": "no",
+    "type": "multipolygon",
+    "wikidata": "Q832656",
+    "wikipedia": "uk:Ужгородський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.3065455,
+     48.621335
+    ]
+   },
+   "id": "relation/15762897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/18789937",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Фортеця Ізмаїл",
+    "name:bg": "Крепост Измаил",
+    "name:de": "Izmajil Festung",
+    "name:en": "Izmail Fortress",
+    "name:fr": "Forteresse d'Izmaïl",
+    "name:it": "Fortezza Izmail",
+    "name:ja": "イズマイール要塞",
+    "name:nl": "Izmail Vesting",
+    "name:no": "Izmail Festning",
+    "name:ro": "Cetatea Ismail",
+    "name:ru": "Крепость Измаил",
+    "name:tr": "İsmail Kalesi",
+    "name:uk": "Фортеця Ізмаїл",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q4198580",
+    "wikimedia_commons": "Category:Izmail Fortress",
+    "wikipedia": "uk:Ізмаїльська фортеця",
+    "wikipedia:fr": "Forteresse d'Izmaïl",
+    "wikipedia:ru": "Измаил (крепость)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8081265,
+     45.344776
+    ]
+   },
+   "id": "relation/18789937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2078657",
+    "addr:city": "Чортків",
+    "addr:postcode": "48515",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Чортківський замок",
+    "name:uk": "Чортківський замок",
+    "type": "multipolygon",
+    "wikidata": "Q3274242",
+    "wikipedia": "uk:Чортківський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8023975,
+     49.0215335
+    ]
+   },
+   "id": "relation/2078657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2390873",
+    "historic": "castle",
+    "name": "Генуэзская крепость (Крепость Кафа)",
+    "name:uk": "Генуезька фортеця (Фортеця Кафа)",
+    "type": "site",
+    "wikidata": "Q4135566",
+    "wikipedia": "ru:Генуэзская крепость (Феодосия)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3928795,
+     45.02503
+    ]
+   },
+   "id": "relation/2390873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2606461",
+    "building": "yes",
+    "description": "https://www.youtube.com/watch?v=iXCusePqoFw",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Старосільський замок",
+    "name:en": "Ruins of Stare Selo castle",
+    "name:ru": "Старосельский замок",
+    "name:uk": "Старосільський замок",
+    "type": "multipolygon",
+    "wikidata": "Q2411826",
+    "wikipedia": "uk:Старосільський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.193338,
+     49.701794
+    ]
+   },
+   "id": "relation/2606461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2691430",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Пам'ятка архітектури національного значення",
+    "historic": "castle",
+    "name": "Круглий двір",
+    "name:en": "Kruhlyi dvir",
+    "name:ru": "Круглый двор",
+    "name:uk": "Круглий двір",
+    "tourism": "attraction",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9580735,
+     50.4738
+    ]
+   },
+   "id": "relation/2691430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3049180",
+    "addr:city": "Микулинці",
+    "addr:housenumber": "2-А",
+    "addr:street": "вулиця Данила Галицького",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Микулинецький замок",
+    "name:uk": "Микулинецький замок",
+    "start_date": "1550",
+    "type": "multipolygon",
+    "wikidata": "Q12123358",
+    "wikipedia": "uk:Микулинецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6091605,
+     49.3970095
+    ]
+   },
+   "id": "relation/3049180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3098626",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "historic:civilization": "crimean_khanate",
+    "name": "Главный корпус",
+    "name:crh": "Selâmlik",
+    "name:en": "Main Building",
+    "name:ru": "Главный корпус",
+    "name:tr": "Ana Bina",
+    "name:uk": "Головний корпус",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.881579,
+     44.7487385
+    ]
+   },
+   "id": "relation/3098626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3165585",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Жванецький замок",
+    "name:ru": "Жванецкий замок",
+    "name:uk": "Жванецький замок",
+    "tourism": "attraction",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.484979,
+     48.552265
+    ]
+   },
+   "id": "relation/3165585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3903608",
+    "addr:housenumber": "44А",
+    "addr:street": "улица Батурина",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "email": "livadia-palace@mail.ru",
+    "historic": "castle",
+    "image": "https://disk.yandex.ru/i/f_UNl8a0B-aDYA",
+    "name": "Ливадийский дворец",
+    "name:ca": "Palau de Livàdia",
+    "name:de": "Liwadija-Palast",
+    "name:en": "Livadia Palace",
+    "name:es": "Palacio de Livadia",
+    "name:fr": "Palais de Livadia",
+    "name:it": "Palazzo di Livadija",
+    "name:pl": "Pałac Liwadyjski",
+    "name:pt": "Palácio de Livadia",
+    "name:ru": "Ливадийский дворец",
+    "name:uk": "Лівадійський палац",
+    "phone": "+7 365 431-55-79",
+    "rooms": "116",
+    "start_date": "1911",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://ливадийский-дворец.рф",
+    "wikidata": "Q1055311",
+    "wikipedia": "ru:Ливадийский дворец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.1435485,
+     44.4676715
+    ]
+   },
+   "id": "relation/3903608"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4665535",
+    "historic": "ruins",
+    "ruins": "castle",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8081345,
+     50.7232195
+    ]
+   },
+   "id": "relation/4665535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6661946",
+    "barrier": "city_wall",
+    "building": "yes",
+    "historic": "castle",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/4/49/%D0%A2%D0%B5%D1%80%D0%B5%D0%B1%D0%BE%D0%B2%D0%BB%D1%8F%2C_%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_1.JPG",
+    "name": "Теребовлянський замок",
+    "name:uk": "Теребовлянський замок",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q12160680",
+    "wikipedia": "uk:Теребовлянський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.683233,
+     49.299337
+    ]
+   },
+   "id": "relation/6661946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7547747",
+    "historic": "castle",
+    "name": "Цитадель",
+    "name:en": "Citadel",
+    "name:uk": "Цитадель",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.3500405,
+     46.201717
+    ]
+   },
+   "id": "relation/7547747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8441536",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Консульский замок ( XIV в)",
+    "name:uk": "Консульський замок (XIV ст)",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.960822,
+     44.8414055
+    ]
+   },
+   "id": "relation/8441536"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8441540",
+    "alt_name:it": "Fortezza genovese",
+    "fee": "yes",
+    "heritage": "yes",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Genova_kindlus.Sudak.Krimm.jpg",
+    "name": "Генуэзская крепость",
+    "name:en": "Genuezskaya Krepost'",
+    "name:it": "Fortezza di Sudak",
+    "name:ru": "Генуэзская крепость",
+    "name:uk": "Генуезька фортеця",
+    "natural": "grassland",
+    "opening_hours": "PH,Mo-Su 08:00-20:30",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q4135567",
+    "wikipedia": "ru:Генуэзская крепость (Судак)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.958228,
+     44.841575
+    ]
+   },
+   "id": "relation/8441540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8520372",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/nGSgvnU6XxGmR3aN8",
+    "landuse": "grass",
+    "name": "Хотинська Фортеця",
+    "name:en": "Khotyn Fortress",
+    "name:it": "Fortezza di Chotyn",
+    "name:ru": "Хотинская крепость",
+    "name:uk": "Хотинська Фортеця",
+    "type": "multipolygon",
+    "url": "https://youtu.be/tiOuZDAAPHY",
+    "url:0": "https://youtu.be/-hi9bhQ86Ms?si=2XcebbuzR14t-l3u",
+    "url:1": "https://youtu.be/UaVhNVL2X7g?si=TqWGujFxLgMhv_L1",
+    "wikidata": "Q141012",
+    "wikipedia": "uk:Хотинська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4978065,
+     48.521103
+    ]
+   },
+   "id": "relation/8520372"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9539050",
+    "alt_name": "Корсунський замок",
+    "castle_type": "stately",
+    "historic": "castle",
+    "historic:civilization": "stately",
+    "name": "Садиба Лопухіних",
+    "name:uk": "Садиба Лопухіних",
+    "start_date": "1782",
+    "type": "multipolygon",
+    "wikidata": "Q12150124",
+    "wikipedia": "uk:Садиба_Лопухіних"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.2655095,
+     49.41591
+    ]
+   },
+   "id": "relation/9539050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/103991819",
+    "addr:housenumber": "12",
+    "addr:postcode": "46001",
+    "addr:street": "Замкова вулиця",
+    "building": "yes",
+    "castle_type": "stately",
+    "description": "Памятка архітектури XVI ст.",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/YBxdAugUYR7Z7wDy5",
+    "mapillary": "1002959520444869",
+    "name": "Тернопільський замок",
+    "name:de": "Ternopiler Schloss",
+    "name:en": "Ternopil Castle",
+    "name:it": "Castello di Ternopil",
+    "name:pl": "Zamek w Tarnopolu",
+    "name:uk": "Тернопільський замок",
+    "start_date": "C16",
+    "wheelchair": "no",
+    "wikidata": "Q4456095",
+    "wikipedia": "uk:Старий замок (Тернопіль)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5876235,
+     49.553367
+    ]
+   },
+   "id": "way/103991819"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1044305432",
+    "amenity": "community_centre",
+    "building": "public",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Воронцовський палац",
+    "name:de": "Woronzow-Palast",
+    "name:en": "Vorontsov Palace",
+    "name:ru": "Воронцовский дворец",
+    "name:uk": "Воронцовський палац",
+    "wikidata": "Q1976673",
+    "wikipedia": "uk:Воронцовський палац (Одеса)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.738764,
+     46.490106
+    ]
+   },
+   "id": "way/1044305432"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1065091972",
+    "historic": "castle",
+    "name": "Озаринецький замок",
+    "name:en": "Ozaryntsi Castle",
+    "name:mk": "Озаринечки замок",
+    "name:uk": "Озаринецький замок",
+    "name:uk-Latn": "Ozarynetskyi zamok",
+    "wikidata": "Q12135309",
+    "wikipedia": "uk:Озаринецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.80101,
+     48.543213
+    ]
+   },
+   "id": "way/1065091972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1065775633",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.496121,
+     48.9573935
+    ]
+   },
+   "id": "way/1065775633"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076594255",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Мйончинських",
+    "name:de": "Miączyński-Palast",
+    "name:en": "Miączyński Palace",
+    "name:pl": "Pałac Miączyńskich",
+    "wikidata": "Q12137524",
+    "wikipedia": "uk:Палац Мйончинських (Луків)",
+    "wikipedia:pl": "pl:Pałac Miączyńskich w Łukowie"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.338061,
+     51.222515
+    ]
+   },
+   "id": "way/1076594255"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/108475342",
+    "addr:city": "Феодосия",
+    "addr:housenumber": "47",
+    "addr:postcode": "298100",
+    "addr:street": "проспект Айвазовского",
+    "building": "palace",
+    "building:levels": "2",
+    "heritage": "yes",
+    "name": "Дача Стамболи",
+    "name:uk": "Дача Стамболі",
+    "note": "http://www.feodosiya-online.ru/dacha-stamboli-v-feodosii.php",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "tourism": "attraction",
+    "website": "https://krymania.ru/dacha-stamboli-vazhnaya-dostoprimechatelnost-feodosii/",
+    "wikidata": "Q12099622"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.3824085,
+     45.0426755
+    ]
+   },
+   "id": "way/108475342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115822651",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5466195,
+     50.629146
+    ]
+   },
+   "id": "way/1115822651"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115822654",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.547187,
+     50.629179
+    ]
+   },
+   "id": "way/1115822654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/112608623",
+    "building": "yes",
+    "historic": "castle",
+    "material": "stone",
+    "name": "Середнянський замок",
+    "name:uk": "Середнянський замок",
+    "ruins": "yes",
+    "wikidata": "Q925650",
+    "wikipedia": "uk:Середнянський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4974975,
+     48.538972
+    ]
+   },
+   "id": "way/112608623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/113939672",
+    "access": "customers",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "кинотеатр, театр, банкетный зал. зимняя оранжерея",
+    "historic": "castle",
+    "name": "Палац культури",
+    "name:uk": "Палац культури"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     38.205488,
+     47.918919
+    ]
+   },
+   "id": "way/113939672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1152983465",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Никоровичів",
+    "wikidata": "Q131554340"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.044985,
+     49.8750745
+    ]
+   },
+   "id": "way/1152983465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1167087137",
+    "addr:housenumber": "5",
+    "addr:street": "Шпитальна вулиця",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Потоцьких",
+    "name:en": "Potocki Palace",
+    "name:fr": "Palais Potocki",
+    "name:pl": "Pałac Potockich",
+    "name:ru": "Дворец Потоцких",
+    "name:uk": "Палац Потоцьких",
+    "start_date": "1682",
+    "wikidata": "Q12137532",
+    "wikipedia": "uk:Палац Потоцьких (Івано-Франківськ)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.713413,
+     48.924394
+    ]
+   },
+   "id": "way/1167087137"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1169642867",
+    "building": "ruins",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Руїни палацу Марсів",
+    "name:uk": "Руїни палацу Марсів",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3830185,
+     49.7826435
+    ]
+   },
+   "id": "way/1169642867"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1186118826",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Колишній палац графа Ледуховського",
+    "name:uk": "Колишній палац графа Ледуховського",
+    "wikimedia_commons": "File:01916 Ledóchowski-Palast in Ostrozec, Wolhynien in März 1916.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5460925,
+     50.659353
+    ]
+   },
+   "id": "way/1186118826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/123401526",
+    "addr:housenumber": "18",
+    "addr:street": "улица Голицына",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Дворец князя Голицына",
+    "name:uk": "Палац князя Голіцина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9102565,
+     44.8292775
+    ]
+   },
+   "id": "way/123401526"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246299848",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Палац Олександрової",
+    "name:uk": "Палац Олександрової",
+    "wikidata": "Q56364688",
+    "wikipedia": "uk:Палац Олександрової у Вербці Дерев'яній"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0600625,
+     49.210367
+    ]
+   },
+   "id": "way/1246299848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/127252843",
+    "addr:city": "Чинадійово",
+    "addr:housenumber": "53-Б",
+    "addr:postcode": "89640",
+    "addr:street": "вулиця Волошина",
+    "alt_name": "Чинадіївський замок",
+    "building": "yes",
+    "contact:email": "sentmiklosch@gmail.com",
+    "contact:mobile": "+380 66 9739449",
+    "contact:skype": "sentmiklosch",
+    "historic": "castle",
+    "name": "Сент-Міклош",
+    "name:hu": "Beregszentmiklósi várkastély",
+    "name:uk": "Сент-Міклош",
+    "opening_hours": "09:00-18:00",
+    "ref": "1185 (183/0)",
+    "tourism": "attraction",
+    "website": "http://www.stmiklos.com",
+    "wikidata": "Q258316",
+    "wikipedia": "uk:Чинадіївський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8311565,
+     48.4847535
+    ]
+   },
+   "id": "way/127252843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/130906171",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Королівський палац",
+    "name:uk": "Королівський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.905766,
+     49.801828
+    ]
+   },
+   "id": "way/130906171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131905282",
+    "addr:housenumber": "5",
+    "addr:street": "улица Княгини Гагариной",
+    "alt_name": "Столовая и администрация санатория «Утёс»",
+    "building": "castle",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Замок княгини Гагариной",
+    "name:ru": "Замок княгини Гагариной",
+    "name:uk": "Замок княгині Гагаріної",
+    "start_date": "1902..1907",
+    "tourism": "museum"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.3686775,
+     44.593413
+    ]
+   },
+   "id": "way/131905282"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/132625324",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Садиба Попова",
+    "name:ru": "Усадьба Попова",
+    "name:uk": "Садиба Попова",
+    "source": "Bing",
+    "tourism": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.275774,
+     47.4462045
+    ]
+   },
+   "id": "way/132625324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/132726605",
+    "building": "yes",
+    "height": "12",
+    "heritage": "yes",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Чоргуньская башня",
+    "name:uk": "Чоргунська вежа",
+    "source": "Bing",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "wikipedia": "ru:Чоргунская башня"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6838135,
+     44.5426875
+    ]
+   },
+   "id": "way/132726605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1342932972",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.122408,
+     50.144346
+    ]
+   },
+   "id": "way/1342932972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134513161",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Палац княгині Щербатової",
+    "name:uk": "Палац княгині Щербатової",
+    "tourism": "attraction",
+    "wikidata": "Q12133371",
+    "wikipedia": "uk:Немирівський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.842455,
+     48.968023
+    ]
+   },
+   "id": "way/134513161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1356490312",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Порчинських",
+    "name:uk": "Палац Порчинських",
+    "wikipedia": "uk:Палац Порчинських в Урвенній"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.252342,
+     50.4460215
+    ]
+   },
+   "id": "way/1356490312"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/135759324",
+    "addr:housenumber": "26",
+    "addr:street": "вулиця Козацький Шлях",
+    "alt_name": "Вороновицький палац",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац Грохольських",
+    "name:pl": "Pałac Grocholskich w Woronowicy",
+    "name:uk": "Палац Грохольських",
+    "tourism": "attraction",
+    "wikidata": "Q12090683",
+    "wikipedia": "uk:Вороновицький палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6794925,
+     49.112115
+    ]
+   },
+   "id": "way/135759324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1414102115",
+    "addr:housenumber": "6",
+    "addr:street": "Паркова вулиця",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац Залеського",
+    "name:uk": "Палац Залеського"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.7128715,
+     49.500242
+    ]
+   },
+   "id": "way/1414102115"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1429068394",
+    "access": "no",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Садиба \"Жулія\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.675209,
+     48.5222095
+    ]
+   },
+   "id": "way/1429068394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/144901498",
+    "addr:city": "Заліщики",
+    "addr:postcode": "48600",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац баронів Бруницьких",
+    "name:pl": "Pałac w Zaleszczykach",
+    "name:ru": "Дворец баронов Бруницких",
+    "name:uk": "Палац баронів Бруницьких",
+    "start_date": "1800",
+    "wikidata": "Q25403959",
+    "wikipedia": "uk:Палац Бруницьких (Заліщики)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7343585,
+     48.636691
+    ]
+   },
+   "id": "way/144901498"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1460087049",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Введенский замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0148015,
+     45.597937
+    ]
+   },
+   "id": "way/1460087049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1470262318",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Генуэзская усадьба 15 века Локо Чимбали"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6214305,
+     44.550186
+    ]
+   },
+   "id": "way/1470262318"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1481285211",
+    "access": "yes",
+    "addr:housenumber": "7А",
+    "addr:postcode": "35601-35604",
+    "addr:street": "Замкова вулиця",
+    "architect": "князь Острозький К.І.",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "ele": "6 м",
+    "height": "6",
+    "historic": "castle",
+    "loc_name": "Замок князів Острозьких",
+    "name": "замок",
+    "source": "bbuilding",
+    "start_date": "1492 рік"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.74842,
+     50.420321
+    ]
+   },
+   "id": "way/1481285211"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1486153748",
+    "addr:housenumber": "6",
+    "addr:street": "вулиця Бельгыйська",
+    "building": "yes",
+    "historic": "castle",
+    "name": "«Замок Гауди»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.684093,
+     48.532562
+    ]
+   },
+   "id": "way/1486153748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150672986",
+    "alt_name": "Дворец графини Паниной;Голицынский дворец",
+    "building": "palace",
+    "historic": "manor",
+    "name": "Дворец «Гаспра»",
+    "name:ru": "Дворец «Гаспра»",
+    "name:uk": "Палац «Гаспра»",
+    "start_date": "1831-1836",
+    "tourism": "attraction",
+    "wikidata": "Q4155917",
+    "wikipedia": "ru:Гаспра (дворец)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.09861,
+     44.435094
+    ]
+   },
+   "id": "way/150672986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/151412157",
+    "addr:housenumber": "32",
+    "addr:postcode": "79008",
+    "addr:street": "вулиця Володимира Винниченка",
+    "building": "palace",
+    "building:levels": "4",
+    "name": "Будинок римо-католицької архідієцезії",
+    "name:pl": "Dom Archidiecezji Rzymskokatolickiej",
+    "name:uk": "Будинок римо-католицької архідієцезії",
+    "start_date": "1844",
+    "wikidata": "Q4155955",
+    "wikipedia": "uk:Палац римо-католицьких архієпископів (Львів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.036158,
+     49.8447865
+    ]
+   },
+   "id": "way/151412157"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154523564",
+    "historic": "castle",
+    "leisure": "park",
+    "name": "Острозький замок",
+    "name:uk": "Острозький замок",
+    "wikidata": "Q140998",
+    "wikipedia": "uk:Острозький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5215125,
+     50.3263625
+    ]
+   },
+   "id": "way/154523564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548146077",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Козловських",
+    "name:uk": "Палац Козловських",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8026515,
+     49.6860895
+    ]
+   },
+   "id": "way/1548146077"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1560248775",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.611084,
+     48.457097
+    ]
+   },
+   "id": "way/1560248775"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/160454437",
+    "addr:housenumber": "2",
+    "addr:postcode": "65082",
+    "building": "office",
+    "building:levels": "2",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Шахський палац",
+    "name:pl": "Pałac Szachów",
+    "name:ru": "Шахский дворец",
+    "name:uk": "Шахський палац",
+    "old_name:pl": "Pałac Beliny-Brzozowskiego",
+    "tourism": "attraction",
+    "wikidata": "Q11814726",
+    "wikipedia": "uk:Палац Бжозовського"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.7349835,
+     46.4907465
+    ]
+   },
+   "id": "way/160454437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161034462",
+    "addr:housenumber": "15",
+    "addr:postcode": "65012",
+    "addr:street": "Французький бульвар",
+    "building": "yes",
+    "castle_type": "palace",
+    "heritage": "7",
+    "historic": "castle",
+    "name": "Особняк Рено",
+    "name:uk": "Особняк Рено",
+    "source": "Історико-архітектурний опорний план"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.754995,
+     46.4642805
+    ]
+   },
+   "id": "way/161034462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/162153332",
+    "addr:housenumber": "5",
+    "addr:street": "площадь Ленина",
+    "amenity": "community_centre",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Дворец Культуры им. Молодой Гвардии"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     39.7408405,
+     48.2914835
+    ]
+   },
+   "id": "way/162153332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167405827",
+    "addr:housenumber": "1",
+    "addr:street": "Замкова вулиця",
+    "alt_name": "Замок Сенявських",
+    "alt_name:de": "Festung Medschybisch",
+    "alt_name:en": "Medzhybizh Fortress",
+    "alt_name:uk": "Замок Сенявських",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Меджибізький замок",
+    "name:de": "Sienawski Schloss",
+    "name:en": "Sieniawski Castle",
+    "name:fr": "Château de Medjybij",
+    "name:pl": "Zamek Sieniawskich",
+    "name:sv": "Medzjibizjs fästning",
+    "name:uk": "Меджибізький замок",
+    "tourism": "attraction",
+    "wikidata": "Q2387627",
+    "wikipedia": "uk:Меджибізький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.412307,
+     49.4365355
+    ]
+   },
+   "id": "way/167405827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167878761",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Чечелів",
+    "name:uk": "Палац Чечелів"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.397319,
+     49.766004
+    ]
+   },
+   "id": "way/167878761"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169954475",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац графа Станіслава Скарбека",
+    "name:uk": "Палац графа Станіслава Скарбека",
+    "start_date": "1875",
+    "wikipedia": "uk:Станіслав Скарбек"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.948002,
+     49.5534665
+    ]
+   },
+   "id": "way/169954475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/170023137",
+    "addr:housenumber": "15",
+    "addr:street": "вулиця Миколая Коперника",
+    "building": "public",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/B6YHHYEbm78HBYNu6",
+    "name": "Палац Потоцьких",
+    "name:be": "Палац Патоцкіх",
+    "name:de": "Potocki-Palast",
+    "name:en": "Potocki Palace",
+    "name:pl": "Pałac Potockich",
+    "name:ru": "Дворец Потоцких",
+    "name:uk": "Палац Потоцьких",
+    "opening_hours": "Su, Tu 12:00-18:00; Mo, We-Sa 11:00-18:00",
+    "source": "Bing",
+    "start_date": "1880",
+    "tourism": "museum",
+    "wikidata": "Q1576016",
+    "wikipedia": "uk:Палац Потоцьких (Львів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0268685,
+     49.837941
+    ]
+   },
+   "id": "way/170023137"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/170480405",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Константиновская батарея",
+    "name:ru": "Константиновская батарея",
+    "name:uk": "Костянтинівська батарея",
+    "opening_hours": "Jan-Mar, Sep-Dec 09:00-17:00; Jun-Aug 09:00-18:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.5124645,
+     44.6269305
+    ]
+   },
+   "id": "way/170480405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171060240",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.785572,
+     49.663301
+    ]
+   },
+   "id": "way/171060240"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171060248",
+    "barrier": "wall",
+    "historic": "castle",
+    "name": "Збаразький замок",
+    "name:pl": "Zamek Zbaraskich",
+    "name:ru": "Збаражский замок",
+    "name:uk": "Збаразький замок",
+    "wikidata": "Q2385597",
+    "wikipedia": "uk:Збаразький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.785299,
+     49.663474
+    ]
+   },
+   "id": "way/171060248"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171278564",
+    "amenity": "monastery",
+    "barrier": "wall",
+    "castle_type": "kremlin",
+    "community:gender": "male",
+    "historic": "castle",
+    "landuse": "religious",
+    "name": "Чоловічий Ризоположенчеський монастир",
+    "name:pl": "Klasztor Złożenia Szat Przenajświętszej Bogurodzicy",
+    "name:uk": "Чоловічий Ризоположенчеський монастир",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.8279785,
+     50.202943
+    ]
+   },
+   "id": "way/171278564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173200689",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Крепость Ени-Кале",
+    "name:ca": "fortalesa de Jeni-Kale",
+    "name:en": "Yeni-Kale fortress",
+    "name:uk": "Фортеця Єні-Кале",
+    "place": "locality",
+    "ruins": "yes",
+    "wikidata": "Q772781",
+    "wikipedia": "ru:Еникале",
+    "wikipedia:en": "Yeni-Kale",
+    "wikipedia:ru": "Еникале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.604406,
+     45.3508825
+    ]
+   },
+   "id": "way/173200689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/180695413",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Массандровский Дворец",
+    "name:en": "Masandra Palace",
+    "name:ru": "Массандровский Дворец",
+    "name:uk": "Масандрівський палац",
+    "opening_hours": "Tu-Su 09:00-18:00",
+    "phone": "+380654321728",
+    "start_date": "1881",
+    "website": "https://yalta-naladoni.ru/places/landmarks/massandra-palace/",
+    "wikidata": "Q3849748",
+    "wikipedia": "ru:Массандровский дворец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.202713,
+     44.517113
+    ]
+   },
+   "id": "way/180695413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/197341797",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "level": "2",
+    "mapillary": "297695395158212",
+    "name": "Шарiвський палац",
+    "name:ru": "Шаровский замок",
+    "name:uk": "Шарiвський палац",
+    "tourism": "museum",
+    "wikidata": "Q2968888",
+    "wikipedia": "uk:Шарівський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.432745,
+     50.0452935
+    ]
+   },
+   "id": "way/197341797"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200979991",
+    "building": "heritage",
+    "historic": "castle",
+    "name": "Бастіон Дорошенка",
+    "name:uk": "Бастіон Дорошенка",
+    "wikidata": "Q4079197",
+    "wikipedia": "uk:Бастіон Дорошенка"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.657979,
+     49.0782715
+    ]
+   },
+   "id": "way/200979991"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204030149",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Ромашканів",
+    "name:en": "Romashkan Palace",
+    "name:fr": "Palais Romachkan",
+    "name:pl": "Pałac Romaszkanów",
+    "name:ru": "Дворец Ромашканов",
+    "name:uk": "Палац Ромашканів",
+    "start_date": "1842",
+    "wikidata": "Q25442905"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.6944475,
+     48.9105735
+    ]
+   },
+   "id": "way/204030149"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/210271603",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "height": "3",
+    "historic": "castle",
+    "name": "Замок Новомалинський",
+    "name:uk": "Замок Новомалинський",
+    "wikipedia": "uk:Новомалинський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3709965,
+     50.296691
+    ]
+   },
+   "id": "way/210271603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/210285602",
+    "building": "yes",
+    "building:colour": "olive",
+    "building:material": "brick",
+    "height": "10",
+    "historic": "castle",
+    "name": "Заславська брама",
+    "name:uk": "Заславська брама",
+    "roof:colour": "grey",
+    "roof:height": "3",
+    "roof:material": "tar_paper",
+    "roof:orientation": "along",
+    "roof:shape": "round"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.490565,
+     50.3055455
+    ]
+   },
+   "id": "way/210285602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220168628",
+    "building": "yes",
+    "building:colour": "#DDDDDD",
+    "castle_type": "stately",
+    "height": "10",
+    "historic": "palace",
+    "name": "Палац Потоцьких",
+    "name:pl": "Pałac Potockich w Tulczynie",
+    "name:uk": "Палац Потоцьких",
+    "roof:colour": "silver",
+    "roof:shape": "hipped",
+    "tourism": "attraction",
+    "wikidata": "Q12137531",
+    "wikipedia": "uk:Палац Потоцьких (Тульчин)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.859569,
+     48.676772
+    ]
+   },
+   "id": "way/220168628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220171719",
+    "alt_name": "Хмільницький палац",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Ксідо",
+    "name:uk": "Палац Ксідо",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.9461545,
+     49.555214
+    ]
+   },
+   "id": "way/220171719"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220719640",
+    "historic": "castle",
+    "name": "Монастир-фортеця ордену босих кармелітів",
+    "name:ru": "Монастырь-крепость ордена босых кармелитов",
+    "name:uk": "Монастир-фортеця ордену босих кармелітів",
+    "tourism": "attraction",
+    "wikidata": "Q21601075",
+    "wikipedia": "uk:Монастир Кармелітів Босих (Бердичів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.574628,
+     49.897686
+    ]
+   },
+   "id": "way/220719640"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220842738",
+    "building": "commercial",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Жевуських-Лянцкоронських",
+    "name:en": "Rzewuski-Lanckorońscy Palace",
+    "name:pl": "Pałac Rzewuskich-Lanckorońskich",
+    "name:uk": "Палац Жевуських-Лянцкоронських",
+    "start_date": "1740",
+    "tourism": "attraction",
+    "website": "https://rozdilpalace.com",
+    "wikidata": "Q26256387",
+    "wikipedia": "uk:Палац Жевуських-Лянцкоронських"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0704585,
+     49.461811
+    ]
+   },
+   "id": "way/220842738"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/223729829",
+    "addr:city": "Мукачево",
+    "addr:housenumber": "16",
+    "addr:postcode": "89600",
+    "addr:street": "площа Кирила і Мефодія",
+    "building": "school",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Палац князів Ракоці",
+    "name:en": "Rakozi Palace",
+    "name:hu": "Rákóczi-kastély",
+    "name:ru": "Дворец князей Ракоци",
+    "name:uk": "Палац князів Ракоці",
+    "roof:shape": "hipped",
+    "tourism": "attraction",
+    "wikidata": "Q19401084",
+    "wikipedia": "uk:Палац князів Ракоці (Мукачево)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.720011,
+     48.4407885
+    ]
+   },
+   "id": "way/223729829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/224338236",
+    "building": "palace",
+    "historic": "building",
+    "name": "Дворец эмира Бухарского",
+    "name:it": "Palazzo dell'emiro di Bukhara",
+    "name:uk": "Палац еміра Бухарського",
+    "operator": "Военный санаторий \"Ялта\"",
+    "start_date": "1907-1911",
+    "tourism": "attraction",
+    "website": "https://yalta-naladoni.ru/places/landmarks/the-palace-of-emir-bukharsky/",
+    "wikidata": "Q4155971",
+    "wikipedia": "ru:Дворец эмира Бухарского (Ялта)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.157865,
+     44.4868915
+    ]
+   },
+   "id": "way/224338236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/231503131",
+    "building": "yes",
+    "historic": "ruins",
+    "name": "Руїни маєтку Сакен-Остенів Воронцових",
+    "name:uk": "Руїни маєтку Сакен-Остенів Воронцових",
+    "ruins": "castle",
+    "wikidata": "Q16710776",
+    "wikimedia_commons": "File:Osten-Saken_ruins.jpg",
+    "wikipedia": "uk:Палац Остен-Сакенів"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.1085085,
+     50.5764
+    ]
+   },
+   "id": "way/231503131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/231799684",
+    "addr:housenumber": "32",
+    "addr:street": "улица Свердлова",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Дворец графа Мордвинова",
+    "name:en": "Earl Mordovinov Castle",
+    "name:ru": "Дворец графа Мордвинова",
+    "name:uk": "Палац графа Мордвінова",
+    "start_date": "1900..1903",
+    "website": "https://krymania.ru/usadba-mordvinova-grafskiy-dvorets-v-yalte/",
+    "wikidata": "Q60978773",
+    "wikipedia": "ru:Дворец графа Мордвинова"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.1726265,
+     44.504062
+    ]
+   },
+   "id": "way/231799684"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/233304633",
+    "barrier": "city_wall",
+    "height": "4",
+    "historic": "castle",
+    "name": "Золочівський Замок",
+    "name:uk": "Золочівський Замок",
+    "tourism": "attraction",
+    "wikidata": "Q2971093",
+    "wikipedia": "uk:Золочівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9063045,
+     49.801927
+    ]
+   },
+   "id": "way/233304633"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234921863",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Галицький замок",
+    "name:de": "Burg Halitsch",
+    "name:pl": "Zamek Halicki",
+    "name:ru": "Галичский замок",
+    "name:uk": "Галицький замок",
+    "wikidata": "Q1571231",
+    "wikipedia": "uk:Галицький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7304765,
+     49.121837
+    ]
+   },
+   "id": "way/234921863"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/237367340",
+    "addr:postcode": "82440",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Яблоновських-Бруніцьких",
+    "name:en": "Jabłonowski-Brunicki Palace",
+    "name:pl": "Pałac Jabłonowskich-Brunickich",
+    "name:uk": "Палац Яблоновських-Бруніцьких",
+    "reconstruction": "in process",
+    "start_date": "1734",
+    "tourism": "attraction",
+    "wikidata": "Q28707771",
+    "wikipedia": "uk:Палац Браницьких (Підгірці)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.919003,
+     49.25447
+    ]
+   },
+   "id": "way/237367340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/237485116",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Скала-Подільська фортеця",
+    "name:uk": "Скала-Подільська фортеця",
+    "tourism": "attraction",
+    "wikidata": "Q12153119",
+    "wikipedia": "uk:Скала-Подільський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.199193,
+     48.8566975
+    ]
+   },
+   "id": "way/237485116"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238532214",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Крепость Чембало",
+    "name:en": "Cembalo Fortress",
+    "name:ru": "Крепость Чембало",
+    "name:uk": "Фортеця Чембало",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q6668620",
+    "wikimedia_commons": "Category:Cembalo fortress",
+    "wikipedia:ru": "Чембало (крепость)",
+    "wikipedia:uk": "Чембало (фортеця)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.600155,
+     44.494784
+    ]
+   },
+   "id": "way/238532214"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239337877",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5829975,
+     49.548172
+    ]
+   },
+   "id": "way/239337877"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239337880",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.583564,
+     49.5479695
+    ]
+   },
+   "id": "way/239337880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239337881",
+    "building": "roof",
+    "building:levels": "2",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.582991,
+     49.5478705
+    ]
+   },
+   "id": "way/239337881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239644832",
+    "building": "palace",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Юсуповский дворец",
+    "name:ru": "Юсуповский дворец",
+    "name:uk": "Палац Юсупових",
+    "start_date": "1909",
+    "tourism": "museum",
+    "wikidata": "Q4535415",
+    "wikipedia": "ru:Юсуповский дворец (Крым)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.0895085,
+     44.432423
+    ]
+   },
+   "id": "way/239644832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241949926",
+    "building": "yes",
+    "building:levels": "3",
+    "height": "14",
+    "historic": "castle",
+    "name": "Порохова вежа",
+    "name:uk": "Порохова вежа"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.199836,
+     48.8560895
+    ]
+   },
+   "id": "way/241949926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244917271",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.807938,
+     44.5944095
+    ]
+   },
+   "id": "way/244917271"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260244575",
+    "addr:city": "Броди",
+    "addr:housenumber": "1",
+    "addr:postcode": "80600",
+    "addr:street": "Замкова вулиця",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "castle",
+    "image": "https://uk.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B9%D0%BB:Brody_castle.jpg",
+    "name": "Палац Потоцьких",
+    "name:pl": "Pałac Potockich",
+    "name:uk": "Палац Потоцьких",
+    "start_date": "1751",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.137481,
+     50.0864645
+    ]
+   },
+   "id": "way/260244575"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/266004143",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Арабатская крепость",
+    "name:de": "Festung Arabat",
+    "name:en": "Arabat Fortress",
+    "name:fr": "Forteresse d'Arabat",
+    "name:pl": "Twierdza Arabacka",
+    "name:pt": "Fortaleza de Arabat",
+    "name:uk": "Арабатська фортеця",
+    "natural": "grassland",
+    "ruins": "yes",
+    "wikidata": "Q4068363",
+    "wikipedia": "ru:Арабатская крепость",
+    "wikipedia:en": "Arabat Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.4786065,
+     45.295686
+    ]
+   },
+   "id": "way/266004143"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/269518290",
+    "addr:city": "Кудринці",
+    "addr:postcode": "48750",
+    "building": "ruins",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/dWCiXDqmeJiZGqWt6",
+    "name": "Кудринецький замок",
+    "name:pl": "Zamek Herburtów w Kudryńcach",
+    "name:uk": "Кудринецький замок",
+    "ruins": "yes",
+    "url": "https://youtu.be/Kn9P3GTmL6A",
+    "url:0": "https://youtu.be/KE-Dnh5rlc0?si=TrRKNMKucEj1nVNe",
+    "url:1": "https://youtu.be/etBIT23uchs?si=SVZA35VpQHilyMeB",
+    "wikidata": "Q537764",
+    "wikipedia": "uk:Кудринецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.29153,
+     48.622297
+    ]
+   },
+   "id": "way/269518290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274737537",
+    "access": "yes",
+    "building": "yes",
+    "description": "Найбільш збережена у Східній Європі фортеця Голландської школи фортифікації.",
+    "historic": "castle",
+    "name": "Нова фортеця",
+    "name:pl": "Nowy twierdza",
+    "name:uk": "Нова фортеця",
+    "wikidata": "Q122581909"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.560306,
+     48.674329
+    ]
+   },
+   "id": "way/274737537"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274749273",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/qf5k5Q9qDusoYQxa6",
+    "name": "Стара фортеця;Фортеця, Кам'янець-Подільський",
+    "name:en": "Old Castle",
+    "name:it": "Castello di Kam\"janec'-Podil's'kyj",
+    "name:pl": "Twierdza w Kamieńcu Podolskim",
+    "name:ru": "Старая крепость",
+    "name:uk": "Стара фортеця;Фортеця, Кам'янець-Подільський",
+    "url": "https://youtu.be/i2S2uAdGx7s",
+    "url:0": "https://histmag.org/Twierdza-w-Kamiencu-Podolskim-polska-perla-na-kamieniu-21905",
+    "url:1": "https://youtu.be/B9wYWreK7SU?si=51N42V2obrCfnXGh",
+    "wikidata": "Q2375603",
+    "wikipedia": "uk:Кам'янець-Подільська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5635965,
+     48.673313
+    ]
+   },
+   "id": "way/274749273"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/283246326",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Київська фортеця",
+    "name:de": "Kiewer Festung",
+    "name:en": "Kyiv fortress",
+    "name:ru": "Киевская крепость",
+    "name:uk": "Київська фортеця",
+    "wikidata": "Q2467624",
+    "wikipedia": "uk:Київська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.53036,
+     50.431262
+    ]
+   },
+   "id": "way/283246326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/283488610",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Георгіївський редут",
+    "name:ru": "Георгиевский редут",
+    "name:uk": "Георгіївський редут",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.9836105,
+     46.916882
+    ]
+   },
+   "id": "way/283488610"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/283562327",
+    "addr:housenumber": "40",
+    "addr:street": "вулиця Князя Святослава",
+    "alt_name:uk": "Палац Грьодлів",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Палац Ґредлів",
+    "name:en": "The Groedel Castle",
+    "name:ru": "Дворец Гределей",
+    "name:uk": "Палац Ґредлів",
+    "start_date": "C19",
+    "wikidata": "Q16710772",
+    "wikipedia": "uk:Палац Гредлів"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.492356,
+     49.0248055
+    ]
+   },
+   "id": "way/283562327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/287914178",
+    "addr:city": "Збручанське",
+    "addr:postcode": "48745",
+    "historic": "castle",
+    "name": "Чорнокозинський замо",
+    "name:pl": "Zamek w Czarnokozińcach",
+    "name:uk": "Чорнокозинський замо",
+    "tourism": "attraction",
+    "wikidata": "Q12170560",
+    "wikipedia": "uk:Чорнокозинський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2820135,
+     48.6659715
+    ]
+   },
+   "id": "way/287914178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288899789",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.9931155,
+     46.914928
+    ]
+   },
+   "id": "way/288899789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289916713",
+    "addr:housenumber": "5",
+    "addr:street": "Замкова вулиця",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац князів Вишнівецьких",
+    "name:pl": "Pałac Wiśniowieckich",
+    "name:ru": "Дворец князей Вишневецких",
+    "name:uk": "Палац князів Вишневецьких",
+    "tourism": "attraction",
+    "wikidata": "Q4155880",
+    "wikipedia": "uk:Вишнівецький палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7387955,
+     49.899213
+    ]
+   },
+   "id": "way/289916713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290007127",
+    "building": "yes",
+    "historic": "palace",
+    "name": "Язловецький палац",
+    "name:uk": "Язловецький палац",
+    "wikidata": "Q21898112",
+    "wikipedia": "uk:Язловецький палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.438748,
+     48.957612
+    ]
+   },
+   "id": "way/290007127"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/292382305",
+    "addr:housenumber": "1",
+    "addr:postcode": "76000",
+    "addr:street": "Фортечний провулок",
+    "building": "yes",
+    "building:levels": "1",
+    "castle_type": "fortress",
+    "email": "bastionif@ukr.net",
+    "historic": "castle",
+    "material": "brick",
+    "name": "Бастіон Станіславівської фортеці",
+    "name:cs": "Bašta Stanislavovské pevnosti",
+    "name:en": "Bastion of Stanislaviv Fortress",
+    "name:pl": "Twierdza Stanisławów",
+    "name:ru": "Бастион Станиславовской крепости",
+    "name:uk": "Бастіон Станіславівськоі фортеці",
+    "opening_hours": "Mo-Fr 10:00-20:30; Sa-Su 10:00-19:00",
+    "phone": "+380 342 55 2535",
+    "start_date": "1662",
+    "tourism": "attraction",
+    "website": "http://bastion-if.com.ua/uk/",
+    "wheelchair": "limited",
+    "wikidata": "Q12157272",
+    "wikipedia": "uk:Станиславівська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7074725,
+     48.922549
+    ]
+   },
+   "id": "way/292382305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/292580898",
+    "addr:housenumber": "1-А",
+    "addr:street": "Центральна вулиця",
+    "building": "yes",
+    "castle_type": "palace",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.72837,
+     49.375474
+    ]
+   },
+   "id": "way/292580898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293818697",
+    "building": "palace",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Дворец Дюльбер",
+    "name:uk": "Палац Дюльбер",
+    "start_date": "1895..1897",
+    "wikidata": "Q4172238",
+    "wikipedia": "ru:Дюльбер"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.0959815,
+     44.4294405
+    ]
+   },
+   "id": "way/293818697"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294097895",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "castle",
+    "name": "Панський будинок Донець-Захаржевських 1805-1810 р.р",
+    "name:uk": "Панський будинок Донець-Захаржевських 1805-1810 р.р"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     37.38846,
+     50.0678645
+    ]
+   },
+   "id": "way/294097895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/295049374",
+    "historic": "castle",
+    "name": "Козацька залога XVII ст.",
+    "name:uk": "Козацька залога XVII ст."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.476006,
+     50.0589545
+    ]
+   },
+   "id": "way/295049374"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/303876646",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6197645,
+     44.493088
+    ]
+   },
+   "id": "way/303876646"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/303876656",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6072135,
+     44.5039845
+    ]
+   },
+   "id": "way/303876656"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307799277",
+    "access": "permissive",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Палац Потоцьких",
+    "name:en": "Potocki Castle",
+    "name:uk": "Палац Потоцьких",
+    "wikidata": "Q25403953",
+    "wikipedia": "uk:Раївський мисливський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.905353,
+     49.4305165
+    ]
+   },
+   "id": "way/307799277"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308714368",
+    "addr:housenumber": "27",
+    "addr:postcode": "78126",
+    "addr:street": "вулиця Грушевського",
+    "building": "yes",
+    "historic": "palace",
+    "old_name": "Палац Вітославських — Львових",
+    "old_name:pl": "Pałac Witosławskich w Czerniatyniu",
+    "tourism": "attraction",
+    "wikidata": "Q3280537",
+    "wikipedia": "uk:Палац Вітославських — Львових"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.448647,
+     48.659897
+    ]
+   },
+   "id": "way/308714368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308876740",
+    "addr:city": "Корсунь-Шевченківський",
+    "building": "yes",
+    "historic": "palace",
+    "museum": "history",
+    "name": "Палац садиби Лопухіних",
+    "name:pl": "Pałac Poniatowskiego w Korsuniu Szewczenkowskim",
+    "name:uk": "Палац садибиЛопухіних",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "start_date": "1782",
+    "tourism": "museum",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.2654125,
+     49.414781
+    ]
+   },
+   "id": "way/308876740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/318763287",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Садиба Курисів",
+    "name:ru": "Усадьба Курисов",
+    "name:uk": "Садиба Курисів"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.965061,
+     46.963987
+    ]
+   },
+   "id": "way/318763287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332333894",
+    "historic": "ruins",
+    "ruins": "castle",
+    "start_date": "1564"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8091395,
+     50.7240685
+    ]
+   },
+   "id": "way/332333894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332333896",
+    "historic": "ruins",
+    "ruins": "castle",
+    "start_date": "1564"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8099095,
+     50.722578
+    ]
+   },
+   "id": "way/332333896"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332333898",
+    "historic": "ruins",
+    "ruins": "castle",
+    "start_date": "1564"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.810725,
+     50.723642
+    ]
+   },
+   "id": "way/332333898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332337573",
+    "historic": "castle",
+    "name": "Олицький замок",
+    "name:en": "Olyka Castle",
+    "name:it": "Castello di Luc'k",
+    "name:pl": "Zamek Radziwiłłów",
+    "name:uk": "Олицький замок",
+    "opening_hours": "We-Su 10:00-18:00",
+    "wikidata": "Q2577195",
+    "wikipedia": "uk:Олицький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8096485,
+     50.723266
+    ]
+   },
+   "id": "way/332337573"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/335262942",
+    "addr:city": "Личківці",
+    "addr:postcode": "48253",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Замок (вілла) Тімельмана",
+    "name:pl": "Pałac Tymelmana",
+    "name:uk": "Замок (вілла) Тімельмана",
+    "tourism": "attraction",
+    "wikidata": "Q125536413",
+    "wikipedia": "uk:Житловий будинок (Личківці)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.147477,
+     49.146926
+    ]
+   },
+   "id": "way/335262942"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/345691558",
+    "building": "yes",
+    "building:levels": "8",
+    "historic": "castle",
+    "name": "Башта",
+    "name:pl": "Baszta",
+    "name:uk": "Башта"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.41126,
+     49.4366495
+    ]
+   },
+   "id": "way/345691558"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/345691561",
+    "building": "yes",
+    "building:levels": "3",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.412161,
+     49.4368875
+    ]
+   },
+   "id": "way/345691561"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/353391486",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "Турки,_Козаки",
+    "name": "Козацька Крепость",
+    "name:uk": "Козацька Крепость",
+    "natural": "grassland"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.0462315,
+     48.7725285
+    ]
+   },
+   "id": "way/353391486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/355793873",
+    "castle_type": "fortress",
+    "historic": "fort",
+    "name": "Фортеця Святої Єлисавети",
+    "name:de": "Fortress of Saint Elizabeth",
+    "name:en": "Fortress of Saint Elizabeth",
+    "name:es": "Fortaleza de Santa Isabel",
+    "name:fr": "Forteresse de Saint Elizabeth",
+    "name:it": "Fortezza di Santa Elisabetta",
+    "name:ka": "ციხე Saint Elizabeth",
+    "name:pl": "Twierdza św Elżbiety",
+    "name:tr": "Aziz Elizabeth Kalesi",
+    "name:uk": "Фортеця Святої Єлисавети",
+    "wikidata": "Q4240278",
+    "wikipedia": "uk:Фортеця святої Єлисавети"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.254358,
+     48.498211
+    ]
+   },
+   "id": "way/355793873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362593414",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац Фредрів-Шептицьких",
+    "name:pl": "Pałac w Bieńkowej Wiszni",
+    "name:uk": "Палац Фредрів-Шептицьких",
+    "start_date": "1835",
+    "wikidata": "Q16587003",
+    "wikipedia": "uk:Палац Фредрів-Шептицьких"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.4832135,
+     49.6674135
+    ]
+   },
+   "id": "way/362593414"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/363575888",
+    "addr:city": "Підзамочок",
+    "addr:street": "Замкова вулиця",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Замок у Підзамочку",
+    "name:uk": "Замок у Підзамочку"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3987595,
+     49.0793545
+    ]
+   },
+   "id": "way/363575888"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/363888112",
+    "addr:city": "Струсів",
+    "addr:housenumber": "32",
+    "addr:street": "вулиця Миру",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Графа Голуховського",
+    "name:pl": "Pałac Lanckorońskich w Strusowie",
+    "name:uk": "Палац Графа Голуховського",
+    "tourism": "attraction",
+    "wikidata": "Q25404637",
+    "wikipedia": "uk:Струсівський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6226695,
+     49.3400855
+    ]
+   },
+   "id": "way/363888112"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/363907634",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Замок князів Потоцьких",
+    "name:pl": "Pałac Potockich",
+    "name:uk": "Замок князів Потоцьких"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3402745,
+     48.9045395
+    ]
+   },
+   "id": "way/363907634"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/364575846",
+    "addr:city": "Поморяни",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Поморянський замок",
+    "name:uk": "Поморянський замок",
+    "tourism": "attraction",
+    "wikidata": "Q5244000",
+    "wikipedia": "uk:Поморянський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9385505,
+     49.629777
+    ]
+   },
+   "id": "way/364575846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/366083887",
+    "addr:city": "Дубно",
+    "addr:housenumber": "68",
+    "addr:street": "вулиця Данила Галицького",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Луцька брама",
+    "name:pl": "Brama Łucka",
+    "name:uk": "Луцька брама",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7338625,
+     50.4186605
+    ]
+   },
+   "id": "way/366083887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/369046194",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Замок Холоневських",
+    "name:uk": "Замок Холоневських",
+    "wikidata": "Q16689730",
+    "wikipedia": "uk:Іванівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.329167,
+     49.483026
+    ]
+   },
+   "id": "way/369046194"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/369146541",
+    "barrier": "gate",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Замкова брама",
+    "name:uk": "Замкова брама"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.2262365,
+     49.757994
+    ]
+   },
+   "id": "way/369146541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/369467923",
+    "access": "yes",
+    "alt_name": "Ожигівський замок",
+    "area": "yes",
+    "historic": "ruins",
+    "name": "Токівський замок;Токивской замок",
+    "name:uk": "Токівський замок;Токивской замок",
+    "ruins": "castle",
+    "start_date": "~1590s",
+    "tourism": "attraction",
+    "wikidata": "Q616423",
+    "wikipedia": "uk:Токівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.226563,
+     49.638772
+    ]
+   },
+   "id": "way/369467923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/370602079",
+    "abandoned:building": "yes",
+    "access": "no",
+    "historic": "castle",
+    "name": "Садиба-палац І.Г.Харитоненка",
+    "name:ru": "Усадьба-дворец Ивана Харитоненко",
+    "name:uk": "Садиба-палац І.Г.Харитоненка"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.907529,
+     51.0732205
+    ]
+   },
+   "id": "way/370602079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/370602080",
+    "access": "no",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Палац маєтку Лещинських",
+    "name:ru": "Дворец Лещинских",
+    "name:uk": "Палац маєтку Лещинських",
+    "wikimedia_commons": "File:Кияниця 2.JPG"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.907508,
+     51.0725795
+    ]
+   },
+   "id": "way/370602080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/371384653",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Замок Костянтина Острозького",
+    "name:en": "Starokostiantyniv Castle",
+    "name:pl": "Zamek w Starokonstantynowie",
+    "name:uk": "Замок Костянтина Острозького",
+    "opening_hours": "Tu-Su 08:00-12:00, 13:00-20:00",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.227298,
+     49.757905
+    ]
+   },
+   "id": "way/371384653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/376949777",
+    "addr:city": "Коропець",
+    "addr:postcode": "48370",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац графа Казиміра Бадені",
+    "name:pl": "Pałac Badenich",
+    "name:uk": "Палац графа Казиміра Бадені",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.180324,
+     48.930573
+    ]
+   },
+   "id": "way/376949777"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/377184789",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Чернелецький замок",
+    "name:uk": "Чернелецький замок",
+    "tourism": "attraction",
+    "wikidata": "Q12169883",
+    "wikipedia": "uk:Чернелицький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4309405,
+     48.812276
+    ]
+   },
+   "id": "way/377184789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379984922",
+    "area": "yes",
+    "historic": "ruins",
+    "name": "Руїни старозбаразької фортеці",
+    "name:uk": "Руїни старозбаразької фортеці",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q12157403",
+    "wikipedia": "uk:Старозбаразька фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.749582,
+     49.6578565
+    ]
+   },
+   "id": "way/379984922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/381815641",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Руїни Палацу Потоцьких",
+    "name:uk": "Руїни Палацу Потоцьких",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.403231,
+     50.465331
+    ]
+   },
+   "id": "way/381815641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/382893691",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Замок",
+    "name:uk": "Замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.417145,
+     47.904708
+    ]
+   },
+   "id": "way/382893691"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/393242200",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.0284745,
+     49.202932
+    ]
+   },
+   "id": "way/393242200"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403368897",
+    "addr:housenumber": "19",
+    "addr:postcode": "77411",
+    "addr:street": "вулиця Степана Бандери",
+    "building": "hospital",
+    "historic": "palace",
+    "name": "Обласний дитячий психоневрологічний санаторій",
+    "name:uk": "Обласний дитячий психоневрологічний санаторій",
+    "url": "https://ua.igotoworld.com/ua/poi_object/145534_dvorec-didushickogo.htm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.785451,
+     49.040848
+    ]
+   },
+   "id": "way/403368897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/40887647",
+    "addr:housename": "Палац Любомирських",
+    "addr:housenumber": "10",
+    "addr:postcode": "79008",
+    "addr:street": "площа Ринок",
+    "building": "palace",
+    "building:levels": "3",
+    "name": "Палац Любомирських",
+    "name:be": "Палац Любамірскіх",
+    "name:en": "Lubomirski Palace",
+    "name:pl": "Pałac Lubomirskich",
+    "name:uk": "Палац Любомирських",
+    "start_date": "1600",
+    "tourism": "attraction",
+    "wikidata": "Q1634318",
+    "wikipedia": "uk:Палац Любомирських (Львів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.033209,
+     49.8418475
+    ]
+   },
+   "id": "way/40887647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/416249578",
+    "building": "school",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Дворець Гіжицьких",
+    "name:uk": "Дворець Гіжицьких",
+    "tourism": "attraction",
+    "wikidata": "Q55778847",
+    "wikipedia": "uk:Палац Гіжицького у Новоселиці"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.257163,
+     49.6331575
+    ]
+   },
+   "id": "way/416249578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417192224",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Китайський будинок",
+    "name:uk": "Китайський будинок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.3987155,
+     49.7657865
+    ]
+   },
+   "id": "way/417192224"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417192226",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Яна Хоєцького",
+    "name:uk": "Палац Яна Хоєцького"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.398632,
+     49.7654675
+    ]
+   },
+   "id": "way/417192226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/428424636",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "middle_ages",
+    "name": "Хустський замок",
+    "name:en": "Khust castle",
+    "name:hu": "Huszti vár",
+    "name:ru": "Хустский замок",
+    "name:uk": "Хустський замок",
+    "ruins": "yes",
+    "start_date": "1090",
+    "wikidata": "Q722424",
+    "wikipedia": "uk:Хустський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.301316,
+     48.168116
+    ]
+   },
+   "id": "way/428424636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/428935283",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Буданівський замок",
+    "name:uk": "Буданівський замок",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.709232,
+     49.1614805
+    ]
+   },
+   "id": "way/428935283"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/433011668",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "http://www.kachanivka.in.ua",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Качанівський палац",
+    "name:uk": "Качанівський палац",
+    "source": "http://www.kachanivka.in.ua",
+    "tourism": "museum",
+    "wikidata": "Q798615",
+    "wikipedia": "uk:Національний історико-культурний заповідник «Качанівка»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.6552665,
+     50.8367195
+    ]
+   },
+   "id": "way/433011668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/439866830",
+    "barrier": "sally_port",
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "castle_type": "fortress",
+    "foot": "yes",
+    "historic": "castle",
+    "name": "В'їзна брама монастиря",
+    "name:uk": "В'їзна брама монастиря",
+    "start_date": "1704"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3297445,
+     49.942532
+    ]
+   },
+   "id": "way/439866830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/448836236",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "loc_name": "Бона",
+    "name": "Кременецький замок",
+    "name:pl": "Ruiny zamku królowej Bony",
+    "name:uk": "Кременецький замок",
+    "tourism": "attraction",
+    "wikidata": "Q691833",
+    "wikipedia": "uk:Кременецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7305895,
+     50.094833
+    ]
+   },
+   "id": "way/448836236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/448953254",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Бучацький замок",
+    "name:en": "Buchac Castle",
+    "name:pl": "Zamek w Buczaczu",
+    "name:uk": "Бучацький замок",
+    "tourism": "attraction",
+    "wikidata": "Q4100615",
+    "wikipedia": "uk:Бучацький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.391553,
+     49.0599535
+    ]
+   },
+   "id": "way/448953254"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/448959636",
+    "access": "customers",
+    "charge": "30 UAH",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Бережанський замок",
+    "name:en": "Berezhany Castle",
+    "name:es": "Castillo Berezhany",
+    "name:fr": "Château de Berejany",
+    "name:pl": "Zamek w Brzeżanach",
+    "name:uk": "Бережанський замок",
+    "opening_hours": "Mo-Su 09:00-17:00",
+    "tourism": "attraction",
+    "wikidata": "Q2629344",
+    "wikipedia": "uk:Бережанський замок",
+    "wikipedia:pl": "pl:Zamek w Brzeżanach"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.945058,
+     49.4461575
+    ]
+   },
+   "id": "way/448959636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/448968191",
+    "historic": "castle",
+    "name": "Язловецький замок",
+    "name:uk": "Язловецький замок",
+    "tourism": "attraction",
+    "wikidata": "Q12173405",
+    "wikipedia": "uk:Язловецький замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.440429,
+     48.957229
+    ]
+   },
+   "id": "way/448968191"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449436776",
+    "access": "no",
+    "building": "bunker",
+    "castle_type": "fortress",
+    "description": "Доступ закрыт (военная зона)",
+    "historic": "castle",
+    "name": "21-я береговая батарея (закрыто)",
+    "name:uk": "21-а берегова батарея"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.558041,
+     44.4912395
+    ]
+   },
+   "id": "way/449436776"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/454738583",
+    "alt_name": "Теремок",
+    "building": "ruins",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Садиба Кондратьєвих",
+    "name:en": "Kondratyev Manor",
+    "name:ru": "Усадьба Кондратьевых",
+    "name:uk": "Садиба Кондратьєвих",
+    "wikipedia": "uk:Теремок (Старе Село)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.81315,
+     50.819902
+    ]
+   },
+   "id": "way/454738583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/457631332",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Фортеця Переволочна XVII ст.",
+    "name:uk": "Фортеця Переволочна XVII ст.",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.051136,
+     48.852355
+    ]
+   },
+   "id": "way/457631332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/473821100",
+    "alt_name": "Палац Мерінга",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Староприлуцький палац",
+    "name:ru": "Староприлуцкий дворец",
+    "name:uk": "Староприлуцький палац",
+    "wikidata": "Q12157440",
+    "wikipedia": "uk:Староприлуцький палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.706522,
+     49.382496
+    ]
+   },
+   "id": "way/473821100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/474390112",
+    "building": "yes",
+    "castle_type": "palace",
+    "description": "https://in-vin.livejournal.com/46284.html",
+    "historic": "castle",
+    "name": "Палац Гойжевських",
+    "name:uk": "Палац Гойжевських"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6875965,
+     49.384733
+    ]
+   },
+   "id": "way/474390112"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493195990",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Палац Рум'янцева-Задунайського",
+    "name:uk": "Палац Рум'янцева-Задунайського",
+    "tourism": "attraction",
+    "wikidata": "Q12137534",
+    "wikipedia": "uk:Палац Рум'янцева-Задунайського (Вишеньки)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.0612925,
+     51.641391
+    ]
+   },
+   "id": "way/493195990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/500072560",
+    "access": "yes",
+    "historic": "ruins",
+    "name": "Губкiвський замок",
+    "name:uk": "Губкiвський замок",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0449615,
+     50.8258835
+    ]
+   },
+   "id": "way/500072560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/509022848",
+    "addr:housenumber": "8",
+    "addr:street": "майдан Незалежності",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац графа Бадени",
+    "name:en": "Badeni Palace",
+    "name:pl": "Pałac Badenich",
+    "name:uk": "Палац графа Бадені",
+    "roof:shape": "hipped",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.611407,
+     49.966139
+    ]
+   },
+   "id": "way/509022848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/511343110",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.4181215,
+     49.1729895
+    ]
+   },
+   "id": "way/511343110"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/520317119",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Маєток Ганських (Музей Бальзака)",
+    "name:pl": "Pałac Hańskich",
+    "name:uk": "Маєток Ганських (Музей Бальзака)",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "tourism": "museum",
+    "website": "https://balzac-museum.com/",
+    "wikidata": "Q4155882",
+    "wikipedia": "uk:Маєток Ганських"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.322963,
+     49.8025525
+    ]
+   },
+   "id": "way/520317119"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/535367156",
+    "alt_name": "Замок Канків",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Виноградівський замок",
+    "name:hu": "Kankó-vár romjai",
+    "name:uk": "Виноградівський замок",
+    "old_name:hu": "Ugocsavár romjai",
+    "ruins": "yes",
+    "start_date": "C14",
+    "wikidata": "Q4212501",
+    "wikipedia": "uk:Виноградівський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.049991,
+     48.140913
+    ]
+   },
+   "id": "way/535367156"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539003965",
+    "addr:housenumber": "6",
+    "addr:street": "Житомирська вулиця",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац Терещенків-Уварових",
+    "name:uk": "Палац Терещенків-Уварових"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2619435,
+     50.028879
+    ]
+   },
+   "id": "way/539003965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/544242553",
+    "addr:housenumber": "1",
+    "addr:street": "Привокзальна вулиця",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац адмірала Чихачова",
+    "name:uk": "Палац адмірала Чихачова",
+    "wikidata": "Q25436125",
+    "wikipedia": "uk:Палац Чихачова в Митках"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7549655,
+     48.9789205
+    ]
+   },
+   "id": "way/544242553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551185217",
+    "castle_type": "fortification",
+    "historic": "ruins",
+    "name": "Английский редут Виктория 1854г",
+    "name:uk": "Англійська редут Вікторія 1854г",
+    "tourism": "viewpoint"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.573622,
+     44.5884605
+    ]
+   },
+   "id": "way/551185217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/565939624",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Кириллівська фортеця",
+    "name:uk": "Кириллівська фортеця"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2753345,
+     47.3397475
+    ]
+   },
+   "id": "way/565939624"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/608754602",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Іполита Младзяновського",
+    "name:uk": "Палац Іполита Младзяновського",
+    "wikimedia_commons": "File:Pałac w Tynnych.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.780646,
+     51.1627225
+    ]
+   },
+   "id": "way/608754602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/62805186",
+    "addr:housenumber": "1",
+    "addr:postcode": "01001",
+    "addr:street": "алея Героїв Небесної Сотні",
+    "amenity": "arts_centre",
+    "building": "yes",
+    "building:colour": "#FDE910",
+    "building:levels": "4",
+    "building:material": "brick",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Міжнародний центр культури і мистецтв",
+    "name:de": "Oktober-Palast",
+    "name:en": "October Palace",
+    "name:ja": "十月宮殿",
+    "name:ml": "ഒക്ടോബർ കൊട്ടാരം",
+    "name:ru": "Октябрьский дворец",
+    "name:uk": "Міжнародний центр культури і мистецтв",
+    "opening_hours": "Mo-Su 11:00-19:00",
+    "phone": "+380 44 223 0283",
+    "roof:colour": "#ADACA9",
+    "roof:material": "metal",
+    "website": "https://icca.kiev.ua/",
+    "wikidata": "Q4333119",
+    "wikipedia": "uk:Міжнародний центр культури і мистецтв Федерації профспілок України"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5278355,
+     50.4498665
+    ]
+   },
+   "id": "way/62805186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/633707797",
+    "access": "customers",
+    "addr:housenumber": "1-А",
+    "castle_type": "fortress",
+    "description": "Пам'ятка архітектури національного значення",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Замок Любарта",
+    "name:be": "Замак Любарта",
+    "name:be-tarask": "Замак Любарта",
+    "name:de": "Liubartas-Burg",
+    "name:en": "Lubart's Castle",
+    "name:es": "Castillo de Lubart",
+    "name:it": "Castello di Lubart",
+    "name:ka": "ლუბარტის ციხესიმაგრე",
+    "name:lt": "Liubarto pilis",
+    "name:lv": "Ļubarta pils",
+    "name:mk": "Лубартов замок",
+    "name:pl": "Lubarta Zamek",
+    "name:sq": "Kështjella e Lubartit",
+    "name:uk": "Замок Любарта",
+    "name:zh": "魯巴特城堡",
+    "ref": "75",
+    "start_date": "late C13",
+    "tourism": "yes",
+    "wikidata": "Q1866166",
+    "wikipedia": "uk:Замок Любарта"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3233615,
+     50.7388765
+    ]
+   },
+   "id": "way/633707797"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/633707798",
+    "historic": "castle",
+    "name": "Окільний замок",
+    "name:pl": "Przedzamcze",
+    "name:uk": "Окільний замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.321899,
+     50.7377955
+    ]
+   },
+   "id": "way/633707798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/633863898",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Середній замок",
+    "name:hu": "Középső vár",
+    "name:uk": "Середній замок",
+    "roof:colour": "red"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.687397,
+     48.4314655
+    ]
+   },
+   "id": "way/633863898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/633863899",
+    "building": "castle",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Цитадель",
+    "name:hu": "Fellegvár",
+    "name:uk": "Цитадель",
+    "roof:colour": "red"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.6872205,
+     48.43207
+    ]
+   },
+   "id": "way/633863899"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/634315189",
+    "historic": "castle",
+    "name": "Клеванський замок",
+    "name:uk": "Клеванський замок",
+    "wikidata": "Q12110395",
+    "wikipedia": "uk:Клеванський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.966737,
+     50.742191
+    ]
+   },
+   "id": "way/634315189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/634352861",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Києво-Печерська цитадель",
+    "name:de": "Zitadelle Kyjiw",
+    "name:uk": "Києво-Печерська цитадель",
+    "wikipedia": "https://uk.wikipedia.org/wiki/%D0%A6%D0%B8%D1%82%D0%B0%D0%B4%D0%B5%D0%BB%D1%8C_(%D0%9A%D0%B8%D1%97%D0%B2)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.5572505,
+     50.4340605
+    ]
+   },
+   "id": "way/634352861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/687540523",
+    "addr:housenumber": "4",
+    "addr:street": "вулиця Острів Коцюбинського",
+    "alt_name": "Корсунь-Шевченківський замок",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/71-225-0003_%D0%91%D1%80%D0%B0%D0%BC%D0%B0%2C_%D0%BC._%D0%9A%D0%BE%D1%80%D1%81%D1%83%D0%BD%D1%8C-%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_IMG_0289.jpg",
+    "name": "В'їздна брама",
+    "name:uk": "В'їздна брама"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.2655095,
+     49.41591
+    ]
+   },
+   "id": "way/687540523"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/696728769",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Козібродських",
+    "name:uk": "Палац Козібродських"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6906925,
+     49.245326
+    ]
+   },
+   "id": "way/696728769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/697774349",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Маєток графа Сцибор Мархоцького",
+    "name:uk": "Маєток графа Сцибор Мархоцького"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.1123155,
+     48.7994185
+    ]
+   },
+   "id": "way/697774349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/706903495",
+    "building": "ruins",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Садиба Зборомірскіх",
+    "name:en": "Zboromirsky Manor",
+    "name:ru": "Усадьба Зборомирских",
+    "name:uk": "Садиба Зборомірскіх"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.8115055,
+     50.819649
+    ]
+   },
+   "id": "way/706903495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/737024481",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Замок-палац Свейковських",
+    "name:uk": "Замок-палац Свейковських",
+    "wikidata": "Q20096183",
+    "wikipedia": "uk:Шпиківський замок-палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.5686465,
+     48.7824505
+    ]
+   },
+   "id": "way/737024481"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/739049168",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Збрижський замок",
+    "name:uk": "Збрижський замок",
+    "ruins": "yes",
+    "wikimedia_commons": "File:Руїни замку в с.Збриж.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.196456,
+     48.916484
+    ]
+   },
+   "id": "way/739049168"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/741307357",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Палац князів Острозьких",
+    "name:uk": "Палац князів Острозьких"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7484715,
+     50.4188215
+    ]
+   },
+   "id": "way/741307357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/741307378",
+    "addr:postcode": "35600",
+    "addr:street": "Замкова вулиця",
+    "building": "yes",
+    "height": "9",
+    "historic": "castle",
+    "name": "Палац князів Любомирських",
+    "name:uk": "Палац князів Любомирських",
+    "roof:shape": "hipped"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.74842,
+     50.420321
+    ]
+   },
+   "id": "way/741307378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/741307380",
+    "historic": "castle",
+    "name": "Дубенський замок",
+    "name:pl": "Zamek w Dubnie",
+    "name:uk": "Дубенський замок",
+    "wikidata": "Q2658050",
+    "wikipedia": "uk:Дубенський замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.748073,
+     50.4195005
+    ]
+   },
+   "id": "way/741307380"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/786457563",
+    "addr:housenumber": "1-А",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Орловських",
+    "name:fr": "Palais Orlowski",
+    "name:uk": "Палац Орловських",
+    "wikidata": "Q16587051",
+    "wikipedia": "uk:Палац Орловських (Маліївці)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.998203,
+     48.9931235
+    ]
+   },
+   "id": "way/786457563"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/791931657",
+    "historic": "ruins",
+    "opening_hours": "24/7",
+    "ruins": "castle",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.1317825,
+     48.1589325
+    ]
+   },
+   "id": "way/791931657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/813363475",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.6773535,
+     50.185858
+    ]
+   },
+   "id": "way/813363475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/823133555",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Маєток фон Мекк",
+    "name:uk": "Маєток фон Мекк",
+    "wikidata": "Q12150129",
+    "wikipedia": "Маєток фон Мекк (Копилів)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.891747,
+     50.408962
+    ]
+   },
+   "id": "way/823133555"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/831296353",
+    "addr:street": "вулиця Графа Львова",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Вітославських-Львових",
+    "name:uk": "Палац Вітославських-Львових"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.913291,
+     49.046322
+    ]
+   },
+   "id": "way/831296353"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/842122067",
+    "historic": "ruins",
+    "name": "Залишки фортеці Звягель",
+    "name:en": "Remains of Zviahel Fortress",
+    "name:uk": "Залишки фортеці Звягель",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6240305,
+     50.593288
+    ]
+   },
+   "id": "way/842122067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/844076295",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Садиба Мазаракі",
+    "name:uk": "Садиба Мазаракі"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.3752955,
+     49.832434
+    ]
+   },
+   "id": "way/844076295"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/878199492",
+    "alt_name": "Панський будинок",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Отто і Лізи Ґольднер",
+    "name:uk": "Палац Отто і Лізи Ґольднер",
+    "start_date": "1876",
+    "wikimedia_commons": "File:Хлівище Палац Отто і Лізи Гольдер.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.640218,
+     48.479261
+    ]
+   },
+   "id": "way/878199492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/897194879",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Балів",
+    "name:de": "Schloss der Familie Bal",
+    "name:en": "Bal's Palace",
+    "name:uk": "Палац Балів",
+    "tourism": "attraction",
+    "wikipedia": "uk:Палац Балів"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6261625,
+     49.5961775
+    ]
+   },
+   "id": "way/897194879"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/899424769",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Китайський палац",
+    "name:uk": "Китайський палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.906462,
+     49.8016285
+    ]
+   },
+   "id": "way/899424769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913618715",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Товкача",
+    "name:uk": "Палац Товкача",
+    "start_date": "1887",
+    "wikimedia_commons": "File:Соснівка, палац Товкача.jpg",
+    "wikipedia": "uk:Палац Товкачів у Соснівці"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.725951,
+     49.11835
+    ]
+   },
+   "id": "way/913618715"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/923818600",
+    "historic": "castle",
+    "int_name": "Kalamita",
+    "name": "Каламита",
+    "name:uk": "Каламіта",
+    "place": "locality",
+    "tourism": "attraction",
+    "wikidata": "Q19660003",
+    "wikipedia": "ru:Каламита"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.609018,
+     44.602926
+    ]
+   },
+   "id": "way/923818600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/942148243",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.112426,
+     46.610136
+    ]
+   },
+   "id": "way/942148243"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/942867306",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Новинських",
+    "name:uk": "Палац Новинських",
+    "wikipedia": "uk:Палац Новинських"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.437128,
+     49.159386
+    ]
+   },
+   "id": "way/942867306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/943184764",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Плятнера",
+    "name:uk": "Палац Плятнера",
+    "wikidata": "Q28704192",
+    "wikipedia": "uk:Палац Плятнера"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.913831,
+     48.978848
+    ]
+   },
+   "id": "way/943184764"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96930384",
+    "castle_type": "fortress",
+    "embankment": "yes",
+    "historic": "castle",
+    "layer": "-1",
+    "man_made": "embankment",
+    "name": "Перекопская крепость",
+    "name:en": "Perekop fortress",
+    "name:ru": "Перекопская крепость",
+    "name:uk": "Перекопська фортеця",
+    "source": "Bing",
+    "wikidata": "Q4350408",
+    "wikipedia": "uk:Перекопська фортеця",
+    "wikipedia:ru": "Перекопская крепость"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6914565,
+     46.147381
+    ]
+   },
+   "id": "way/96930384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/973443496",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "БТШ",
+    "name:uk": "БТШ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5106065,
+     50.1242035
+    ]
+   },
+   "id": "way/973443496"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/987799314",
+    "historic": "ruins",
+    "name": "Високий замок",
+    "ruins": "castle",
+    "wikidata": "Q2623848",
+    "wikipedia": "uk:Високий замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0382735,
+     49.8478275
+    ]
+   },
+   "id": "way/987799314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/988833906",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Генуэзская усадьба 15 века Локо Чимбали"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.621484,
+     44.5499615
+    ]
+   },
+   "id": "way/988833906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/996850398",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Замчище Богдана Хмельницького",
+    "name:uk": "Замчище Богдана Хмельницького",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.5568195,
+     49.0948375
+    ]
+   },
+   "id": "way/996850398"
+  }
+ ]
+}

@@ -1,0 +1,3376 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:48Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13004784743",
+    "access": "yes",
+    "castle_type": "fortress",
+    "description": "Tyske skyttegrave anlagt i 1942",
+    "historic": "castle",
+    "name": "Tyske skyttegrave",
+    "website": "https://naturstyrelsen.dk/find-et-naturomraade/naturguider/soehoejlandet-og-oestjylland/gludsted-plantage/oplevelser"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.381196,
+     56.088196
+    ]
+   },
+   "id": "node/13004784743"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13791045589",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.056132,
+     55.113342
+    ]
+   },
+   "id": "node/13791045589"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8241596873",
+    "historic": "ruins",
+    "name": "Sandgravvold",
+    "note": "voldsted",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.907749,
+     56.128786
+    ]
+   },
+   "id": "node/8241596873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1494265",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vallø Slot",
+    "type": "multipolygon",
+    "website": "https://valloe-stift.dk/",
+    "wikidata": "Q1486211"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2111865,
+     55.402446
+    ]
+   },
+   "id": "relation/1494265"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1512966",
+    "bike_friend": "yes",
+    "building": "yes",
+    "castle_type": "stately",
+    "charge": "135 DKK",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Koldinghus",
+    "name:eu": "Koldinghus gaztelua",
+    "name:uk": "Кольдінгхус",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://denkongeligesamling.dk/koldinghus/",
+    "wheelchair": "yes",
+    "wikidata": "Q3347392",
+    "wikipedia": "da:Koldinghus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4742575,
+     55.491447
+    ]
+   },
+   "id": "relation/1512966"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1588209",
+    "alt_name": "Elsinore",
+    "building": "castle",
+    "castle_type": "defensive",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "http://whc.unesco.org/en/list/696",
+    "historic": "castle",
+    "name": "Kronborg",
+    "name:ar": "قلعة كرونبورغ",
+    "name:be": "Замак Кронбарг",
+    "name:br": "Kastell Kronborg",
+    "name:ca": "Castell de Kronborg",
+    "name:da": "Kronborg",
+    "name:de": "Schloss Kronborg",
+    "name:el": "Κάστρο Κρόνμποργκ",
+    "name:en": "Kronborg Castle",
+    "name:eo": "Kastelo de Kronborg",
+    "name:es": "Castillo de Kronborg",
+    "name:et": "Kronborgi loss",
+    "name:eu": "Kronborg gaztelua",
+    "name:fi": "Kronborgin linna",
+    "name:fr": "Château de Kronborg",
+    "name:gl": "Castelo de Kronborg",
+    "name:he": "טירת קרונבורג",
+    "name:hr": "Dvorac Kronborg",
+    "name:is": "Krónborgarhöll",
+    "name:ja": "クロンボー城",
+    "name:ka": "კრონბორგი",
+    "name:ko": "크론보르 성",
+    "name:lt": "Kronborgas",
+    "name:nn": "Kronborg slott",
+    "name:no": "Kronborg slott",
+    "name:pt": "Castelo de Kronborg",
+    "name:ro": "Castelul Kronborg",
+    "name:ru": "Кронборг",
+    "name:sh": "Dvorac Kronborg",
+    "name:sk": "Zámok Kronborg",
+    "name:sr": "Кронборг",
+    "name:th": "ปราสาทครอนบอรย์",
+    "name:uk": "Кронборг",
+    "name:vi": "Lâu đài Kronborg",
+    "name:zh": "克隆堡",
+    "ref:whc": "696",
+    "type": "multipolygon",
+    "whc:criteria": "(iv)",
+    "whc:inscription_date": "2000",
+    "wikidata": "Q189358",
+    "wikimedia_commons": "File:Kronborg_01.jpg",
+    "wikipedia": "da:Kronborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.621716,
+     56.0390115
+    ]
+   },
+   "id": "relation/1588209"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1649830",
+    "alt_name": "Holsteinborg Slot",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Holsteinborg Gods",
+    "type": "multipolygon",
+    "wikidata": "Q10525521",
+    "wikipedia": "da:Holsteinborg Gods"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.464232,
+     55.214541
+    ]
+   },
+   "id": "relation/1649830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1715061",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Boller Slot",
+    "type": "multipolygon",
+    "wikidata": "Q12304062",
+    "wikipedia": "da:Boller"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8969085,
+     55.8378045
+    ]
+   },
+   "id": "relation/1715061"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20426380",
+    "castle": "ruins",
+    "historic": "castle",
+    "leisure": "park",
+    "name": "Vordingborg Slotsruin",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "limited",
+    "wikidata": "Q1014431",
+    "wikipedia": "da:Vordingborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9112525,
+     55.006668
+    ]
+   },
+   "id": "relation/20426380"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2068313",
+    "building": "yes",
+    "building:colour": "#fffff8",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "height": "11",
+    "historic": "castle",
+    "name": "Odense Slot",
+    "roof:colour": "#a9593e",
+    "roof:height": "4",
+    "roof:material": "roof_tiles",
+    "roof:shape": "gabled",
+    "type": "multipolygon",
+    "wikidata": "Q3432878",
+    "wikipedia": "da:Odense Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.386557,
+     55.3990215
+    ]
+   },
+   "id": "relation/2068313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21090583",
+    "demolished": "yes",
+    "historic": "castle",
+    "name": "Tønderhus",
+    "site": "castle",
+    "tourism": "attraction",
+    "type": "site",
+    "wikidata": "Q19393707"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.866649,
+     54.932254
+    ]
+   },
+   "id": "relation/21090583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2350230",
+    "building": "yes",
+    "fvst:navnelbnr": "46845",
+    "historic": "castle",
+    "name": "Rosenholm Slot",
+    "ref:DK:cvr": "21165190",
+    "ref:DK:cvr:pnummer": "1005094417",
+    "type": "multipolygon",
+    "website": "https://rosenholm.dk/",
+    "wikidata": "Q955201",
+    "wikipedia": "da:Rosenholm Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3308945,
+     56.333275
+    ]
+   },
+   "id": "relation/2350230"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2415351",
+    "building": "yes",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "fvst:navnelbnr": "974090",
+    "historic": "castle",
+    "name": "Sønderborg Slot",
+    "name:de": "Schloss Sonderburg",
+    "opening_hours": "PH 10:00-16:00; Jun-Sep 10:00-17:00; Apr,May,Oct Tu-Su 10:00-16:00; Nov-Mar Tu-Su 10:00-16:00; week 07-08 10:00-16:00; week 42 10:00-16:00; easter -6 days-easter +1 day 10:00-16:00; Dec 25-Dec 31 10:00-16:00",
+    "phone": "+4565370807",
+    "ref:DK:cvr": "30008731",
+    "ref:DK:cvr:pnummer": "1003321434",
+    "toilets:wheelchair": "yes",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://msj.dk/soenderborg-slot/",
+    "wheelchair": "yes",
+    "wheelchair:description": "Elevator inside",
+    "wikidata": "Q473434",
+    "wikipedia": "da:Sønderborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.783929,
+     54.9068895
+    ]
+   },
+   "id": "relation/2415351"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/55955",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Frederiksberg Slot",
+    "name:etymology:wikidata": "Q161059",
+    "old_name": "Friederichsberg",
+    "type": "multipolygon",
+    "wikidata": "Q665954",
+    "wikipedia": "da:Frederiksberg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5252685,
+     55.671834
+    ]
+   },
+   "id": "relation/55955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5614680",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Rohden",
+    "type": "multipolygon",
+    "wikidata": "Q12333680",
+    "wikipedia": "da:Rohden"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7369235,
+     55.7026005
+    ]
+   },
+   "id": "relation/5614680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653041",
+    "alt_name": "Einsidelsborg",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Egebjerggaard",
+    "type": "multipolygon",
+    "wikidata": "Q12309422",
+    "wikipedia": "da:Egebjerggård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3486025,
+     55.602015
+    ]
+   },
+   "id": "relation/5653041"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653042",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Kørup",
+    "type": "multipolygon",
+    "wikidata": "Q12323471",
+    "wikipedia": "da:Kørup (Krogsbølle Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.321539,
+     55.5794785
+    ]
+   },
+   "id": "relation/5653042"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653043",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sparretorn",
+    "type": "multipolygon",
+    "wikidata": "Q12336598",
+    "wikipedia": "da:Sparretorn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.795351,
+     55.4326265
+    ]
+   },
+   "id": "relation/5653043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653264",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Rathlousdal",
+    "type": "multipolygon",
+    "wikidata": "Q12332970",
+    "wikipedia": "da:Rathlousdal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.124414,
+     55.9649145
+    ]
+   },
+   "id": "relation/5653264"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653293",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Skaføgaard",
+    "type": "multipolygon",
+    "wikidata": "Q12335489",
+    "wikipedia": "da:Skaføgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4094245,
+     56.3690135
+    ]
+   },
+   "id": "relation/5653293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5653305",
+    "building": "castle",
+    "castle_type": "manor",
+    "dog": "outside",
+    "fee": "yes",
+    "historic": "castle",
+    "int_name": "Spottrup Castle",
+    "name": "Spøttrup",
+    "name:de": "Burg Spøttrup",
+    "name:sv": "Spøttrup",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.spottrupborg.dk/",
+    "wikidata": "Q643731",
+    "wikipedia": "da:Spøttrup Borg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7826425,
+     56.63964
+    ]
+   },
+   "id": "relation/5653305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5711987",
+    "building": "public",
+    "building:architecture": "dutch renaissance",
+    "building:colour": "#c3793b",
+    "building:condition": "restored",
+    "building:material": "brick",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Frederiksborg Slot",
+    "name:af": "Frederiksborg-paleis",
+    "name:ar": "قلعة فريدريكسبورغ",
+    "name:be": "Замак Фрэдэрыксборг",
+    "name:br": "Kastell Frederiksborg",
+    "name:ca": "Castell de Frederiksborg",
+    "name:cs": "Frederiksborg",
+    "name:de": "Schloss Frederiksborg",
+    "name:en": "Frederiksborg Palace",
+    "name:es": "Castillo de Frederiksborg",
+    "name:et": "Frederiksborgi loss",
+    "name:eu": "Frederiksborg gaztelua",
+    "name:fi": "Frederiksborgin linna",
+    "name:fr": "Château de Frederiksborg",
+    "name:gl": "Castelo de Frederiksborg",
+    "name:hu": "Frederiksborg kastély",
+    "name:it": "Castello di Frederiksborg",
+    "name:ja": "フレデリクスボー城",
+    "name:nl": "Slot Frederiksborg",
+    "name:no": "Frederiksborg slott",
+    "name:pl": "Zamek Frederiksborg",
+    "name:pt": "Palácio de Frederiksborg",
+    "name:ro": "Palatul Frederiksborg",
+    "name:ru": "Фредериксборг",
+    "name:sv": "Frederiksborgs slott",
+    "name:uk": "Фредеріксборг",
+    "name:vi": "Lâu đài Frederiksborg",
+    "name:zh": "菲特烈堡",
+    "old_name": "Hillerødsholm",
+    "roof:colour": "#b4dec8",
+    "roof:material": "copper",
+    "start_date": "1600..1625",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.slke.dk/ejendomme/drift-af-slotte-og-haver/liste-over-ejendomme/frederiksborg-slot/",
+    "wikidata": "Q226103",
+    "wikipedia": "da:Frederiksborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3012275,
+     55.935054
+    ]
+   },
+   "id": "relation/5711987"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8788914",
+    "alt_name": "Areskov Slot",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Arreskov",
+    "type": "multipolygon",
+    "wikidata": "Q10418434",
+    "wikipedia": "da:Arreskov"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3149685,
+     55.1642885
+    ]
+   },
+   "id": "relation/8788914"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/100832845",
+    "building": "manor",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Bygholm",
+    "website": "https://www.scandichotels.com/Hotels/Denmark/Horsens/Scandic-Bygholm-Park/",
+    "wikidata": "Q5004090",
+    "wikipedia": "da:Bygholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8256575,
+     55.8650205
+    ]
+   },
+   "id": "way/100832845"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/101221870",
+    "alt_name": "Sostrup",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sostrup Slot",
+    "wikidata": "Q12336528",
+    "wikipedia": "da:Sostrup Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8242345,
+     56.497841
+    ]
+   },
+   "id": "way/101221870"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/103906566",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Barritskov",
+    "wikidata": "Q12302937",
+    "wikipedia": "da:Barritskov"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.917143,
+     55.706065
+    ]
+   },
+   "id": "way/103906566"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/103963362",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vilhelmsborg",
+    "wikidata": "Q12341054",
+    "wikipedia": "da:Vilhelmsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1890435,
+     56.068372
+    ]
+   },
+   "id": "way/103963362"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/104651659",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Brattingsborg",
+    "seamark:fortified_structure:category": "castle",
+    "seamark:type": "fortified_structure"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.585493,
+     55.782585
+    ]
+   },
+   "id": "way/104651659"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/105376067",
+    "building": "yes",
+    "castle_type": "stately",
+    "description": "Gjorslev, Dänemarks ältester Burganlage. Schloss Gjorslev",
+    "historic": "castle",
+    "name": "Gjorslev Slot",
+    "website": "https://gjorslev.dk/",
+    "wikidata": "Q5566054",
+    "wikimedia_commons": "Category:Gjorslev",
+    "wikipedia": "da:Gjorslev"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.378208,
+     55.3545405
+    ]
+   },
+   "id": "way/105376067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/105710021",
+    "building": "yes",
+    "fvst:name": "Knight Operating Company",
+    "fvst:navnelbnr": "1488668",
+    "historic": "castle",
+    "name": "Liselund Ny Slot",
+    "operator": "Knight Operating Company",
+    "ref:DK:cvr": "45484475",
+    "ref:DK:cvr:pnummer": "1031178343",
+    "tourism": "hotel",
+    "website": "https://www.liselundslot.dk/",
+    "wikidata": "Q17583625",
+    "wikimedia_commons": "Category:Liselund Ny Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.521672,
+     55.000171
+    ]
+   },
+   "id": "way/105710021"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/105993247",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Staldgården",
+    "wikidata": "Q12336816",
+    "wikipedia": "da:Staldgården"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.476689,
+     55.491056
+    ]
+   },
+   "id": "way/105993247"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/113766469",
+    "building": "castle",
+    "castle_type": "defensive",
+    "contact:email": "nyborgslot@ostfynsmuseer.dk",
+    "fee": "DKK 55",
+    "historic": "castle",
+    "name": "Nyborg Slot",
+    "name:de": "Schloss Nyborg",
+    "name:no": "Nyborg slott",
+    "name:uk": "Нюборг (фортеця)",
+    "phone": "+45 65310207",
+    "tourism": "museum",
+    "website": "https://www.nyborgslot.dk/",
+    "wikidata": "Q491297",
+    "wikimedia_commons": "File:Nyborg_Castle.jpg",
+    "wikipedia": "da:Nyborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7867485,
+     55.3127265
+    ]
+   },
+   "id": "way/113766469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114441174",
+    "alt_name": "Østruplund",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Østrupgaard",
+    "wikidata": "Q12342163",
+    "wikipedia": "da:Østrupgård (Østrup Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.418969,
+     55.4945225
+    ]
+   },
+   "id": "way/114441174"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114465476",
+    "building": "yes",
+    "building:colour": "#DB6C51",
+    "building:levels": "2",
+    "historic": "castle",
+    "name": "Tranekær Slot",
+    "roof:colour": "#BD907E",
+    "roof:shape": "gabled",
+    "wikidata": "Q23734815",
+    "wikipedia": "da:Tranekær Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.856009,
+     55.001646
+    ]
+   },
+   "id": "way/114465476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/120403157",
+    "building": "yes",
+    "historic": "castle",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7548215,
+     55.270406
+    ]
+   },
+   "id": "way/120403157"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/128227603",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Juelsberg",
+    "wikidata": "Q12320402",
+    "wikipedia": "da:Juelsberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.763951,
+     55.3417525
+    ]
+   },
+   "id": "way/128227603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/128231482",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Risinge",
+    "wikidata": "Q12333574",
+    "wikipedia": "da:Risinge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.712884,
+     55.410614
+    ]
+   },
+   "id": "way/128231482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/128233262",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Rørbæk",
+    "wikidata": "Q12334203",
+    "wikipedia": "da:Rørbæk (Flødstrup Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.670391,
+     55.4048835
+    ]
+   },
+   "id": "way/128233262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129016685",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sanderumgaard",
+    "wikidata": "Q12334501",
+    "wikipedia": "da:Sanderumgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.532716,
+     55.3528455
+    ]
+   },
+   "id": "way/129016685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129020628",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Fraugdegård",
+    "wikidata": "Q12312238",
+    "wikipedia": "da:Fraugdegård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.498447,
+     55.352297
+    ]
+   },
+   "id": "way/129020628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129793810",
+    "bike_friend": "yes",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hollufgård",
+    "wikidata": "Q12317104",
+    "wikipedia": "da:Hollufgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4412725,
+     55.3544755
+    ]
+   },
+   "id": "way/129793810"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/130414889",
+    "building": "castle",
+    "castle_type": "stately",
+    "fvst:name": "HVEDHOLM SLOT",
+    "fvst:navnelbnr": "79884",
+    "historic": "castle",
+    "name": "Hvedholm",
+    "ref:DK:cvr": "79178012",
+    "ref:DK:cvr:pnummer": "1002573879",
+    "wikidata": "Q1858376",
+    "wikipedia": "da:Hvedholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.19166,
+     55.105325
+    ]
+   },
+   "id": "way/130414889"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145591808",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Billeshave",
+    "wikidata": "Q12303454",
+    "wikipedia": "da:Billeshave"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.8027655,
+     55.5364295
+    ]
+   },
+   "id": "way/145591808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/147727879",
+    "historic": "ruins",
+    "name": "Dronningholm Slotsruin",
+    "opening_hours": "24/7",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q12308988",
+    "wikipedia": "da:Dronningholm Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.056867,
+     55.970301
+    ]
+   },
+   "id": "way/147727879"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/151644156",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Badstueslottet",
+    "name:en": "Bath House Castle",
+    "name:ru": "Купаленный замок",
+    "roof:shape": "gabled",
+    "wikidata": "Q83638694",
+    "wikimedia_commons": "Category:Badstueslottet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3011605,
+     55.9390385
+    ]
+   },
+   "id": "way/151644156"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154547849",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Valdemars Slot",
+    "name:etymology:wikidata": "Q391053",
+    "ref:DK:cvr": "33954530",
+    "ref:DK:cvr:pnummer": "1017159360",
+    "website": "https://valdemarsslot.dk/",
+    "wikidata": "Q1785445",
+    "wikipedia": "da:Valdemars Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.653061,
+     55.022327
+    ]
+   },
+   "id": "way/154547849"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/156291613",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Søbygård",
+    "start_date": "1580",
+    "website": "https://www.danskeherregaarde.dk/nutid/soebygaard-aeroe",
+    "wikidata": "Q12004718",
+    "wikipedia": "da:Søbygård (Ærø Kommune)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.282308,
+     54.91918
+    ]
+   },
+   "id": "way/156291613"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167308117",
+    "building": "yes",
+    "building:levels": "2",
+    "cost": "DKK 50",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Selsø Slot",
+    "opening_hours": "Tu-Su 11:00-16:00",
+    "phone": "+45 52172060",
+    "tourism": "museum",
+    "website": "https://www.selsoe.dk/",
+    "wikidata": "Q12334963",
+    "wikipedia": "da:Selsø"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.010914,
+     55.741062
+    ]
+   },
+   "id": "way/167308117"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/168706412",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hofmansgave",
+    "website": "https://www.hofmansgave.dk/default.aspx",
+    "wikidata": "Q12316989",
+    "wikipedia": "da:Hofmansgave"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.482562,
+     55.5375555
+    ]
+   },
+   "id": "way/168706412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171254330",
+    "building": "yes",
+    "building:material": "brick",
+    "castle_type": "manor",
+    "fee": "yes",
+    "fvst:navnelbnr": "39579",
+    "historic": "castle",
+    "name": "Gammel Estrup",
+    "ref:DK:cvr": "58247618",
+    "ref:DK:cvr:pnummer": "1002076895",
+    "tourism": "museum",
+    "website": "https://www.gammelestrup.dk/",
+    "wikidata": "Q787105",
+    "wikipedia": "da:Gammel Estrup"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3445355,
+     56.4379235
+    ]
+   },
+   "id": "way/171254330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171763136",
+    "description": "Opført ca 1190 og ødelagt antageligt 1259",
+    "historic": "ruins",
+    "name": "Lilleborg",
+    "ruins": "castle",
+    "wikidata": "Q1426598",
+    "wikimedia_commons": "Category:Lilleborg",
+    "wikipedia": "da:Lilleborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.897037,
+     55.118775
+    ]
+   },
+   "id": "way/171763136"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/174996982",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Katholm",
+    "wikidata": "Q2969465",
+    "wikipedia": "da:Katholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8925935,
+     56.3598655
+    ]
+   },
+   "id": "way/174996982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177563765",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Lerchenborg",
+    "wikidata": "Q6528758",
+    "wikipedia": "da:Lerchenborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0794075,
+     55.6537605
+    ]
+   },
+   "id": "way/177563765"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199010352",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Christiansholm Slot",
+    "wikidata": "Q12306271",
+    "wikipedia": "da:Christiansholm (Klampenborg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.58755,
+     55.7728045
+    ]
+   },
+   "id": "way/199010352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199057732",
+    "bike_friend": "yes",
+    "building": "yes",
+    "contact:email": "info@dragsholm-slot.dk",
+    "historic": "castle",
+    "name": "Dragsholm Slot",
+    "phone": "+45 59653300",
+    "tourism": "hotel",
+    "website": "https://www.dragsholm-slot.dk/",
+    "wheelchair": "no",
+    "wikidata": "Q1794498",
+    "wikipedia": "da:Dragsholm Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.390842,
+     55.771088
+    ]
+   },
+   "id": "way/199057732"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201829846",
+    "alt_name": "3. Hald (Jørgen Friis´ Hald)",
+    "alt_name1": "Hald Slot",
+    "description": "Fredet fortidsminde",
+    "heritage": "2",
+    "historic": "ruins",
+    "name": "Hald Ruin",
+    "ruins": "castle",
+    "source": "Slots- og Kulturstyrelsen",
+    "wikidata": "Q12315026",
+    "wikipedia": "da:Hald Ruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.355896,
+     56.390616
+    ]
+   },
+   "id": "way/201829846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/212786593",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kokkedal Slot",
+    "tourism": "hotel",
+    "website": "https://www.slotshotel.dk/",
+    "wikidata": "Q10547029",
+    "wikipedia": "da:Kokkedal Slot (Nordjylland)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4799685,
+     57.0642825
+    ]
+   },
+   "id": "way/212786593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/212833741",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Oxholm",
+    "source": "Jammerbugt Kommune - FOT",
+    "wikidata": "Q12329956",
+    "wikipedia": "da:Oxholm (herregård)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.573358,
+     57.0629475
+    ]
+   },
+   "id": "way/212833741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/218428233",
+    "building": "yes",
+    "fvst:navnelbnr": "1116953",
+    "historic": "castle",
+    "name": "Skjoldenæsholm",
+    "name:da": "Skjoldenæsholm",
+    "ref:DK:cvr": "14919694",
+    "ref:DK:cvr:pnummer": "1004259472",
+    "tourism": "hotel",
+    "website": "https://www.skj.dk/",
+    "wikidata": "Q12069224",
+    "wikipedia": "da:Skjoldenæsholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.8529975,
+     55.53543
+    ]
+   },
+   "id": "way/218428233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/221073975",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Henriksholm",
+    "start_date": "1911",
+    "wikidata": "Q12316498",
+    "wikipedia": "da:Henriksholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.555979,
+     55.857373
+    ]
+   },
+   "id": "way/221073975"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/226722826",
+    "building": "castle",
+    "fee": "yes",
+    "layer": "1",
+    "name": "Kunstmuseet Brundlund Slot",
+    "opening_hours": "Apr-Oct: Mo-Su 11:00-17:00; Nov-Mar: Tu-Su 12:00-16:00",
+    "phone": "+45 74633649",
+    "tourism": "museum",
+    "website": "http://www.museum-sonderjylland.dk/brundlund-slot.html",
+    "wikidata": "Q175769",
+    "wikipedia": "da:Kunstmuseet Brundlund Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4140055,
+     55.039322
+    ]
+   },
+   "id": "way/226722826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/231951959",
+    "amenity": "events_venue",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Harridslevgaard Slot",
+    "website": "https://www.harridslevgaard.dk/",
+    "wikidata": "Q12315738",
+    "wikipedia": "da:Harritslevgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1022515,
+     55.542081
+    ]
+   },
+   "id": "way/231951959"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234422538",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Ørumgård",
+    "wikidata": "Q12342075",
+    "wikipedia": "da:Ørumgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7482925,
+     55.7328565
+    ]
+   },
+   "id": "way/234422538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234423545",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Williamsborg",
+    "wikidata": "Q12341584",
+    "wikipedia": "da:Williamsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7181035,
+     55.734103
+    ]
+   },
+   "id": "way/234423545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238119403",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Skerrildgaard",
+    "wikidata": "Q12335618",
+    "wikipedia": "da:Skerrildgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.876397,
+     55.7421155
+    ]
+   },
+   "id": "way/238119403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238119946",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Jensgaard",
+    "wikidata": "Q12319505",
+    "wikipedia": "da:Jensgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.03102,
+     55.8028275
+    ]
+   },
+   "id": "way/238119946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238698393",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Søllerød Slot",
+    "wikidata": "Q12338328",
+    "wikipedia": "da:Søllerød Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4959755,
+     55.814013
+    ]
+   },
+   "id": "way/238698393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239933903",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Gammel Ryomgård",
+    "wikidata": "Q12313479",
+    "wikipedia": "da:Gammel Ryomgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5045465,
+     56.3777085
+    ]
+   },
+   "id": "way/239933903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/240184612",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Bjørnemose",
+    "wikidata": "Q12303744",
+    "wikipedia": "da:Bjørnemose (Svendborg Kommune)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6604265,
+     55.059009
+    ]
+   },
+   "id": "way/240184612"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/240857950",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Blangstedgaard",
+    "wikidata": "Q12303788",
+    "wikipedia": "da:Blangstedgaard"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.444461,
+     55.381375
+    ]
+   },
+   "id": "way/240857950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241703272",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Borreby",
+    "wikidata": "Q4946568",
+    "wikimedia_commons": "File:Borreby Slot.JPG",
+    "wikipedia": "da:Borreby Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.2908945,
+     55.232613
+    ]
+   },
+   "id": "way/241703272"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241705902",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Brahesborg",
+    "wikidata": "Q12304245",
+    "wikimedia_commons": "Category:Brahesborg",
+    "wikipedia": "da:Brahesborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.951692,
+     55.280403
+    ]
+   },
+   "id": "way/241705902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241948968",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Broløkke",
+    "wikidata": "Q12304424",
+    "wikipedia": "da:Broløkke (Viby Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.67901,
+     55.4751175
+    ]
+   },
+   "id": "way/241948968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/242192650",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hverringe",
+    "wikidata": "Q12317529",
+    "wikipedia": "da:Hverringe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.699473,
+     55.479793
+    ]
+   },
+   "id": "way/242192650"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/250806880",
+    "building": "yes",
+    "fvst:navnelbnr": "1519012",
+    "historic": "castle",
+    "name": "Skovsgård",
+    "phone": "+45 62571415",
+    "ref:DK:cvr": "46262441",
+    "ref:DK:cvr:pnummer": "1032139090",
+    "source": "SDFE aerial image",
+    "tourism": "museum",
+    "website": "https://skovsgaard.dn.dk/",
+    "wikidata": "Q12335823",
+    "wikimedia_commons": "Category:Skovsgård (Langeland)",
+    "wikipedia": "da:Skovsgård (Humble Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.750985,
+     54.845053
+    ]
+   },
+   "id": "way/250806880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/253658279",
+    "amenity": "monastery",
+    "building": "yes",
+    "castle_type": "manor",
+    "layer": "1",
+    "name": "Gisselfeld Kloster",
+    "wikidata": "Q10505085",
+    "wikipedia": "da:Gisselfeld"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9706355,
+     55.2888825
+    ]
+   },
+   "id": "way/253658279"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25524592",
+    "building": "yes",
+    "building:colour": "#c48a58",
+    "building:material": "brick",
+    "castle_type": "palace",
+    "contact:facebook": "https://www.facebook.com/rosenborg.dk",
+    "contact:instagram": "https://www.instagram.com/rosenborgcastle/",
+    "historic": "castle",
+    "name": "Rosenborg Slot",
+    "name:ca": "Palau de Rosenborg",
+    "name:cs": "Rosenborg",
+    "name:da": "Rosenborg Slot",
+    "name:de": "Schloss Rosenborg",
+    "name:el": "Κάστρο του Ρόζενμποργκ",
+    "name:en": "Rosenborg Castle",
+    "name:es": "Castillo de Rosenborg",
+    "name:et": "Rosenborgi loss",
+    "name:etymology:wikidata": "Q102231",
+    "name:fr": "Château de Rosenborg",
+    "name:hu": "Rosenborg kastély",
+    "name:is": "Rósenborgarhöll",
+    "name:it": "Castello di Rosenborg",
+    "name:ja": "ローゼンボー城",
+    "name:no": "Rosenborg slott",
+    "name:pl": "Zamek Rosenborg",
+    "name:pt": "Castelo Rosenborg",
+    "name:ru": "Розенборг",
+    "name:sv": "Rosenborgs slott",
+    "name:zh": "玫瑰宮",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "roof:colour": "#c1d5ca",
+    "roof:material": "copper",
+    "tourism": "attraction",
+    "website": "https://www.kongernessamling.dk/rosenborg/",
+    "wheelchair": "no",
+    "wikidata": "Q206101",
+    "wikipedia": "da:Rosenborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5774335,
+     55.6856875
+    ]
+   },
+   "id": "way/25524592"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25524645",
+    "alt_name": "Levetzaus Palæ",
+    "alt_name:es": "Amalienborg_Plaza_y_Palacio",
+    "building": "yes",
+    "building:architect": "Nicolai Eigtved",
+    "building:architecture": "rococo",
+    "building:colour": "#deccb7",
+    "building:levels": "3",
+    "building:material": "sandstone",
+    "historic": "palace",
+    "name": "Christian den VIII's Palæ",
+    "name:etymology:wikidata": "Q157781",
+    "roof:colour": "#353440",
+    "roof:shape": "hipped",
+    "start_date": "1758",
+    "tourism": "attraction",
+    "wikidata": "Q112821271",
+    "wikimedia_commons": "Category:Christian VIII's Palæ"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.592894,
+     55.6845435
+    ]
+   },
+   "id": "way/25524645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25556993",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Charlottenlund Slot",
+    "wikidata": "Q1066641",
+    "wikipedia": "da:Charlottenlund Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.580573,
+     55.7503245
+    ]
+   },
+   "id": "way/25556993"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25567402",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sorgenfri Slot",
+    "wikidata": "Q1968159",
+    "wikipedia": "da:Sorgenfri Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4970385,
+     55.778761
+    ]
+   },
+   "id": "way/25567402"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25567918",
+    "architect": "Nicolai Eigtved",
+    "architect:wikidata": "Q962029",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Frederiksdal",
+    "start_date": "1745",
+    "wikidata": "Q5499331"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.450912,
+     55.782531
+    ]
+   },
+   "id": "way/25567918"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25567983",
+    "alt_name": "Dronninggaard",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Næsseslottet",
+    "note": "kontorhotel",
+    "office": "company",
+    "phone": "+45 45475000",
+    "ref:DK:cvr": "20830573",
+    "ref:DK:cvr:pnummer": "1004532111",
+    "wikidata": "Q3367358",
+    "wikimedia_commons": "File:Næsseslottet 01.JPG",
+    "wikipedia": "da:Næsseslottet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.432786,
+     55.8073995
+    ]
+   },
+   "id": "way/25567983"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25594687",
+    "alt_name": "Eremitagen",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Eremitageslottet",
+    "name:da": "Eremitageslottet",
+    "name:en": "Eremitage Palace",
+    "name:pt": "Palácio Eremitage",
+    "start_date": "1736",
+    "wikidata": "Q3307253",
+    "wikipedia": "da:Eremitageslottet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5714675,
+     55.7952175
+    ]
+   },
+   "id": "way/25594687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25711836",
+    "historic": "castle",
+    "leisure": "park",
+    "name": "Nyborg fæstning",
+    "wikidata": "Q12329408",
+    "wikipedia": "da:Nyborg Fæstning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.787581,
+     55.3142105
+    ]
+   },
+   "id": "way/25711836"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/25992657",
+    "alt_name": "Folketinget",
+    "building": "yes",
+    "castle_type": "palace",
+    "contact:facebook": "christiansborgslot",
+    "contact:instagram": "christiansborgslot",
+    "email": "christiansborg@natmus.dk",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Christiansborg Slot",
+    "name:cs": "Christiansborg",
+    "name:da": "Christiansborg Slot",
+    "name:de": "Schloss Christiansborg",
+    "name:en": "Christiansborg Palace",
+    "name:es": "Palacio de Christiansborg",
+    "name:fi": "Christiansborgin linna",
+    "name:fo": "Slott á Kristianborg",
+    "name:fr": "Château de Christiansborg",
+    "name:is": "Kristjánsborgarhöll",
+    "name:it": "Palazzo di Christiansborg",
+    "name:ja": "クリスチャンスボー城",
+    "name:kl": "Kristiansborgimi palasi",
+    "name:ko": "크리스티안스보르 성",
+    "name:no": "Christiansborg slott",
+    "name:pt": "Palácio de Christiansborg",
+    "name:ro": "Palatul Christiansborg",
+    "name:ru": "Кристиансборг",
+    "name:sv": "Christiansborgs slott",
+    "name:zh": "克里斯蒂安宫 登塔观光",
+    "phone": "+45 33 92 64 92",
+    "roof:material": "copper",
+    "tourism": "attraction",
+    "website": "https://denkongeligesamling.dk/christiansborg-slot/",
+    "wikidata": "Q940733",
+    "wikipedia": "da:Christiansborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.579057,
+     55.675651
+    ]
+   },
+   "id": "way/25992657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262310767",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Lungholm",
+    "wikidata": "Q12325157",
+    "wikipedia": "da:Lungholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.459854,
+     54.671899
+    ]
+   },
+   "id": "way/262310767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262912930",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Krenkerup",
+    "wikidata": "Q12322839",
+    "wikipedia": "da:Krenkerup"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.669811,
+     54.7771765
+    ]
+   },
+   "id": "way/262912930"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/264350182",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Lehnskov",
+    "wikidata": "Q12324144",
+    "wikipedia": "da:Lehnskov"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5042335,
+     55.030348
+    ]
+   },
+   "id": "way/264350182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/265100722",
+    "building": "yes",
+    "castle_type": "manor",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Lindved",
+    "wikidata": "Q12324561",
+    "wikipedia": "da:Lindved (herregård)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.422966,
+     55.342573
+    ]
+   },
+   "id": "way/265100722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/265272835",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Lundsgård",
+    "wikidata": "Q12325141",
+    "wikipedia": "da:Lundsgård (Revninge Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.673175,
+     55.4406605
+    ]
+   },
+   "id": "way/265272835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/265361492",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Støvringgård",
+    "wikidata": "Q12337637",
+    "wikipedia": "da:Støvringgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.203024,
+     56.5021255
+    ]
+   },
+   "id": "way/265361492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/268129489",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Nislevgård",
+    "wikidata": "Q12329054",
+    "wikipedia": "da:Nislevgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3857455,
+     55.5089425
+    ]
+   },
+   "id": "way/268129489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/268380530",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Nivågård",
+    "wikidata": "Q12329073",
+    "wikipedia": "da:Nivågård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5122965,
+     55.92762
+    ]
+   },
+   "id": "way/268380530"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/272642814",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Schelenborg",
+    "wikidata": "Q12334731"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6470695,
+     55.5356175
+    ]
+   },
+   "id": "way/272642814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/272888330",
+    "alt_name": "Sellebjerg",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Selleberg",
+    "wikidata": "Q12342750",
+    "wikipedia": "da:Sellebjerg (hovedgård)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.54447,
+     55.3923305
+    ]
+   },
+   "id": "way/272888330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/273716593",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Skovsbo",
+    "wikidata": "Q7536504",
+    "wikipedia": "da:Skovsbo (Rynkeby Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6322615,
+     55.3932975
+    ]
+   },
+   "id": "way/273716593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/27661005",
+    "castle_type": "defensive",
+    "description": "En af Danmarks bedst bevarede middelalderlige borgruiner, opført 1313 af Erik Menved; Gustav Vasa sad fængslet her 1518–19. Centralt i Nationalpark Mols Bjerge.",
+    "historic": "castle",
+    "name": "Kalø Slotsruin",
+    "name:da": "Kalø Slotsruin",
+    "name:de": "Burgruine Kalø",
+    "name:en": "Kalø Castle Ruin",
+    "opening_hours": "24/7",
+    "reservation": "no",
+    "ruins": "yes",
+    "start_date": "1313",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q753714",
+    "wikimedia_commons": "File:Kalø_Slotsruin,_2022.jpg",
+    "wikipedia": "da:Kalø Slotsruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4667655,
+     56.2745865
+    ]
+   },
+   "id": "way/27661005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282990268",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vejrupgaard",
+    "wikidata": "Q12340667",
+    "wikipedia": "da:Vejrupgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.521022,
+     55.3750785
+    ]
+   },
+   "id": "way/282990268"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286422728",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Brahetrolleborg Slot",
+    "wikidata": "Q1478641",
+    "wikipedia": "da:Brahetrolleborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3508185,
+     55.15311
+    ]
+   },
+   "id": "way/286422728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286595711",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Liselund Gammel Slot",
+    "name:da": "Liselund Gammel Slot",
+    "name:en": "Old Liselund",
+    "ref:DK:cvr": "22139118",
+    "ref:DK:cvr:pnummer": "1002215768",
+    "wikidata": "Q94700722",
+    "wikimedia_commons": "Category:Liselund Gammel Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.524473,
+     54.999059
+    ]
+   },
+   "id": "way/286595711"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/287566665",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Ørritslevgaard",
+    "wikidata": "Q12342057",
+    "wikipedia": "da:Ørritslevgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.419241,
+     55.524125
+    ]
+   },
+   "id": "way/287566665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/287721341",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Østergård",
+    "wikidata": "Q12344379",
+    "wikipedia": "da:Østergård (Munkebo Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5385425,
+     55.4263135
+    ]
+   },
+   "id": "way/287721341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288087908",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Aaløkkegaard",
+    "wikidata": "Q12341822",
+    "wikipedia": "da:Åløkkegård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3687555,
+     55.404341
+    ]
+   },
+   "id": "way/288087908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/303579404",
+    "access": "private",
+    "bbr:husnummer": "0a3f5086-91bc-32b8-e044-0003ba298018",
+    "building": "commercial",
+    "building:levels": "2",
+    "building:material": "brick",
+    "castle_type": "stately",
+    "fvst:name": "Susanne bruun",
+    "fvst:navnelbnr": "551789",
+    "historic": "castle",
+    "name": "Vindeholme Slot",
+    "ref:DK:cvr": "29711933",
+    "ref:DK:cvr:pnummer": "1012518893",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "website": "https://www.vindeholmeslot.dk/",
+    "wikidata": "Q7932322",
+    "wikipedia": "da:Vindeholme"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.1016715,
+     54.747728
+    ]
+   },
+   "id": "way/303579404"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305473012",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Trekroner",
+    "natural": "coastline",
+    "place": "islet",
+    "wikidata": "Q1126084",
+    "wikipedia": "da:Trekroner (ø)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.613468,
+     55.7027625
+    ]
+   },
+   "id": "way/305473012"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/375372928",
+    "archaeological_site": "fortification",
+    "historic": "archaeological_site",
+    "historic:period": "medieval",
+    "name": "Kongshøj",
+    "protected_area": "cultural_assets",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.791166,
+     55.2184875
+    ]
+   },
+   "id": "way/375372928"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/375931446",
+    "archaeological_site": "fortification",
+    "historic": "archaeological_site",
+    "protected_area": "cultural_assets",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6928765,
+     55.239813
+    ]
+   },
+   "id": "way/375931446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/375931449",
+    "archaeological_site": "fortification",
+    "historic": "archaeological_site",
+    "protected_area": "cultural_assets",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6875315,
+     55.2410375
+    ]
+   },
+   "id": "way/375931449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/378106484",
+    "area": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Amalienborg",
+    "name:de": "Schloss Amalienborg",
+    "name:etymology:wikidata": "Q4581904",
+    "name:is": "Amalíuborg",
+    "name:ko": "아말리엔보르 성",
+    "name:zh": "阿馬林堡宮",
+    "protected_area": "cultural_assets",
+    "tourism": "attraction",
+    "wheelchair": "yes",
+    "wikidata": "Q211053",
+    "wikipedia": "da:Amalienborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5931365,
+     55.6839795
+    ]
+   },
+   "id": "way/378106484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/378890205",
+    "castle_type": "defensive",
+    "description": "Nordeuropas største borgruin, opført i 1200-tallet på klippen over Østersøen; Danmarks mest besøgte ruin og Bornholms vartegn.",
+    "historic": "castle",
+    "name": "Hammershus",
+    "name:en": "Hammershus Castle Ruin",
+    "ruins": "yes",
+    "start_date": "C13",
+    "tourism": "attraction",
+    "wikidata": "Q700384",
+    "wikipedia": "da:Hammershus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7553135,
+     55.270923
+    ]
+   },
+   "id": "way/378890205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379676290",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Hanstholm Batterie II",
+    "start_date": "1942"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.6176605,
+     57.120615
+    ]
+   },
+   "id": "way/379676290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/387711785",
+    "alt_name": "Adlerhus",
+    "building": "house",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Adlershus",
+    "start_date": "1852",
+    "wikidata": "Q141967440"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.718147,
+     55.503106
+    ]
+   },
+   "id": "way/387711785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/393355339",
+    "castle": "ruins",
+    "historic": "castle",
+    "name": "Søborg Slotsruin",
+    "tourism": "attraction",
+    "website": "https://www.kulturarv.dk/fundogfortidsminder/Lokalitet/92076/",
+    "wikidata": "Q4994552",
+    "wikipedia": "da:Søborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.309585,
+     56.0906735
+    ]
+   },
+   "id": "way/393355339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/411067250",
+    "historic": "ruins",
+    "name": "Østerholm Slotsruin",
+    "ruins": "castle",
+    "wikidata": "Q30154924"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.932108,
+     55.006144
+    ]
+   },
+   "id": "way/411067250"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/4218311",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "man_made": "island",
+    "name": "Flakfortet",
+    "name:etymology:wikidata": "Q23739880",
+    "natural": "coastline",
+    "place": "islet",
+    "tourism": "attraction",
+    "website": "https://flakfortet.com/",
+    "wikidata": "Q3073253",
+    "wikipedia": "da:Flakfortet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.7315985,
+     55.7034195
+    ]
+   },
+   "id": "way/4218311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/44108573",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bernstorff Slot",
+    "name:ca": "Bernstorff",
+    "name:da": "Bernstorff Slot",
+    "name:de": "Schloss Bernstorff",
+    "name:en": "Bernstorff Palace",
+    "name:es": "Palacio Bernstorff",
+    "name:fi": "Bernstorffin linna",
+    "name:fr": "Palais de Bernstorff",
+    "name:it": "Palazzo Bernstorff",
+    "name:no": "Bernstorff slott",
+    "name:pt": "Palácio de Bernstorff",
+    "name:ro": "Palatul Bernstorff",
+    "name:sv": "Bernstorff slott",
+    "start_date": "1765",
+    "wikidata": "Q1443597",
+    "wikipedia": "da:Bernstorff Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5523475,
+     55.7584315
+    ]
+   },
+   "id": "way/44108573"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/522916502",
+    "building": "yes",
+    "castle_type": "manor",
+    "fixme": "find out whether slks:ref feom URL is rhe correct to usw or if journalnr is better",
+    "heritage": "Fredet",
+    "heritage:operator": "slks",
+    "heritage:website": "https://www.kulturarv.dk/fbb/sagvis.pub?sag=14729909",
+    "historic": "castle",
+    "name": "Gellerupholm",
+    "slks:ref": "14729909",
+    "source": "https://trap.lex.dk/Gellerupholm,_Varde",
+    "website": "https://www.vardehistorie.dk/Artikler/Gellerup.html"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.4959035,
+     55.62044
+    ]
+   },
+   "id": "way/522916502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/52342766",
+    "building": "yes",
+    "building:colour": "white",
+    "historic": "castle",
+    "name": "Gråsten Slot",
+    "name:af": "Gråsten-paleis",
+    "name:ca": "Palau de Gråsten",
+    "name:de": "Schloss Gravenstein",
+    "name:en": "Gråsten Palace",
+    "name:it": "Palazzo di Gråsten",
+    "name:pt": "Palácio de Gravenstein",
+    "name:sv": "Gråstens slott",
+    "tourism": "attraction",
+    "wikidata": "Q666117",
+    "wikipedia": "da:Gråsten Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.595338,
+     54.9256775
+    ]
+   },
+   "id": "way/52342766"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/538769750",
+    "alt_name": "Kalundborgs Vestborg",
+    "castle_type": "defensive",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Vestborgen",
+    "ruins": "yes",
+    "start_date": "1167",
+    "wikidata": "Q31193499",
+    "wikipedia": "da:Vestborgen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.078241,
+     55.6812945
+    ]
+   },
+   "id": "way/538769750"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/549141461",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Buddinge Batteri",
+    "wikidata": "Q12304597",
+    "wikipedia": "da:Buddinge Batteri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.500453,
+     55.7390475
+    ]
+   },
+   "id": "way/549141461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/600694391",
+    "historic": "ruins",
+    "name": "Antvorskov Kloster",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q1783399",
+    "wikipedia": "da:Antvorskov Kloster"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.362391,
+     55.3909265
+    ]
+   },
+   "id": "way/600694391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/64531363",
+    "alt_name": "Asserbor Borgruin;Asserbo Kloster",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Asserbo Slotsruin",
+    "ruins": "yes",
+    "surface": "grass",
+    "wikidata": "Q4808744",
+    "wikipedia": "da:Asserbo Slotsruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0527655,
+     56.024033
+    ]
+   },
+   "id": "way/64531363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/670796347",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Næsholm Borgruin",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "https://www.visitodsherred.dk/naesholm-borgruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.6296655,
+     55.9223095
+    ]
+   },
+   "id": "way/670796347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71415843",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Ulriksholm",
+    "wikidata": "Q12340216",
+    "wikipedia": "da:Ulriksholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5695295,
+     55.4229375
+    ]
+   },
+   "id": "way/71415843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/72236120",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Hindsgavl Slot",
+    "name:sv": "Hindsgavl",
+    "wikidata": "Q10524238",
+    "wikipedia": "da:Hindsgavl Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.689534,
+     55.50517
+    ]
+   },
+   "id": "way/72236120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/72236123",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6890945,
+     55.50583
+    ]
+   },
+   "id": "way/72236123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/72236127",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.6886805,
+     55.5051375
+    ]
+   },
+   "id": "way/72236127"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/79235183",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Marselisborg Slot",
+    "name:etymology:wikidata": "Q4562013",
+    "wikidata": "Q492981",
+    "wikimedia_commons": "Category:Marselisborg_Slot",
+    "wikipedia": "da:Marselisborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.202738,
+     56.127788
+    ]
+   },
+   "id": "way/79235183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/80475002",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Sæbygaard slot",
+    "wikidata": "Q12338220",
+    "wikipedia": "da:Sæbygård (Volstrup Sogn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4787325,
+     57.3339495
+    ]
+   },
+   "id": "way/80475002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/828829183",
+    "historic": "castle",
+    "name": "Fredensborg Slot",
+    "name:ca": "Castell de Fredensborg",
+    "name:cs": "Fredensborg",
+    "name:de": "Schloss Fredensborg",
+    "name:en": "Fredensborg Palace",
+    "name:es": "Palacio de Fredensborg",
+    "name:et": "Fredensborgi loss",
+    "name:eu": "Fredensborg jauregia",
+    "name:fi": "Fredensborgin linna",
+    "name:fr": "Palais de Fredensborg",
+    "name:it": "Palazzo di Fredensborg",
+    "name:no": "Fredensborg slott",
+    "name:pt": "Palácio de Fredensborg",
+    "name:ru": "Фреденсборг",
+    "name:sv": "Fredensborgs slott",
+    "name:uk": "Фреденсборг",
+    "tourism": "attraction",
+    "website": "https://kongeligeslotte.dk/en/palaces-and-gardens/fredensborg-palace-and-palace-gardens/visit-us.html",
+    "wikidata": "Q1412797",
+    "wikipedia": "da:Fredensborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3957585,
+     55.9821575
+    ]
+   },
+   "id": "way/828829183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/87668311",
+    "building": "yes",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Tirsbæk Slot",
+    "wikidata": "Q12343213",
+    "wikipedia": "da:Tirsbæk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.637493,
+     55.7132195
+    ]
+   },
+   "id": "way/87668311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88119670",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Marienlyst Slot",
+    "wikidata": "Q359027",
+    "wikipedia": "da:Marienlyst Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.6019665,
+     56.04201
+    ]
+   },
+   "id": "way/88119670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88867986",
+    "alt_name": "Aalborghus Slot",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Aalborghus",
+    "wikidata": "Q1165691",
+    "wikipedia": "da:Aalborghus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.924462,
+     57.049413
+    ]
+   },
+   "id": "way/88867986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/93076451",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Palsgård",
+    "wikidata": "Q12330897",
+    "wikipedia": "da:Palsgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0239165,
+     55.7466475
+    ]
+   },
+   "id": "way/93076451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/93378668",
+    "alt_name": "Blågård",
+    "amenity": "community_centre",
+    "building": "yes",
+    "building:architecture": "gothic",
+    "building:colour": "#c5b196",
+    "building:levels": "3",
+    "building:material": "brick",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Tårnborg",
+    "roof:colour": "#c39571",
+    "roof:material": "roof_tiles",
+    "start_date": "1507",
+    "website": "https://taarnborg-ribe.dk/",
+    "wikidata": "Q56678882",
+    "wikimedia_commons": "Category:Tårnborg (Ribe)",
+    "wikipedia": "da:Taarnborg (Ribe)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.7617165,
+     55.327027
+    ]
+   },
+   "id": "way/93378668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/93603992",
+    "alt_name:en": "Jægerspris Palace",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Jægerspris Slot",
+    "name:da": "Jægerspris Slot",
+    "name:de": "Schloss Jægerspris",
+    "name:en": "Jægerspris Castle",
+    "name:no": "Jægerspris slott",
+    "name:pt": "Castelo de Jægerspris",
+    "phone": "+45 47531004",
+    "website": "https://kongfrederik.dk/",
+    "wikidata": "Q1634812",
+    "wikimedia_commons": "Category:Jægerspris Slot",
+    "wikipedia": "da:Jægerspris Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9742205,
+     55.8564475
+    ]
+   },
+   "id": "way/93603992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95323047",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Visborggård",
+    "website": "https://www.visborggaardslot.dk/",
+    "wikidata": "Q12341168",
+    "wikipedia": "da:Visborggård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1519985,
+     56.7441435
+    ]
+   },
+   "id": "way/95323047"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95455657",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Willestrup",
+    "wikidata": "Q12341570",
+    "wikipedia": "da:Willestrup"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.953265,
+     56.7641885
+    ]
+   },
+   "id": "way/95455657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95740234",
+    "amenity": "events_venue",
+    "building": "yes",
+    "fvst:navnelbnr": "78638",
+    "historic": "castle",
+    "name": "Gram Slot",
+    "ref:DK:cvr": "38097512",
+    "ref:DK:cvr:pnummer": "1015588191",
+    "website": "https://gramslot.dk/",
+    "wikidata": "Q2241267",
+    "wikipedia": "da:Gram Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.0566125,
+     55.295036
+    ]
+   },
+   "id": "way/95740234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96612520",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Nordborg Slot",
+    "name:de": "Schloss Norburg",
+    "name:en": "Nordborg Castle",
+    "wikidata": "Q834645",
+    "wikipedia": "da:Nordborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7487675,
+     55.059073
+    ]
+   },
+   "id": "way/96612520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96755544",
+    "alt_name": "Trøjborg Slotsruin",
+    "building": "ruins",
+    "description": "Bortset fra kælder og det meste af sydmuren, blev slottet pga forfald nedrevet i 1854. Der er fri adgang for besøgende.",
+    "historic": "ruins",
+    "name": "Trøjborg Ruin",
+    "opening_hours": "08:00-sunset",
+    "ruins": "castle",
+    "start_date": "~1300",
+    "tourism": "attraction",
+    "wikidata": "Q1724011",
+    "wikimedia_commons": "File:Trøjborg Ruin bridge 2.jpg",
+    "wikipedia": "da:Trøjborg Slotsruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.754019,
+     55.021443
+    ]
+   },
+   "id": "way/96755544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96851828",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Hesselagergård",
+    "wikidata": "Q3047127",
+    "wikipedia": "da:Hesselagergård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7636885,
+     55.158491
+    ]
+   },
+   "id": "way/96851828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96858366",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Egeskov Slot",
+    "name:de": "Schloss Egeskov",
+    "name:it": "Castello di Egeskov",
+    "tourism": "attraction",
+    "visit": "entrance",
+    "wikidata": "Q857504"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4902225,
+     55.176191
+    ]
+   },
+   "id": "way/96858366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/97151536",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Frijsenborg",
+    "wikidata": "Q660043",
+    "wikipedia": "da:Frijsenborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.893845,
+     56.2648575
+    ]
+   },
+   "id": "way/97151536"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/97301151",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Schackenborg Slot",
+    "operator:wikidata": "Q140627442",
+    "wikidata": "Q1853348",
+    "wikipedia": "da:Schackenborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.808897,
+     54.942768
+    ]
+   },
+   "id": "way/97301151"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/97597002",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Augustenborg Slot",
+    "name:etymology:wikidata": "Q4821080",
+    "wikidata": "Q552920",
+    "wikipedia": "da:Augustenborg Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.866561,
+     54.944617
+    ]
+   },
+   "id": "way/97597002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/99312093",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Dronninglund Slot",
+    "wikidata": "Q1454175",
+    "wikipedia": "da:Dronninglund Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.261488,
+     57.155222
+    ]
+   },
+   "id": "way/99312093"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/99346939",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Voergaard Slot",
+    "name:de": "Schloss Voergaard",
+    "name:en": "Voergaard Castle",
+    "name:no": "Voergaard slott",
+    "tourism": "museum",
+    "website": "https://www.voergaardslot.dk/",
+    "wheelchair": "no",
+    "wikidata": "Q1164968",
+    "wikipedia": "da:Voergaard Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3351785,
+     57.242523
+    ]
+   },
+   "id": "way/99346939"
+  }
+ ]
+}

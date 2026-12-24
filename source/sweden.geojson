@@ -1,0 +1,7441 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:49Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10276846741",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Bosholme",
+    "ruins": "castle",
+    "wikidata": "Q18287306",
+    "wikipedia": "sv:Bosholme"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.752316,
+     56.574397
+    ]
+   },
+   "id": "node/10276846741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1033404767",
+    "access": "private",
+    "historic": "castle",
+    "name": "Östanå slott",
+    "wikidata": "Q8079043",
+    "wikipedia": "sv:Östanå slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.578275,
+     59.557265
+    ]
+   },
+   "id": "node/1033404767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10961249525",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "kanon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.556561,
+     62.345916
+    ]
+   },
+   "id": "node/10961249525"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10961278466",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Södra kanon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.556217,
+     62.342498
+    ]
+   },
+   "id": "node/10961278466"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10961278467",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "kanon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.552286,
+     62.3449
+    ]
+   },
+   "id": "node/10961278467"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11338189851",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Skeingeborg",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.888331,
+     56.361219
+    ]
+   },
+   "id": "node/11338189851"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12092097749",
+    "access": "customers",
+    "historic": "ruins",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.497396,
+     58.945992
+    ]
+   },
+   "id": "node/12092097749"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1279221151",
+    "historic": "castle",
+    "name": "Hamngatan 35"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.636283,
+     58.277547
+    ]
+   },
+   "id": "node/1279221151"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13063266560",
+    "historic": "ruins",
+    "name": "Björnöhus",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.52845,
+     57.032964
+    ]
+   },
+   "id": "node/13063266560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13821220028",
+    "historic": "ruins",
+    "name": "Mjälleborgen",
+    "opening_hours": "24/7",
+    "ruins": "castle",
+    "wheelchair": "no",
+    "wikidata": "Q10586838",
+    "wikipedia": "sv:Mjälleborgen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.593352,
+     63.169953
+    ]
+   },
+   "id": "node/13821220028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14460953292",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Korpabergets fornborg",
+    "wikidata": "Q10497994",
+    "wikipedia": "sv:Korpabergets fornborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.847835,
+     56.201409
+    ]
+   },
+   "id": "node/14460953292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/151017963",
+    "historic": "castle",
+    "name": "Lejondals Slott",
+    "website": "https://lejondalsslott.se",
+    "wikidata": "Q10556641",
+    "wikipedia": "sv:Lejondal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.674562,
+     59.524601
+    ]
+   },
+   "id": "node/151017963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1579320359",
+    "historic": "castle",
+    "name": "Lyckå slottsruin",
+    "ruins": "yes",
+    "wikidata": "Q1878574",
+    "wikipedia": "sv:Lyckå"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.651784,
+     56.193453
+    ]
+   },
+   "id": "node/1579320359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1665273927",
+    "historic": "castle",
+    "name": "Ekolsunds slott",
+    "website": "https://www.ekolsundsslott.se/index.php",
+    "wikidata": "Q5350536",
+    "wikipedia": "sv:Ekolsunds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.366607,
+     59.65081
+    ]
+   },
+   "id": "node/1665273927"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1770252341",
+    "alt_name": "Nya Älvsborg",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Nya Älvsborgs fästning",
+    "name:en": "Alvsborg Fortress",
+    "name:sv": "Nya Älvsborgs fästning",
+    "old_name": "Nya Elfsborg",
+    "seamark:fortified_structure:category": "fort",
+    "seamark:type": "fortified_structure",
+    "tourism": "yes",
+    "wikidata": "Q1481707",
+    "wikipedia": "sv:Nya Älvsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.838547,
+     57.685426
+    ]
+   },
+   "id": "node/1770252341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2145974199",
+    "historic": "castle",
+    "name": "Bjärsjölagårds slott",
+    "wikidata": "Q4919666",
+    "wikipedia": "sv:Bjärsjölagårds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.698798,
+     55.726173
+    ]
+   },
+   "id": "node/2145974199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2146027011",
+    "historic": "castle",
+    "name": "Dybäcks slott",
+    "wikidata": "Q5318459",
+    "wikipedia": "sv:Dybäcks slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.525184,
+     55.401041
+    ]
+   },
+   "id": "node/2146027011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2146030918",
+    "historic": "castle",
+    "name": "Gladsaxehus",
+    "ruins": "yes",
+    "wikidata": "Q3430743",
+    "wikipedia": "sv:Gladsaxehus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.288438,
+     55.561712
+    ]
+   },
+   "id": "node/2146030918"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2146059827",
+    "historic": "castle",
+    "name": "Tullesbo slott",
+    "wikidata": "Q10706124",
+    "wikipedia": "sv:Tullesbo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.660678,
+     55.709071
+    ]
+   },
+   "id": "node/2146059827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2301143048",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Ljungs slott",
+    "wikidata": "Q6660990",
+    "wikipedia": "sv:Ljungs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.443622,
+     58.528112
+    ]
+   },
+   "id": "node/2301143048"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2412735968",
+    "historic": "castle",
+    "name": "Mörkön",
+    "wikidata": "Q29270033"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.764157,
+     60.318396
+    ]
+   },
+   "id": "node/2412735968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/254694793",
+    "alt_name": "Ulfvsunda Slott",
+    "historic": "palace",
+    "name": "Ulvsunda Slott",
+    "wikidata": "Q931176",
+    "wikimedia_commons": "Category:Ulvsunda slott",
+    "wikipedia": "en:Ulvsunda Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.964409,
+     59.340986
+    ]
+   },
+   "id": "node/254694793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/258901577",
+    "historic": "palace",
+    "name": "Näsby slott",
+    "wikidata": "Q2242744",
+    "wikimedia_commons": "File:Näsby slott 110917.jpg",
+    "wikipedia": "sv:Näsby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.086628,
+     59.424168
+    ]
+   },
+   "id": "node/258901577"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2713360394",
+    "historic": "castle",
+    "name": "Ekebyholms slott",
+    "wikidata": "Q4357065",
+    "wikipedia": "sv:Ekebyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.35245,
+     59.768102
+    ]
+   },
+   "id": "node/2713360394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/297753743",
+    "access": "private",
+    "historic": "castle",
+    "name": "Gripsnäs"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.214134,
+     59.252736
+    ]
+   },
+   "id": "node/297753743"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/306690496",
+    "alt_name": "Slottet",
+    "castle_type": "citadel",
+    "historic": "castle",
+    "name": "Citadellet",
+    "official_name": "Landskrona citadell",
+    "wikidata": "Q206192",
+    "wikipedia": "sv:Landskrona citadell"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.822992,
+     55.87306
+    ]
+   },
+   "id": "node/306690496"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/332456340",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "name": "Hammersta slottsruin",
+    "name:en": "Hammersta Castle Ruins",
+    "ruins": "castle",
+    "wikidata": "Q142248857"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.990688,
+     59.019318
+    ]
+   },
+   "id": "node/332456340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/366089014",
+    "historic": "palace",
+    "name": "Södertuna Slott",
+    "tourism": "hotel",
+    "website": "https://sodertuna.se/",
+    "wikidata": "Q7666348",
+    "wikipedia": "sv:Södertuna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.305141,
+     59.068475
+    ]
+   },
+   "id": "node/366089014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/374429861",
+    "historic": "castle",
+    "name": "Uraniborg",
+    "ruins": "yes",
+    "wikidata": "Q79220",
+    "wikipedia": "sv:Uraniborg",
+    "wikipedia:da": "Uranienborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.696631,
+     55.907859
+    ]
+   },
+   "id": "node/374429861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/415274599",
+    "historic": "castle",
+    "name": "Berga Slott",
+    "wikidata": "Q10428324"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.13943,
+     59.079166
+    ]
+   },
+   "id": "node/415274599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/430487485",
+    "alt_name": "Grönsö slott",
+    "historic": "castle",
+    "name": "Grönsöö slott",
+    "wikidata": "Q5612866",
+    "wikipedia": "sv:Grönsö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.246688,
+     59.472758
+    ]
+   },
+   "id": "node/430487485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4310752738",
+    "historic": "castle",
+    "name": "Bjersjöholms gamla slott",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.777594,
+     55.453432
+    ]
+   },
+   "id": "node/4310752738"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/448643467",
+    "historic": "castle",
+    "name": "Wiks slott",
+    "wikidata": "Q1543476",
+    "wikipedia": "sv:Viks slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.462212,
+     59.736298
+    ]
+   },
+   "id": "node/448643467"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/448643473",
+    "historic": "castle",
+    "name": "Salnecke slott",
+    "wikidata": "Q1313785",
+    "wikipedia": "sv:Salnecke slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.338331,
+     59.738949
+    ]
+   },
+   "id": "node/448643473"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/448643499",
+    "historic": "castle",
+    "name": "Hammarskogs herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.562284,
+     59.769467
+    ]
+   },
+   "id": "node/448643499"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4881901291",
+    "historic": "castle",
+    "name": "Heby Slott",
+    "wikidata": "Q4819264"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.212909,
+     59.138892
+    ]
+   },
+   "id": "node/4881901291"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/495559901",
+    "historic": "castle",
+    "name": "Bellinga slott",
+    "wheelchair": "no",
+    "wikidata": "Q4884015",
+    "wikipedia": "sv:Bellinga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.716798,
+     55.528082
+    ]
+   },
+   "id": "node/495559901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5111424226",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Grensholm",
+    "wikidata": "Q10508688",
+    "wikipedia": "sv:Grensholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.807277,
+     58.529903
+    ]
+   },
+   "id": "node/5111424226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5434236314",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Jarlehus",
+    "place": "locality",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.003735,
+     58.61393
+    ]
+   },
+   "id": "node/5434236314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5787811954",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Bratteborgs Herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.080296,
+     57.567343
+    ]
+   },
+   "id": "node/5787811954"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/601100589",
+    "historic": "castle",
+    "name": "Ulvåsa",
+    "place": "locality",
+    "wikidata": "Q1800264",
+    "wikipedia": "sv:Ulvåsa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.150135,
+     58.553661
+    ]
+   },
+   "id": "node/601100589"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6126541585",
+    "addr:postcode": "18494",
+    "historic": "castle",
+    "name": "Rydboholms slott",
+    "name:en": "Rydboholm Castle",
+    "name:fi": "Rydboholman linna",
+    "name:sv": "Rydboholms slott",
+    "wikidata": "Q366683"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.185549,
+     59.440111
+    ]
+   },
+   "id": "node/6126541585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6535941652",
+    "alt_name": "Välstakastalen",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Välsta kastal",
+    "ref": "RAÄ 98:1",
+    "ruins": "yes",
+    "start_date": "1005"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.174886,
+     61.801058
+    ]
+   },
+   "id": "node/6535941652"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/676843986",
+    "addr:city": "Askersund",
+    "addr:country": "SE",
+    "addr:postcode": "696 92",
+    "addr:street": "Stjernsunds slott",
+    "historic": "castle",
+    "name": "Stjernsunds slott",
+    "website": "https://vitterhetsakademien.se/kulturfastigheter/stjernsunds-slott.html",
+    "wikidata": "Q1388839",
+    "wikipedia": "sv:Stjernsunds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.937966,
+     58.851303
+    ]
+   },
+   "id": "node/676843986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7196184825",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Hägerstads slott",
+    "start_date": "1860"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.331628,
+     58.136841
+    ]
+   },
+   "id": "node/7196184825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/722059943",
+    "historic": "castle",
+    "name": "Yxtaholm",
+    "wikidata": "Q8062545",
+    "wikipedia": "sv:Yxtaholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.632048,
+     59.083772
+    ]
+   },
+   "id": "node/722059943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7334441048",
+    "historic": "castle",
+    "name": "Hässelbyholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.855712,
+     59.476454
+    ]
+   },
+   "id": "node/7334441048"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/746979623",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Brokinds Gård",
+    "name:en": "Brokind Castle",
+    "wikidata": "Q4973558",
+    "wikipedia": "sv:Brokinds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.662357,
+     58.210528
+    ]
+   },
+   "id": "node/746979623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7813746822",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Sundholmens Slott",
+    "ruins": "yes",
+    "wikidata": "Q10683779",
+    "wikipedia": "sv:Sundholmens slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.225061,
+     57.755714
+    ]
+   },
+   "id": "node/7813746822"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/810678713",
+    "historic": "castle",
+    "name": "Mariedals slott",
+    "wikidata": "Q1631363",
+    "wikipedia": "sv:Mariedals slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.406678,
+     58.472449
+    ]
+   },
+   "id": "node/810678713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/863636185",
+    "castle_type": "stately",
+    "historic": "manor",
+    "name": "Stensholms säteri",
+    "wikidata": "Q10679268",
+    "wikipedia": "sv:Stensholms säteri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.316145,
+     57.776883
+    ]
+   },
+   "id": "node/863636185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/94066107",
+    "addr:city": "Sollentuna",
+    "addr:country": "SE",
+    "addr:housenumber": "10",
+    "addr:postcode": "19186",
+    "addr:street": "Landsnoravägen",
+    "historic": "palace",
+    "name": "Edsbergs slott",
+    "name:en": "Edsberg's Palace",
+    "opening_hours": "Su, We 12:00-16:00",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.955647,
+     59.441062
+    ]
+   },
+   "id": "node/94066107"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/997711256",
+    "historic": "castle",
+    "name": "Össjö gård",
+    "wikidata": "Q298270",
+    "wikipedia": "sv:Össjö"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.024965,
+     56.232676
+    ]
+   },
+   "id": "node/997711256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/997729767",
+    "alt_name": "Vrams Gunnarstorp",
+    "historic": "castle",
+    "name": "Vrams Gunnarstorps slott",
+    "wikidata": "Q4348328",
+    "wikipedia": "sv:Vrams Gunnarstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.96931,
+     56.103465
+    ]
+   },
+   "id": "node/997729767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/997812176",
+    "historic": "castle",
+    "name": "Tomarps kungsgård",
+    "wikidata": "Q3124822",
+    "wikipedia": "sv:Tomarps kungsgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.061274,
+     56.149283
+    ]
+   },
+   "id": "node/997812176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/997960518",
+    "historic": "castle",
+    "name": "Snogeholms slott",
+    "website": "https://www.snogeholmsslott.se/",
+    "wikidata": "Q4994115",
+    "wikipedia": "sv:Snogeholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.712826,
+     55.560601
+    ]
+   },
+   "id": "node/997960518"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/998037538",
+    "alt_name": "Sinclairsholm",
+    "historic": "castle",
+    "name": "Sinclairsholms slott",
+    "wikidata": "Q7522074",
+    "wikipedia": "sv:Sinclairsholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.972981,
+     56.175112
+    ]
+   },
+   "id": "node/998037538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10393725",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vegeholms slott",
+    "type": "multipolygon",
+    "wikidata": "Q4992400",
+    "wikipedia": "sv:Vegeholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.806842,
+     56.205831
+    ]
+   },
+   "id": "relation/10393725"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11144024",
+    "access": "private",
+    "building": "palace",
+    "castle_type": "palace",
+    "end_date": "1795",
+    "historic": "castle",
+    "name": "Karlbergs slott",
+    "name:de": "Schloss Karlberg",
+    "name:en": "Karlberg Palace",
+    "name:fi": "Karlbergin linna",
+    "name:fr": "Château de Karlberg",
+    "name:sv": "Karlbergs slott",
+    "start_date": "1634",
+    "type": "multipolygon",
+    "wikidata": "Q335491",
+    "wikipedia": "sv:Karlbergs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.022027,
+     59.3411235
+    ]
+   },
+   "id": "relation/11144024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1306444",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Svenstorps slott",
+    "type": "multipolygon",
+    "wikidata": "Q3735023",
+    "wikipedia": "sv:Svenstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.255515,
+     55.765634
+    ]
+   },
+   "id": "relation/1306444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1331955",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Kalmar slott",
+    "name:cs": "Kalmarský hrad",
+    "name:da": "Kalmar Slot",
+    "name:is": "Kalmarhöll",
+    "name:it": "Castello di Kalmar",
+    "name:ru": "Кальмарский замок",
+    "tourism": "yes",
+    "type": "multipolygon",
+    "website": "https://www.kalmarslott.se/",
+    "wikidata": "Q648226",
+    "wikipedia": "sv:Kalmar slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.355495,
+     56.6580135
+    ]
+   },
+   "id": "relation/1331955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1397350",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vittskövle slott",
+    "type": "multipolygon",
+    "wikidata": "Q1663657",
+    "wikipedia": "sv:Vittskövle slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.133513,
+     55.854884
+    ]
+   },
+   "id": "relation/1397350"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1410004",
+    "building": "yes",
+    "contact:tripadvisor": "https://www.tripadvisor.se/Attraction_Review-g2721172-d10661132-Reviews-Svaneholms_slott-Skurup_Skane_County.html",
+    "facebook": "https://www.facebook.com/svaneholmsslott/",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/hpE4zimgftyYEqqq6",
+    "mapillary": "490553955596827",
+    "name": "Svaneholms slott",
+    "phone": "+46 411 400 33",
+    "type": "multipolygon",
+    "url": "https://www.youtube.com/watch?v=A2gGso7dHkU",
+    "website": "http://www.svaneholm.se/",
+    "wikidata": "Q1757862",
+    "wikipedia": "sv:Svaneholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.478081,
+     55.5008375
+    ]
+   },
+   "id": "relation/1410004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1521058",
+    "addr:city": "Örebro",
+    "addr:country": "SE",
+    "addr:housenumber": "1",
+    "addr:postcode": "70361",
+    "addr:street": "Kansligatan",
+    "building": "castle",
+    "castle_type": "defensive",
+    "email": "info@orebroslott.se",
+    "historic": "castle",
+    "name": "Örebro slott",
+    "name:en": "Örebro castle",
+    "name:fi": "Örebron linna",
+    "name:it": "Castello di Örebro",
+    "name:ru": "замок Эребру",
+    "phone": "+4619214499",
+    "source": "Bing",
+    "type": "multipolygon",
+    "website": "https://orebroslott.se",
+    "wheelchair": "limited",
+    "wikidata": "Q2757682",
+    "wikipedia": "sv:Örebro slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2153075,
+     59.2739685
+    ]
+   },
+   "id": "relation/1521058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15670834",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Aranäs borgruin",
+    "ruins:building": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1015247"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.587547,
+     58.674967
+    ]
+   },
+   "id": "relation/15670834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1619392",
+    "addr:city": "Lidköping",
+    "addr:postcode": "53132",
+    "building": "yes",
+    "castle_type": "stately",
+    "email": "info@lackoslott.se",
+    "historic": "castle",
+    "name": "Läckö slott",
+    "name:de": "Schloss Läckö",
+    "phone": "+46 510 484660",
+    "ruins": "no",
+    "toilets:wheelchair": "yes",
+    "type": "multipolygon",
+    "website": "https://www.lackoslott.se/",
+    "wheelchair": "limited",
+    "wikidata": "Q935973",
+    "wikipedia": "sv:Läckö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2195545,
+     58.675191
+    ]
+   },
+   "id": "relation/1619392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1636106",
+    "description:en": "1830s palace built on and incorporating 1644-1647 original place of Field Marshal Lennart Torstenson. Source: Wikipedia",
+    "historic": "palace",
+    "name": "Ulvsunda slott",
+    "start_date": "1644",
+    "type": "site",
+    "wikidata": "Q931176",
+    "wikipedia": "sv:Ulvsunda slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.964075,
+     59.340869
+    ]
+   },
+   "id": "relation/1636106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1991927",
+    "alt_name": "Åhus borg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Aose hus",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q616102",
+    "wikipedia": "sv:Åhus borg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3049625,
+     55.926295
+    ]
+   },
+   "id": "relation/1991927"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21288970",
+    "architect": "Nicodemus Tessin",
+    "architect:wikidata": "Q61188",
+    "building": "palace",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "height": "27",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000297505&page=historik",
+    "historic": "castle",
+    "name": "Schering Rosenhanes palats",
+    "ref:SE:raa": "21400000297505",
+    "roof:colour": "black",
+    "start_date": "1656",
+    "type": "multipolygon",
+    "wikidata": "Q3424988",
+    "wikimedia_commons": "Category:Schering Rosenhanes palats",
+    "wikipedia": "sv:Schering Rosenhanes palats",
+    "year_of_construction": "1652 - 1656"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.062607,
+     59.3257085
+    ]
+   },
+   "id": "relation/21288970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2171352",
+    "architect": "Nicodemus Tessin",
+    "architect:wikidata": "Q61188",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "yellow",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "height": "29.6",
+    "heritage": "4",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/anlaggning/visaHistorik.raa?page=historik&visaHistorik=true&anlaggningId=21300000010178",
+    "historic": "castle",
+    "name": "Bååtska palatset",
+    "name:fi": "Bååtin palatsi",
+    "name:sv": "Bååtska palatset",
+    "ref:SE:raa": "21300000010178",
+    "roof:colour": "MediumAquamarine",
+    "roof:levels": "1",
+    "roof:material": "copper",
+    "start_date": "1660s",
+    "type": "multipolygon",
+    "wikidata": "Q10438659",
+    "wikipedia": "sv:Bååtska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.076438,
+     59.3305455
+    ]
+   },
+   "id": "relation/2171352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2233258",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vadstena Slott",
+    "name:ca": "Castell de Vadstena",
+    "name:en": "Vadstena Castle",
+    "name:es": "Castillo de Vadstena",
+    "name:ru": "замок Вадстена",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q1757808",
+    "wikipedia": "sv:Vadstena slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8837745,
+     58.445952
+    ]
+   },
+   "id": "relation/2233258"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2365293",
+    "building": "yes",
+    "castle_type": "fortress,_museum",
+    "historic": "castle",
+    "name": "Nyköpingshus",
+    "type": "multipolygon",
+    "wikidata": "Q1779071",
+    "wikipedia": "sv:Nyköpingshus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.011219,
+     58.7486565
+    ]
+   },
+   "id": "relation/2365293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2440883",
+    "addr:city": "Stockholm",
+    "addr:housenumber": "4",
+    "addr:postcode": "111 47",
+    "addr:street": "Hamngatan",
+    "architect": "Isak Gustaf Clason, Albert Collett",
+    "architect:wikidata": "Q931295;Q22001646",
+    "building": "palace",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "contact:facebook": "Hallwylskamuseet",
+    "contact:instagram": "hallwylskamuseet",
+    "description": "Private late 19th century palace with Wilhelmina von Hallwyl's collection of Dutch and Flemish painting, porcelain, silver , weapons textiles and household objects.",
+    "email": "bokning@hallwylskamuseet.se",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaKartlankar.raa?byggnadId=21420000008927&page=kartlankar",
+    "historic": "castle",
+    "name": "Hallwylska palatset",
+    "name:en": "Hallwyl Museum",
+    "opening_hours": "Tu, Th-Fr 12:00-16:00; We 12:00-19:00; Sa-Su 11:00-17:00",
+    "phone": "+46 8 4023099",
+    "ref:SE:raa": "21400000328890",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://hallwylskamuseet.se/",
+    "wikidata": "Q4346239",
+    "wikipedia": "sv:Hallwylska museet",
+    "year_of_construction": "1893 - 1898"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.074528,
+     59.333277
+    ]
+   },
+   "id": "relation/2440883"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2669925",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Halmstads slott",
+    "type": "multipolygon",
+    "wikidata": "Q3364573",
+    "wikipedia": "sv:Halmstads slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.8576695,
+     56.671545
+    ]
+   },
+   "id": "relation/2669925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/279567",
+    "addr:city": "Stockholm",
+    "architect": "Erik Palmstedt, Louis Masreliez",
+    "architect:wikidata": "Q368317;Q351891",
+    "building": "palace",
+    "building:architecture": "baroque-classicism",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000310815&page=historik",
+    "historic": "castle",
+    "name": "Arvfurstens palats",
+    "name:de": "Erbfürstenpalais",
+    "name:fi": "Perintöruhtinaan palatsi",
+    "name:sv": "Arvfurstens palats",
+    "ref:SE:raa": "21400000310815",
+    "roof:colour": "green",
+    "roof:material": "metal",
+    "type": "multipolygon",
+    "wikidata": "Q717105",
+    "wikipedia": "sv:Arvfurstens palats",
+    "year_of_construction": "1648 / 1783 - 1794"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0675635,
+     59.3290335
+    ]
+   },
+   "id": "relation/279567"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/280988",
+    "building": "palace",
+    "building:levels": "5",
+    "name": "Fersenska palatset",
+    "name:fi": "Fersenin palatsi",
+    "name:sv": "Fersenska palatset",
+    "type": "multipolygon",
+    "wikidata": "Q10494807",
+    "wikipedia": "sv:Fersenska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.074482,
+     59.330439
+    ]
+   },
+   "id": "relation/280988"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/282978",
+    "building": "yes",
+    "building:material": "brick",
+    "height": "8 m",
+    "historic": "castle",
+    "name": "Malmöhus slott",
+    "type": "multipolygon",
+    "wikidata": "Q1810918",
+    "wikipedia": "sv:Malmöhus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.9871145,
+     55.6047855
+    ]
+   },
+   "id": "relation/282978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2841758",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Skoklosters slott",
+    "name:cs": "Zámek Skokloster",
+    "name:en": "Skokloster Castle",
+    "name:pl": "Zamek Skokloster",
+    "type": "multipolygon",
+    "wikidata": "Q1891413",
+    "wikipedia": "sv:Skoklosters slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6213585,
+     59.7030785
+    ]
+   },
+   "id": "relation/2841758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2848711",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Gripsholms slott",
+    "name:fi": "Gripsholmin linna",
+    "name:ru": "Грипсхольм",
+    "name:sv": "Gripsholms slott",
+    "tourism": "yes",
+    "type": "multipolygon",
+    "website": "https://www.kungligaslotten.se/vara-besoksmal/gripsholms-slott.html",
+    "wikidata": "Q714783",
+    "wikipedia": "sv:Gripsholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2194,
+     59.2560125
+    ]
+   },
+   "id": "relation/2848711"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3027727",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Carlstens Fästning",
+    "seamark:fortified_structure:category": "castle",
+    "seamark:type": "fortified_structure",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://carlsten.se",
+    "wikidata": "Q1408867",
+    "wikipedia": "sv:Karlstens fästning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.5786835,
+     57.8862135
+    ]
+   },
+   "id": "relation/3027727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3027728",
+    "addr:city": "Marstrand",
+    "addr:country": "SE",
+    "addr:housenumber": "56",
+    "addr:postcode": "44267",
+    "addr:street": "Hamngatan",
+    "building": "yes",
+    "contact:email": "info@kungalv-marstrand.se",
+    "historic": "castle",
+    "name": "Strandverket",
+    "type": "multipolygon",
+    "website": "https://www.strandverket.se"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.5851375,
+     57.882986
+    ]
+   },
+   "id": "relation/3027728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3182815",
+    "addr:full": "Drottningholm",
+    "building": "palace",
+    "building:colour": "yellow",
+    "castle_type": "palace",
+    "description": "The royal summerpalace",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:website": "http://whc.unesco.org/en/list/559",
+    "historic": "castle",
+    "name": "Drottningholms slott",
+    "name:cs": "Drottningholmský palác",
+    "name:de": "Schloss Drottningholm",
+    "name:en": "Drottningholm Palace",
+    "name:fi": "Drottningholmin linna",
+    "name:is": "Drottningarhólmahöll",
+    "name:it": "Castello di Drottningholm",
+    "name:ru": "Дроттнингхольм",
+    "name:sv": "Drottningholms slott",
+    "ref:whc": "559",
+    "roof:colour": "green",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.kungahuset.se/",
+    "whc:criteria": "(iv)",
+    "whc:inscription_date": "1991",
+    "wikidata": "Q208559",
+    "wikimedia_commons": "Category:Drottningholm Palace",
+    "wikipedia": "sv:Drottningholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.886823,
+     59.3216585
+    ]
+   },
+   "id": "relation/3182815"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/34394",
+    "addr:city": "Stockholm",
+    "addr:country": "SE",
+    "addr:housenumber": "1",
+    "addr:street": "Slottsbacken",
+    "alt_name:fi": "Kuninkaanlinna",
+    "architect": "Nicodemus Tessin, Carl Hårleman",
+    "architect:wikidata": "Q455143;Q1038985",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "#A99177",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "description:en": "Official residence of the Swedish monarch. Baraque-styel, Main cortyard and several mseums are open to the public.",
+    "height": "39",
+    "heritage": "4",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000339822&page=historik",
+    "historic": "castle",
+    "name": "Stockholms slott",
+    "name:ca": "Palau Reial",
+    "name:da": "Stockholms Slot",
+    "name:de": "Stockholmer Schloss",
+    "name:en": "Royal Palace",
+    "name:es": "Palacio Real de Estocolmo",
+    "name:et": "Stockholmi kuningaloss",
+    "name:fi": "Tukholman linna",
+    "name:fr": "Palais royal de Stockholm",
+    "name:it": "Palazzo di Stoccolma",
+    "name:ko": "스톡홀름 궁전",
+    "name:pl": "Pałac Królewski w Sztokholmie",
+    "name:pt": "Palácio Real de Estocolmo",
+    "name:ru": "Королевский дворец",
+    "official_name": "Kungliga slottet",
+    "roof:material": "copper",
+    "start_date": "1754",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.kungligaslotten.se",
+    "wikidata": "Q750444",
+    "wikipedia": "sv:Stockholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0716275,
+     59.326941
+    ]
+   },
+   "id": "relation/34394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4054676",
+    "historic": "ruins",
+    "name": "Borgholms slottsruin",
+    "old_name": "Borgholms slott",
+    "ruins": "castle",
+    "ruins:building": "yes",
+    "type": "multipolygon",
+    "website": "https://www.borgholmsslott.se/",
+    "wikidata": "Q1589230",
+    "wikipedia": "sv:Borgholms slottsruin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.643869,
+     56.870718
+    ]
+   },
+   "id": "relation/4054676"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/52772",
+    "addr:housenumber": "515-13",
+    "addr:postcode": "23040",
+    "addr:street": "Torupsvägen",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Torups slott",
+    "name:da": "Torup slot",
+    "name:de": "Schloss Torup",
+    "type": "multipolygon",
+    "website": "https://malmo.se/Uppleva-och-gora/Natur-och-parker/Bokskogen-i-Torup/Torups-slott-och-slottspark.html",
+    "wikidata": "Q1543887",
+    "wikipedia": "sv:Torups slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.208755,
+     55.565198
+    ]
+   },
+   "id": "relation/52772"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/551226",
+    "building": "palace",
+    "historic": "castle",
+    "name": "Haga slott",
+    "name:en": "Haga Palace",
+    "name:fi": "Hagan linna",
+    "name:sv": "Haga slott",
+    "type": "multipolygon",
+    "website": "https://www.sfv.se/sv/fastigheter/sverige/stockholms-lan-ab/slott/haga-slott/",
+    "wikidata": "Q5574523",
+    "wikipedia": "sv:Haga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.039686,
+     59.363383
+    ]
+   },
+   "id": "relation/551226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5660456",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Varbergs Fästning",
+    "name:de": "Festung Varberg",
+    "name:en": "Varberg Fortress",
+    "name:fr": "Forteresse de Varberg",
+    "type": "site",
+    "wikidata": "Q847100",
+    "wikipedia": "sv:Varbergs fästning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2403985,
+     57.1061155
+    ]
+   },
+   "id": "relation/5660456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6544422",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Rosendals slott",
+    "type": "multipolygon",
+    "wikidata": "Q3365003",
+    "wikipedia": "sv:Rosendals slott, Helsingborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.8297395,
+     56.090156
+    ]
+   },
+   "id": "relation/6544422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6699",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Bäckaskogs slott",
+    "name:en": "Bäckaskog Castle",
+    "name:fi": "Bäckaskogin linna",
+    "type": "multipolygon",
+    "website": "https://www.backaskogslott.se/",
+    "wikidata": "Q913070",
+    "wikipedia": "sv:Bäckaskogs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3490915,
+     56.0850455
+    ]
+   },
+   "id": "relation/6699"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7547181",
+    "historic": "castle",
+    "name": "Fredriksborgs fästning",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q10498760",
+    "wikipedia": "sv:Fredriksborgs fästning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4415645,
+     59.4000485
+    ]
+   },
+   "id": "relation/7547181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7649483",
+    "alt_name": "Tommarps kungsgård",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Tomarps kungsgård",
+    "type": "multipolygon",
+    "wikidata": "Q3124822",
+    "wikipedia": "sv:Tomarps kungsgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0612965,
+     56.1492195
+    ]
+   },
+   "id": "relation/7649483"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9789576",
+    "addr:city": "Västerås",
+    "addr:country": "SE",
+    "addr:postcode": "72592",
+    "building": "yes",
+    "contact:email": "info@tidoslott.se",
+    "historic": "castle",
+    "name": "Tidö slott",
+    "type": "multipolygon",
+    "website": "https://tidoslott.se",
+    "wikidata": "Q7800937",
+    "wikipedia": "sv:Tidö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.478235,
+     59.5055975
+    ]
+   },
+   "id": "relation/9789576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/101767016",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kronovalls slott",
+    "wikidata": "Q4357010",
+    "wikipedia": "sv:Kronovalls slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.0484395,
+     55.641488
+    ]
+   },
+   "id": "way/101767016"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1021647702",
+    "historic": "castle",
+    "name": "Gräfsnäs slottsruin",
+    "old_name": "Gräfsnäs slot",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.497202,
+     58.0769605
+    ]
+   },
+   "id": "way/1021647702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/104569541",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7234755,
+     56.868374
+    ]
+   },
+   "id": "way/104569541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/104727642",
+    "building": "yes",
+    "historic": "palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.113793,
+     59.320022
+    ]
+   },
+   "id": "way/104727642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1049140489",
+    "addr:city": "Stocksund",
+    "addr:country": "SE",
+    "addr:housenumber": "2",
+    "addr:postcode": "18279",
+    "addr:street": "Kungsvägen",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Cedergrenska tornet",
+    "tourism": "yes",
+    "wikidata": "Q10444370",
+    "wikimedia_commons": "Category:Cedergrenska tornet",
+    "wikipedia": "sv:Cedergrenska tornet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0555075,
+     59.380395
+    ]
+   },
+   "id": "way/1049140489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1054395144",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "name": "Fornborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1985685,
+     59.163685
+    ]
+   },
+   "id": "way/1054395144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/108507585",
+    "building": "office",
+    "building:colour": "white",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "height": "25.5",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21420000045532&page=historik",
+    "historic": "castle",
+    "name": "Sparreska palatset",
+    "ref:SE:raa": "21420000045532",
+    "roof:colour": "darkgray",
+    "start_date": "1640",
+    "wikidata": "Q10674465",
+    "wikimedia_commons": "Category:Sparreska palatset, Riddarholmen",
+    "wikipedia": "sv:Sparreska palatset, Riddarholmen",
+    "year_of_construction": "1630 - 1649"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0636395,
+     59.3244505
+    ]
+   },
+   "id": "way/108507585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1097232840",
+    "building": "yes",
+    "historic": "castle",
+    "wikidata": "Q5612757",
+    "wikipedia": "sv:Gränsö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.6841325,
+     57.761106
+    ]
+   },
+   "id": "way/1097232840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/114254803",
+    "alt_name": "Toppeladugård",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Toppeladugårds slott",
+    "wikidata": "Q7825101",
+    "wikipedia": "sv:Toppeladugårds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.362948,
+     55.595775
+    ]
+   },
+   "id": "way/114254803"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/115023005",
+    "addr:country": "SE",
+    "addr:housenumber": "26",
+    "addr:street": "Örby Slottsväg",
+    "building": "palace",
+    "building:colour": "white",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "historic": "palace",
+    "name": "Örby Slott",
+    "roof:colour": "black",
+    "roof:levels": "2",
+    "roof:material": "metal",
+    "roof:shape": "mansard",
+    "start_date": "1674",
+    "wikidata": "Q10727431",
+    "wikipedia": "sv:Örby slott (byggnad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.030584,
+     59.28163
+    ]
+   },
+   "id": "way/115023005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/119099384",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Mälsåkers Slott",
+    "tourism": "yes",
+    "website": "http://www.malsaker.nu/",
+    "wheelchair": "no",
+    "wikidata": "Q2242518",
+    "wikipedia": "sv:Mälsåker"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.306681,
+     59.3839065
+    ]
+   },
+   "id": "way/119099384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/119844720",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Gärsnäs slott",
+    "wikidata": "Q4994206",
+    "wikipedia": "sv:Gärsnäs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1766085,
+     55.532837
+    ]
+   },
+   "id": "way/119844720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1206478078",
+    "castle_type": "fortress",
+    "facebook": "https://www.facebook.com/bohusfastning/",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/fYbEYq6sHqbiCYhGA",
+    "name": "Bohus fästning",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "url": "https://youtu.be/KwcVGiErAps",
+    "wall": "castle_wall",
+    "website": "https://www.bohusfastning.com/",
+    "wikidata": "Q1408860",
+    "wikipedia": "sv:Bohus fästning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.99986,
+     57.8617595
+    ]
+   },
+   "id": "way/1206478078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/120831032",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Djursholms Slott",
+    "wikidata": "Q4356558",
+    "wikipedia": "sv:Djursholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.089132,
+     59.4011935
+    ]
+   },
+   "id": "way/120831032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/120878898",
+    "historic": "castle",
+    "name": "Gyllebo Slottsruin",
+    "ruins": "yes",
+    "wikidata": "Q2915881",
+    "wikipedia": "sv:Gyllebo slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.195591,
+     55.599117
+    ]
+   },
+   "id": "way/120878898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/121443216",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Wenngarns slott",
+    "name:de": "Schloss Venngarn",
+    "name:en": "Venngarn Castle",
+    "name:it": "Castello di Venngarn",
+    "name:sv": "Wenngarns slott",
+    "wikidata": "Q969362",
+    "wikipedia": "sv:Venngarns slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7198385,
+     59.648654
+    ]
+   },
+   "id": "way/121443216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/122154067",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Tullgarns slott",
+    "name:fi": "Tullgarnin linna",
+    "name:sv": "Tullgarns slott",
+    "source": "gps",
+    "wikidata": "Q396496",
+    "wikipedia": "sv:Tullgarns slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.584588,
+     58.95009
+    ]
+   },
+   "id": "way/122154067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1251776166",
+    "historic": "ruins",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.122378,
+     56.038155
+    ]
+   },
+   "id": "way/1251776166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/126131327",
+    "addr:city": "Lycke",
+    "addr:country": "SE",
+    "addr:housenumber": "200",
+    "addr:place": "Tofta",
+    "addr:postcode": "442 75",
+    "building": "yes",
+    "castle_type": "manor",
+    "contact:email": "info@toftaherrgard.se",
+    "contact:phone": "+46 303 22 58 05",
+    "contact:website": "www.toftaherrgard.se",
+    "historic": "castle",
+    "name": "Tofta herrgård",
+    "wikidata": "Q10699221"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.7098515,
+     57.8649975
+    ]
+   },
+   "id": "way/126131327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129147791",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Sturehov",
+    "wikidata": "Q277305",
+    "wikipedia": "sv:Sturehov"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.758537,
+     59.2576425
+    ]
+   },
+   "id": "way/129147791"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1314877925",
+    "area": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Varbergs Fästning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2403955,
+     57.106114
+    ]
+   },
+   "id": "way/1314877925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/133263672",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Stora Torp",
+    "wikidata": "Q10681125",
+    "wikipedia": "sv:Stora Torp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0192925,
+     57.6990755
+    ]
+   },
+   "id": "way/133263672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134377880",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Erstavik slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.247729,
+     59.2693085
+    ]
+   },
+   "id": "way/134377880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1358377580",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "ref:raä": "L1941:4735",
+    "ruined": "yes",
+    "source": "local knowledge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.151504,
+     59.819481
+    ]
+   },
+   "id": "way/1358377580"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136782828",
+    "addr:country": "SE",
+    "addr:place": "Björnstorps slott",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Björnstorps slott",
+    "wikidata": "Q4357541",
+    "wikipedia": "sv:Björnstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.406577,
+     55.6280235
+    ]
+   },
+   "id": "way/136782828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1377459029",
+    "building": "palace",
+    "building:colour": "#D6B380",
+    "building:levels": "2",
+    "height": "13",
+    "name": "Ryningska palatset",
+    "name:fi": "Ryningin palatsi",
+    "roof:height": "5.5",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "wikidata": "Q10658264",
+    "wikipedia": "sv:Ryningska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.066695,
+     59.3253295
+    ]
+   },
+   "id": "way/1377459029"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1381597511",
+    "building": "castle",
+    "building:colour": "white",
+    "building:levels": "3",
+    "historic": "castle",
+    "name": "Mems slott",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "wikidata": "Q6814180",
+    "wikipedia": "sv:Mems_slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.4111945,
+     58.481564
+    ]
+   },
+   "id": "way/1381597511"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1417949900",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.080269,
+     57.567267
+    ]
+   },
+   "id": "way/1417949900"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/141844590",
+    "alt_name": "Sagerska palatset",
+    "alt_name:de": "Sagersches Palais",
+    "alt_name:en": "Sager Palace",
+    "building": "office",
+    "building:colour": "beige",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "description": "Official residence of Swedish prime minister",
+    "government": "presidency",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000310814&page=historik",
+    "historic": "castle",
+    "name": "Sagerska huset",
+    "name:de": "Sagersches Haus",
+    "name:en": "Sager House",
+    "name:fr": "Maison Sager",
+    "name:pt": "Casa Sagerska",
+    "office": "government",
+    "ref:SE:raa": "21400000310814",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "start_date": "1893",
+    "wikidata": "Q1886105",
+    "wikipedia": "sv:Sagerska huset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.067284,
+     59.3287625
+    ]
+   },
+   "id": "way/141844590"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/142537548",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Teleborgs slott",
+    "name:en": "Teleborg's Castle",
+    "tourism": "yes",
+    "website": "https://www.teleborgsslott.com/",
+    "wikidata": "Q441865",
+    "wikipedia": "sv:Teleborgs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8341905,
+     56.857146
+    ]
+   },
+   "id": "way/142537548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/143552347",
+    "addr:country": "SE",
+    "addr:housenumber": "14",
+    "addr:street": "Börringe stationsväg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Börringeklosters slott",
+    "wikidata": "Q17278522",
+    "wikipedia": "sv:Börringeklosters slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3257015,
+     55.506806
+    ]
+   },
+   "id": "way/143552347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/144465530",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bjärka-Säby gamla slott",
+    "wikidata": "Q10430476",
+    "wikipedia": "sv:Bjärka-Säby gamla slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.7378515,
+     58.2683565
+    ]
+   },
+   "id": "way/144465530"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145218091",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Gåsevadsholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.122875,
+     57.493181
+    ]
+   },
+   "id": "way/145218091"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145662484",
+    "building": "palace",
+    "building:colour": "peachpuff",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "historic": "castle",
+    "name": "Rosendals slott",
+    "name:en": "Rosendal Palace",
+    "name:fi": "Rosendalin linna",
+    "name:ru": "дворец Розендаль",
+    "name:sv": "Rosendals slott",
+    "operator": "Sveriges Kungahus",
+    "roof:colour": "black",
+    "roof:material": "metal",
+    "roof:shape": "gabled",
+    "start_date": "1826",
+    "tourism": "attraction",
+    "website": "https://www.kungligaslotten.se/vara-besoksmal/rosendals-slott.html",
+    "wikidata": "Q59482",
+    "wikimedia_commons": "Category:Rosendals slott",
+    "wikipedia": "sv:Rosendals slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.117334,
+     59.328909
+    ]
+   },
+   "id": "way/145662484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148212373",
+    "addr:city": "Solna",
+    "addr:postcode": "17079",
+    "addr:street": "Slottsallén",
+    "building": "palace",
+    "historic": "castle",
+    "name": "Ulriksdals slott",
+    "name:en": "Ulriksdals Castle",
+    "name:fi": "Ulriksdalin linna",
+    "name:sv": "Ulriksdals slott",
+    "tourism": "attraction",
+    "wikidata": "Q176860",
+    "wikipedia": "sv:Ulriksdals slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0165395,
+     59.3904225
+    ]
+   },
+   "id": "way/148212373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150001587",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Tynnelsö Slott",
+    "operator": "Statens Fastighetsverk",
+    "website": "https://www.sfv.se/vara-fastigheter/sverige/sodermanlands-lan/tynnelso-slott",
+    "wikidata": "Q2243791",
+    "wikipedia": "sv:Tynnelsö"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1004595,
+     59.4123835
+    ]
+   },
+   "id": "way/150001587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150412730",
+    "building": "yes",
+    "building:colour": "#6e6e6c",
+    "building:levels": "3",
+    "building:material": "brick",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Partille herrgård",
+    "roof:colour": "brown",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "hipped",
+    "wikidata": "Q10621387",
+    "wikipedia": "sv:Partille herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1025035,
+     57.7383895
+    ]
+   },
+   "id": "way/150412730"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1524190904",
+    "historic": "castle",
+    "name": "Visingsborg",
+    "wikidata": "Q1148295",
+    "wikimedia_commons": "Category:Visingsborg",
+    "wikipedia": "sv:Visingsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3521395,
+     58.0349875
+    ]
+   },
+   "id": "way/1524190904"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154746977",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Tyresö slott",
+    "name:et": "Tyresö loss",
+    "wikidata": "Q253430",
+    "wikipedia": "sv:Tyresö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.304988,
+     59.235433
+    ]
+   },
+   "id": "way/154746977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1560827377",
+    "alt_name": "Sankt Eriks borg",
+    "archaeological_site": "fortification",
+    "historic": "castle",
+    "name": "Almarestäkets borg",
+    "ruins": "yes",
+    "source:url": "https://app.raa.se/open/fornsok/lamning/a8b5bd71-0422-4ad9-a1ba-0872e3ebf817",
+    "wikidata": "Q18287013",
+    "wikipedia": "https://sv.wikipedia.org/wiki/Almarest%C3%A4kets_borg",
+    "wikipedia:en": "https://en.wikipedia.org/wiki/Almarest%C3%A4ket%27s_castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7925805,
+     59.469336
+    ]
+   },
+   "id": "way/1560827377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/16095343",
+    "architect": "Nicodemus Tessin, Jean de la Vallée",
+    "architect:wikidata": "Q61188;Q1685968",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "white",
+    "building:levels": "3",
+    "castle_type": "stately",
+    "height": "23.5",
+    "heritage": "4",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/anlaggning/visaHistorik.raa?page=historik&visaHistorik=true&anlaggningId=21300000010172",
+    "historic": "castle",
+    "name": "Bondeska palatset",
+    "name:de": "Bondesches Palais",
+    "name:en": "Bonde Palace",
+    "name:fi": "Bonden palatsi",
+    "name:fr": "Palais Bonde",
+    "name:pt": "Palácio Bonde",
+    "name:ru": "Верховный суд Швеции",
+    "ref:SE:raa": "21300000010172",
+    "roof:colour": "green",
+    "roof:levels": "1",
+    "roof:material": "copper",
+    "start_date": "1673",
+    "wikidata": "Q892231",
+    "wikimedia_commons": "Category:Bondeska palatset",
+    "wikipedia": "sv:Bondeska palatset",
+    "year_of_construction": "1662 –1673"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.066441,
+     59.326263
+    ]
+   },
+   "id": "way/16095343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161236446",
+    "addr:city": "Trosa",
+    "addr:postcode": "619 92",
+    "addr:street": "Tureholms gård",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Tureholm",
+    "source": "Bing",
+    "wikidata": "Q7854834",
+    "wikipedia": "sv:Tureholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5161735,
+     58.895918
+    ]
+   },
+   "id": "way/161236446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/166870842",
+    "addr:city": "Stockholm",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "bisque",
+    "building:levels": "4",
+    "building:material": "plaster",
+    "castle_type": "palace",
+    "height": "22.5",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000693151&page=historik",
+    "historic": "castle",
+    "name": "Flemingska palatset",
+    "roof:colour": "MediumAquamarine",
+    "roof:material": "copper",
+    "start_date": "1650s",
+    "wikidata": "Q10496643",
+    "wikimedia_commons": "Category:Flemingska palatset",
+    "wikipedia": "sv:Flemingska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.073929,
+     59.326044
+    ]
+   },
+   "id": "way/166870842"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/170363224",
+    "addr:city": "Stockholm",
+    "architect": "Jean de la Vallée",
+    "architect:wikidata": "Q1685968",
+    "building": "yes",
+    "building:architecture": "renaissance, baroque",
+    "building:colour": "red",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "heritage": "4",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000316310&page=historik",
+    "historic": "castle",
+    "name": "Axel Oxenstiernas palats",
+    "roof:colour": "black",
+    "start_date": "1653",
+    "wikidata": "Q403404",
+    "wikimedia_commons": "Category:Oxenstiernska palatset",
+    "wikipedia": "sv:Axel Oxenstiernas palats"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0696215,
+     59.325928
+    ]
+   },
+   "id": "way/170363224"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172634423",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Säfstaholms slott",
+    "source": "Bing",
+    "wikidata": "Q906846"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.8822355,
+     59.0461085
+    ]
+   },
+   "id": "way/172634423"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/174079702",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sollidens slott",
+    "website": "https://sollidensslott.se/",
+    "wikidata": "Q1640555",
+    "wikipedia": "sv:Solliden"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.6346065,
+     56.865397
+    ]
+   },
+   "id": "way/174079702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/188736888",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Trolleholms slott",
+    "name:da": "Trolleholm slot",
+    "wikidata": "Q2970866",
+    "wikipedia": "sv:Trolleholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.262279,
+     55.9081705
+    ]
+   },
+   "id": "way/188736888"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/190298018",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Lennartsnäs Slott",
+    "wikidata": "Q10556991",
+    "wikipedia": "sv:Lennartsnäs"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.741936,
+     59.4497205
+    ]
+   },
+   "id": "way/190298018"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/193890769",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dylta Bruk",
+    "website": "https://dyltabruk.se/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2636555,
+     59.386436
+    ]
+   },
+   "id": "way/193890769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199242965",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Maltesholm slott",
+    "wikidata": "Q1427883",
+    "wikipedia": "sv:Maltesholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.980942,
+     55.902001
+    ]
+   },
+   "id": "way/199242965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201283216",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Rosendala Herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2706965,
+     57.795136
+    ]
+   },
+   "id": "way/201283216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/202612777",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Kägleholm slottsruin",
+    "wikidata": "Q10551587",
+    "wikipedia": "sv:Kägleholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.415427,
+     59.40468
+    ]
+   },
+   "id": "way/202612777"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/203561158",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Trolle-Ljungby slott",
+    "wikidata": "Q2970856",
+    "wikipedia": "sv:Trolle Ljungby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3698035,
+     56.0218705
+    ]
+   },
+   "id": "way/203561158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204146265",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bjärsjöholms slott",
+    "wheelchair": "no",
+    "wikidata": "Q3737949",
+    "wikipedia": "sv:Bjärsjöholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.777202,
+     55.450881
+    ]
+   },
+   "id": "way/204146265"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204146358",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Krageholms slott",
+    "wheelchair": "no",
+    "wikidata": "Q3364963",
+    "wikipedia": "sv:Krageholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.765656,
+     55.49306
+    ]
+   },
+   "id": "way/204146358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204268893",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Nynäs slott",
+    "wikidata": "Q2242752",
+    "wikipedia": "sv:Nynäs, Nyköping"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.36637,
+     58.8079645
+    ]
+   },
+   "id": "way/204268893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204334644",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kastberga slott",
+    "wikidata": "Q10544246",
+    "wikipedia": "sv:Kastberga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.346822,
+     55.8595945
+    ]
+   },
+   "id": "way/204334644"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204531963",
+    "addr:country": "SE",
+    "addr:housenumber": "33",
+    "addr:street": "Herrgårdsvägen",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Pixbo herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0774865,
+     57.650261
+    ]
+   },
+   "id": "way/204531963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204609785",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Ellinge slott",
+    "wikidata": "Q3364558",
+    "wikipedia": "sv:Ellinge slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2874605,
+     55.8116725
+    ]
+   },
+   "id": "way/204609785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204610144",
+    "addr:city": "Hanaskog",
+    "addr:country": "SE",
+    "addr:housenumber": "2130",
+    "addr:postcode": "28950",
+    "addr:street": "Hanaskogs gård",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Hanaskogs slott",
+    "wikidata": "Q4994037",
+    "wikipedia": "sv:Hanaskogs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1136075,
+     56.1513485
+    ]
+   },
+   "id": "way/204610144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204610491",
+    "alt_name": "Högestads slott",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Högestads gods",
+    "wheelchair": "no",
+    "wikidata": "Q3289844",
+    "wikipedia": "sv:Högestads gods"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.8781125,
+     55.5072125
+    ]
+   },
+   "id": "way/204610491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204611032",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Karsholms slott",
+    "wikidata": "Q4348363",
+    "wikipedia": "sv:Karsholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3074395,
+     56.1158935
+    ]
+   },
+   "id": "way/204611032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204611766",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kåseholms slott",
+    "old_name": "Esbjörnsstorp",
+    "wikidata": "Q10552076",
+    "wikipedia": "sv:Kåseholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.8846125,
+     55.590134
+    ]
+   },
+   "id": "way/204611766"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204611858",
+    "historic": "castle",
+    "name": "Lindholmens borgruin",
+    "old_name": "Lindholmens slott",
+    "ruins": "yes",
+    "wikidata": "Q2969726"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.298243,
+     55.496938
+    ]
+   },
+   "id": "way/204611858"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204611891",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Löberöds slott",
+    "wikidata": "Q6711332",
+    "wikipedia": "sv:Löberöds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4825035,
+     55.7727915
+    ]
+   },
+   "id": "way/204611891"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204612217",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Näsbyholms slott",
+    "wikidata": "Q3048495",
+    "wikipedia": "sv:Näsbyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.4605625,
+     55.4682555
+    ]
+   },
+   "id": "way/204612217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204613239",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Tunbyholms slott",
+    "wheelchair": "no",
+    "wikidata": "Q3364436",
+    "wikipedia": "sv:Tunbyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.123347,
+     55.5979075
+    ]
+   },
+   "id": "way/204613239"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204613457",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Örups slott",
+    "wikidata": "Q4994391",
+    "wikipedia": "sv:Örups slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9369515,
+     55.5213575
+    ]
+   },
+   "id": "way/204613457"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205028163",
+    "addr:city": "Göteborg",
+    "addr:country": "SE",
+    "addr:housename": "Stora Gårda",
+    "addr:housenumber": "9",
+    "addr:street": "Egmontsgatan",
+    "building": "yes",
+    "castle_type": "manor",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Stora Gårda",
+    "wikidata": "Q17154077",
+    "wikipedia": "sv:Stora Gårda"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0070555,
+     57.6982745
+    ]
+   },
+   "id": "way/205028163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205821668",
+    "building": "house",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Borgeby slott",
+    "source": "Lomma kommun",
+    "wikidata": "Q465639",
+    "wikipedia": "sv:Borgeby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0368245,
+     55.751454
+    ]
+   },
+   "id": "way/205821668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205893024",
+    "building": "civic",
+    "historic": "castle",
+    "name": "Alnarps slott",
+    "source": "Lomma kommun",
+    "start_date": "1862",
+    "wikidata": "Q2971878",
+    "wikimedia_commons": "Category:Alnarps_slott",
+    "wikipedia": "sv:Alnarps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0809265,
+     55.6561335
+    ]
+   },
+   "id": "way/205893024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205945208",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Bruksherrgården"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.589693,
+     56.7774725
+    ]
+   },
+   "id": "way/205945208"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/206893720",
+    "building": "retail",
+    "building:colour": "yellow",
+    "building:levels": "2",
+    "historic": "castle",
+    "roof:colour": "black",
+    "roof:material": "metal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3096665,
+     59.2461705
+    ]
+   },
+   "id": "way/206893720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/206893721",
+    "building": "retail",
+    "building:colour": "yellow",
+    "building:levels": "2",
+    "historic": "castle",
+    "name": "Slottsboden",
+    "roof:colour": "black",
+    "roof:material": "metal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3103985,
+     59.2462485
+    ]
+   },
+   "id": "way/206893721"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/206893722",
+    "addr:city": "Nykvarn",
+    "addr:country": "SE",
+    "addr:housenumber": "52",
+    "addr:postcode": "155 93",
+    "addr:street": "Näsby",
+    "building": "yes",
+    "building:colour": "yellow",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "historic": "castle",
+    "name": "Taxinge Slott",
+    "phone": "+46 159 701 14",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "roof:material": "metal",
+    "roof:shape": "gabled",
+    "start_date": "1813",
+    "tourism": "attraction",
+    "website": "https://www.taxingeslott.se/",
+    "wikidata": "Q1723008",
+    "wikipedia": "sv:Taxinge-Näsby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3099045,
+     59.2464905
+    ]
+   },
+   "id": "way/206893722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/215052664",
+    "alt_name": "Engsö slott",
+    "amenity": "cafe",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Ängsö slott",
+    "start_date": "1100s",
+    "tourism": "museum",
+    "wheelchair": "no",
+    "wikidata": "Q4992715",
+    "wikipedia": "sv:Ängsö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.857225,
+     59.5329085
+    ]
+   },
+   "id": "way/215052664"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/216961185",
+    "addr:postcode": "168 52",
+    "addr:street": "Ljunglöfsvägen",
+    "alt_name": "Blackebergs slott",
+    "building": "yes",
+    "building:colour": "yellow",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "historic": "castle",
+    "name": "Ljunglöfska slottet",
+    "roof:colour": "black",
+    "roof:shape": "half-hipped",
+    "start_date": "1893",
+    "wikidata": "Q10568353",
+    "wikipedia": "sv:Ljunglöfska slottet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.877335,
+     59.3408345
+    ]
+   },
+   "id": "way/216961185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/219753893",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Trollenäs slott",
+    "website": "https://www.trollenasslott.se/",
+    "wikidata": "Q2001540",
+    "wikipedia": "sv:Trollenäs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2446385,
+     55.865972
+    ]
+   },
+   "id": "way/219753893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/221699352",
+    "addr:city": "Knivsta",
+    "addr:country": "SE",
+    "addr:housenumber": "93",
+    "addr:postcode": "74144",
+    "addr:street": "Ledingevägen",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Noors Slott",
+    "wikidata": "Q7049917",
+    "wikipedia": "sv:Noors slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.819852,
+     59.7160905
+    ]
+   },
+   "id": "way/221699352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/225478362",
+    "building": "palace",
+    "building:colour": "yellow",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "building:use": "office",
+    "name": "Adelcrantzska palatset",
+    "name:fi": "Adelcrantzskin palatsi",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "roof:material": "metal",
+    "start_date": "1755",
+    "wikidata": "Q10401006",
+    "wikimedia_commons": "Category:Adelcrantzska palatset",
+    "wikipedia": "sv:Adelcrantzska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.063907,
+     59.3296445
+    ]
+   },
+   "id": "way/225478362"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229084549",
+    "addr:city": "Norrtälje",
+    "addr:country": "SE",
+    "addr:housenumber": "1",
+    "addr:postcode": "761 93",
+    "addr:street": "Penningby Slott",
+    "building": "yes",
+    "building:levels": "3",
+    "description:en": "One of the most well-preserved castles from the medieval Vasa era, first mentioned in the 13802. Inside only open in July.",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Penningby Slott",
+    "wikidata": "Q7163450",
+    "wikipedia": "sv:Penningby"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6727175,
+     59.6815075
+    ]
+   },
+   "id": "way/229084549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/230709926",
+    "addr:city": "Barsebäck",
+    "addr:country": "SE",
+    "addr:place": "Barsebäcks slott",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Barsebäcks slott",
+    "wikidata": "Q2968461",
+    "wikipedia": "sv:Barsebäcks slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.951528,
+     55.7757485
+    ]
+   },
+   "id": "way/230709926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232184023",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Ekenäs slott",
+    "source": "Bing",
+    "website": "https://www.ekenasslott.se/",
+    "wikidata": "Q2240877",
+    "wikipedia": "sv:Ekenäs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.945827,
+     58.381976
+    ]
+   },
+   "id": "way/232184023"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234953450",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Skånelaholms slott",
+    "wikidata": "Q1565363",
+    "wikipedia": "sv:Skånelaholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9357325,
+     59.5782585
+    ]
+   },
+   "id": "way/234953450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/236992894",
+    "alt_name": "Helsingborgs slott",
+    "building": "yes",
+    "building:colour": "red",
+    "building:material": "brick",
+    "email": "visningar.dunkers@helsingborg.se",
+    "height": "34.5 m",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Kärnan",
+    "name:da": "Kernen",
+    "phone": "+46 42 12 44 65",
+    "roof:colour": "gray",
+    "roof:material": "concrete",
+    "roof:shape": "flat",
+    "start_date": "1320",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "website": "https://www.helsingborg.se/karnan",
+    "wheelchair": "no",
+    "wikidata": "Q1779457",
+    "wikipedia": "sv:Kärnan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.697493,
+     56.0482885
+    ]
+   },
+   "id": "way/236992894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23841408",
+    "architect": "Nicodemus Tessin",
+    "architect:wikidata": "Q61188",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "yellow",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "height": "19",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000297502&page=historik",
+    "historic": "castle",
+    "name": "Hessensteinska palatset",
+    "ref:SE:raa": "21400000297502",
+    "roof:colour": "firebrick",
+    "roof:height": "7",
+    "start_date": "1630s",
+    "wikidata": "Q1143871",
+    "wikimedia_commons": "Category:Hessensteinska palatset",
+    "wikipedia": "sv:Hessensteinska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0645745,
+     59.325283
+    ]
+   },
+   "id": "way/23841408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23841414",
+    "architect": "Nicodemus Tessin",
+    "architect:wikidata": "Q61188",
+    "building": "palace",
+    "building:architecture": "baroque",
+    "building:colour": "pink",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "height": "23",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21420000045531&page=historik",
+    "historic": "castle",
+    "name": "Stenbockska palatset",
+    "name:fi": "Stenbockin palatsi",
+    "name:sv": "Stenbockska palatset",
+    "ref:SE:raa": "21420000045531",
+    "roof:colour": "MediumAquamarine",
+    "roof:material": "copper",
+    "start_date": "1649",
+    "wikidata": "Q1788133",
+    "wikimedia_commons": "Category:Stenbockska Palatset",
+    "wikipedia": "sv:Stenbockska palatset",
+    "year_of_construction": "1640 - 1649"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.063742,
+     59.325408
+    ]
+   },
+   "id": "way/23841414"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/240752122",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "stone",
+    "historic": "castle",
+    "name": "Södra längan",
+    "roof:levels": "2",
+    "roof:shape": "gabled",
+    "ruins": "yes",
+    "start_date": "1633"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.352053,
+     58.034869
+    ]
+   },
+   "id": "way/240752122"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24210222",
+    "building": "palace",
+    "building:colour": "yellow",
+    "building:levels": "4",
+    "building:material": "plaster",
+    "building:use": "school",
+    "name": "Konstakademiens hus",
+    "name:fi": "Taideakatemian talo",
+    "roof:colour": "black",
+    "start_date": "1897",
+    "wikidata": "Q10547661",
+    "wikimedia_commons": "Category:Sparreska palatset, Fredsgatan",
+    "wikipedia": "sv:Konstakademiens hus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0642805,
+     59.328821
+    ]
+   },
+   "id": "way/24210222"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24239453",
+    "building": "palace",
+    "building:colour": "yellow",
+    "historic": "castle",
+    "name": "Gustav III:s paviljong",
+    "name:fi": "Kustaa lll:n paviljonki",
+    "name:sv": "Gustav III:s paviljong",
+    "start_date": "1792",
+    "wikidata": "Q1191599",
+    "wikimedia_commons": "Category:Gustav III's Pavilion",
+    "wikipedia": "sv:Gustav III:s paviljong"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.039127,
+     59.362618
+    ]
+   },
+   "id": "way/24239453"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244263328",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Hörningsholms slott",
+    "wikidata": "Q771891"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.666366,
+     59.050369
+    ]
+   },
+   "id": "way/244263328"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24433739",
+    "addr:city": "Uppsala",
+    "addr:country": "SE",
+    "addr:housenumber": "1",
+    "addr:street": "Drottning Christinas väg",
+    "building": "yes",
+    "castle_type": "stately",
+    "comment": "Here's hoping bings images of central Uppsala are well adjusted.",
+    "description:en": "Large castle built in 1549 and extensively rebuilt after a fire in 1702. Today is the governors's residence and houses 3 museums. (Source: sv.Wikipedia)",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Uppsala slott",
+    "name:fi": "Uppsalan linna",
+    "name:it": "Castello di Uppsala",
+    "name:ko": "웁살라 성",
+    "name:sv": "Uppsala slott",
+    "roof:colour": "black",
+    "roof:material": "metal",
+    "source": "Bing",
+    "start_date": "1500s",
+    "wheelchair": "limited",
+    "wikidata": "Q1475894",
+    "wikimedia_commons": "Category:Uppsala_slott",
+    "wikipedia": "sv:Uppsala slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.635202,
+     59.853633
+    ]
+   },
+   "id": "way/24433739"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/251452170",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Charlottenlunds slott",
+    "wheelchair": "no",
+    "wikidata": "Q2968884",
+    "wikipedia": "sv:Charlottenlunds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6908355,
+     55.430763
+    ]
+   },
+   "id": "way/251452170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/252406980",
+    "barrier": "wall",
+    "historic": "castle",
+    "name": "Månstorps gavlar",
+    "ruins": "yes",
+    "wikidata": "Q4994148"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.136919,
+     55.4782905
+    ]
+   },
+   "id": "way/252406980"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/255128109",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Häringe Slott",
+    "url": "http://www.haringeslott.se/",
+    "wikidata": "Q2969418",
+    "wikipedia": "sv:Häringe slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0144115,
+     59.039275
+    ]
+   },
+   "id": "way/255128109"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/255955875",
+    "addr:city": "Kågeröd",
+    "addr:country": "SE",
+    "addr:housename": "Knutstorps Borg",
+    "addr:housenumber": "1081",
+    "addr:postcode": "26876",
+    "addr:street": "Knutstorp",
+    "building": "house",
+    "historic": "castle",
+    "name": "Knutstorps borg",
+    "name:en": "Knutstorps Castle",
+    "wikidata": "Q1807458",
+    "wikipedia": "sv:Knutstorps borg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.134752,
+     55.979445
+    ]
+   },
+   "id": "way/255955875"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/256476393",
+    "addr:city": "Värnamo",
+    "addr:housenumber": "1",
+    "addr:place": "Hörle Herrgård",
+    "addr:postcode": "33192",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hörle Herrgård",
+    "wikidata": "Q10532609",
+    "wikipedia": "sv:Hörle herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.057691,
+     57.2637935
+    ]
+   },
+   "id": "way/256476393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/257469767",
+    "addr:city": "Finspång",
+    "addr:country": "SE",
+    "addr:housenumber": "2",
+    "addr:postcode": "612 31",
+    "addr:street": "Slottsvägen",
+    "building": "commercial",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Finspångs slott",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.770839,
+     58.7098445
+    ]
+   },
+   "id": "way/257469767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/259021466",
+    "addr:city": "Mörkö",
+    "addr:country": "SE",
+    "addr:postcode": "15393",
+    "building": "yes",
+    "email": "info@engsholm.se",
+    "historic": "castle",
+    "name": "Engsholm",
+    "website": "https://www.engsholm.se"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6662185,
+     59.068042
+    ]
+   },
+   "id": "way/259021466"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/265408593",
+    "building": "hotel",
+    "castle_type": "manor",
+    "contact:phone": "+46 531 412 13",
+    "contact:website": "https://www.baldersnas.eu",
+    "historic": "castle",
+    "name": "Baldersnäs Herrgård",
+    "tourism": "hotel",
+    "wikidata": "Q56085687"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2773115,
+     58.9633275
+    ]
+   },
+   "id": "way/265408593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26701582",
+    "addr:city": "Järfälla",
+    "addr:country": "SE",
+    "addr:housename": "Görvälns slott",
+    "addr:postcode": "175 46",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Görvälns slott",
+    "phone": "+46 8 120 002 00",
+    "rooms": "38",
+    "tourism": "hotel",
+    "website": "https://www.gorvalnsslott.se/",
+    "wikidata": "Q5626670",
+    "wikipedia": "sv:Görvälns slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.787355,
+     59.434877
+    ]
+   },
+   "id": "way/26701582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/267413309",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Ovesholms slott",
+    "wikidata": "Q7114098",
+    "wikipedia": "sv:Ovesholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.0017515,
+     56.0004735
+    ]
+   },
+   "id": "way/267413309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/272383841",
+    "addr:country": "SE",
+    "addr:housenumber": "50",
+    "addr:street": "Billdals Allé",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Billdals gård",
+    "official_name": "Billdals herrgård",
+    "wikidata": "Q10429613",
+    "wikipedia": "sv:Billdals gård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9454055,
+     57.5831405
+    ]
+   },
+   "id": "way/272383841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/27567513",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Stora Väsby slott",
+    "wikidata": "Q7619894",
+    "wikipedia": "sv:Stora Väsby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.905555,
+     59.532364
+    ]
+   },
+   "id": "way/27567513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276255978",
+    "area": "yes",
+    "historic": "castle",
+    "name": "Bergkvara slottsruin",
+    "name:en": "Bergkvara Castle Ruins",
+    "ruins": "yes",
+    "tourism": "yes",
+    "wikidata": "Q4819182",
+    "wikipedia": "sv:Bergkvara (gods)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7242845,
+     56.867684
+    ]
+   },
+   "id": "way/276255978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/27739199",
+    "building": "palace",
+    "building:colour": "yellow",
+    "building:levels": "4",
+    "height": "22",
+    "name": "Piperska palatset",
+    "roof:colour": "black",
+    "roof:height": "5.5",
+    "roof:shape": "hipped",
+    "source": "Yahoo",
+    "start_date": "1690",
+    "wikidata": "Q10632061",
+    "wikimedia_commons": "Category:Piperska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.067376,
+     59.3238045
+    ]
+   },
+   "id": "way/27739199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/278932745",
+    "historic": "castle",
+    "name": "Stensö borg",
+    "ruins": "yes",
+    "wikidata": "Q10679312"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.709912,
+     58.601192
+    ]
+   },
+   "id": "way/278932745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282667698",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "manor",
+    "name": "Öjaby herrgård",
+    "name:sv": "Öjaby herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.737071,
+     56.9141325
+    ]
+   },
+   "id": "way/282667698"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28523383",
+    "building": "yes",
+    "castle_type": "stately",
+    "description": "Baroque palace completed in 1705",
+    "historic": "castle",
+    "name": "Steninge slott",
+    "name:de": "Schloss Steninge",
+    "name:en": "Steninge Palace",
+    "start_date": "1705",
+    "website": "https://www.steningeslott.com/",
+    "wikidata": "Q1597542",
+    "wikipedia": "sv:Steninge slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.804338,
+     59.60214
+    ]
+   },
+   "id": "way/28523383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28524783",
+    "historic": "castle",
+    "name": "Falsterbohus slott",
+    "ruins": "yes",
+    "wikidata": "Q3431559",
+    "wikipedia": "sv:Falsterbohus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.829249,
+     55.386212
+    ]
+   },
+   "id": "way/28524783"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28530334",
+    "building": "yes",
+    "building:colour": "grey",
+    "castle_type": "manor",
+    "name": "Gibraltar Herrgård",
+    "roof:shape": "hipped",
+    "wikidata": "Q10504788",
+    "wikipedia": "sv:Gibraltar (herrgård)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.981733,
+     57.6842835
+    ]
+   },
+   "id": "way/28530334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286842260",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Örenäs slott",
+    "wikidata": "Q4993199",
+    "wikipedia": "sv:Örenäs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.78095,
+     55.940211
+    ]
+   },
+   "id": "way/286842260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28805433",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Ragnhildsholmen",
+    "old_name": "Ragnildarholm",
+    "ruins:building": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q4994584",
+    "wikipedia": "sv:Ragnhildsholmen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9396865,
+     57.8451185
+    ]
+   },
+   "id": "way/28805433"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288972464",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.998911,
+     57.8291565
+    ]
+   },
+   "id": "way/288972464"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454668",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Gårdsby säteri",
+    "source:name": "osm note"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8937235,
+     56.9628805
+    ]
+   },
+   "id": "way/290454668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454669",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9953425,
+     56.843847
+    ]
+   },
+   "id": "way/290454669"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454670",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7275435,
+     57.0154975
+    ]
+   },
+   "id": "way/290454670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454671",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "wikidata": "Q10484123",
+    "wikipedia:sv": "Engaholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5670095,
+     56.8794575
+    ]
+   },
+   "id": "way/290454671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454672",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5997375,
+     56.8434815
+    ]
+   },
+   "id": "way/290454672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290454673",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.771485,
+     56.7705885
+    ]
+   },
+   "id": "way/290454673"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290891056",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Åkerö",
+    "start_date": "1757"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5716005,
+     58.8929195
+    ]
+   },
+   "id": "way/290891056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290963785",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0635665,
+     57.034857
+    ]
+   },
+   "id": "way/290963785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/292294634",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1172605,
+     56.7739715
+    ]
+   },
+   "id": "way/292294634"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/295960849",
+    "building": "hotel",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Aspenäs herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2332855,
+     57.775441
+    ]
+   },
+   "id": "way/295960849"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/300752992",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "name": "Näs slottsruin",
+    "ruins": "castle",
+    "ruins:building": "yes",
+    "wikidata": "Q749534",
+    "wikipedia": "sv:Näs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.291084,
+     57.998051
+    ]
+   },
+   "id": "way/300752992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301607473",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Osbyholms slott",
+    "wikidata": "Q7105831",
+    "wikipedia": "sv:Osbyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6011075,
+     55.851014
+    ]
+   },
+   "id": "way/301607473"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/302580383",
+    "access": "private",
+    "architect": "Isak Gustaf Clason;Lars Israel Wahlman",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Hjularöds slott",
+    "name:en": "Hjularöd Castle",
+    "start_date": "1897",
+    "website": "http://www.hjularod.se/",
+    "wikidata": "Q4357256",
+    "wikimedia_commons": "Category:Hjularöds slott",
+    "wikipedia": "sv:Hjularöds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.558913,
+     55.7348965
+    ]
+   },
+   "id": "way/302580383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/304835599",
+    "building": "palace",
+    "name": "Öster-Malma slott",
+    "tourism": "attraction",
+    "wikidata": "Q929199"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1581705,
+     58.950627
+    ]
+   },
+   "id": "way/304835599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/30656203",
+    "addr:city": "Linköping",
+    "addr:country": "SE",
+    "addr:housenumber": "3",
+    "addr:street": "Sankt Persgatan",
+    "building": "government",
+    "building:colour": "white",
+    "building:condition": "renovated",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Linköpings slott",
+    "name:fi": "Linköpingin linna",
+    "name:sv": "Linköpings slott",
+    "name:zh": "林雪平城堡",
+    "roof:material": "copper",
+    "roof:shape": "hipped",
+    "start_date": "~C12",
+    "wikidata": "Q6554440",
+    "wikipedia": "sv:Linköpings slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6158805,
+     58.4104595
+    ]
+   },
+   "id": "way/30656203"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/310153767",
+    "building": "ruins",
+    "building:condition": "recognizable_remains",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Mölleröds slottsruin",
+    "ruins": "yes",
+    "source": "GPS",
+    "wikidata": "Q18292466",
+    "wikipedia": "sv:Mölleröds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.709536,
+     56.1626285
+    ]
+   },
+   "id": "way/310153767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/310154053",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vannaröds slott",
+    "wikidata": "Q4356653",
+    "wikipedia": "sv:Vannaröds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.673733,
+     56.0436045
+    ]
+   },
+   "id": "way/310154053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/311140112",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Rossared",
+    "operator": "Volvo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1984165,
+     57.4851065
+    ]
+   },
+   "id": "way/311140112"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/311389513",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sövdeborgs slott",
+    "wikidata": "Q909748",
+    "wikipedia": "sv:Sövdeborgs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.696729,
+     55.5820885
+    ]
+   },
+   "id": "way/311389513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/313091097",
+    "addr:city": "Lilla Edet",
+    "addr:country": "SE",
+    "addr:housenumber": "9",
+    "addr:postcode": "46332",
+    "addr:street": "Ljungskilevägen",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Ströms slott",
+    "source": "Bing",
+    "wikidata": "Q7626041",
+    "wikipedia": "sv:Ströms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1139815,
+     58.138011
+    ]
+   },
+   "id": "way/313091097"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/315812470",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Nääs slott",
+    "tourism": "yes",
+    "website": "https://www.naas.se/",
+    "wikidata": "Q1417226",
+    "wikipedia": "sv:Nääs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4012285,
+     57.816343
+    ]
+   },
+   "id": "way/315812470"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/31899667",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Årsta slott",
+    "source": "Yahoo",
+    "wikidata": "Q565694",
+    "wikipedia": "sv:Årsta slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1939335,
+     59.107586
+    ]
+   },
+   "id": "way/31899667"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/319035128",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.625389,
+     59.4955105
+    ]
+   },
+   "id": "way/319035128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/321892586",
+    "addr:city": "Rånäs",
+    "addr:country": "SE",
+    "addr:housenumber": "1",
+    "addr:postcode": "76296",
+    "addr:street": "Rånäs Slott",
+    "architect": "Per Axel Nyström",
+    "building": "palace",
+    "castle_type": "stately",
+    "description:en": "Current castle built 183-1844 by  Axel Didrik Reuterskiöld. Now a hotel & conference facility. Source: Wikipedia.",
+    "historic": "castle",
+    "name": "Rånäs slott",
+    "start_date": "1883",
+    "wikidata": "Q7386069",
+    "wikipedia": "sv:Rånäs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.295549,
+     59.79107
+    ]
+   },
+   "id": "way/321892586"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/32440403",
+    "access": "yes",
+    "building": "yes",
+    "description:en": "Originally built in the 1640s on the initiative of Per Brahe the younger, current building mostly from 1860s. Source: Wikipedia.sv",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Bogesunds slott",
+    "old_name": "Bogösund",
+    "tourism": "yes",
+    "website": "https://www.bogesundsslott.se",
+    "wikidata": "Q4937567",
+    "wikipedia": "sv:Bogesunds slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2845435,
+     59.393305
+    ]
+   },
+   "id": "way/32440403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/32623343",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Torsåkers slott",
+    "source": "Yahoo",
+    "wikidata": "Q10700435",
+    "wikipedia": "sv:Torsåker slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9299915,
+     59.5527665
+    ]
+   },
+   "id": "way/32623343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/32642255",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Gävle slott",
+    "source": "Bing",
+    "wikidata": "Q657782",
+    "wikipedia": "sv:Gävle slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.144158,
+     60.6720975
+    ]
+   },
+   "id": "way/32642255"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/328547273",
+    "addr:country": "SE",
+    "addr:housenumber": "427-33",
+    "addr:street": "Lundavägen",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2703695,
+     55.54154
+    ]
+   },
+   "id": "way/328547273"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/329200474",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Floda säteri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3662105,
+     57.807373
+    ]
+   },
+   "id": "way/329200474"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/334697873",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Gripenbergs slott",
+    "wikidata": "Q138131",
+    "wikipedia": "sv:Gripenbergs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8949985,
+     57.998477
+    ]
+   },
+   "id": "way/334697873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339007970",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bolltorp",
+    "source": "survey"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.4075135,
+     58.439596
+    ]
+   },
+   "id": "way/339007970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/34590009",
+    "building": "palace",
+    "building:architecture": "renaissance, baroque",
+    "building:colour": "white",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "height": "32.5",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000297501&page=historik",
+    "historic": "castle",
+    "name": "Wrangelska palatset",
+    "ref:SE:raa": "21400000297501",
+    "roof:colour": "black",
+    "roof:levels": "1",
+    "wikidata": "Q772914",
+    "wikipedia": "sv:Wrangelska palatset",
+    "year_of_construction": "1630 - 1640"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.062959,
+     59.3251085
+    ]
+   },
+   "id": "way/34590009"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/350600192",
+    "alt_name": "Granhammars herrgård",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Granhammars slott",
+    "wikidata": "Q5595755",
+    "wikipedia": "sv:Granhammars slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7775525,
+     59.5188295
+    ]
+   },
+   "id": "way/350600192"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/352895134",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vapnö slott",
+    "source": "Mapbox Satellite",
+    "wikidata": "Q7968278",
+    "wikipedia": "sv:Vapnö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.8410835,
+     56.713063
+    ]
+   },
+   "id": "way/352895134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/359384911",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Morlanda säteri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.516508,
+     58.19487
+    ]
+   },
+   "id": "way/359384911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362054951",
+    "addr:city": "Domsten",
+    "addr:country": "SE",
+    "addr:housenumber": "175",
+    "addr:postcode": "254 78",
+    "addr:street": "Kulla Gunnarstorpsvägen",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kulla Gunnarstorps gamla slott",
+    "source:address": "Helsingborgs kommun",
+    "website": "http://www.kullagunnarstorp.se/",
+    "wikidata": "Q4348273",
+    "wikipedia": "sv:Kulla Gunnarstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.633689,
+     56.1091375
+    ]
+   },
+   "id": "way/362054951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362054952",
+    "addr:city": "Domsten",
+    "addr:country": "SE",
+    "addr:housenumber": "185",
+    "addr:postcode": "254 78",
+    "addr:street": "Kulla Gunnarstorpsvägen",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Kulla Gunnarstorps nya slott",
+    "source:address": "Helsingborgs kommun",
+    "website": "http://www.kullagunnarstorp.se/",
+    "wikidata": "Q4348273",
+    "wikipedia": "sv:Kulla Gunnarstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.6295315,
+     56.1092025
+    ]
+   },
+   "id": "way/362054952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/368997067",
+    "addr:city": "Nyhamnsläge",
+    "addr:country": "SE",
+    "addr:housenumber": "13",
+    "addr:postcode": "263 76",
+    "addr:street": "Krapperups Kyrkoväg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Krapperups slott",
+    "website": "http://krapperup.se",
+    "wikidata": "Q920314",
+    "wikipedia": "sv:Krapperups slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.530283,
+     56.262095
+    ]
+   },
+   "id": "way/368997067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/36910166",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Nolhaga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.517922,
+     57.9329985
+    ]
+   },
+   "id": "way/36910166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/370657131",
+    "description": "fornborg",
+    "historic": "ruins",
+    "name": "Skansberget i Vidja",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9831925,
+     59.3706175
+    ]
+   },
+   "id": "way/370657131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/37338180",
+    "building": "palace",
+    "building:colour": "lightgray",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "name": "Reenstiernska palatset",
+    "roof:colour": "black",
+    "roof:material": "metal",
+    "roof:shape": "mansard",
+    "start_date": "1670s",
+    "wikidata": "Q10650303",
+    "wikipedia": "sv:Reenstiernska palatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.058724,
+     59.3161345
+    ]
+   },
+   "id": "way/37338180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38375467",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Edsby slott",
+    "social_facility": "nursing_home",
+    "social_facility:for": "senior",
+    "source": "survey",
+    "wikidata": "Q26256578",
+    "wikipedia": "sv:Edsby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.868444,
+     59.511208
+    ]
+   },
+   "id": "way/38375467"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38378609",
+    "attraction": "historic",
+    "building": "palace",
+    "historic": "castle",
+    "name": "Rosersbergs slott",
+    "name:fi": "Rosersbergin linna",
+    "name:sv": "Rosersbergs slott",
+    "source": "survey;yahoo",
+    "tourism": "attraction",
+    "website": "https://www.rosersbergsslott.se/",
+    "wikidata": "Q1934091",
+    "wikipedia": "sv:Rosersbergs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8443955,
+     59.5742955
+    ]
+   },
+   "id": "way/38378609"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/385298688",
+    "addr:city": "Jonsered",
+    "addr:country": "SE",
+    "addr:housenumber": "21",
+    "addr:postcode": "43376",
+    "addr:street": "William Gibsons väg",
+    "building": "university",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Jonsereds Herrgård",
+    "operator": "Göteborgs universitet",
+    "wikidata": "Q10540785"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1845855,
+     57.7522315
+    ]
+   },
+   "id": "way/385298688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/387218150",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sjöö slott",
+    "wikidata": "Q7533630",
+    "wikipedia": "se:Sjö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.508292,
+     59.7176305
+    ]
+   },
+   "id": "way/387218150"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397467727",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sundsby säteri",
+    "wikidata": "Q7639874",
+    "wikipedia": "sv:Sundsby"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.689325,
+     58.0704045
+    ]
+   },
+   "id": "way/397467727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/40658505",
+    "building": "palace",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Klågerups slott",
+    "wikidata": "Q6421603"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.267478,
+     55.599627
+    ]
+   },
+   "id": "way/40658505"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/40808892",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Löfstad slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0405735,
+     58.550465
+    ]
+   },
+   "id": "way/40808892"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41079299",
+    "addr:city": "Stockholm",
+    "architect": "Nicodemus Tessin",
+    "architect:wikidata": "Q455143",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "castle_type": "palace",
+    "height": "20.5",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "heritage:website": "https://bebyggelseregistret.raa.se/bbr2/byggnad/visaHistorik.raa?byggnadId=21400000291700&page=historik",
+    "historic": "castle",
+    "name": "Tessinska palatset",
+    "name:de": "Tessinsches Palais",
+    "name:en": "Tessin Palace",
+    "name:pt": "Palácio Tessin",
+    "start_date": "1701",
+    "wikidata": "Q783848",
+    "wikimedia_commons": "Category:Tessinska palatset",
+    "wikipedia": "sv:Tessinska palatset",
+    "year_of_construction": "1694 - 1701"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.072985,
+     59.3256315
+    ]
+   },
+   "id": "way/41079299"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41219960",
+    "addr:city": "Kristianstad",
+    "addr:country": "SE",
+    "addr:housenumber": "88-7",
+    "addr:postcode": "291 94",
+    "addr:street": "Råbelövsallén",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Råbelövs Slott",
+    "wikidata": "Q3364554",
+    "wikipedia": "sv:Råbelövs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1904735,
+     56.0790765
+    ]
+   },
+   "id": "way/41219960"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/415351802",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Hovdala slott",
+    "name:da": "Hovdala Slot",
+    "phone": "+46 451 18370",
+    "source": "http://www.hassleholm.se/hovdalaslott",
+    "website": "http://www.hassleholm.se/26740",
+    "wikidata": "Q1939159",
+    "wikipedia": "sv:Hovdala slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.712536,
+     56.1048125
+    ]
+   },
+   "id": "way/415351802"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41962342",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Näsby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0865835,
+     59.4241265
+    ]
+   },
+   "id": "way/41962342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/437550275",
+    "castle_type": "fortress",
+    "historic": "fortress",
+    "name": "Sunbyfortet",
+    "source:url": "https://sv.wikipedia.org/wiki/Sundbyfortet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.016713,
+     59.1948255
+    ]
+   },
+   "id": "way/437550275"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449112350",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Rockelstad slott",
+    "website": "http://www.rockelstad.se/",
+    "wikidata": "Q2533331"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.856996,
+     59.03932
+    ]
+   },
+   "id": "way/449112350"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45976564",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Skarhults slott",
+    "name:da": "Skarhult slot",
+    "tourism": "attraction",
+    "wikidata": "Q4994155",
+    "wikipedia": "sv:Skarhults slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3712455,
+     55.804354
+    ]
+   },
+   "id": "way/45976564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462636063",
+    "access": "yes",
+    "castle_type": "fortress",
+    "end_date": "1434",
+    "fee": "no",
+    "historic": "castle",
+    "historic:civilization": "Nordic",
+    "name": "Piksborg",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "start_date": "late C14",
+    "wheelchair": "no",
+    "wikidata": "Q10631641",
+    "wikimedia_commons": "File:Piksborg.JPG",
+    "wikipedia": "sv:Piksborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6519785,
+     56.787514
+    ]
+   },
+   "id": "way/462636063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/46934908",
+    "building": "yes",
+    "building:colour": "yellow",
+    "building:levels": "1",
+    "building:material": "plaster",
+    "castle_type": "manor",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Svindersvik",
+    "payment:cash": "no",
+    "roof:colour": "red",
+    "roof:levels": "1",
+    "roof:material": "metal",
+    "roof:shape": "half-hipped",
+    "start_date": "1740s",
+    "tourism": "museum",
+    "website": "https://www.nordiskamuseet.se/slott-och-gardar/svindersvik",
+    "wikidata": "Q630822",
+    "wikipedia": "sv:Svindersvik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.130502,
+     59.310216
+    ]
+   },
+   "id": "way/46934908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/487501468",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Skåre skansar",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.061165,
+     55.3753425
+    ]
+   },
+   "id": "way/487501468"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/487530346",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Herrevads kloster",
+    "wikidata": "Q1335155",
+    "wikipedia": "sv:Herrevads kloster"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.23224,
+     56.088066
+    ]
+   },
+   "id": "way/487530346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/49187227",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Rönneholms slott",
+    "wikidata": "Q7386685",
+    "wikipedia": "sv:Rönneholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.3896575,
+     55.934264
+    ]
+   },
+   "id": "way/49187227"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/497239740",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Ållonö",
+    "wikidata": "Q10726476",
+    "wikipedia": "sv:Ållonö"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.503285,
+     58.618813
+    ]
+   },
+   "id": "way/497239740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/49744847",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "1",
+    "building:material": "brick",
+    "height": "3",
+    "historic": "castle",
+    "name": "Kastellet",
+    "roof:colour": "grey",
+    "ruins": "no",
+    "start_date": "1848",
+    "wikidata": "Q4176816",
+    "wikimedia_commons": "Category:Kastellet, Stockholm",
+    "wikipedia": "sv:Kastellet, Stockholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.090145,
+     59.3225975
+    ]
+   },
+   "id": "way/49744847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/497715155",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Ericsbergs slott",
+    "name:sv": "Ericsbergs slott",
+    "website": "https://www.ericsberg.se/",
+    "wikidata": "Q2240900",
+    "wikipedia": "sv:Ericsbergs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3786475,
+     58.932545
+    ]
+   },
+   "id": "way/497715155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/498047486",
+    "building": "palace",
+    "building:colour": "white",
+    "building:levels": "3",
+    "historic": "castle",
+    "name": "Stenhammars slott",
+    "roof:colour": "black",
+    "wikidata": "Q499733",
+    "wikipedia": "sv:Stenhammars slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.552021,
+     59.050396
+    ]
+   },
+   "id": "way/498047486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/498061513",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sparreholms slott",
+    "website": "https://www.sparreholmsslott.com/",
+    "wikidata": "Q7573747",
+    "wikipedia": "sv:Sparreholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8269325,
+     59.0836155
+    ]
+   },
+   "id": "way/498061513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/49840339",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Örbyhus slott",
+    "tourism": "yes",
+    "wikidata": "Q2371512",
+    "wikipedia": "sv:Örbyhus slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7093085,
+     60.1999365
+    ]
+   },
+   "id": "way/49840339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/504846694",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Nävekvarns herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.802165,
+     58.6280325
+    ]
+   },
+   "id": "way/504846694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/506304642",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vibyholms slott",
+    "website": "http://www.vibyholm.se/",
+    "wikidata": "Q10714986",
+    "wikipedia": "sv:Vibyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.863976,
+     58.9915675
+    ]
+   },
+   "id": "way/506304642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/509412450",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Leufsta Herrgård",
+    "website": "http://www.lovstabruk.nu/leufsta-herrgard/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8823845,
+     60.4090235
+    ]
+   },
+   "id": "way/509412450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/509696562",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Salsta slott",
+    "wikidata": "Q7405779",
+    "wikipedia": "sv:Salsta slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.739772,
+     60.0453905
+    ]
+   },
+   "id": "way/509696562"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/51140380",
+    "addr:city": "Strömsholm",
+    "addr:country": "SE",
+    "addr:housenumber": "26",
+    "addr:postcode": "73494",
+    "addr:street": "Slottsvägen",
+    "building": "yes",
+    "historic": "castle",
+    "image": "https://www.flickr.com/photos/swedish_heritage_board/20122137540/",
+    "name": "Strömsholms slott",
+    "name:en": "Strömsholm Castle",
+    "name:fi": "Strömsholmin linna",
+    "name:ru": "Стрёмсхольм",
+    "name:sv": "Strömsholms slott",
+    "website": "https://www.sfv.se/fastigheter/sok/sverige/vastmanlands-lan/stromsholms-slott",
+    "wikidata": "Q1969315",
+    "wikipedia": "sv:Strömsholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.269836,
+     59.5248495
+    ]
+   },
+   "id": "way/51140380"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/518568110",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Kaggeholms slott",
+    "operator": "Kaggeholms folkhögskola",
+    "website": "https://kaggeholmsslott.se/",
+    "wikidata": "Q10542435",
+    "wikipedia": "sv:Kaggeholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.66307,
+     59.283528
+    ]
+   },
+   "id": "way/518568110"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/5229596",
+    "addr:city": "Sollentuna",
+    "addr:country": "SE",
+    "addr:housenumber": "10",
+    "addr:postcode": "19186",
+    "addr:street": "Landsnoravägen",
+    "alt_name": "Edsbergs slott",
+    "building": "palace",
+    "building:colour": "yellow",
+    "building:levels": "2",
+    "contact:email": "edsvik@sollentuna.se",
+    "contact:phone": "+46857921000",
+    "contact:website": "https://www.sollentuna.se/uweb/edsvik/edsbergs-slott/",
+    "historic": "castle",
+    "name": "Edsbergs slott",
+    "opening_hours": "We, Su 12:00-16:00",
+    "roof:colour": "red",
+    "roof:material": "tiles",
+    "wikidata": "Q5340274"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.955662,
+     59.4410455
+    ]
+   },
+   "id": "way/5229596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53440653",
+    "addr:country": "SE",
+    "addr:housenumber": "132-8",
+    "addr:street": "Skabersjö Slottsväg",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Skabersjö slott",
+    "wikidata": "Q1636717",
+    "wikipedia": "sv:Skabersjö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.1467825,
+     55.540657
+    ]
+   },
+   "id": "way/53440653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/536443344",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sperlingsholms slott",
+    "source": "DigitalGlobe Standard"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.9076955,
+     56.7004155
+    ]
+   },
+   "id": "way/536443344"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/54048626",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kronobergs slottsruin",
+    "name:en": "Kronoberg Castle Ruins",
+    "note": "closed, construction",
+    "place": "islet",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q442135",
+    "wikipedia": "sv:Kronobergs slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7943405,
+     56.941915
+    ]
+   },
+   "id": "way/54048626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/54607994",
+    "architect": "Lars Israël Wahlman",
+    "building": "yes",
+    "castle_type": "manor",
+    "contact:facebook": "https://www.facebook.com/tjoloholm",
+    "contact:instagram": "https://www.instagram.com/tjoloholm/",
+    "email": "info@tjoloholm.se",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/R9rVJWRhNhJgfpJq7",
+    "name": "Tjolöholms slott",
+    "phone": "+46 300 40 46 00",
+    "tourism": "yes",
+    "url": "https://youtu.be/ZhydjDCVf1I?si=sH3cEtkHLoCQRjJs&t=397",
+    "url:0": "https://youtu.be/XeZ8XsOgXSQ?si=z9Ee_BCuFHs6Zez1",
+    "website": "https://www.tjoloholm.se/",
+    "wikidata": "Q2243801",
+    "wikipedia": "sv:Tjolöholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.1030395,
+     57.398583
+    ]
+   },
+   "id": "way/54607994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/562094040",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hjulebergs herrgård",
+    "wikidata": "Q3138784",
+    "wikipedia": "sv:Hjuleberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.7037975,
+     56.9473705
+    ]
+   },
+   "id": "way/562094040"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/56227915",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Örtofta slott",
+    "wikidata": "Q4994088",
+    "wikipedia": "sv:Örtofta slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2453895,
+     55.784584
+    ]
+   },
+   "id": "way/56227915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/562904912",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5265765,
+     57.900052
+    ]
+   },
+   "id": "way/562904912"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/570433882",
+    "building": "yes",
+    "castle_type": "manor",
+    "contact:website": "https://www.torrebyslott.se/",
+    "historic": "castle",
+    "name": "Torreby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.5987305,
+     58.441588
+    ]
+   },
+   "id": "way/570433882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/57550458",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sandemar",
+    "wikidata": "Q47461151",
+    "wikipedia": "sv:Sandemar (slott)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.368105,
+     59.1301205
+    ]
+   },
+   "id": "way/57550458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/576687954",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Skärva Herrgård",
+    "wikidata": "Q694876",
+    "wikipedia": "sv:Skärva herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.5728005,
+     56.2014225
+    ]
+   },
+   "id": "way/576687954"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/616593860",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Åsviks Herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.6681065,
+     58.029683
+    ]
+   },
+   "id": "way/616593860"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/618752735",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vindö Herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.633882,
+     58.026839
+    ]
+   },
+   "id": "way/618752735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/619206541",
+    "building": "castle",
+    "building:levels": "3",
+    "building:levels:underground": "1",
+    "castle_type": "manor",
+    "roof:levels": "1",
+    "roof:shape": "mansard"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5944245,
+     57.627378
+    ]
+   },
+   "id": "way/619206541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/619206545",
+    "building": "castle",
+    "building:levels": "3",
+    "building:levels:underground": "1",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Slott Helgerum",
+    "roof:levels": "1",
+    "roof:shape": "mansard"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5944115,
+     57.6274395
+    ]
+   },
+   "id": "way/619206545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/621202800",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Söderö"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.8649715,
+     58.088593
+    ]
+   },
+   "id": "way/621202800"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/640638681",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Adelsnäs"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.989793,
+     58.188683
+    ]
+   },
+   "id": "way/640638681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/659557649",
+    "amenity": "community_centre",
+    "building": "yes",
+    "castle_type": "manor",
+    "community_centre": "events_venue",
+    "historic": "castle",
+    "name": "Presteruds herrgård"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.066498,
+     59.3084365
+    ]
+   },
+   "id": "way/659557649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/668887486",
+    "addr:city": "Sireköpinge",
+    "addr:country": "SE",
+    "addr:housenumber": "1125",
+    "addr:postcode": "26875",
+    "addr:street": "Sireköpinge Säteri",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Sireköpinge Säteri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.995795,
+     55.926428
+    ]
+   },
+   "id": "way/668887486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/66940064",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Marsvinsholms Slott",
+    "name:fr": "Château de Marsvinsholm",
+    "wheelchair": "no",
+    "wikidata": "Q2969834",
+    "wikipedia": "sv:Marsvinsholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.7079085,
+     55.4632365
+    ]
+   },
+   "id": "way/66940064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/67076611",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Bjärka-Säby nya slott",
+    "official_name": "Nya Slottet Bjärka-Säby",
+    "tourism": "yes",
+    "website": "http://pingstlinkoping.se/bjarkasaby/",
+    "wikidata": "Q251993",
+    "wikipedia": "sv:Bjärka-Säby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.7388995,
+     58.2706445
+    ]
+   },
+   "id": "way/67076611"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/671268180",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Hornsberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.635529,
+     58.105209
+    ]
+   },
+   "id": "way/671268180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/680764890",
+    "building": "office",
+    "building:levels": "2",
+    "castle_type": "stately",
+    "government": "governor",
+    "heritage": "2",
+    "heritage:operator": "raa",
+    "historic": "castle",
+    "name": "Länsresidenset Malmö",
+    "office": "government",
+    "owner": "Statens Fastighetsverk",
+    "owner:wikidata": "Q909090",
+    "ref:SE:raa": "21400000357043",
+    "wikidata": "Q10651202",
+    "wikipedia": "sv:Residenset i Malmö"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0010065,
+     55.60692
+    ]
+   },
+   "id": "way/680764890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68259002",
+    "alt_name": "Wanås slott",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Vanås slott",
+    "name:en": "Vanås Castle",
+    "wikidata": "Q1497867",
+    "wikipedia": "sv:Vanås slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.0453565,
+     56.186042
+    ]
+   },
+   "id": "way/68259002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68286454",
+    "castle_type": "fortified_church",
+    "historic": "castle",
+    "name": "Borgholm slott",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.643869,
+     56.870718
+    ]
+   },
+   "id": "way/68286454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/687165014",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Övedsklosters slott",
+    "wikidata": "Q1418074",
+    "wikipedia": "sv:Övedsklosters slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.635743,
+     55.6864095
+    ]
+   },
+   "id": "way/687165014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/69678867",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sturefors slott",
+    "wikidata": "Q1464343",
+    "wikipedia": "sv:Sturefors slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.776256,
+     58.3245755
+    ]
+   },
+   "id": "way/69678867"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/70461650",
+    "building": "ruins",
+    "historic": "castle",
+    "historic:civilization": "prehistoric",
+    "man_made": "embankment",
+    "name": "Broborg",
+    "ruins": "yes",
+    "website": "http://www.fmis.raa.se/cocoon/fornsok/search.html?tab=3&page=1&objektid=10023801560001",
+    "wikidata": "Q18454604",
+    "wikipedia": "sv:Broborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9515365,
+     59.755608
+    ]
+   },
+   "id": "way/70461650"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/712378844",
+    "alt_name": "Utöhus",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Utö hus",
+    "start_date": "~C15",
+    "wikidata": "Q10711620",
+    "wikipedia": "sv:Utö hus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.232234,
+     59.4730395
+    ]
+   },
+   "id": "way/712378844"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/714941906",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Lagmansö herrgård",
+    "wikidata": "Q10553272"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5013255,
+     58.9597815
+    ]
+   },
+   "id": "way/714941906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/740794834",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fronborg Skänskullen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1682455,
+     58.012321
+    ]
+   },
+   "id": "way/740794834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/76844389",
+    "building": "yes",
+    "building:levels": "3",
+    "historic": "castle",
+    "name": "Hässelby slott",
+    "source": "Bing",
+    "start_date": "1657",
+    "wikidata": "Q1280641",
+    "wikipedia": "sv:Hässelby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.854565,
+     59.3654655
+    ]
+   },
+   "id": "way/76844389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/776620826",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Stora Sundby Slott",
+    "url": "https://storasundby.com/",
+    "wikidata": "Q7619893",
+    "wikipedia": "sv:Stora Sundby slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1268495,
+     59.2702635
+    ]
+   },
+   "id": "way/776620826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/79715531",
+    "description:en": "Palace built by Per Brahe in mid-1650's.",
+    "historic": "ruins",
+    "name": "Brahehus",
+    "ruins": "castle",
+    "ruins:building": "yes",
+    "tourism": "attraction",
+    "was:castle_type": "palace",
+    "wheelchair": "no",
+    "wikidata": "Q897248",
+    "wikipedia": "sv:Brahehus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504898,
+     58.052942
+    ]
+   },
+   "id": "way/79715531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/8049544",
+    "architect": "Simon de la Vallée, Heinrich Wilhelm, Justus Vingboons,",
+    "architect:wikidata": "Q321478;Q30106546;",
+    "building": "public",
+    "building:architecture": "baroque",
+    "building:colour": "brown",
+    "building:levels": "2",
+    "building:material": "brick",
+    "castle_type": "stately",
+    "height": "25.5",
+    "historic": "castle",
+    "name": "Riddarhuset",
+    "name:de": "Ritterhaus",
+    "name:en": "House of Nobility",
+    "name:es": "Palacio de la Nobleza",
+    "name:fi": "Ritarihuone",
+    "name:fr": "Palais de la Noblesse",
+    "name:ru": "Дворянское собрание",
+    "roof:colour": "MediumAquamarine",
+    "roof:material": "copper",
+    "start_date": "1674",
+    "tourism": "attraction",
+    "website": "https://www.riddarhuset.se/",
+    "wikidata": "Q1547268",
+    "wikimedia_commons": "Category:Riddarhuspalatset",
+    "wikipedia": "sv:Riddarhuspalatset"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0657215,
+     59.325925
+    ]
+   },
+   "id": "way/8049544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/815752975",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Lagaholm",
+    "ruins:building": "castle",
+    "wikidata": "Q10553130",
+    "wikipedia": "sv:Lagaholm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0504935,
+     56.516201
+    ]
+   },
+   "id": "way/815752975"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/81984870",
+    "building": "palace",
+    "historic": "castle",
+    "name": "Kina slott",
+    "name:en": "The Chinese Pavilion",
+    "name:fi": "Kiinalainen linna",
+    "name:sv": "Kina slott",
+    "source": "Bing",
+    "tourism": "attraction",
+    "website": "https://www.kungligaslotten.se/vara-besoksmal/kina-slott.html",
+    "wheelchair": "limited",
+    "wikidata": "Q2227225",
+    "wikipedia": "sv:Kina slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.87859,
+     59.317142
+    ]
+   },
+   "id": "way/81984870"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/824503950",
+    "access": "yes",
+    "castle_type": "fortress",
+    "check_date": "2024-06-09",
+    "fee": "no",
+    "historic": "castle",
+    "name": "Gamla Älvsborg",
+    "old_name": "Älvsborgs slott",
+    "opening_hours": "24/7",
+    "ruins:building": "castle",
+    "tourism": "yes",
+    "website": "https://www.elfsborgsfastning.se/gamla-elfsborg",
+    "wikidata": "Q372141",
+    "wikipedia": "sv:Älvsborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.907142,
+     57.6898385
+    ]
+   },
+   "id": "way/824503950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/828810072",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Torpa Stenhus",
+    "start_date": "1481",
+    "wikidata": "Q575112",
+    "wikipedia": "sv:Torpa stenhus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.2794145,
+     57.650046
+    ]
+   },
+   "id": "way/828810072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/83408485",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Telge hus",
+    "ruins": "castle",
+    "source": "Bing;local knowledge",
+    "wikidata": "Q10692463",
+    "wikipedia": "sv:Telge hus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6099725,
+     59.2181145
+    ]
+   },
+   "id": "way/83408485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/84617679",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Stora Katrinelund",
+    "wikidata": "Q10681032",
+    "wikipedia": "sv:Stora Katrinelund"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.9880735,
+     57.704168
+    ]
+   },
+   "id": "way/84617679"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/87342890",
+    "addr:country": "SE",
+    "addr:housenumber": "60",
+    "addr:street": "Växthusvägen",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "old_name": "Hildedals herrgård",
+    "operator": "Higab",
+    "source": "Bing",
+    "start_date": "1919"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.941128,
+     57.733644
+    ]
+   },
+   "id": "way/87342890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/882069502",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Siggetorp",
+    "wikidata": "Q112875858",
+    "wikimedia_commons": "Category:Siggetorp",
+    "wikipedia": "sv:Siggetorp"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.0537175,
+     58.4754155
+    ]
+   },
+   "id": "way/882069502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88503736",
+    "alt_name": "Viderup",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Viderups slott",
+    "wikidata": "Q1636725",
+    "wikipedia": "sv:Viderups slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.287507,
+     55.7777965
+    ]
+   },
+   "id": "way/88503736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88600473",
+    "addr:country": "SE",
+    "addr:place": "Häckeberga slott",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Häckeberga slott",
+    "wikidata": "Q4348685",
+    "wikipedia": "sv:Häckeberga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.428426,
+     55.58022
+    ]
+   },
+   "id": "way/88600473"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/888744529",
+    "addr:city": "Glanshammar",
+    "addr:country": "SE",
+    "addr:housenumber": "912",
+    "addr:postcode": "70596",
+    "addr:street": "Myrö",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "name": "Myrö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.296782,
+     59.3006315
+    ]
+   },
+   "id": "way/888744529"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/89100858",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Gunnebo slott",
+    "tourism": "yes",
+    "website": "https://www.gunneboslott.se/",
+    "wikidata": "Q2094403",
+    "wikipedia": "sv:Gunnebo slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.058391,
+     57.657946
+    ]
+   },
+   "id": "way/89100858"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/91586530",
+    "area": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Bastionen",
+    "name:uk": "Бастіон"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.860061,
+     56.677598
+    ]
+   },
+   "id": "way/91586530"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94248568",
+    "addr:city": "Helsingborg",
+    "addr:country": "SE",
+    "addr:housenumber": "131",
+    "addr:postcode": "252 84",
+    "addr:street": "Sofierovägen",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Sofiero slott",
+    "source:address": "Helsingborgs kommun",
+    "wheelchair": "limited",
+    "wikidata": "Q891918",
+    "wikipedia": "sv:Sofiero"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.6596775,
+     56.0839015
+    ]
+   },
+   "id": "way/94248568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95179517",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Lagerlunda",
+    "source": "Bing",
+    "wikidata": "Q10553221",
+    "wikipedia": "sv:Lagerlunda"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4838765,
+     58.3988045
+    ]
+   },
+   "id": "way/95179517"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/95953044",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Svartsjö slott",
+    "url": "http://svartsjoslott.se/",
+    "wikidata": "Q337996",
+    "wikipedia": "sv:Svartsjö slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7278545,
+     59.3626645
+    ]
+   },
+   "id": "way/95953044"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/961316392",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Grimskärs skans"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.370301,
+     56.6521945
+    ]
+   },
+   "id": "way/961316392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/976686681",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Rössjöholms slott",
+    "wikidata": "Q6467965",
+    "wikipedia": "sv:Rössjöholms gods"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.094789,
+     56.3136815
+    ]
+   },
+   "id": "way/976686681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/976879870",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Skottorps Slot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.9786685,
+     56.4358175
+    ]
+   },
+   "id": "way/976879870"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/97782820",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Jordberga slott",
+    "wikidata": "Q4356369",
+    "wikipedia": "sv:Jordberga slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.415619,
+     55.414941
+    ]
+   },
+   "id": "way/97782820"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/98426024",
+    "alt_name": "Tosterup slott",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Tosterups slott",
+    "wikidata": "Q2915892",
+    "wikipedia": "sv:Tosterups slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9866175,
+     55.4800745
+    ]
+   },
+   "id": "way/98426024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/98431141",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bollerups slott",
+    "wikidata": "Q3364657",
+    "wikipedia": "sv:Bollerups borg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.045532,
+     55.491483
+    ]
+   },
+   "id": "way/98431141"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/98486690",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Smedstorps slott",
+    "wikidata": "Q3365206",
+    "wikipedia": "sv:Smedstorps slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1076145,
+     55.563029
+    ]
+   },
+   "id": "way/98486690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/98737956",
+    "amenity": "restaurant",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Sundbyholms slott",
+    "source": "Bing",
+    "tourism": "hotel",
+    "website": "https://www.sundbyholms-slott.se/",
+    "wikidata": "Q1566274",
+    "wikipedia": "sv:Sundbyholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.623338,
+     59.4475905
+    ]
+   },
+   "id": "way/98737956"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/989223642",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Edsholms borg",
+    "ruins": "castle",
+    "wikidata": "Q10479982",
+    "wikipedia": "sv:Edsholms borg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.1002605,
+     59.332781
+    ]
+   },
+   "id": "way/989223642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/99053271",
+    "addr:city": "Helsingborg",
+    "addr:country": "SE",
+    "addr:housenumber": "6",
+    "addr:postcode": "254 38",
+    "addr:street": "Vikingsgatan",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vikingsberg",
+    "source": "Bing",
+    "source:address": "Helsingborgs kommun",
+    "start_date": "1875",
+    "wikidata": "Q10715264",
+    "wikipedia": "sv:Vikingsberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.6908,
+     56.0522275
+    ]
+   },
+   "id": "way/99053271"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+{"id":"node/10173766195","lat":41.87681,"lon":22.50276,"name":"Viničko Kale","type":"fortress","cat":"unknown"},
+{"id":"node/1999950887","lat":41.40562,"lon":22.24912,"type":"other","cat":"unknown"},
+{"id":"node/5932385385","lat":41.95862,"lon":21.44222,"name":"Residence Glavinov","others":["Резиденцијата Главинов"],"type":"other","cat":"unknown","address":"Христо Татарчев 292 А, 1000","hours":"24/7"},
+{"id":"relation/6620184","lat":41.36166,"lon":21.5385,"name":"Marko's Towers","others":["Маркови Кули"],"type":"fortress","cat":"public","ruin":true,"wiki":"en:Markovi Kuli","wikidata":"Q1283784","tourism":"attraction","access":"yes"},
+{"id":"way/1109661815","lat":41.87718,"lon":22.50265,"name":"Viničko Kale","type":"other","cat":"public","ruin":true,"wiki":"en:Viničko Kale","wikidata":"Q3078451","access":"yes"},
+{"id":"way/1127758201","lat":41.01557,"lon":21.33128,"name":"Fortress of Bitola","others":["Битолска Тврдина"],"type":"fortress","cat":"unknown","wiki":"mk:Битолска тврдина","wikidata":"Q3078416","access":"unknown"},
+{"id":"way/1303719327","lat":41.83817,"lon":21.69923,"name":"Marko's Towers","others":["Маркови Кули"],"type":"fortress","cat":"unknown","wiki":"mk:Маркови Кули (Летевци)","wikidata":"Q15726665"},
+{"id":"way/1312594768","lat":41.44817,"lon":20.5933,"name":"Sveti Grad","others":["Свети Град"],"type":"fortress","cat":"unknown","wiki":"mk:Кале (Коџаџик)","wikidata":"Q12906904"},
+{"id":"way/1323655403","lat":41.98655,"lon":22.5909,"name":"Kalata","others":["Калата","Луковица"],"type":"fortress","cat":"public","wiki":"mk:Калата","wikidata":"Q43276459","year":"3rd century","access":"yes"},
+{"id":"way/1558101510","lat":41.70128,"lon":21.7894,"type":"fortress","cat":"unknown","wiki":"mk:Велешка тврдина","wikidata":"Q20567156"},
+{"id":"way/1562527600","lat":42.00108,"lon":21.43209,"type":"defensive","cat":"unknown","wikidata":"Q1262367"},
+{"id":"way/172158102","lat":42.00094,"lon":21.43387,"type":"defensive","cat":"unknown","wikidata":"Q1262367"},
+{"id":"way/194640359","lat":40.99659,"lon":20.79732,"type":"other","cat":"unknown"},
+{"id":"way/33100249","lat":42.01938,"lon":20.96008,"name":"Tetovo Fortress","others":["Тетовско Кале"],"type":"other","cat":"unknown"},
+{"id":"way/34093752","lat":41.11524,"lon":20.79109,"name":"Samuil's Fortress","others":["Самуилова тврдина"],"type":"fortress","cat":"unknown","wiki":"mk:Самуилова тврдина","wikidata":"Q1283801","category":"Category:Samuil's Fortress, Ohrid","tourism":"attraction","hours":"Tu-Su 09:00-15:00","wheelchair":"no"},
+{"id":"way/34321902","lat":42.00014,"lon":21.43358,"type":"defensive","cat":"unknown"},
+{"id":"way/474873958","lat":42.00081,"lon":21.43352,"name":"Skopje Fortress","others":["Скопско кале","Тврдина Кале"],"type":"other","cat":"unknown","ruin":true,"wiki":"mk:Скопско Кале","wikidata":"Q1262367","category":"Category:Skopje Fortress","tourism":"attraction","hours":"07:00-18:00","fee":"no","wheelchair":"limited"},
+{"id":"way/899461223","lat":41.29937,"lon":21.58962,"name":"Marko's Wall","others":["Марков Ѕид"],"type":"fortress","cat":"public","wiki":"mk:Марков Ѕид (Прилепец)","wikidata":"Q123035162","access":"yes"}
+]

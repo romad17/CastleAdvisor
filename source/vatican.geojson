@@ -1,0 +1,39 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:26:24Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/35027806",
+    "addr:postcode": "00120",
+    "building": "yes",
+    "castle_type": "fortress",
+    "man_made": "tower",
+    "name": "Torre di San Giovanni",
+    "name:de": "Johannesturm",
+    "name:en": "St John's Tower",
+    "name:es": "Torre de San Juan",
+    "name:fr": "Tour Saint-Jean",
+    "name:it": "Torre di San Giovanni",
+    "name:la": "Turris Sanctus Ioannes",
+    "name:pt": "Torre de São João",
+    "tower:type": "defensive",
+    "wheelchair": "limited",
+    "wikidata": "Q6504489",
+    "wikimedia_commons": "Category:Saint John's Tower",
+    "wikipedia": "en:Saint John's Tower (Vatican City)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4475325,
+     41.901535
+    ]
+   },
+   "id": "way/35027806"
+  }
+ ]
+}

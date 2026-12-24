@@ -1,0 +1,6696 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:38Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10038119786",
+    "access": "yes",
+    "alt_name:de": "Gerlachstein",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "inscription": "Stari grad Kolovec",
+    "name": "Stari grad Kolovec",
+    "name:de": "Gerlochstain",
+    "name:sl": "Stari grad Kolovec",
+    "ruins": "yes",
+    "start_date": "C12",
+    "wikidata": "Q66882409",
+    "wikipedia": "sl:Grad Kolovec"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.649593,
+     46.197664
+    ]
+   },
+   "id": "node/10038119786"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10120707117",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.208085,
+     45.844235
+    ]
+   },
+   "id": "node/10120707117"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10313587542",
+    "historic": "ruins",
+    "name": "Grad Prežin",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.331709,
+     46.200632
+    ]
+   },
+   "id": "node/10313587542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10633647579",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Grad Rožek",
+    "wikidata": "Q18752520",
+    "wikimedia_commons": "Category:Rožek (Roseckh) Castle",
+    "wikipedia": "sl:Grad Rožek (Roseckh)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.038008,
+     45.74071
+    ]
+   },
+   "id": "node/10633647579"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10892902010",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Stari grad Turjak",
+    "ruins": "castle",
+    "wikidata": "Q126366905"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.605225,
+     45.878266
+    ]
+   },
+   "id": "node/10892902010"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11391640535",
+    "alt_name": "Loški grad",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Grad Lušperk",
+    "name:en": "Lušperk Castle",
+    "website": "https://gradovislovenije.si/project/lusperk-luschberg/",
+    "wikidata": "Q24755106",
+    "wikipedia": "sl:Grad Lušperk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.369409,
+     46.391609
+    ]
+   },
+   "id": "node/11391640535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11425075484",
+    "building": "castle",
+    "contact:facebook": "https://www.facebook.com/media/set/?set=a.10203093629648442.1073741888.1437254139&type=3",
+    "historic": "ruins",
+    "name": "Grad na bregu",
+    "wikidata": "Q12790266",
+    "wikimedia_commons": "File:Grad_na_bregu.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.716258,
+     45.749916
+    ]
+   },
+   "id": "node/11425075484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11514222985",
+    "alt_name": "Grad Puhštajn;Grad Bukovje",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Grad Pukštajn",
+    "ruins": "yes",
+    "website": "https://gradovislovenije.si/project/grad-puhstajn/",
+    "wikidata": "Q60353002"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.043347,
+     46.593336
+    ]
+   },
+   "id": "node/11514222985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11531415198",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Stari grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.287083,
+     46.163074
+    ]
+   },
+   "id": "node/11531415198"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11744783525",
+    "alt_name": "Razvaline gradu Valdek",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Grad Valdek",
+    "ruins": "castle",
+    "source": "https://gis.arso.gov.si/atlasokolja/profile.aspx?id=Atlas_Okolja_AXL@Arso",
+    "wikidata": "Q12790261"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.179673,
+     46.423959
+    ]
+   },
+   "id": "node/11744783525"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11825697226",
+    "castle_type": "fortified_church",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.901833,
+     45.50969
+    ]
+   },
+   "id": "node/11825697226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13524228006",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "dvorec ZEMONO"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.949216,
+     45.855551
+    ]
+   },
+   "id": "node/13524228006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13524278040",
+    "historic": "castle",
+    "name": "Dvorec Lantieri",
+    "old_name": "Castello dei Conti Lantieri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.962859,
+     45.845307
+    ]
+   },
+   "id": "node/13524278040"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14014894901",
+    "addr:street": "Pobegova ulica / Via Marijan Pobega",
+    "fixme": "Is here a castle named Koper?",
+    "historic": "castle",
+    "name": "Koper"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.732694,
+     45.54687
+    ]
+   },
+   "id": "node/14014894901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2093681074",
+    "historic": "castle",
+    "name": "Grad Kolovrat",
+    "wikidata": "Q6427843",
+    "wikipedia": "en:Kolovrat, Zagorje ob Savi#Kolovrat Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.876956,
+     46.164749
+    ]
+   },
+   "id": "node/2093681074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2184634611",
+    "designation": "Grad Kalec",
+    "historic": "castle",
+    "name": "Grad Kalec",
+    "wikidata": "Q3402426",
+    "wikipedia": "sl:Grad Kalec"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.245988,
+     45.641396
+    ]
+   },
+   "id": "node/2184634611"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2322779086",
+    "end_date": "1943-11-09",
+    "historic": "castle",
+    "name": "Grad Šinkov Turn",
+    "ruins": "yes",
+    "start_date": "C17"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526283,
+     46.161371
+    ]
+   },
+   "id": "node/2322779086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2531157072",
+    "historic": "ruins",
+    "name": "Grad Žusem",
+    "ruins": "castle",
+    "wikidata": "Q15732927",
+    "wikipedia": "sl:Grad Žusem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.486985,
+     46.160161
+    ]
+   },
+   "id": "node/2531157072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2540711254",
+    "historic": "castle",
+    "name": "Grad Vurberk",
+    "name:de": "Burg Wurmberg",
+    "wikidata": "Q12790264",
+    "wikipedia": "sl:Grad Vurberk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.796248,
+     46.486608
+    ]
+   },
+   "id": "node/2540711254"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2735044981",
+    "historic": "castle",
+    "name": "Grad Klevevž",
+    "wikidata": "Q12790233",
+    "wikipedia": "sl:Grad Klevevž"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.232605,
+     45.906865
+    ]
+   },
+   "id": "node/2735044981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3054861643",
+    "access": "yes",
+    "addr:housenumber": "89",
+    "addr:postcode": "2321",
+    "addr:street": "Grad",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Grad Štatenberg",
+    "opening_hours": "Su-We 09:00-20:00; Th-Sa 09:00-22:00",
+    "phone": "+38628030216",
+    "wikidata": "Q60349621"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.672901,
+     46.325437
+    ]
+   },
+   "id": "node/3054861643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3505706022",
+    "historic": "castle",
+    "name": "Grad Trilek",
+    "wikidata": "Q7841988",
+    "wikimedia_commons": "Category:Trilek Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.989631,
+     45.881661
+    ]
+   },
+   "id": "node/3505706022"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/365740014",
+    "historic": "castle",
+    "name": "Grad Otočec",
+    "name:de": "Burg Wördl",
+    "wikidata": "Q3920231",
+    "wikipedia": "sl:Grad Otočec"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.23469,
+     45.838138
+    ]
+   },
+   "id": "node/365740014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3741078040",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Grad Planina",
+    "ruins": "castle",
+    "source": "bing;survey",
+    "wikidata": "Q16912688",
+    "wikimedia_commons": "File:Grad_Planina_leta_2022.jpg",
+    "wikipedia": "sl:Grad Planina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.403777,
+     46.105751
+    ]
+   },
+   "id": "node/3741078040"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4497352931",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Grad Graben",
+    "name:de": "Schloss Graben",
+    "name:sl": "Grad Graben",
+    "wikidata": "Q1553620"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.18225,
+     45.816509
+    ]
+   },
+   "id": "node/4497352931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4975928226",
+    "historic": "castle",
+    "name": "Grad Pogonik",
+    "name:en": "Pogonik Castle",
+    "name:sl": "Grad Pogonik",
+    "wikidata": "Q60354559"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.824306,
+     46.084307
+    ]
+   },
+   "id": "node/4975928226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4975928227",
+    "historic": "castle",
+    "name": "Dvorec Selo",
+    "name:en": "Selo Manor",
+    "name:sl": "Dvorec Selo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.538119,
+     46.056954
+    ]
+   },
+   "id": "node/4975928227"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4975963121",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Dvorec Lazarini",
+    "name:en": "Lazarini Manor",
+    "name:sl": "Dvorec Lazarini",
+    "wikidata": "Q60356602"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.431263,
+     46.1726
+    ]
+   },
+   "id": "node/4975963121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4975996822",
+    "historic": "castle",
+    "name": "Graščina Dol",
+    "name:en": "Dol Manor",
+    "name:sl": "Graščina Dol"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.645213,
+     46.087821
+    ]
+   },
+   "id": "node/4975996822"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5042735187",
+    "historic": "castle",
+    "name": "grad Pakenštajn",
+    "ruins": "yes",
+    "wikidata": "Q18530025",
+    "wikipedia": "sl:Grad Pakenštajn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.034475,
+     46.335119
+    ]
+   },
+   "id": "node/5042735187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/517907110",
+    "castle_type": "defensive",
+    "historic": "ruins",
+    "name": "Stari grad",
+    "ruins": "castle",
+    "wikidata": "Q7933439",
+    "wikimedia_commons": "Category:Vipava Castle",
+    "wikipedia": "sl:Grad Vipava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.964214,
+     45.850342
+    ]
+   },
+   "id": "node/517907110"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5599217516",
+    "access": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Grad Mašun"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.368816,
+     45.62929
+    ]
+   },
+   "id": "node/5599217516"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5648154121",
+    "castle_type": "manor",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Grad Lemberg",
+    "wikidata": "Q18530022",
+    "wikipedia": "sl:Grad Lemberg (Löwenberg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.247004,
+     46.322711
+    ]
+   },
+   "id": "node/5648154121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/588850280",
+    "end_date": "1943-11-22",
+    "historic": "castle",
+    "name": "Kriški grad",
+    "ruins": "yes",
+    "start_date": "~1550"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.567818,
+     46.202981
+    ]
+   },
+   "id": "node/588850280"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/588982869",
+    "ele": "567",
+    "historic": "castle",
+    "name": "Gamberk",
+    "ruins": "yes",
+    "source": "local knowledge",
+    "wikidata": "Q12789579",
+    "wikipedia": "sl:Grad Gamberk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.967648,
+     46.162143
+    ]
+   },
+   "id": "node/588982869"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/60486460",
+    "created_by": "JOSM",
+    "historic": "castle",
+    "name": "Bistra"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.332809,
+     45.946382
+    ]
+   },
+   "id": "node/60486460"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/605002109",
+    "historic": "castle",
+    "name": "Grad Zaprice",
+    "wikidata": "Q5016568",
+    "wikipedia": "sl:Grad Zaprice"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.605664,
+     46.223111
+    ]
+   },
+   "id": "node/605002109"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6300883486",
+    "access": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "grad Kunšperk",
+    "ruins": "yes",
+    "wikidata": "Q18530018",
+    "wikipedia": "sl:Grad Kunšperk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.693627,
+     46.056896
+    ]
+   },
+   "id": "node/6300883486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6716213059",
+    "historic": "castle",
+    "name": "Pozabljeni grad",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.35196,
+     46.141076
+    ]
+   },
+   "id": "node/6716213059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6716213060",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Stari grad Goričane",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.391992,
+     46.139203
+    ]
+   },
+   "id": "node/6716213060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/746772368",
+    "historic": "ruins",
+    "name": "Grad Šteberk",
+    "ruins": "castle",
+    "wikidata": "Q18530057",
+    "wikipedia": "sl:Grad Šteberk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.446759,
+     45.748931
+    ]
+   },
+   "id": "node/746772368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/747438011",
+    "alt_name": "Novi grad",
+    "description": "Pusti grad",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Pusti grad",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.433016,
+     46.310282
+    ]
+   },
+   "id": "node/747438011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7568546807",
+    "historic": "castle",
+    "name": "Grad zgornji Čretež",
+    "wikidata": "Q19833569",
+    "wikipedia": "sl:Grad Zgornji Čretež"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.204101,
+     45.926106
+    ]
+   },
+   "id": "node/7568546807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7568546808",
+    "historic": "castle",
+    "name": "Grad spodnji Čretež",
+    "wikidata": "Q21091452",
+    "wikipedia": "sl:Grad Spodnji Čretež"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.203755,
+     45.927365
+    ]
+   },
+   "id": "node/7568546808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7575537599",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Fridrihštajn",
+    "ruins": "castle",
+    "wikidata": "Q12790220",
+    "wikimedia_commons": "File:Fridrihštajn castle 01.jpg",
+    "wikipedia": "sl:Grad Fridrihštajn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.860393,
+     45.611649
+    ]
+   },
+   "id": "node/7575537599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7612464925",
+    "alt_name": "Drachenburg",
+    "historic": "ruins",
+    "name": "Grad Kozje",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.553891,
+     46.071469
+    ]
+   },
+   "id": "node/7612464925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7760712448",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "inscription": "Grad Vikumberg - Castello di Vikumberg",
+    "name": "Grad Vikumberg",
+    "name:it": "Castello Vikumberg",
+    "ruins": "castle",
+    "wikidata": "Q12790262",
+    "wikipedia": "sl:Grad Vikumberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.901318,
+     45.617419
+    ]
+   },
+   "id": "node/7760712448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/778613414",
+    "historic": "castle",
+    "information": "board",
+    "name": "Grad Prem",
+    "tourism": "information",
+    "wikidata": "Q12790252",
+    "wikipedia": "sl:Grad Prem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.184621,
+     45.605096
+    ]
+   },
+   "id": "node/778613414"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8151696789",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Krški grad",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "url": "http://www.gradovi.net/grad/krsko_grad_friderika_celjskega",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.481349,
+     45.972503
+    ]
+   },
+   "id": "node/8151696789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8624727984",
+    "historic": "ruins",
+    "name": "Grad Stara Soteska",
+    "ruins": "castle",
+    "wikidata": "Q1010739",
+    "wikipedia": "sl:Grad Stara Soteska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.010992,
+     45.780777
+    ]
+   },
+   "id": "node/8624727984"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8643818401",
+    "historic": "castle",
+    "name": "Grad Šumberk",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.895939,
+     45.890574
+    ]
+   },
+   "id": "node/8643818401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8644291913",
+    "historic": "castle",
+    "name": "Grad Kozjek",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.927392,
+     45.893354
+    ]
+   },
+   "id": "node/8644291913"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9402054762",
+    "castle_type": "manor",
+    "historic": "manor",
+    "historic:civilization": "medieval",
+    "name": "Glanz / Novi Gutenberg",
+    "ruins": "yes",
+    "wikimedia_commons": "File:Glanz castle.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.223105,
+     46.370798
+    ]
+   },
+   "id": "node/9402054762"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9967798944",
+    "historic": "ruins",
+    "name": "Grad Ljubek",
+    "name:de": "Lebek - Liebeck",
+    "ruins": "castle",
+    "wikidata": "Q21481851",
+    "wikipedia": "sl:Grad Lebek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.849968,
+     46.109686
+    ]
+   },
+   "id": "node/9967798944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10769319",
+    "addr:city": "Cirkulane",
+    "addr:housenumber": "1",
+    "addr:postcode": "2282",
+    "addr:street": "Dolane",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Borl",
+    "name:de": "Schloß Ankenstein",
+    "ref:gurs:hs_mid": "14151494",
+    "ref:gurs:sta_sid": "22396531",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q1010808"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0031785,
+     46.3747605
+    ]
+   },
+   "id": "relation/10769319"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11767354",
+    "addr:city": "Celje",
+    "addr:postcode": "3000",
+    "addr:street": "Trg celjskih knezov",
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "castle",
+    "name": "Knežji dvorec, Celje",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "type": "building",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2607955,
+     46.2288955
+    ]
+   },
+   "id": "relation/11767354"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12105385",
+    "addr:city": "Brestanica",
+    "addr:housenumber": "1",
+    "addr:postcode": "8280",
+    "addr:street": "Zasavska cesta",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Spodnji grad",
+    "type": "multipolygon",
+    "wikidata": "Q60351223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4678425,
+     45.9881475
+    ]
+   },
+   "id": "relation/12105385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12716617",
+    "access": "no",
+    "alt_name": "Strahlov grad",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Starološki grad",
+    "start_date": "1433",
+    "type": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3006775,
+     46.171549
+    ]
+   },
+   "id": "relation/12716617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12954545",
+    "amenity": "school",
+    "building": "castle",
+    "building:use": "school",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Osnovna šola Vipavski Križ",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.8628415,
+     45.880645
+    ]
+   },
+   "id": "relation/12954545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13591322",
+    "addr:city": "Pragersko",
+    "addr:housenumber": "1",
+    "addr:postcode": "2331",
+    "addr:street": "Ptujska cesta",
+    "building": "yes",
+    "contact:website": "https://tic-sb.si/kaj-videti/kulturna-dedi%C5%A1%C4%8Dina/pragerski-grad.html",
+    "historic": "castle",
+    "name": "Pragerski grad",
+    "note": "Leta 1532 je dal Ivan Aigl zgraditi dvor med Spodnjo Polskavo in Pragerskim, a prvotni videz gradu ni znan.Pragerski dvorec se je še leta 1594 imenoval »dvor pri Spodnji Polskavi«, 1599. »Pragerischer Hoff«, 1850. »Praški dvor«  in 1860. Pragersko.",
+    "start_date": "1532",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.643812,
+     46.4022485
+    ]
+   },
+   "id": "relation/13591322"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1447768",
+    "addr:city": "Brežice",
+    "addr:housenumber": "1",
+    "addr:postcode": "8250",
+    "addr:street": "Cesta prvih borcev",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Brežice",
+    "type": "multipolygon",
+    "wikidata": "Q3402579",
+    "wikipedia": "sl:Grad Brežice"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.5925425,
+     45.9016445
+    ]
+   },
+   "id": "relation/1447768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1551522",
+    "access": "permit",
+    "addr:city": "Kranj",
+    "addr:housenumber": "38",
+    "addr:postcode": "4000",
+    "addr:street": "Predoslje",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Grad Brdo pri Kranju",
+    "name:de": "Egg bei Krainburg",
+    "name:sl": "Grad Brdo pri Kranju",
+    "ref:gurs:hs_mid": "12309805",
+    "ref:gurs:sta_sid": "22369114",
+    "type": "multipolygon",
+    "wikidata": "Q903426"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3769975,
+     46.2729865
+    ]
+   },
+   "id": "relation/1551522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17132025",
+    "access": "yes",
+    "addr:city": "Preddvor",
+    "addr:housenumber": "4",
+    "addr:postcode": "4205",
+    "addr:street": "Hrib",
+    "alt_name": "Fuschsova graščina",
+    "building": "castle",
+    "construction_date": "1980",
+    "historic": "castle",
+    "name": "Grad Hrib",
+    "note": "poročni obredi",
+    "ref:gurs:hs_mid": "12221584",
+    "ref:gurs:sta_sid": "22362568",
+    "type": "multipolygon",
+    "wikidata": "Q60356528"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.426774,
+     46.302295
+    ]
+   },
+   "id": "relation/17132025"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17369379",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Grad Turn",
+    "source": "GURS",
+    "source:date": "20010829",
+    "type": "multipolygon",
+    "wikidata": "Q12790259"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1187975,
+     46.379646
+    ]
+   },
+   "id": "relation/17369379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/18012745",
+    "castle_type": "defensive",
+    "charge": "17.00 EUR",
+    "check_date:charge": "2024-01-07",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Blejski grad",
+    "name:cs": "Bledský hrad",
+    "name:de": "Burg Bled",
+    "name:en": "Bled Castle",
+    "name:ko": "블레드성",
+    "name:ru": "Бледский замок",
+    "name:sl": "Blejski grad",
+    "name:zh": "布莱德城堡",
+    "opening_hours": "Mo-Su 08:00-18:00; Apr-Oct Mo-Su 08:00-20:00",
+    "type": "multipolygon",
+    "website": "https://www.blejski-grad.si/",
+    "wheelchair": "no",
+    "wikidata": "Q2049047",
+    "wikipedia": "en:Bled Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1005205,
+     46.3697035
+    ]
+   },
+   "id": "relation/18012745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/188535",
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "7",
+    "addr:postcode": "1000",
+    "addr:street": "Rusjanov trg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Fužinski grad",
+    "ref:gurs:hs_mid": "18375125",
+    "source:addr": "GURS",
+    "source:addr:date": "2019-06-14",
+    "type": "multipolygon",
+    "wikidata": "Q9154149",
+    "wikipedia": "sl:Grad Fužine"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.563509,
+     46.050492
+    ]
+   },
+   "id": "relation/188535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19185648",
+    "addr:city": "Dob",
+    "addr:housenumber": "13",
+    "addr:postcode": "1233",
+    "addr:street": "Češenik",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Češenik",
+    "ref:gurs:hs_mid": "11438369",
+    "ref:gurs:sta_sid": "21374608",
+    "source:addr": "GURS",
+    "start_date": "1350",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6279475,
+     46.1619085
+    ]
+   },
+   "id": "relation/19185648"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1933952",
+    "building": "yes",
+    "castle_type": "stately",
+    "castle_type:de": "schloss",
+    "construction_date": "1500",
+    "historic": "castle",
+    "name": "Grad Gornja Radgona",
+    "name:de": "Schloss Oberradkersburg",
+    "name:en": "Gornja Radgona Castle",
+    "name:sl": "Grad Gornja Radgona",
+    "ref:gurs:hs_mid": "11587640",
+    "ref:gurs:sta_sid": "23260585",
+    "start_date": "1775",
+    "type": "multipolygon",
+    "wikidata": "Q12790223",
+    "wikipedia": "sl:Grad Gornja Radgona"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.982483,
+     46.682956
+    ]
+   },
+   "id": "relation/1933952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19400044",
+    "access": "customers",
+    "addr:city": "Stari trg pri Ložu",
+    "addr:housenumber": "67",
+    "addr:postcode": "1386",
+    "addr:street": "Kozarišče",
+    "building": "yes",
+    "castle_type": "defensive",
+    "contact:email": "grad.sneznik@nms.si",
+    "historic": "castle",
+    "name": "Grad Snežnik",
+    "name:en": "Castle Snežnik",
+    "name:it": "Castello Snežnik",
+    "name:sl": "Grad Snežnik",
+    "opening_hours": "Apr 01 - Jun 24: Mo-Fr 11:00-15:00, Sa-Su 10:00-16:00; Jun 25 - Aug 31: Mo-Su 10:00-17:00; Sep 01 - Sep 30: Mo-Fr 11:00-15:00, Sa-Su 10:00-16:00; Oct 01 - Oct 31: Tu-Fr 11:00-15:00, Sa-Su 10:00-16:00; Nov 01 - Mar 31: Tu-Su 11:00-15:00; Jan 01, Nov 01, De",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://www.nms.si/si/nacrtujte-obisk/kje-smo/grad-sneznik",
+    "wikidata": "Q3397542"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.46915,
+     45.682695
+    ]
+   },
+   "id": "relation/19400044"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21063919",
+    "addr:city": "Lenart v Slovenskih goricah",
+    "addr:housenumber": "22",
+    "addr:postcode": "2230",
+    "addr:street": "Hrastovec v Slovenskih goricah",
+    "castle_type": "manor",
+    "construction_date": "1600",
+    "fixme": "Remap as one area, map insides: footpath, garden",
+    "historic": "castle",
+    "name": "Grad Hrastovec",
+    "name:de": "Gutenhag",
+    "name:en": "Hrastovec Castle",
+    "name:etymology": "Oak tree",
+    "name:etymology:wikipedia": "sl:Hrast",
+    "name:sl": "Grad Hrastovec",
+    "ref:gurs:hs_mid": "12523815",
+    "ref:gurs:sta_sid": "10021971",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "type": "multipolygon",
+    "wikidata": "Q12790228",
+    "wikipedia": "sl:Grad Hrastovec"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.787339,
+     46.565275
+    ]
+   },
+   "id": "relation/21063919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21374923",
+    "building": "yes",
+    "construction_date": "1970",
+    "historic": "castle",
+    "name": "Grad Žužemberk",
+    "ref:gurs:sta_sid": "20688510",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9290965,
+     45.8301205
+    ]
+   },
+   "id": "relation/21374923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2233620",
+    "alt_name": "Mestni grad",
+    "building": "yes",
+    "height": "22",
+    "historic": "castle",
+    "name": "Grad Maribor",
+    "name:en": "Maribor Castle",
+    "name:fr": "Château de Maribor",
+    "name:hu": "Maribori vár",
+    "name:sl": "Grad Maribor",
+    "type": "multipolygon",
+    "wikidata": "Q9386678",
+    "wikipedia": "sl:Mariborski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6487605,
+     46.5607915
+    ]
+   },
+   "id": "relation/2233620"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2316548",
+    "addr:city": "Rače",
+    "addr:postcode": "2327",
+    "addr:street": "Grajski trg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Rački grad",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.679103,
+     46.4523905
+    ]
+   },
+   "id": "relation/2316548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2677548",
+    "addr:city": "Grad",
+    "addr:housenumber": "191",
+    "addr:postcode": "9264",
+    "addr:street": "Grad",
+    "alt_name": "Grad Grad na Goričkem",
+    "building": "residential",
+    "building:levels": "4",
+    "contact:website": "https://grad-goricko.si/",
+    "fee": "yes",
+    "historic": "castle",
+    "int_name": "Grad Castle",
+    "name": "Grad pri Gradu",
+    "name:en": "Grad Castle",
+    "name:fr": "Château de Grad",
+    "name:hu": "Felsőlendvai vár",
+    "roof:levels": "2",
+    "roof:shape": "gabled",
+    "type": "multipolygon",
+    "wheelchair": "no",
+    "wikidata": "Q18396720",
+    "wikipedia": "sl:Grad (grad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0962415,
+     46.800202
+    ]
+   },
+   "id": "relation/2677548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3233292",
+    "addr:city": "Zgornja Velka",
+    "addr:housenumber": "7",
+    "addr:postcode": "2213",
+    "addr:street": "Trate",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Cmurek",
+    "name:de": "Schloss Mureck",
+    "name:en": "Cmurek Castle",
+    "name:sl": "Grad Cmurek",
+    "ref:gurs:hs_mid": "16073822",
+    "ref:gurs:sta_sid": "23245286",
+    "type": "multipolygon",
+    "wikidata": "Q12790218",
+    "wikipedia": "sl:Grad Cmurek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.786923,
+     46.7054935
+    ]
+   },
+   "id": "relation/3233292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3243866",
+    "alt_name": "Pohorski dvor",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Slivniški Grad",
+    "name:de": "Haus am Bacher",
+    "source": "Bing;survey",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.646339,
+     46.476165
+    ]
+   },
+   "id": "relation/3243866"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3658333",
+    "historic": "ruins",
+    "name": "Piramida",
+    "ruins": "castle",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6522685,
+     46.568416
+    ]
+   },
+   "id": "relation/3658333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4496028",
+    "addr:city": "Rakičan",
+    "addr:housenumber": "28",
+    "addr:postcode": "9103",
+    "addr:street": "Lendavska ulica",
+    "building": "residential",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Grad Rakičan",
+    "name:hu": "Batthyány kastély",
+    "ref:gurs:sta_sid": "23287779",
+    "type": "multipolygon",
+    "wikidata": "Q18530030",
+    "wikipedia": "sl:Grad Rakičan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1942525,
+     46.6469255
+    ]
+   },
+   "id": "relation/4496028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4496045",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad",
+    "name:hu": "Vár",
+    "type": "multipolygon",
+    "wikidata": "Q12790244",
+    "wikipedia": "sl:Grad Murska Sobota"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1605185,
+     46.662424
+    ]
+   },
+   "id": "relation/4496045"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4496585",
+    "addr:city": "Slovenska Bistrica",
+    "addr:housenumber": "11",
+    "addr:postcode": "2310",
+    "addr:street": "Grajska ulica",
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "castle",
+    "name": "Bistriški grad",
+    "type": "multipolygon",
+    "wikidata": "Q2914067",
+    "wikipedia": "sl:Grad Slovenska Bistrica"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.571074,
+     46.393689
+    ]
+   },
+   "id": "relation/4496585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4497066",
+    "addr:city": "Ormož",
+    "addr:housenumber": "3",
+    "addr:postcode": "2270",
+    "addr:street": "Grajski trg",
+    "building": "yes",
+    "fixme": "\"addr:housenumber\" changed from 9 to 3.",
+    "fixme1": "\"addr:street\" changed from Kolodvorska cesta to Grajski trg.",
+    "historic": "castle",
+    "name": "Grad Ormož",
+    "ref:gurs:hs_mid": "13994129",
+    "ref:gurs:sta_sid": "10257158",
+    "type": "multipolygon",
+    "wikidata": "Q60346626"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1511695,
+     46.406554
+    ]
+   },
+   "id": "relation/4497066"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4497758",
+    "addr:city": "Bizeljsko",
+    "addr:housenumber": "20",
+    "addr:postcode": "8259",
+    "addr:street": "Bizeljska vas",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Bizeljsko",
+    "type": "multipolygon",
+    "website": "https://www.bizeljsko.si/grad-bizeljsko/",
+    "wikidata": "Q18530063",
+    "wikipedia": "sl:Grad Bizeljsko"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.693902,
+     46.044885
+    ]
+   },
+   "id": "relation/4497758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4497951",
+    "addr:city": "Šmartno pri Litiji",
+    "addr:housenumber": "5",
+    "addr:postcode": "1275",
+    "addr:street": "Bogenšperk",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/gradbogensperk/?locale=sl_SI",
+    "contact:instagram": "https://www.instagram.com/explore/locations/945326458/",
+    "historic": "castle",
+    "name": "Grad Bogenšperk",
+    "phone": "+386 1 89 87 867;+386 1 89 87 864;+386 41 703 992",
+    "type": "multipolygon",
+    "website": "https://www.bogensperk.si",
+    "wikidata": "Q2046710",
+    "wikimedia_commons": "File:Bogenšperk_vhodna_stran.JPG"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8573935,
+     46.023653
+    ]
+   },
+   "id": "relation/4497951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4498065",
+    "access": "yes",
+    "addr:city": "Idrija",
+    "addr:housenumber": "9",
+    "addr:postcode": "5280",
+    "addr:street": "Prelovčeva ulica",
+    "building": "yes",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Grad Gewerkenegg",
+    "opening_hours": "09:00-18:00",
+    "ref:gurs:sta_sid": "25011790",
+    "start_date": "1511",
+    "type": "multipolygon",
+    "wikidata": "Q15716153",
+    "wikipedia": "sl:Grad Idrija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.0186725,
+     46.000689
+    ]
+   },
+   "id": "relation/4498065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4498996",
+    "access": "yes",
+    "addr:city": "Sevnica",
+    "addr:housenumber": "17",
+    "addr:postcode": "8290",
+    "addr:street": "Cesta na grad",
+    "building": "yes",
+    "height": "20",
+    "historic": "castle",
+    "name": "Grad Sevnica",
+    "type": "multipolygon",
+    "wikidata": "Q3402432",
+    "wikimedia_commons": "File:Sevnica Castle from the W.jpg",
+    "wikipedia": "sl:Grad Sevnica"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.314036,
+     46.007902
+    ]
+   },
+   "id": "relation/4498996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4599994",
+    "addr:city": "Trebnje",
+    "addr:housenumber": "3",
+    "addr:postcode": "8210",
+    "addr:street": "Pod Gradom",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Trebnje",
+    "type": "multipolygon",
+    "wikidata": "Q126825060"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0061415,
+     45.904358
+    ]
+   },
+   "id": "relation/4599994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4616079",
+    "addr:city": "Preddvor",
+    "addr:housenumber": "2",
+    "addr:postcode": "4205",
+    "addr:street": "Potoče",
+    "alt_name": "Fuschsova graščina",
+    "building": "yes",
+    "construction_date": "1156",
+    "historic": "castle",
+    "name": "Grad Turn",
+    "ref:gurs:hs_mid": "12303769",
+    "ref:gurs:sta_sid": "22368720",
+    "type": "multipolygon",
+    "wikidata": "Q3402599",
+    "wikipedia": "sl:Grad Turn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4330945,
+     46.3053785
+    ]
+   },
+   "id": "relation/4616079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4634811",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Podčetrtek",
+    "type": "multipolygon",
+    "wikidata": "Q18723421",
+    "wikipedia": "sl:Grad Podčetrtek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.5925255,
+     46.1591005
+    ]
+   },
+   "id": "relation/4634811"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4650980",
+    "access": "private",
+    "addr:city": "Medvode",
+    "addr:housenumber": "38",
+    "addr:postcode": "1215",
+    "addr:street": "Goričane",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Dvorec Goričane",
+    "name:de": "Gortschach",
+    "ref:gurs:hs_mid": "12910240",
+    "ref:gurs:sta_sid": "27648698",
+    "type": "multipolygon",
+    "wikidata": "Q12788108",
+    "wikipedia": "sl:Dvorec Goričane"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3970085,
+     46.140673
+    ]
+   },
+   "id": "relation/4650980"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4760070",
+    "addr:city": "Velika Nedelja",
+    "addr:housenumber": "9",
+    "addr:postcode": "2274",
+    "addr:street": "Velika Nedelja",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Velika Nedelja",
+    "ref:gurs:hs_mid": "14021477",
+    "ref:gurs:sta_sid": "28231987",
+    "type": "multipolygon",
+    "wikidata": "Q60346529"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.111577,
+     46.4189405
+    ]
+   },
+   "id": "relation/4760070"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4871607",
+    "access": "yes",
+    "alt_name": "Turjaški grad",
+    "building": "yes",
+    "description": "Free guided tours every 10:00 and 15:00 every Saturday and Sunday; need prior reservation +38617881006.",
+    "fee": "no",
+    "historic": "castle",
+    "name": "Grad Turjak",
+    "opening_hours": "Fr-Su 10:00-17:00",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q1752873",
+    "wikipedia": "sl:Grad Turjak"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6076295,
+     45.8769215
+    ]
+   },
+   "id": "relation/4871607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5404861",
+    "addr:city": "Rogatec",
+    "addr:housenumber": "3",
+    "addr:postcode": "3252",
+    "addr:street": "Pot k ribniku",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Strmol",
+    "type": "multipolygon",
+    "wikidata": "Q3408956",
+    "wikipedia": "sl:Dvorec Strmol"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.696785,
+     46.229497
+    ]
+   },
+   "id": "relation/5404861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5465922",
+    "addr:city": "Jesenice na Dolenjskem",
+    "addr:housenumber": "4b",
+    "addr:postcode": "8261",
+    "addr:street": "Rajec",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Grajski hlevi",
+    "roof:material": "roof_tiles",
+    "roof:shape": "gabled",
+    "type": "multipolygon",
+    "wikidata": "Q60351703"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6739275,
+     45.857105
+    ]
+   },
+   "id": "relation/5465922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5465930",
+    "addr:city": "Jesenice na Dolenjskem",
+    "addr:housenumber": "4",
+    "addr:postcode": "8261",
+    "addr:street": "Rajec",
+    "building": "yes",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Grad Mokrice",
+    "roof:material": "roof_tiles",
+    "roof:shape": "gabled",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q4280677",
+    "wikimedia_commons": "Category:Mokrice Castle",
+    "wikipedia": "sl:Grad Mokrice"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.675703,
+     45.858391
+    ]
+   },
+   "id": "relation/5465930"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5828185",
+    "building": "yes",
+    "historic": "castle",
+    "name": "grad Luknja",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q12790238",
+    "wikipedia": "sl:Grad Luknja"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0964715,
+     45.8176835
+    ]
+   },
+   "id": "relation/5828185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6025709",
+    "addr:city": "Brestanica",
+    "addr:housenumber": "3",
+    "addr:postcode": "8280",
+    "addr:street": "Cesta izgnancev",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Brestanica - Rajhenburg",
+    "type": "multipolygon",
+    "wikidata": "Q12790253",
+    "wikimedia_commons": "File:Rajhenburg castle.jpg",
+    "wikipedia": "sl:Grad Rajhenburg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.46648,
+     45.9891265
+    ]
+   },
+   "id": "relation/6025709"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6195461",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "name": "Ruševine gradu",
+    "ruins": "castle",
+    "type": "multipolygon",
+    "wikimedia_commons": "Category:Vipavski Križ Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.8628575,
+     45.880405
+    ]
+   },
+   "id": "relation/6195461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6476424",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.673024,
+     46.325384
+    ]
+   },
+   "id": "relation/6476424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6753525",
+    "addr:city": "Loče",
+    "addr:housenumber": "34",
+    "addr:postcode": "3215",
+    "addr:street": "Mlače",
+    "building": "yes",
+    "historic": "castle",
+    "name": "grad Mlače",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.508137,
+     46.3039465
+    ]
+   },
+   "id": "relation/6753525"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115718",
+    "addr:housenumber": "4",
+    "addr:postcode": "8330",
+    "addr:street": "Trg svobode",
+    "building": "yes",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Grad Metlika",
+    "type": "multipolygon",
+    "wikidata": "Q6824179",
+    "wikipedia": "sl:Grad Metlika"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.317599,
+     45.6515535
+    ]
+   },
+   "id": "relation/7115718"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115720",
+    "building": "yes",
+    "email": "sentjernej@siol.net",
+    "historic": "castle",
+    "name": "Grad Gracarjev Turn",
+    "type": "multipolygon",
+    "website": "https://www.sentjernej.si/objava/206625",
+    "wikidata": "Q5590918",
+    "wikipedia": "sl:Gracarjev turn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2968055,
+     45.816121
+    ]
+   },
+   "id": "relation/7115720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115722",
+    "addr:city": "Golnik",
+    "addr:housenumber": "41",
+    "addr:postcode": "4204",
+    "addr:street": "Golnik",
+    "building": "yes",
+    "contact:website": "https://www.hikuk.com/si/slovenija/gorenjska/mestna-obcina-kranj/golnik/lokacije/grad-golnik-F3061063-ABE5-DE19-B994-3EDC03B90992/",
+    "historic": "castle",
+    "name": "Grad Golnik",
+    "ref:gurs:hs_mid": "12214570",
+    "ref:gurs:sta_sid": "25595713",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3327195,
+     46.329512
+    ]
+   },
+   "id": "relation/7115722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115724",
+    "addr:city": "Dob",
+    "addr:housenumber": "39",
+    "addr:postcode": "1233",
+    "addr:street": "Turnše",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Črnelo",
+    "ref:gurs:hs_mid": "11538673",
+    "ref:gurs:sta_sid": "21374360",
+    "source:addr": "GURS",
+    "start_date": "1721",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6186035,
+     46.1646805
+    ]
+   },
+   "id": "relation/7115724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115725",
+    "addr:postcode": "3320",
+    "building": "yes",
+    "historic": "castle",
+    "int_name": "Velenje Castle",
+    "name": "Velenjski grad",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q6593195",
+    "wikipedia": "sl:Grad Velenje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.110034,
+     46.356783
+    ]
+   },
+   "id": "relation/7115725"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115726",
+    "addr:city": "Moravče",
+    "addr:housenumber": "1",
+    "addr:postcode": "1251",
+    "addr:street": "Zgornji Tuštanj",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Tuštanj",
+    "ref:gurs:hs_mid": "11554016",
+    "ref:gurs:sta_sid": "22347777",
+    "source:addr": "GURS",
+    "type": "multipolygon",
+    "wikidata": "Q12790260"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.722116,
+     46.127412
+    ]
+   },
+   "id": "relation/7115726"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115727",
+    "amenity": "townhall",
+    "building": "yes",
+    "historic": "castle",
+    "layer": "1",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1927515,
+     45.5710065
+    ]
+   },
+   "id": "relation/7115727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115728",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Grm",
+    "type": "multipolygon",
+    "wheelchair": "limited",
+    "wikidata": "Q18529997",
+    "wikipedia": "sl:Grad Grm"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.171681,
+     45.795095
+    ]
+   },
+   "id": "relation/7115728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7115729",
+    "alt_name": "grad Leskovec",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "name": "Štrajbarski Turn",
+    "type": "multipolygon",
+    "wikidata": "Q6966469",
+    "wikipedia": "sl:Šrajbarski turn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4710405,
+     45.951856
+    ]
+   },
+   "id": "relation/7115729"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7281639",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Pohorski dvor",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6240675,
+     46.5048295
+    ]
+   },
+   "id": "relation/7281639"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8283410",
+    "addr:city": "Zgornja Velka",
+    "addr:housenumber": "21",
+    "addr:postcode": "2213",
+    "addr:street": "Trate",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Novi Kinek",
+    "ref:gurs:hs_mid": "16074110",
+    "ref:gurs:sta_sid": "23245357",
+    "type": "multipolygon",
+    "wikidata": "Q60346863"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.785772,
+     46.694972
+    ]
+   },
+   "id": "relation/8283410"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025588874",
+    "access": "yes",
+    "castle_type": "defensive",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "name": "Grad Kamen nad Adergasom",
+    "ruins": "castle",
+    "wikidata": "Q60356479",
+    "wikimedia_commons": "Category:Kamen Castle (Adergas)",
+    "wikipedia": "sl:Grad Kamen (Adergas)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.462894,
+     46.271977
+    ]
+   },
+   "id": "way/1025588874"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1068935934",
+    "access": "private",
+    "addr:city": "Ajdovščina",
+    "addr:housenumber": "9",
+    "addr:postcode": "5270",
+    "addr:street": "Cesta",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Dvorec Petergalovše (Petrogalli)",
+    "ref:gurs:hs_mid": "11047670",
+    "ref:gurs:sta_sid": "22329744",
+    "source:addr": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.870023,
+     45.8857015
+    ]
+   },
+   "id": "way/1068935934"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1091291542",
+    "castle_type": "manor",
+    "historic": "castle",
+    "landuse": "residential",
+    "name": "Gruberjeva palača",
+    "residential": "urban",
+    "wikidata": "Q5611887",
+    "wikimedia_commons": "Category:Gruber Mansion",
+    "wikipedia": "en:Gruber Mansion"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5070345,
+     46.0454305
+    ]
+   },
+   "id": "way/1091291542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1093925949",
+    "addr:city": "Mengeš",
+    "addr:housenumber": "10",
+    "addr:postcode": "1234",
+    "addr:street": "Šolska ulica",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Spodnji grad",
+    "ref:gurs:hs_mid": "11490735",
+    "ref:gurs:sta_sid": "21371222",
+    "source:addr": "GURS",
+    "source:addr:date": "1995-01-01",
+    "source:geometry": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5698245,
+     46.167288
+    ]
+   },
+   "id": "way/1093925949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1134087346",
+    "building": "ruins",
+    "historic": "ruins",
+    "name": "Grad Šrotnek",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.972828,
+     46.5166875
+    ]
+   },
+   "id": "way/1134087346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1157707336",
+    "construction_date": "1100",
+    "historic": "castle",
+    "name": "Grad Lindek",
+    "ref:gurs:sta_sid": "25265026",
+    "ruins": "yes",
+    "source:construction_date": "GURS",
+    "wikidata": "Q24261479",
+    "wikipedia": "sl:Grad Lindek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.32524,
+     46.3525355
+    ]
+   },
+   "id": "way/1157707336"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/119907058",
+    "building": "castle",
+    "contact:email": "grad-strmol@brdo.si",
+    "historic": "castle",
+    "name": "Grad Strmol",
+    "note": "Svečanostna kosila, poroke ipd",
+    "wikidata": "Q3402549",
+    "wikipedia": "sl:Grad Strmol"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4789905,
+     46.264823
+    ]
+   },
+   "id": "way/119907058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1209489271",
+    "building": "yes",
+    "construction_date": "1750",
+    "historic": "castle",
+    "name": "Grad Kostel",
+    "name:en": "Kostel Castle",
+    "name:sl": "Grad Kostel",
+    "ref:gurs:sta_sid": "25091489",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q2969499",
+    "wikipedia": "sl:Grad Kostel"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9102895,
+     45.5086225
+    ]
+   },
+   "id": "way/1209489271"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1212842689",
+    "addr:city": "Vipava",
+    "addr:housenumber": "8",
+    "addr:postcode": "5271",
+    "addr:street": "Glavni trg",
+    "building": "yes",
+    "castle_type": "manor",
+    "construction_date": "1700",
+    "historic": "castle",
+    "name": "Dvorec Lanthieri",
+    "ref:gurs:hs_mid": "11091415",
+    "ref:gurs:sta_sid": "22332948",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "start_date": "1659",
+    "wikidata": "Q60359980",
+    "wikipedia": "sl:Dvorec Lanthieri"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9628245,
+     45.845357
+    ]
+   },
+   "id": "way/1212842689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213618965",
+    "addr:city": "Nova Gorica",
+    "addr:housenumber": "126",
+    "addr:postcode": "5000",
+    "addr:street": "Vipavska cesta",
+    "addr:village": "Rožna Dolina",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "13716919",
+    "ref:gurs:sta_sid": "10161073",
+    "source:addr": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6800595,
+     45.9410515
+    ]
+   },
+   "id": "way/1213618965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/121796674",
+    "alt_name": "Smledniški grad",
+    "building": "ruins",
+    "ele": "517",
+    "historic": "castle",
+    "name": "Stari grad (Smledniški hrib)",
+    "ruins": "castle",
+    "wikidata": "Q12790256",
+    "wikipedia": "sl:Grad Smlednik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.442238,
+     46.165409
+    ]
+   },
+   "id": "way/121796674"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1236761985",
+    "addr:city": "Radovljica",
+    "addr:housenumber": "1",
+    "addr:postcode": "4240",
+    "addr:street": "Mošnje",
+    "building": "yes",
+    "construction_date": "1950",
+    "historic": "castle",
+    "name": "Grad Podvin",
+    "ref:gurs:hs_mid": "14458891",
+    "ref:gurs:sta_sid": "25576571",
+    "wikidata": "Q12790250",
+    "wikipedia": "sl:Grad Podvin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2084225,
+     46.3385595
+    ]
+   },
+   "id": "way/1236761985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1274661508",
+    "addr:city": "Apače",
+    "addr:housenumber": "47",
+    "addr:postcode": "9253",
+    "addr:street": "Črnci",
+    "building": "house",
+    "construction_date": "1850",
+    "historic": "castle",
+    "name": "Meinlov Grad Nekdaj Freudenau",
+    "ref:gurs:hs_mid": "11585078",
+    "ref:gurs:sta_sid": "23247276"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.889448,
+     46.6964285
+    ]
+   },
+   "id": "way/1274661508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1278285694",
+    "addr:city": "Šempas",
+    "addr:housenumber": "125",
+    "addr:postcode": "5261",
+    "addr:street": "Šempas",
+    "building": "yes",
+    "construction_date": "1592",
+    "historic": "castle",
+    "name": "Dvorec Mainardi Šempas",
+    "ref:gurs:hs_mid": "13724580",
+    "ref:gurs:sta_sid": "25039984",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.7436195,
+     45.9282445
+    ]
+   },
+   "id": "way/1278285694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1284109931",
+    "addr:city": "Dobrovo v Brdih",
+    "addr:housenumber": "9",
+    "addr:postcode": "5212",
+    "addr:street": "Ceglo",
+    "building": "castle",
+    "castle_type": "stately",
+    "construction_date": "1550",
+    "name": "Hotel Gredič",
+    "ref:gurs:sta_sid": "25018333",
+    "source": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "source_dat": "2021",
+    "tourism": "hotel",
+    "website": "https://www.gredic.si/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.521785,
+     45.974317
+    ]
+   },
+   "id": "way/1284109931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1316015570",
+    "building": "yes",
+    "historic": "ruins",
+    "name": "Stari grad Rogatec",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.700562,
+     46.2306615
+    ]
+   },
+   "id": "way/1316015570"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1332871524",
+    "building": "ruins",
+    "construction_date": "1600",
+    "historic": "ruins",
+    "name": "Grad Turn",
+    "ref:gurs:sta_sid": "26061001",
+    "ruins": "castle",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.159389,
+     45.5188055
+    ]
+   },
+   "id": "way/1332871524"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1424456276",
+    "addr:city": "Mengeš",
+    "addr:housenumber": "33",
+    "addr:postcode": "1234",
+    "addr:street": "Prešernova cesta",
+    "alt_name": "Zgornji grad",
+    "building": "yes",
+    "construction_date": "1567",
+    "historic": "castle",
+    "name": "Ravbarjev grad",
+    "ref:gurs:hs_mid": "11488897",
+    "ref:gurs:sta_sid": "21369892",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q60355312"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5704325,
+     46.17075
+    ]
+   },
+   "id": "way/1424456276"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1468870098",
+    "addr:city": "Dole pri Litiji",
+    "addr:housenumber": "3",
+    "addr:postcode": "1273",
+    "addr:street": "Zavrh",
+    "building": "yes",
+    "construction_date": "1623",
+    "historic": "castle",
+    "name": "Valvazorjev lovski dvorec",
+    "ref:gurs:hs_mid": "12711972",
+    "ref:gurs:sta_sid": "25374665",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0224925,
+     46.051026
+    ]
+   },
+   "id": "way/1468870098"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1484698512",
+    "building": "yes",
+    "castle_type": "manor",
+    "construction_date": "1700",
+    "historic": "castle",
+    "name": "Dvorec Ponoviče",
+    "ref:gurs:sta_sid": "27663965",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q60354541"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.863288,
+     46.077996
+    ]
+   },
+   "id": "way/1484698512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1484698513",
+    "addr:city": "Sava",
+    "addr:housenumber": "11",
+    "addr:postcode": "1282",
+    "addr:street": "Ponoviče",
+    "building": "yes",
+    "castle_type": "manor",
+    "construction_date": "1700",
+    "historic": "castle",
+    "name": "Dvorec Ponoviče",
+    "ref:gurs:hs_mid": "12691157",
+    "ref:gurs:sta_sid": "22376918",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q60354541"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.863958,
+     46.077938
+    ]
+   },
+   "id": "way/1484698513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1545380508",
+    "historic": "castle",
+    "name": "Grad Mokronog",
+    "ruins": "yes",
+    "wikidata": "Q18857100"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1453365,
+     45.9419
+    ]
+   },
+   "id": "way/1545380508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1550193808",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Grad Prem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.185207,
+     45.6053605
+    ]
+   },
+   "id": "way/1550193808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/155785432",
+    "addr:city": "Maribor",
+    "addr:housenumber": "150",
+    "addr:postcode": "2000",
+    "addr:street": "Streliška cesta",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Dvorec Betnava",
+    "wikidata": "Q3402440"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.639859,
+     46.5285115
+    ]
+   },
+   "id": "way/155785432"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1573181469",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Grad Vrbovec",
+    "name:en": "Vrbovec Castle",
+    "name:sl": "Grad Vrbovec",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9505645,
+     46.3206615
+    ]
+   },
+   "id": "way/1573181469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161299743",
+    "addr:city": "Kobarid",
+    "addr:housenumber": "10",
+    "addr:postcode": "5222",
+    "addr:street": "Gregorčičeva ulica",
+    "building": "castle",
+    "castle_type": "stately",
+    "construction_date": "1739",
+    "historic": "castle",
+    "name": "Mašerova hiša",
+    "ref:gurs:hs_mid": "15279931",
+    "ref:gurs:sta_sid": "10147865"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5809335,
+     46.2465985
+    ]
+   },
+   "id": "way/161299743"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165810417",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Rojstna hiša Louisa Adamiča"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.669427,
+     45.9501485
+    ]
+   },
+   "id": "way/165810417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165813636",
+    "access": "yes",
+    "building": "yes",
+    "ele": "667",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Stari grad (Čušperski grad)",
+    "name:sl": "Stari grad (Čušperski grad)",
+    "opening_hours": "24/7",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.683937,
+     45.885112
+    ]
+   },
+   "id": "way/165813636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/166770310",
+    "alt_name": "Grad Boštanj",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Boštanjski grad",
+    "ruins": "yes",
+    "wikidata": "Q12790216",
+    "wikimedia_commons": "File:Boštanjski grad.jpg",
+    "wikipedia": "sl:Grad Boštanj (Weissenstein)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.678629,
+     45.934657
+    ]
+   },
+   "id": "way/166770310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173946368",
+    "addr:city": "Ptuj",
+    "addr:housenumber": "1",
+    "addr:postcode": "2250",
+    "addr:street": "Na gradu",
+    "building": "yes",
+    "height": "22",
+    "historic": "castle",
+    "int_name": "Ptuj Castle",
+    "loc_name:de": "Schloss Pettau",
+    "name": "Ptujski grad",
+    "name:de": "Schloss Oberpettau",
+    "name:en": "Ptuj Castle",
+    "name:fr": "Château de Ptuj",
+    "wheelchair": "limited",
+    "wikidata": "Q7257119",
+    "wikipedia": "sl:Grad Ptuj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.8677475,
+     46.420985
+    ]
+   },
+   "id": "way/173946368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/179062084",
+    "addr:city": "Mengeš",
+    "addr:housenumber": "2",
+    "addr:postcode": "1234",
+    "addr:street": "Grajska cesta",
+    "addr:village": "Loka pri Mengšu",
+    "building": "yes",
+    "construction_date": "1268",
+    "historic": "castle",
+    "name": "Grad Jable",
+    "ref:gurs:hs_mid": "17855662",
+    "ref:gurs:sta_sid": "21380702",
+    "source:addr": "GURS",
+    "tourism": "attraction",
+    "wikidata": "Q3408986",
+    "wikipedia": "sl:Grad Jable"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5533445,
+     46.141852
+    ]
+   },
+   "id": "way/179062084"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184776738",
+    "building": "yes",
+    "construction_date": "1500",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "22356046",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6111875,
+     46.2244415
+    ]
+   },
+   "id": "way/184776738"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/187081080",
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "20",
+    "addr:postcode": "1000",
+    "addr:street": "Ulica Carla Benza",
+    "alt_name": "Grad Turn",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Kodeljevo",
+    "wheelchair": "limited",
+    "wikidata": "Q12790232",
+    "wikimedia_commons": "Category:Kodeljevo Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5309745,
+     46.0502475
+    ]
+   },
+   "id": "way/187081080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/187081085",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.531509,
+     46.050155
+    ]
+   },
+   "id": "way/187081085"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/187204895",
+    "historic": "castle",
+    "name": "Stari grad",
+    "ruins": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q12803453",
+    "wikipedia": "sl:Stari grad, Kamnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.617221,
+     46.2239325
+    ]
+   },
+   "id": "way/187204895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/192774121",
+    "access": "yes",
+    "addr:city": "Celje",
+    "addr:housenumber": "78",
+    "addr:postcode": "3000",
+    "addr:street": "Cesta na grad",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "charge": "7 EUR",
+    "check_date": "2026-11-07",
+    "email": "info@visitcelje.eu",
+    "fax": "+38634287931",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Celjski grad",
+    "opening_hours": "Jan: Mo-Su 10:00-16:00; Feb: Mo-Su 09:00-17:00; Mar: Mo-Su 09:00-18:00; Apr: Mo-Su 09:00-19:00; May: Mo-Su 09:00-20:00; Jun-Aug: Mo-Su 09:00-21:00; Sep: Mo-Su 09:00-20:00; Oct: Mo-Su 09:00-18:00; Nov: Mo-Su 09:00-17:00; Dec: Mo-Su 10:00-16:00",
+    "phone": "+38635443690",
+    "toilets": "yes",
+    "tourism": "museum",
+    "website": "https://www.visitcelje.eu/product-category/old-castle/",
+    "wikidata": "Q3355366",
+    "wikipedia": "sl:Celjski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2722605,
+     46.219629
+    ]
+   },
+   "id": "way/192774121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/197862274",
+    "addr:city": "Polhov Gradec",
+    "addr:housenumber": "61",
+    "addr:postcode": "1355",
+    "addr:street": "Polhov Gradec",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Blagajev (Polhograjski) grad",
+    "ref:gurs:sta_sid": "22381893",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3140225,
+     46.067469
+    ]
+   },
+   "id": "way/197862274"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200942578",
+    "addr:city": "Portorož",
+    "addr:housenumber": "9",
+    "addr:postcode": "6320",
+    "addr:street": "Bernardinska reber",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "source_ref": "Bing Sat"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5704225,
+     45.5163285
+    ]
+   },
+   "id": "way/200942578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204069878",
+    "addr:city": "Škofja Loka",
+    "addr:housenumber": "13",
+    "addr:postcode": "4220",
+    "addr:street": "Grajska pot",
+    "alt_name": "Loški grad",
+    "building": "yes",
+    "email": "info@loski-muzej.si",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Škofjeloški grad",
+    "phone": "+386 4 517 04 00",
+    "source": "Bing;GURS",
+    "source:date": "1995-01-01",
+    "wikidata": "Q18562633",
+    "wikipedia": "sl:Loški grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3050485,
+     46.165262
+    ]
+   },
+   "id": "way/204069878"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204837246",
+    "alt_name": "Lutrova klet",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Lutrovska Klet",
+    "wikidata": "Q60351184"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.315341,
+     46.0077615
+    ]
+   },
+   "id": "way/204837246"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/216916388",
+    "addr:city": "Nova Gorica",
+    "addr:housenumber": "1",
+    "addr:postcode": "5000",
+    "addr:street": "Grajska cesta",
+    "addr:village": "Kromberk",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Grad Kromberk",
+    "ref:gurs:hs_mid": "13661871",
+    "ref:gurs:sta_sid": "10160536",
+    "source:addr": "GURS",
+    "wikidata": "Q60361221"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.685914,
+     45.961569
+    ]
+   },
+   "id": "way/216916388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/222918130",
+    "alt_name": "Grad Beltinci",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Beltinci",
+    "ref:gurs:sta_sid": "23304027",
+    "wikidata": "Q18901031"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.23304,
+     46.60704
+    ]
+   },
+   "id": "way/222918130"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/224944520",
+    "addr:city": "Beltinci",
+    "addr:housenumber": "13A",
+    "addr:postcode": "9231",
+    "addr:street": "Ravenska cesta",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "church:type": "parish",
+    "deanery": "Dekanija Lendava",
+    "denomination": "roman_catholic",
+    "diocese": "Škofija Murska Sobota",
+    "historic": "castle",
+    "name": "Župnijska cerkev svetega Ladislava",
+    "parish": "Župnija Beltinci",
+    "ref:eid": "1-02871",
+    "ref:gurs:hs_mid": "13419701",
+    "ref:gurs:sta_sid": "23304051",
+    "religion": "christian",
+    "short_name": "Sv. Ladislav",
+    "website": "https://www.zupnija-beltinci.com/",
+    "wikidata": "Q18515938",
+    "wikimedia_commons": "Category:St. Ladislaus' Parish Church (Beltinci)",
+    "wikipedia": "sl:Cerkev sv. Ladislava, Beltinci"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.2353135,
+     46.606706
+    ]
+   },
+   "id": "way/224944520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/251039255",
+    "addr:city": "Zgornja Kungota",
+    "addr:postcode": "2201",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Svečina",
+    "name:de": "Schloss Witschein",
+    "wikidata": "Q12803791",
+    "wikipedia": "sl:Svečinski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.588421,
+     46.66812
+    ]
+   },
+   "id": "way/251039255"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/251941675",
+    "addr:city": "Šempas",
+    "addr:housenumber": "92",
+    "addr:postcode": "5261",
+    "addr:street": "Ozeljan",
+    "building": "yes",
+    "building:levels": "3",
+    "capacity": "100",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Dvorec Ozeljan (Osselam)",
+    "old_name:it": "Villa Zuccato",
+    "ref:gurs:hs_mid": "13701261",
+    "ref:gurs:sta_sid": "25030786",
+    "source:addr": "GURS",
+    "takeaway": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.7326135,
+     45.942881
+    ]
+   },
+   "id": "way/251941675"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262187520",
+    "building": "yes",
+    "castle_type": "manor",
+    "height": "20",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Grad Dobrovo",
+    "name:en": "Dobrovo Castle",
+    "wikidata": "Q60361415"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.523955,
+     45.9967385
+    ]
+   },
+   "id": "way/262187520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/263567168",
+    "building": "yes",
+    "construction_date": "1900",
+    "historic": "castle",
+    "name": "Grad Hmeljnik",
+    "ref:gurs:sta_sid": "10186181",
+    "source": "Bing;survey",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q17486307",
+    "wikipedia": "sl:Grad Hmeljnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1527635,
+     45.862938
+    ]
+   },
+   "id": "way/263567168"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/263964411",
+    "alt_name": "Aquarium",
+    "building": "government",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Vila Piranesi",
+    "name:it": "Villa Piranesi",
+    "wikidata": "Q111880059",
+    "wikimedia_commons": "File:Piran, the villa Piranesi.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5671795,
+     45.527958
+    ]
+   },
+   "id": "way/263964411"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/263964673",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "plaster",
+    "castle_type": "palace",
+    "construction_date": "1826",
+    "historic": "castle",
+    "int_name": "Trevisini Palace",
+    "name": "Palača Trevisini",
+    "name:it": "Palazzo Trevisini",
+    "roof:levels": "1",
+    "wikimedia_commons": "Category:Barbojo Trevisini Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.567499,
+     45.528184
+    ]
+   },
+   "id": "way/263964673"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/264851396",
+    "building": "yes",
+    "building:use": "stable",
+    "contact:facebook": "https://www.facebook.com/gradprestranek.si",
+    "contact:instagram": "https://www.instagram.com/gradprestranek/",
+    "contact:phone": "+386 51 311 211",
+    "historic": "castle",
+    "name": "Grad Prestranek",
+    "website": "https://www.gradprestranek.si/",
+    "wikidata": "Q60358965"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.17331,
+     45.732095
+    ]
+   },
+   "id": "way/264851396"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/266890852",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Puštalski grad",
+    "ref:gurs:sta_sid": "22430261",
+    "wikidata": "Q60359238"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.311021,
+     46.1622765
+    ]
+   },
+   "id": "way/266890852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274719216",
+    "addr:city": "Ptuj",
+    "addr:housenumber": "84",
+    "addr:postcode": "2250",
+    "addr:street": "Zagrebška cesta",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Grad Turnišče",
+    "ref:gurs:hs_mid": "14270396",
+    "ref:gurs:sta_sid": "22403995",
+    "ruins": "yes",
+    "wheelchair": "no",
+    "wikidata": "Q19500319",
+    "wikipedia": "sl:Grad Turnišče"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.865115,
+     46.3985885
+    ]
+   },
+   "id": "way/274719216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/278742403",
+    "historic": "ruins",
+    "name": "Stari grad Osterberg",
+    "name:de": "Osterberg",
+    "name:sl": "Stari grad",
+    "ruins": "castle",
+    "wikidata": "Q18984407"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.633995,
+     46.0606905
+    ]
+   },
+   "id": "way/278742403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/296086138",
+    "addr:city": "Lendava / Lendva",
+    "addr:city:hu": "Lendva",
+    "addr:city:sl": "Lendava",
+    "addr:housenumber": "1",
+    "addr:postcode": "9220",
+    "addr:street": "Bánffyjev trg / Bánffy tér",
+    "addr:street:hu": "Bánffy tér",
+    "addr:street:sl": "Bánffyjev trg",
+    "building": "residential",
+    "building:colour": "white",
+    "historic": "castle",
+    "name": "Grad / Vár",
+    "name:hu": "Vár",
+    "name:sl": "Grad",
+    "ref:gurs:hs_mid": "19236773",
+    "ref:gurs:sta_sid": "23337040",
+    "source:addr": "GURS",
+    "source:addr:date": "2002-10-02",
+    "wikidata": "Q20523091",
+    "wikipedia": "sl:Lendavski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.452812,
+     46.5668925
+    ]
+   },
+   "id": "way/296086138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/323545516",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Grad Brdo",
+    "ruins": "yes",
+    "wikidata": "Q18530064",
+    "wikipedia": "sl:Grad Brdo pri Lukovici"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6848115,
+     46.169554
+    ]
+   },
+   "id": "way/323545516"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/332377456",
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "32",
+    "addr:postcode": "1000",
+    "addr:street": "Cesta na Bokalce",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Bokalce",
+    "wikidata": "Q3408981",
+    "wikimedia_commons": "Category:Bokalce Castle",
+    "wikipedia": "en:Bokalce Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.444615,
+     46.04801
+    ]
+   },
+   "id": "way/332377456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/333377694",
+    "access": "no",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Dvorec Hošperk",
+    "name:de": "Schloss Haasberg",
+    "name:en": "Haasber Manor",
+    "name:sl": "Dvorec Hošperk",
+    "ruins": "yes",
+    "wikidata": "Q12790227",
+    "wikimedia_commons": "File:HaasbergCastle-Slovenia.JPG",
+    "wikipedia": "sl:Dvorec Hošperk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2648805,
+     45.8279925
+    ]
+   },
+   "id": "way/333377694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/333551079",
+    "addr:city": "Selnica ob Dravi",
+    "addr:housenumber": "30",
+    "addr:postcode": "2352",
+    "addr:street": "Spodnji Slemen",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Viltuš",
+    "wikidata": "Q12805742",
+    "wikipedia": "sl:Dvorec Viltuš"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.5332675,
+     46.560952
+    ]
+   },
+   "id": "way/333551079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/337987908",
+    "building": "yes",
+    "ele": "506",
+    "historic": "castle",
+    "name": "Stari Grad",
+    "wikidata": "Q60354765",
+    "wikipedia": "sl:Grad Višnja Gora"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.74384,
+     45.9514835
+    ]
+   },
+   "id": "way/337987908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/349874826",
+    "addr:city": "Volčja Draga",
+    "addr:country": "SI",
+    "addr:housenumber": "46",
+    "addr:place": "Vogrsko",
+    "addr:postcode": "5293",
+    "alt_name": "Vila Božič",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Dvorec Vogrsko",
+    "name:it": "villa Bosizio",
+    "source": "MapBox",
+    "wikidata": "Q66900730"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.70064,
+     45.9032375
+    ]
+   },
+   "id": "way/349874826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/352734972",
+    "addr:city": "Ljutomer",
+    "addr:housenumber": "27",
+    "addr:postcode": "9240",
+    "addr:street": "Podgradje",
+    "alt_name": "Dolnji grad",
+    "building": "house",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Vardov dvorec",
+    "ref:gurs:hs_mid": "13280002",
+    "ref:gurs:sta_sid": "23360416",
+    "wikidata": "Q60346491"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.219646,
+     46.5020345
+    ]
+   },
+   "id": "way/352734972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/366116798",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "towerhouse",
+    "historic": "castle",
+    "name": "Gravisijev grad",
+    "name:it": "Castello Gravisi",
+    "wikidata": "Q60362145"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.7152875,
+     45.5425375
+    ]
+   },
+   "id": "way/366116798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/366117510",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "towerhouse",
+    "historic": "castle",
+    "name": "Gravisijev grad",
+    "name:it": "Castello Gravisi",
+    "wikidata": "Q60362145"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.715476,
+     45.5424705
+    ]
+   },
+   "id": "way/366117510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/371880953",
+    "addr:city": "Lucija / Lucia",
+    "addr:housenumber": "27",
+    "addr:postcode": "6320",
+    "addr:street": "Obala",
+    "building": "house",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5842725,
+     45.5135215
+    ]
+   },
+   "id": "way/371880953"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/371881649",
+    "access": "private",
+    "addr:city": "Portorož - Portorose",
+    "addr:housenumber": "149",
+    "addr:postcode": "6320",
+    "addr:street": "Strunjan",
+    "alt_name": "San Basso",
+    "architect": "Vinko Glanz",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Vila Tartini / Villa Tartini",
+    "name:it": "Villa Tartini",
+    "name:sl": "Vila Tartini",
+    "website": "https://brdo.si/objekti/posestvo-vile-tartini/",
+    "wikidata": "Q60362377"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6011815,
+     45.5326985
+    ]
+   },
+   "id": "way/371881649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/374419103",
+    "addr:city": "Branik",
+    "addr:housenumber": "113",
+    "addr:postcode": "5295",
+    "addr:street": "Branik",
+    "alt_name:en": "Rihemberk Castle",
+    "castle_type": "defensive",
+    "contact:email": "info@rihemberk.com",
+    "contact:phone": "+386 51201910",
+    "email": "info@rihemberk.com",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Grad Rihemberk",
+    "name:en": "Branik Castle",
+    "name:zh": "布拉尼克城堡",
+    "note": "Entrance fees: Adults: 5,00 € Children 3-15 years: 3,00 € Children under 3 years: free Opening hours: January, February, March, December: Closed April, October, November: Saturday, Sunday and holidays 10:00 - 18:00 May, June, July, August, Septemb",
+    "source": "GURS",
+    "source_dat": "2021",
+    "website": "https://rihemberk.com/",
+    "wikidata": "Q3397509",
+    "wikipedia": "sl:Grad Rihemberk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.7914505,
+     45.8510895
+    ]
+   },
+   "id": "way/374419103"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/377513637",
+    "addr:city": "Kranj",
+    "addr:housenumber": "44",
+    "addr:postcode": "4000",
+    "addr:street": "Tomšičeva ulica",
+    "building": "yes",
+    "construction_date": "1650",
+    "historic": "castle",
+    "name": "Grad Khislstein",
+    "name:en": "Castle Khislstein",
+    "name:sl": "Grad Khislstein",
+    "ref:gurs:hs_mid": "12267851",
+    "ref:gurs:sta_sid": "22366460",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q3402470",
+    "wikipedia": "sl:Grad Kieselstein"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.354393,
+     46.23843
+    ]
+   },
+   "id": "way/377513637"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/378971190",
+    "alt_name:de": "Depot Oberbreth/Predil",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Trdnjava Predel",
+    "name:de": "Obere Pass-Sperre Predil",
+    "name:sl": "Trdnjava Predel",
+    "ref:gurs:sta_sid": "10147327",
+    "ruins": "yes",
+    "source": "survey+Mapbox Satellitenbild",
+    "wikipedia": "sl:Trdnjava Predel"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.587721,
+     46.420974
+    ]
+   },
+   "id": "way/378971190"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/378971194",
+    "alt_name:de": "Depot Oberbreth/Predil",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Trdnjava Predel",
+    "name:de": "Untere Pass-Sperre Predil",
+    "name:sl": "Trdnjava Predel",
+    "ruins": "yes",
+    "source": "survey+Mapbox Satellitenbild",
+    "wikipedia": "sl:Trdnjava Predel"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.5884215,
+     46.4206655
+    ]
+   },
+   "id": "way/378971194"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/380437587",
+    "addr:city": "Dornava",
+    "addr:housenumber": "1",
+    "addr:postcode": "2252",
+    "addr:street": "Dornava",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Baročni dvorec Dornava",
+    "wikidata": "Q12788110",
+    "wikimedia_commons": "File:Schloss Dornau (Dornava) 18. Jh, Einfahrt.jpg",
+    "wikipedia": "de:Schloss Dornau"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.948536,
+     46.4372925
+    ]
+   },
+   "id": "way/380437587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/38351635",
+    "area": "yes",
+    "historic": "castle",
+    "name": "Grad Podsreda",
+    "name:de": "Drachenburg",
+    "wikidata": "Q12790249",
+    "wikipedia": "sl:Grad Podsreda"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.590149,
+     46.0278145
+    ]
+   },
+   "id": "way/38351635"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/387210841",
+    "addr:city": "Frankolovo",
+    "addr:housenumber": "2",
+    "addr:postcode": "3213",
+    "addr:street": "Verpete",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Grad Frankolovo",
+    "ref:gurs:hs_mid": "11308252",
+    "ref:gurs:sta_sid": "25275504",
+    "source:addr": "GURS",
+    "start_date": "1874",
+    "wikidata": "Q60352722"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.31788,
+     46.331664
+    ]
+   },
+   "id": "way/387210841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/392363698",
+    "historic": "ruins",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9642605,
+     45.85027
+    ]
+   },
+   "id": "way/392363698"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/393443094",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "name": "Grad tabor Laško",
+    "wikidata": "Q18530020",
+    "wikipedia": "sl:Grad Laško"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2374095,
+     46.157119
+    ]
+   },
+   "id": "way/393443094"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/410477013",
+    "alt_name:en": "Castle on Kozlov Rob above Tolmin",
+    "alt_name:sl": "Grad na Kozlovem Robu nad Tolminom",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Tolmin",
+    "name:en": "Tolmin Castle",
+    "name:sl": "Grad Tolmin",
+    "ruins": "yes",
+    "wikidata": "Q7814455",
+    "wikimedia_commons": "Category:Tolmin Castle",
+    "wikipedia": "sl:Grad Tolmin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.725666,
+     46.1896355
+    ]
+   },
+   "id": "way/410477013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/426772755",
+    "access": "customers",
+    "addr:city": "Postojna",
+    "addr:housenumber": "1",
+    "addr:postcode": "6230",
+    "addr:street": "Predjama",
+    "alt_name": "Grad Predjama",
+    "amenity": "castle",
+    "building": "yes",
+    "castle_type": "defensive",
+    "construction_date": "1780",
+    "contact:facebook": "Postojnacavepark",
+    "contact:instagram": "postojnacave",
+    "contact:twitter": "PostojnaCave",
+    "description": "Temporarily closed 3d model: https://sketchfab.com/3d-models/predjamski-grad-100k-929048f2db0f464797465f2e8751dd98",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "internet_access": "wlan",
+    "name": "Predjamski grad",
+    "name:de": "Höhlenburg Predjama",
+    "name:en": "Predjama Castle",
+    "name:it": "Castel Lueghi",
+    "name:sl": "Predjamski grad",
+    "name:zh": "普列加瑪城堡",
+    "opening_hours": "Nov-Mar 10:00-16:00; Apr 10:00-17:00; May-Jun, Sep 09:00-18:00; Jul-Aug 09:00-19:00",
+    "phone": "+35687000100",
+    "ref:gurs:hs_mid": "14113738",
+    "ref:gurs:sta_sid": "22393588",
+    "ruins": "no",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "tourism": "attraction",
+    "website": "https://www.postojnska-jama.eu/en/predjama-castle/",
+    "wheelchair": "no",
+    "wikidata": "Q79217",
+    "wikipedia": "sl:Grad Predjama"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1267275,
+     45.815783
+    ]
+   },
+   "id": "way/426772755"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/430341031",
+    "access": "no",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Ravbarjev stolp",
+    "ruins": "no",
+    "wikidata": "Q12795580",
+    "wikipedia": "sl:Mali grad, Planina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2472525,
+     45.822567
+    ]
+   },
+   "id": "way/430341031"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/431525559",
+    "addr:city": "Vipava",
+    "addr:postcode": "5271",
+    "building": "castle",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Dvorec Zemono",
+    "ref:gurs:sta_sid": "22333589",
+    "wikidata": "Q18562612",
+    "wikipedia": "sl:Dvorec Zemono"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.9491655,
+     45.855542
+    ]
+   },
+   "id": "way/431525559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/433979688",
+    "building": "ruins",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Dvorec Matzenau",
+    "name:hu": "Matzenauer-kastély romjai",
+    "wikipedia": "de:Schloss Matzenau"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.314844,
+     46.7354485
+    ]
+   },
+   "id": "way/433979688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/437350684",
+    "barrier": "retaining_wall",
+    "historic": "castle",
+    "name": "Grad Žovnek",
+    "tourism": "attraction",
+    "wikidata": "Q694090",
+    "wikipedia": "sl:Grad Žovnek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.003778,
+     46.27641
+    ]
+   },
+   "id": "way/437350684"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/443933208",
+    "building": "yes",
+    "construction_date": "1148",
+    "historic": "castle",
+    "name": "Grad Konjice",
+    "ref:gurs:sta_sid": "25276193",
+    "ruins": "yes",
+    "source:construction_date": "GURS",
+    "source:geometry": "GURS",
+    "wikidata": "Q12790231",
+    "wikipedia": "sl:Grad Konjice"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.409108,
+     46.335881
+    ]
+   },
+   "id": "way/443933208"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/455074032",
+    "addr:city": "Renče",
+    "addr:housenumber": "39",
+    "addr:postcode": "5292",
+    "addr:street": "Renški Podkraj",
+    "building": "house",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.67783,
+     45.8801035
+    ]
+   },
+   "id": "way/455074032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462284979",
+    "historic": "castle",
+    "name": "Graščina Selo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.871041,
+     45.9549535
+    ]
+   },
+   "id": "way/462284979"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/464759235",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palača Gabrielli",
+    "name:it": "Palazzo Gabrielli",
+    "operator": "Pomorski muzej Piran",
+    "operator:type": "public",
+    "source": "GURS",
+    "source:date": "20010829",
+    "wikimedia_commons": "Category:Gabrielli Palace (Piran)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.568154,
+     45.527594
+    ]
+   },
+   "id": "way/464759235"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/477251528",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Grad Kamen",
+    "ruins": "yes",
+    "wikidata": "Q12790229",
+    "wikimedia_commons": "File:Kamen castle.jpg",
+    "wikipedia": "sl:Grad Kamen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2173025,
+     46.381982
+    ]
+   },
+   "id": "way/477251528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478882458",
+    "addr:city": "Prem",
+    "addr:housenumber": "13",
+    "addr:postcode": "6255",
+    "addr:street": "Gornja Bitnja",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Dvorec Turn",
+    "ref:gurs:hs_mid": "11819508",
+    "ref:gurs:sta_sid": "25078882",
+    "source": "GURS",
+    "source:date": "20040909;1995-01-01"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.196482,
+     45.604042
+    ]
+   },
+   "id": "way/478882458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478944314",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20030325"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6358745,
+     45.4702485
+    ]
+   },
+   "id": "way/478944314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/481213378",
+    "alt_name": "Loški grad;Pusti grad",
+    "building": "ruins",
+    "historic": "ruins",
+    "name": "Grad Lož",
+    "ruins": "castle",
+    "ruins:building": "yes",
+    "source": "GURS",
+    "source:date": "20060717",
+    "wikidata": "Q6694720",
+    "wikipedia": "sl:Grad Lož"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4720945,
+     45.7247815
+    ]
+   },
+   "id": "way/481213378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/482437317",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6183305,
+     46.6303035
+    ]
+   },
+   "id": "way/482437317"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232315",
+    "access": "yes",
+    "alt_name": "Grad Gutenberk",
+    "building": "yes",
+    "castle_type": "castle",
+    "ele": "663",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Hudi grad",
+    "source": "GURS",
+    "source:date": "20010829",
+    "start_date": "1156",
+    "wikidata": "Q29015600"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.288772,
+     46.3620715
+    ]
+   },
+   "id": "way/483232315"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232316",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010403"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.600814,
+     46.088279
+    ]
+   },
+   "id": "way/483232316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232317",
+    "addr:city": "Notranje Gorice",
+    "addr:housenumber": "30",
+    "addr:postcode": "1357",
+    "addr:street": "Podplešivica",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "13238383",
+    "ref:gurs:sta_sid": "25016848",
+    "source": "GURS",
+    "source:addr": "GURS",
+    "source:addr:date": "1995-01-01",
+    "source:date": "20010829",
+    "wikidata": "Q60357103"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.384952,
+     46.000285
+    ]
+   },
+   "id": "way/483232317"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232320",
+    "building": "yes",
+    "construction_date": "1548",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "21387317",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6339135,
+     46.1337435
+    ]
+   },
+   "id": "way/483232320"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232321",
+    "addr:city": "Dob",
+    "addr:country": "SI",
+    "addr:housenumber": "19",
+    "addr:postcode": "1233",
+    "addr:street": "Gorjuša",
+    "building": "yes",
+    "construction_date": "1338",
+    "historic": "castle",
+    "name": "Grad Krumperk",
+    "name:en": "Krumperk Castle",
+    "name:sl": "Grad Krumperk",
+    "ref:gurs:hs_mid": "11468543",
+    "ref:gurs:sta_sid": "21387318",
+    "source:construction_date": "GURS",
+    "wikidata": "Q3402569",
+    "wikipedia": "sl:Grad Krumperk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.633362,
+     46.1344535
+    ]
+   },
+   "id": "way/483232321"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232330",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "27650040",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.721777,
+     46.127414
+    ]
+   },
+   "id": "way/483232330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232331",
+    "addr:city": "Lukovica",
+    "addr:country": "SI",
+    "addr:housenumber": "2",
+    "addr:postcode": "1225",
+    "addr:street": "Trnjava",
+    "building": "yes",
+    "fixme": "\"addr:housenumber\" changed from 3A to 2.",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "11527477",
+    "ref:gurs:sta_sid": "22347500",
+    "source:addr": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7141185,
+     46.170019
+    ]
+   },
+   "id": "way/483232331"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232332",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "27669931",
+    "source": "GURS",
+    "source:date": "20030504"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.8153415,
+     46.0605595
+    ]
+   },
+   "id": "way/483232332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232334",
+    "access": "yes",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Pusti grad",
+    "ruins": "yes",
+    "wikidata": "Q3403231",
+    "wikimedia_commons": "File:Pusti grad palace remains.jpg",
+    "wikipedia": "sl:Lipniški grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1698825,
+     46.3273865
+    ]
+   },
+   "id": "way/483232334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232344",
+    "alt_name": "Grad Šoštanj",
+    "building": "ruins",
+    "construction_date": "1200",
+    "historic": "castle",
+    "name": "Pusti grad",
+    "ref:gurs:sta_sid": "25566645",
+    "source": "GURS",
+    "source:construction_date": "GURS",
+    "source:date": "20010829",
+    "source:geometry": "GURS",
+    "wikidata": "Q18530053",
+    "wikipedia": "sl:Grad Šoštanj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.042188,
+     46.3762665
+    ]
+   },
+   "id": "way/483232344"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232345",
+    "addr:city": "Dobrna",
+    "addr:housenumber": "1",
+    "addr:postcode": "3204",
+    "addr:street": "Zavrh nad Dobrno",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "11320562",
+    "ref:gurs:sta_sid": "25263701",
+    "source": "GURS",
+    "source:addr": "GURS",
+    "source:date": "20050527"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.234119,
+     46.3480705
+    ]
+   },
+   "id": "way/483232345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232347",
+    "building": "yes",
+    "historic": "ruins",
+    "name": "Grad Vodriž",
+    "name:de": "Burg Wiederdries",
+    "ruins": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.093113,
+     46.448734
+    ]
+   },
+   "id": "way/483232347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232349",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "name": "Ruševine Gradu Rifnik",
+    "source": "GURS",
+    "source:date": "20020611",
+    "wikidata": "Q12790254",
+    "wikipedia": "sl:Grad Rifnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4029855,
+     46.201573
+    ]
+   },
+   "id": "way/483232349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232353",
+    "alt_name": "Stari grad;Spodnji grad",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Goležev grad (Grad Vitanje)",
+    "ruins": "yes",
+    "source": "GURS",
+    "source:date": "20060727",
+    "wikidata": "Q52831505",
+    "wikipedia": "sl:Grad Vitanje (stari grad)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.293021,
+     46.376674
+    ]
+   },
+   "id": "way/483232353"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232356",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020329"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.181492,
+     46.068301
+    ]
+   },
+   "id": "way/483232356"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232357",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20030507"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4667535,
+     45.988258
+    ]
+   },
+   "id": "way/483232357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232358",
+    "addr:city": "Spodnji Duplek",
+    "addr:housenumber": "85",
+    "addr:postcode": "2241",
+    "addr:street": "Vurberk",
+    "building": "house",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "16013960",
+    "ref:gurs:sta_sid": "20833398"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.79614,
+     46.4865655
+    ]
+   },
+   "id": "way/483232358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232359",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.7962095,
+     46.486396
+    ]
+   },
+   "id": "way/483232359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232364",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020401"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.503363,
+     46.372399
+    ]
+   },
+   "id": "way/483232364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232366",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Zbelovski grad",
+    "ruins": "yes",
+    "source": "GURS",
+    "source:date": "20020611",
+    "wikidata": "Q12790265"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.526605,
+     46.296069
+    ]
+   },
+   "id": "way/483232366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232367",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Grad Studenice",
+    "ruins": "yes",
+    "source": "GURS",
+    "source:date": "20010514",
+    "wikidata": "Q60349738"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.615013,
+     46.300078
+    ]
+   },
+   "id": "way/483232367"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232368",
+    "addr:city": "Zidani most",
+    "addr:housenumber": "2",
+    "addr:postcode": "1432",
+    "addr:street": "Širje",
+    "alt_name": "Grad Širje",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Dvorec Širje",
+    "source": "GURS",
+    "source:date": "20020329"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1659805,
+     46.095986
+    ]
+   },
+   "id": "way/483232368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232370",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6745365,
+     45.9521505
+    ]
+   },
+   "id": "way/483232370"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232371",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.6744885,
+     45.9522695
+    ]
+   },
+   "id": "way/483232371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232372",
+    "addr:city": "Logatec",
+    "addr:housenumber": "91",
+    "addr:postcode": "1370",
+    "addr:street": "Tržaška cesta",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "13326886",
+    "ref:gurs:sta_sid": "25043687",
+    "source": "GURS",
+    "source:addr": "GURS",
+    "source:addr:date": "2001-10-17",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.205404,
+     45.910967
+    ]
+   },
+   "id": "way/483232372"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232381",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20030325"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6741115,
+     45.528703
+    ]
+   },
+   "id": "way/483232381"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232382",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20030325"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.686353,
+     45.535821
+    ]
+   },
+   "id": "way/483232382"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232383",
+    "access": "permissive",
+    "addr:city": "Vransko",
+    "addr:housenumber": "2",
+    "addr:postcode": "3305",
+    "addr:street": "Prapreče",
+    "building": "house",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Podgrad",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.940872,
+     46.2461265
+    ]
+   },
+   "id": "way/483232383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232385",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0924815,
+     46.127522
+    ]
+   },
+   "id": "way/483232385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232386",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.092503,
+     46.127634
+    ]
+   },
+   "id": "way/483232386"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232387",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.092385,
+     46.12766
+    ]
+   },
+   "id": "way/483232387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232388",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0923845,
+     46.1275235
+    ]
+   },
+   "id": "way/483232388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232389",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.0925315,
+     46.1275475
+    ]
+   },
+   "id": "way/483232389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232390",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20020614"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.092418,
+     46.1275805
+    ]
+   },
+   "id": "way/483232390"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232391",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Graščina Prebold",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.088612,
+     46.2353125
+    ]
+   },
+   "id": "way/483232391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232392",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Graščina Socka",
+    "source": "GURS",
+    "source:date": "20050527"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.273869,
+     46.3458345
+    ]
+   },
+   "id": "way/483232392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232393",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "25264243",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2734615,
+     46.345996
+    ]
+   },
+   "id": "way/483232393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232394",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "25264241",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2741735,
+     46.3458805
+    ]
+   },
+   "id": "way/483232394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232397",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "25264238",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2734785,
+     46.3457685
+    ]
+   },
+   "id": "way/483232397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232399",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "25264198",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.273302,
+     46.345918
+    ]
+   },
+   "id": "way/483232399"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232406",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.109713,
+     46.356986
+    ]
+   },
+   "id": "way/483232406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232410",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.110176,
+     46.3565195
+    ]
+   },
+   "id": "way/483232410"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232413",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1106135,
+     46.356717
+    ]
+   },
+   "id": "way/483232413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232425",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.4484745,
+     46.544385
+    ]
+   },
+   "id": "way/483232425"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232457",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.646251,
+     46.4759435
+    ]
+   },
+   "id": "way/483232457"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232459",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.64622,
+     46.4760125
+    ]
+   },
+   "id": "way/483232459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232462",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "21663433",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.355929,
+     45.9920785
+    ]
+   },
+   "id": "way/483232462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232470",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Škrljevo",
+    "source": "GURS",
+    "source:date": "20040223",
+    "wikidata": "Q1012020"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.075461,
+     45.978014
+    ]
+   },
+   "id": "way/483232470"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232477",
+    "access": "permit",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Mirenski Grad",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.053652,
+     45.9583055
+    ]
+   },
+   "id": "way/483232477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232495",
+    "alt_name": "Dvorec Smuk;Grad Turn",
+    "building": "yes",
+    "historic": "ruins",
+    "name": "Razvaline gradu Smuk",
+    "ruins": "castle",
+    "source": "GURS",
+    "source:date": "20000516",
+    "wikidata": "Q19338012",
+    "wikipedia": "sl:Dvorec Smuk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1777605,
+     45.66159
+    ]
+   },
+   "id": "way/483232495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232496",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:sta_sid": "26710337",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7830595,
+     45.669177
+    ]
+   },
+   "id": "way/483232496"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232510",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20050526"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.332308,
+     45.9464905
+    ]
+   },
+   "id": "way/483232510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232523",
+    "addr:city": "Dobrovo v Brdih",
+    "addr:housenumber": "76",
+    "addr:postcode": "5212",
+    "addr:street": "Vipolže",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "13742740",
+    "ref:gurs:sta_sid": "25018672",
+    "source": "GURS",
+    "source:addr": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.536962,
+     45.9747535
+    ]
+   },
+   "id": "way/483232523"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232526",
+    "access": "private",
+    "addr:city": "Vipava",
+    "addr:housenumber": "26",
+    "addr:postcode": "5271",
+    "addr:street": "Lože",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/lozecastle/",
+    "contact:instagram": "https://www.instagram.com/lozecastle/",
+    "historic": "castle",
+    "name": "Grad Lože",
+    "name:de": "Schloß Leitenburg",
+    "name:it": "Castello di Leitenburg",
+    "phone": "+386 70 602519",
+    "ref:gurs:hs_mid": "11066496",
+    "ref:gurs:sta_sid": "22331037",
+    "source": "GURS",
+    "source:date": "20040223",
+    "website": "https://loze-castle.si/",
+    "wikidata": "Q6534649",
+    "wikipedia": "en:Leutemberg Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.934612,
+     45.829306
+    ]
+   },
+   "id": "way/483232526"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232529",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.334894,
+     45.9371235
+    ]
+   },
+   "id": "way/483232529"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232532",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.33499,
+     45.9373275
+    ]
+   },
+   "id": "way/483232532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232537",
+    "access": "private",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Radeljca",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.334695,
+     45.937318
+    ]
+   },
+   "id": "way/483232537"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232540",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.3343835,
+     45.937103
+    ]
+   },
+   "id": "way/483232540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232542",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.3343715,
+     45.936979
+    ]
+   },
+   "id": "way/483232542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232546",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.3346925,
+     45.937091
+    ]
+   },
+   "id": "way/483232546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232549",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040223"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.3345475,
+     45.9370705
+    ]
+   },
+   "id": "way/483232549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232551",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Ribniški grad",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.7265535,
+     45.7381135
+    ]
+   },
+   "id": "way/483232551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232553",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20010829"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.72666,
+     45.7380465
+    ]
+   },
+   "id": "way/483232553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/483232704",
+    "building": "yes",
+    "historic": "castle",
+    "source": "GURS",
+    "source:date": "20040909"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.298868,
+     45.540485
+    ]
+   },
+   "id": "way/483232704"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/489822720",
+    "addr:city": "Gornja Radgona",
+    "addr:housenumber": "11",
+    "addr:postcode": "9250",
+    "addr:street": "Prešernova cesta",
+    "building": "residential",
+    "castle_type": "manor",
+    "construction_date": "1600",
+    "historic": "castle",
+    "name": "Grad Šahenturn",
+    "ref:gurs:hs_mid": "11590233",
+    "ref:gurs:sta_sid": "23261960",
+    "wikidata": "Q60344628"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.990814,
+     46.6757205
+    ]
+   },
+   "id": "way/489822720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/495854134",
+    "alt_name": "Beli grad",
+    "building": "yes",
+    "historic": "castle",
+    "loc_name": "Grad Stopnik",
+    "name": "Grad Hekenberg",
+    "old_name": "Grad Heggenberg",
+    "source": "GURS",
+    "source:date": "20040223",
+    "wikidata": "Q60354407",
+    "wikimedia_commons": "File:Postcard of Stopnik Castle 1920.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.97471,
+     46.258316
+    ]
+   },
+   "id": "way/495854134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/509002359",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Radvanjski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6122895,
+     46.537263
+    ]
+   },
+   "id": "way/509002359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/518373390",
+    "historic": "castle",
+    "name": "Ruševine gradu Postojna (Adelsberg)",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.210944,
+     45.778972
+    ]
+   },
+   "id": "way/518373390"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/531776768",
+    "building": "stable",
+    "historic": "castle",
+    "name": "Grajska štala",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.264473,
+     45.827193
+    ]
+   },
+   "id": "way/531776768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/531776769",
+    "historic": "castle",
+    "leisure": "garden",
+    "name": "Grajski vrt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2641525,
+     45.8275945
+    ]
+   },
+   "id": "way/531776769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/537952231",
+    "addr:city": "Otočec",
+    "addr:housenumber": "9",
+    "addr:postcode": "8222",
+    "addr:street": "Gumberk",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Struga",
+    "ref:gurs:hs_mid": "13817405",
+    "ref:gurs:sta_sid": "10188521",
+    "roof:colour": "#E96B39",
+    "roof:material": "roof_tiles",
+    "source:addr": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2474355,
+     45.8422225
+    ]
+   },
+   "id": "way/537952231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/558292420",
+    "addr:city": "Gradac",
+    "addr:housenumber": "89",
+    "addr:postcode": "8332",
+    "addr:street": "Gradac",
+    "building": "yes",
+    "construction_date": "1870",
+    "historic": "castle",
+    "name": "Grad Gradac",
+    "ref:gurs:hs_mid": "13339414",
+    "ref:gurs:sta_sid": "20021735",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "website": "https://www.belakrajina.si/sl/obiscite/umetnost-in-kultura/kulturna-dediscina/grad-gradac/",
+    "wikidata": "Q1012014",
+    "wikipedia": "sl:Grad Gradac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.24622,
+     45.613482
+    ]
+   },
+   "id": "way/558292420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/560476166",
+    "addr:city": "Ilirska Bistrica",
+    "addr:housenumber": "58",
+    "addr:postcode": "6250",
+    "addr:street": "Dolnji Zemon",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Gradič Zemon(Semenhif, Seml)",
+    "ref:gurs:hs_mid": "11818358",
+    "ref:gurs:sta_sid": "25087227",
+    "source:addr": "GURS"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.261378,
+     45.5464935
+    ]
+   },
+   "id": "way/560476166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/568582538",
+    "historic": "castle",
+    "name": "Kačji grad",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2096675,
+     46.337426
+    ]
+   },
+   "id": "way/568582538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/5803213",
+    "addr:city": "Ljubljana",
+    "addr:housenumber": "3",
+    "addr:postcode": "1000",
+    "addr:street": "Pod turnom",
+    "building": "castle",
+    "building:material": "plaster",
+    "historic": "castle",
+    "name": "Tivolski grad",
+    "old_name": "Grad Pod turnom; Vila Radetzky",
+    "ref:gurs:hs_mid": "12796030",
+    "ref:gurs:sta_sid": "21429537",
+    "roof:material": "roof_tiles",
+    "roof:shape": "hipped",
+    "source:addr": "GURS",
+    "source:addr:date": "1995-01-01",
+    "wikidata": "Q3402462",
+    "wikimedia_commons": "Category:Tivoli Castle",
+    "wikipedia": "en:Tivoli Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4929255,
+     46.0546325
+    ]
+   },
+   "id": "way/5803213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/580387304",
+    "alt_name": "Črnokalski grad",
+    "full_name": "Utrdba Sveti Sergio nad Črnim Kalom",
+    "historic": "ruins",
+    "name": "Utrdba Črni Kal",
+    "name:it": "Torre di San Sergio",
+    "ruins": "castle",
+    "wikidata": "Q66882631"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.881419,
+     45.551622
+    ]
+   },
+   "id": "way/580387304"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/5821190",
+    "ele": "375",
+    "email": "info-center@ljubljanskigrad.si",
+    "historic": "castle",
+    "name": "Ljubljanski grad",
+    "name:ca": "Castell de Ljubljana",
+    "name:de": "Burg von Ljubljana",
+    "name:en": "Ljubljana Castle",
+    "name:es": "Castillo de Liubliana",
+    "name:fr": "Château de Ljubljana",
+    "name:it": "Castello di Lubiana",
+    "name:sl": "Ljubljanski grad",
+    "opening_hours": "Jan-Apr,Oct-Dec 09:00-19:00; May-Sep 09:00-22:00",
+    "website": "https://www.ljubljanskigrad.si/",
+    "wheelchair": "limited",
+    "wikidata": "Q2075156",
+    "wikimedia_commons": "Category:Ljubljana Castle",
+    "wikipedia": "sl:Ljubljanski grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.50857,
+     46.04885
+    ]
+   },
+   "id": "way/5821190"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/585444793",
+    "addr:city": "Šempeter pri Gorici",
+    "addr:housenumber": "36",
+    "addr:postcode": "5290",
+    "addr:street": "Podmark",
+    "building": "house",
+    "castle_type": "stately",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.641191,
+     45.9362735
+    ]
+   },
+   "id": "way/585444793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/659775825",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9583065,
+     46.256068
+    ]
+   },
+   "id": "way/659775825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/663640420",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Graslov stolp",
+    "wikidata": "Q126916053"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.569498,
+     46.392653
+    ]
+   },
+   "id": "way/663640420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/669286724",
+    "access": "yes",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "celtic",
+    "name": "Grad Pišece",
+    "wikidata": "Q12790248",
+    "wikipedia": "sl:Grad Pišece"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.6371055,
+     46.006332
+    ]
+   },
+   "id": "way/669286724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/676646381",
+    "addr:city": "Gornja Radgona",
+    "addr:housenumber": "1",
+    "addr:postcode": "9250",
+    "addr:street": "Norički Vrh",
+    "building": "house",
+    "construction_date": "1450",
+    "historic": "castle",
+    "name": "Kunejev Grad",
+    "ref:gurs:hs_mid": "11613322",
+    "ref:gurs:sta_sid": "23262144"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.990296,
+     46.667905
+    ]
+   },
+   "id": "way/676646381"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/676646382",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.9903685,
+     46.668097
+    ]
+   },
+   "id": "way/676646382"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/696612003",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Branek",
+    "wikidata": "Q60346295"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.132125,
+     46.519163
+    ]
+   },
+   "id": "way/696612003"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/732073458",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Grad Socerb",
+    "name:it": "Castello di San Servolo",
+    "wikidata": "Q3662872",
+    "wikimedia_commons": "File:Grad Socerb.jpg",
+    "wikipedia": "it:Castello di San Servolo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.8607495,
+     45.5895585
+    ]
+   },
+   "id": "way/732073458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/775905708",
+    "area": "yes",
+    "castle_type": "castle",
+    "description": "Ruine",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Grad Forhtenek",
+    "ruins": "castle",
+    "start_date": "13th century",
+    "wikidata": "Q12790222"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.082803,
+     46.4218625
+    ]
+   },
+   "id": "way/775905708"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/812431675",
+    "addr:city": "Velika Nedelja",
+    "addr:country": "SI",
+    "addr:housenumber": "6",
+    "addr:postcode": "2274",
+    "addr:street": "Hajndl",
+    "building": "yes",
+    "historic": "castle",
+    "ref:gurs:hs_mid": "13971846",
+    "ref:gurs:sta_sid": "10250280"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.126769,
+     46.412639
+    ]
+   },
+   "id": "way/812431675"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/835452356",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Soteska",
+    "wikidata": "Q60354009"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.019086,
+     45.7803365
+    ]
+   },
+   "id": "way/835452356"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/835452363",
+    "addr:city": "Straža pri Novem mestu",
+    "addr:country": "SI",
+    "addr:housenumber": "40",
+    "addr:postcode": "8351",
+    "addr:street": "Soteska",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Hudičev Turn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.021471,
+     45.7788025
+    ]
+   },
+   "id": "way/835452363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/842342199",
+    "access": "yes",
+    "building": "yes",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Grad Jablanica",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2987495,
+     45.5458945
+    ]
+   },
+   "id": "way/842342199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/855385290",
+    "addr:city": "Nova Gorica",
+    "addr:housenumber": "16",
+    "addr:postcode": "5000",
+    "addr:street": "Kostanjeviška cesta",
+    "alt_name": "Laščakova vila",
+    "architect": "Anton Laščak",
+    "building": "yes",
+    "building:colour": "#E96B39",
+    "building:facade:material": "brick",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Vila Rafut",
+    "phone": "386 5 330 46 00;+386 41 460 217",
+    "roof:colour": "#E96B39",
+    "roof:material": "roof_tiles",
+    "source": "GURS",
+    "start_date": "1906",
+    "website": "https://www.rafutskipark.si/",
+    "wikidata": "Q60361229",
+    "wikimedia_commons": "File:Fotografija vile Rafut z okolico.jpg",
+    "wikipedia": "sl:Vila Rafut"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6389615,
+     45.9478805
+    ]
+   },
+   "id": "way/855385290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/856267154",
+    "addr:city": "Volčja Draga",
+    "addr:housenumber": "98",
+    "addr:place": "Vogrsko",
+    "addr:postcode": "5293",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Grad Vogrsko"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.6997305,
+     45.9061875
+    ]
+   },
+   "id": "way/856267154"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861354908",
+    "addr:city": "Celje",
+    "addr:housenumber": "8",
+    "addr:postcode": "3000",
+    "addr:street": "Trg celjskih knezov",
+    "building": "yes",
+    "building:levels": "4",
+    "construction_date": "1949",
+    "historic": "castle",
+    "name": "Knežji dvorec, Celje",
+    "ref:gurs:hs_mid": "11228631",
+    "ref:gurs:sta_sid": "25320225",
+    "roof:levels": "1",
+    "roof:shape": "hipped",
+    "source:addr": "GURS",
+    "source:construction_date": "GURS",
+    "wheelchair": "limited",
+    "wikidata": "Q12803199",
+    "wikipedia": "sl:Knežji dvorec, Celje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2607955,
+     46.2288955
+    ]
+   },
+   "id": "way/861354908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/871559121",
+    "addr:city": "Ptuj",
+    "addr:country": "SI",
+    "addr:housenumber": "69",
+    "addr:street": "Belšakova ulica",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Ristovec",
+    "wikidata": "Q60349396"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.897132,
+     46.417615
+    ]
+   },
+   "id": "way/871559121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/927213735",
+    "alt_name": "Novi grad;Gornji grad",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Krajnikov grad",
+    "ruins": "yes",
+    "wikidata": "Q60352551"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.293286,
+     46.37918
+    ]
+   },
+   "id": "way/927213735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/943475761",
+    "access": "no",
+    "alt_name": "Strahlov grad",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Starološki grad",
+    "start_date": "1433",
+    "wikidata": "Q18396725",
+    "wikipedia": "sl:Grad Stara Loka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3006775,
+     46.171549
+    ]
+   },
+   "id": "way/943475761"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/963756134",
+    "addr:city": "Šmarje pri Jelšah",
+    "addr:country": "SI",
+    "addr:housenumber": "12",
+    "addr:postcode": "3240",
+    "addr:street": "Grajski log",
+    "building": "yes",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Dvorec Jelše/Jelšingrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.505094,
+     46.232402
+    ]
+   },
+   "id": "way/963756134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/965420027",
+    "addr:city": "Vinica",
+    "addr:country": "SI",
+    "addr:housenumber": "15",
+    "addr:postcode": "8344",
+    "addr:street": "Vinica",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Vinica",
+    "wikidata": "Q18718837",
+    "wikipedia": "sl:Grad Vinica, Črnomelj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.2559255,
+     45.4595385
+    ]
+   },
+   "id": "way/965420027"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/973942684",
+    "addr:city": "Raka",
+    "addr:housenumber": "13",
+    "addr:postcode": "8274",
+    "addr:street": "Raka",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Grad Raka",
+    "wikidata": "Q18530072",
+    "wikipedia": "sl:Grad Raka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.3854545,
+     45.9278505
+    ]
+   },
+   "id": "way/973942684"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/982929693",
+    "addr:city": "Zgornja Velka",
+    "addr:housenumber": "20",
+    "addr:postcode": "2213",
+    "addr:street": "Trate",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kaprolov Grad",
+    "ref:gurs:hs_mid": "16074101",
+    "ref:gurs:sta_sid": "23245356"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.786027,
+     46.6954005
+    ]
+   },
+   "id": "way/982929693"
+  }
+ ]
+}

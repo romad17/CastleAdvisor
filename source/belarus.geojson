@@ -1,0 +1,2787 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:51Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10135930717",
+    "addr:housenumber": "9 А",
+    "historic": "castle",
+    "name": "дом",
+    "name:be": "дом",
+    "name:ru": "дом"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.199654,
+     54.127238
+    ]
+   },
+   "id": "node/10135930717"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11898785403",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Mansion of Pusloǔski’s",
+    "name:be": "Сядзіба графаў Пуслоўскіх",
+    "name:ru": "Усадьба графов Пусловских"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.212304,
+     52.491717
+    ]
+   },
+   "id": "node/11898785403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12923494587",
+    "castle_type": "manor",
+    "check_date": "2023-01-05",
+    "description": "Сядзібны дом за савецкім часам быў ператвораны ў школу. На сённяшні дзень ён не захаваўся, ад яго засталіся толькі рэшткі фундамента.",
+    "historic": "ruins",
+    "int_name": "Miesca siadzibnaha doma Ciechanavieckich (ruiny fundamienta)",
+    "name": "Месца сядзібнага дома Цеханавецкіх (руіны фундамента)",
+    "name:be": "Месца сядзібнага дома Цеханавецкіх (руіны фундамента)",
+    "name:ru": "Место усадебного дома Техановецких (руины фундамента)",
+    "ruins": "castle",
+    "start_date": "C18..C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.154812,
+     53.285711
+    ]
+   },
+   "id": "node/12923494587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13021133992",
+    "castle_type": "manor",
+    "historic": "ruins",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/shemetovo/index.htm#mhouse",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.564916,
+     54.817034
+    ]
+   },
+   "id": "node/13021133992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13275366649",
+    "access": "yes",
+    "addr:housenumber": "1",
+    "addr:street": "Піянерская вуліца",
+    "castle_type": "defensive",
+    "description": "Драўляны замак часткова адноўлены як турыстычны аб'ект.",
+    "description:be": "Драўляны замак часткова адноўлены як турыстычны аб'ект.",
+    "description:ru": "Деревянный замок частично восстановлен как туристическая достопримечательность.",
+    "historic": "castle",
+    "int_name": "Mscislaŭski zamak",
+    "name": "Мсціслаўскі замак",
+    "name:be": "Мсціслаўскі замак",
+    "name:en": "Mscislaŭ castle",
+    "name:ru": "Мстиславский замок",
+    "start_date": "C14",
+    "tourism": "attraction",
+    "wikidata": "Q27919166",
+    "wikipedia": "be:Мсціслаўскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.72803,
+     54.025441
+    ]
+   },
+   "id": "node/13275366649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1373735712",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Сядзібны дом Кастравіцкіх",
+    "name:be": "Сядзібны дом Кастравіцкіх",
+    "name:ru": "Усадебный дом Костровицких",
+    "ref": "http://globus.tut.by",
+    "start_date": "1820",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.118139,
+     53.743587
+    ]
+   },
+   "id": "node/1373735712"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14120663201",
+    "historic": "castle",
+    "name": "Westcon - КИР \"Terra\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.238775,
+     52.4893
+    ]
+   },
+   "id": "node/14120663201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14395289401",
+    "historic": "castle",
+    "name": "Хотомельское городище"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.011352,
+     51.934627
+    ]
+   },
+   "id": "node/14395289401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1642932961",
+    "addr:city": "Паставы",
+    "architect": "Джузэпэ Сака",
+    "castle_type": "stately",
+    "description": "Вблизи площади Тызенгаузом был заложен большой каменный дворец, строительство которого было закончено лишь в первой трети XIX в. Даты строительства / обновления: 1788 г.-1-я половина XIX в. Рейтинг: увидеть интересно",
+    "historic": "castle",
+    "int_name": "palac Tyzienhaŭzaŭ",
+    "name": "палац Тызенгаўзаў",
+    "name:be": "палац Тызенгаўзаў",
+    "name:en": "Tyzengauz palace",
+    "name:lt": "Tyzenhauzų rūmai",
+    "name:pl": "Pałac Tyzenhauzów",
+    "name:ru": "Дворец Тызенгаузов",
+    "source_ref": "https://globustut.by/postavy/index.htm#palace",
+    "start_date": "1760..1830",
+    "tourism": "attraction",
+    "wikidata": "Q5578776",
+    "wikipedia": "be:Палацава-паркавы комплекс Тызенгаўзаў (Паставы)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.83792,
+     55.102036
+    ]
+   },
+   "id": "node/1642932961"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788680329",
+    "castle_type": "manor",
+    "historic": "manor",
+    "name": "Сядзібна-паркавы комплекс Хмараў",
+    "name:be": "Сядзібна-паркавы комплекс Хмараў",
+    "name:ru": "Усадебно-парковый комплекс Хмаров"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.43508,
+     54.028412
+    ]
+   },
+   "id": "node/2788680329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788680416",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Замчышча",
+    "name:be": "Замчышча",
+    "name:ru": "Замчище «Петровский вал»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.284099,
+     54.319777
+    ]
+   },
+   "id": "node/2788680416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788684708",
+    "castle_type": "manor",
+    "check_date": "2023-08-26",
+    "description": "Ад сядзібнага дома захавалася невялікая, але высокая частка сцяны.",
+    "description:be": "Ад сядзібнага дома захавалася невялікая, але высокая частка сцяны.",
+    "description:ru": "От усадебного дома сохранилась небольшая, но высокая часть стены.",
+    "historic": "ruins",
+    "int_name": "Siadzibny dom Kozielaŭ-Paklieŭskich (ruiny, XIX st.)",
+    "name": "Сядзібны дом Козелаў-Паклеўскіх (руіны, XIX ст.)",
+    "name:be": "Сядзібны дом Козелаў-Паклеўскіх (руіны, XIX ст.)",
+    "name:pl": "Dwór Koziełł-Poklewskich (ruiny, XIX w.)",
+    "name:ru": "Усадебный дом Козелл-Поклевских (руины, XIX в.)",
+    "ruins": "castle",
+    "source": "Федорук А.Т. «Старинные усадьбы Минского края»;Aftanazy R. «Dzieje rezydencji na dawnych kresach Rzeczypospolitej. T.11 Województwo Kijowskie oraz uzupełnienia do tomów 1-10»",
+    "source_ref": "https://globustut.by/bol_servec/index.htm#mhouse",
+    "start_date": "C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.284328,
+     54.590095
+    ]
+   },
+   "id": "node/2788684708"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788684727",
+    "castle_type": "manor",
+    "historic": "castle",
+    "int_name": "Siadziba Mahnušeŭskich",
+    "name": "Сядзіба Магнушэўскіх",
+    "name:be": "Сядзіба Магнушэўскіх",
+    "name:en": "Magnuszewski manor",
+    "name:pl": "Dwór Magnuszewskich",
+    "name:ru": "Усадьба Магнушевских",
+    "website": "https://globustut.by/gorki_stol/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.632288,
+     53.386778
+    ]
+   },
+   "id": "node/2788684727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788685167",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Фальварак Ражанскіх",
+    "name:be": "Фальварак Ражанскіх",
+    "name:ru": "Фольварк Рожанских"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.16338,
+     53.089656
+    ]
+   },
+   "id": "node/2788685167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3849354373",
+    "castle_type": "palace",
+    "historic": "castle",
+    "int_name": "Palac Pusloǔskich",
+    "name": "Палац Пуслоўскіх",
+    "name:be": "Палац Пуслоўскіх",
+    "name:en": "Puslowski Palace",
+    "name:ru": "Усадебный дом Пусловских",
+    "start_date": "early C19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.396913,
+     53.088654
+    ]
+   },
+   "id": "node/3849354373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4329581593",
+    "historic": "castle",
+    "name": "Пустка",
+    "name:be": "Пустка",
+    "name:ru": "Пустырь",
+    "website": "https://touristup.com/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.47841,
+     52.5349
+    ]
+   },
+   "id": "node/4329581593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4841544337",
+    "addr:city": "Ружаны",
+    "addr:country": "BY",
+    "addr:housenumber": "15А",
+    "addr:postcode": "225154",
+    "addr:street": "вуліца Урбановіча",
+    "alt_name:be": "Ружанскі палац",
+    "alt_name:pl": "Pałac w Różanie",
+    "alt_name:ru": "Ружанский дворец",
+    "castle_type": "palace",
+    "contact:website": "http://rozana.by/",
+    "historic": "castle",
+    "name": "Палацавы комплекс князёў Сапегаў",
+    "name:be": "Палацавы комплекс князёў Сапегаў",
+    "name:en": "Sapiehas palace ensemble",
+    "name:lt": "Sapiegų dvaro rūmų kompleksas",
+    "name:pl": "Zespół pałacowy księży Sapiehów",
+    "name:ru": "Дворцовый комплекс князей Сапег",
+    "wikidata": "Q1591054",
+    "wikipedia": "be:Ружанскі палац",
+    "wikipedia:be-tarask": "Ружанскі палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.895943,
+     52.860661
+    ]
+   },
+   "id": "node/4841544337"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5224717626",
+    "castle_type": "defensive",
+    "historic": "fort",
+    "name": "Форт IV",
+    "name:be": "Форт IV",
+    "name:ru": "Форт IV",
+    "start_date": "1888",
+    "wikidata": "Q60975175",
+    "wikipedia": "ru:Форт IV (Брест-Литовск)",
+    "wikipedia:ru": "Форт IV (Брест-Литовск)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.726476,
+     52.06275
+    ]
+   },
+   "id": "node/5224717626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5392772071",
+    "castle_type": "manor",
+    "historic": "castle",
+    "int_name": "Miesca byłoj siadziby Valickich",
+    "name": "Месца былой сядзібы Валіцкіх",
+    "name:be": "Месца былой сядзібы Валіцкіх",
+    "name:pl": "Miejsce dawnego dworu Walickich",
+    "name:ru": "Место бывшей усадьбы Валицких"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.704389,
+     53.315687
+    ]
+   },
+   "id": "node/5392772071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5406676335",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Нямцэвічаў",
+    "name:be": "Палац Нямцэвічаў",
+    "name:ru": "Дворец Немцевичей"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.637911,
+     52.155744
+    ]
+   },
+   "id": "node/5406676335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5609966428",
+    "historic": "castle",
+    "name": "Гарадзішча",
+    "name:be": "Гарадзішча",
+    "name:ru": "Городище",
+    "start_date": "1 тыс.л. до н.э."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.533444,
+     52.997799
+    ]
+   },
+   "id": "node/5609966428"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5620293016",
+    "archaeological_site": "fortification",
+    "castle_type": "defensive",
+    "historic": "archaeological_site",
+    "int_name": "Miesca Bresckaha zamka",
+    "name": "Месца Брэсцкага замка",
+    "name:be": "Месца Брэсцкага замка",
+    "name:pl": "Miejsce dawnego zamku w Brześciu",
+    "name:ru": "Место Брестского замка",
+    "wikidata": "Q1189908",
+    "wikipedia": "be:Берасцейскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.65545,
+     52.080484
+    ]
+   },
+   "id": "node/5620293016"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5652057263",
+    "castle_type": "defensive",
+    "fixme": "confirm what it is",
+    "name": "Замкава Гара",
+    "name:be": "Замкава Гара",
+    "name:prefix": "урочышча",
+    "name:prefix:be": "урочышча",
+    "name:prefix:ru": "урочище",
+    "name:ru": "Замковая Гора",
+    "natural": "hill",
+    "place": "locality",
+    "was:historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.87889,
+     53.652709
+    ]
+   },
+   "id": "node/5652057263"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5663493162",
+    "castle_type": "manor",
+    "historic": "castle",
+    "int_name": "miesca siadziby",
+    "name": "месца сядзібы",
+    "name:be": "месца сядзібы",
+    "name:pl": "miejsce dawnego dworu",
+    "name:ru": "Место усадьбы"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.182562,
+     53.17364
+    ]
+   },
+   "id": "node/5663493162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7922018306",
+    "castle_type": "manor",
+    "historic": "archaeological_site",
+    "name": "Месца сядзібы",
+    "name:be": "Месца сядзібы",
+    "name:ru": "Место усадьбы"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.273876,
+     53.342157
+    ]
+   },
+   "id": "node/7922018306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193453",
+    "castle_type": "defensive",
+    "description": "Толщина стен достигала 2,5 м, высота до 11-12 м. Стены были сложены из валуна (в основании) и кирпича (в верхней части). Замок окружался рвом с водой.",
+    "height": "12",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "int_name": "Kreŭski zamak",
+    "mcrb:criteria": "2",
+    "name": "Крэўскі замак",
+    "name:be": "Крэўскі замак",
+    "name:en": "Kreva Castle",
+    "name:lt": "Krėvos pilis",
+    "name:pl": "Zamek w Krewie",
+    "name:ru": "Кревский замок",
+    "ref:mcrb": "411Г000602",
+    "ruins": "yes",
+    "source_ref": "https://globustut.by/krevo/index.htm#castle",
+    "start_date": "1338",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2786026",
+    "wikipedia": "be:Крэўскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.282504,
+     54.3092855
+    ]
+   },
+   "id": "relation/13193453"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13196482",
+    "access": "yes",
+    "alt_int_name": "Hieranionski zamak",
+    "alt_name:be": "Геранёнскі замак",
+    "alt_name:lt": "Geranainių pilis",
+    "alt_name:pl": "Zamek w Gieranonach",
+    "alt_name:ru": "Геранёнский замок",
+    "castle_type": "defensive",
+    "description": "На месте замка сохранились лишь рвы, земляные валы, небольшие фрагменты (1-2 м в высоту) каменных цилиндрических башен. Даты строительства / обновления: конец XV-начало XVI вв.",
+    "description:ru": "На месте замка сохранились лишь рвы, земляные валы, небольшие фрагменты (1-2 м в высоту) каменных цилиндрических башен. Даты строительства / обновления: конец XV-начало XVI вв.",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "int_name": "Zamak Haštoĺdaŭ",
+    "name": "Замак Гаштольдаў",
+    "name:be": "Замак Гаштольдаў",
+    "name:lt": "Goštautų pilis",
+    "name:pl": "Zamek Gasztołdów",
+    "name:ru": "Замок Гаштольдов",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/geraneny/index.htm#castle",
+    "start_date": "late C15..early C16",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2026853",
+    "wikipedia": "be:Геранёнскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.579329,
+     54.113344
+    ]
+   },
+   "id": "relation/13196482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14560856",
+    "access": "yes",
+    "alt_int_name": "Palacava-zamkavy komplieks Radzivilaŭ",
+    "alt_name:be": "Палацава-замкавы комплекс Радзівілаў",
+    "alt_name:lt": "Radvilų pilies-rūmų kompleksas",
+    "alt_name:pl": "Zespół zamkowo-parkowy Radziwiłłów",
+    "alt_name:ru": "Дворцово-замковый комплекс Радзивиллов",
+    "castle_type": "palace",
+    "email": "excursions@niasvizh.by",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/1196",
+    "historic": "castle",
+    "int_name": "Niasvižski zamak",
+    "name": "Нясвіжскі замак",
+    "name:be": "Нясвіжскі замак",
+    "name:cs": "Zámek v Ňasviži",
+    "name:de": "Schloss Njaswisch",
+    "name:en": "Nesvizh Castle",
+    "name:fr": "Château de Niasvij",
+    "name:it": "Castello di Njasviž",
+    "name:lt": "Nesvyžiaus pilis",
+    "name:pl": "Zamek w Nieświeżu",
+    "name:ru": "Несвижский замок",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "phone": "+375177051436",
+    "ref:whc": "1196",
+    "source_ref": "https://globustut.by/nesvizh/index.htm#palace",
+    "start_date": "C16..C18",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://niasvizh.by/",
+    "whc:criteria": "(ii)(iv)(vi)",
+    "whc:inscription_date": "2005",
+    "wheelchair": "no",
+    "wikidata": "Q719422",
+    "wikipedia": "be:Нясвіжскі палацава-паркавы комплекс"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.691765,
+     53.2227975
+    ]
+   },
+   "id": "relation/14560856"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1579104",
+    "addr:housenumber": "2",
+    "addr:street": "Чырвонаармейская вуліца",
+    "building": "yes",
+    "building:architecture": "gothic;renaissance;baroque",
+    "building:colour": "#cb6649",
+    "building:levels": "1",
+    "building:material": "brick",
+    "castle_type": "fortress",
+    "email": "info@mirzamak.by",
+    "heritage:operator": "whc",
+    "heritage:website": "https://whc.unesco.org/en/list/625",
+    "historic": "castle",
+    "name": "Мірскі Замак",
+    "name:be": "Мірскі Замак",
+    "name:cs": "Mirský zámek",
+    "name:de": "Schloss Mir",
+    "name:en": "Mir Castle",
+    "name:es": "Castillo de Mir",
+    "name:fr": "Château de Mir",
+    "name:it": "Castello di Mir",
+    "name:pl": "Zamek w Mirze",
+    "name:pt": "Castelo de Mir",
+    "name:ro": "Castelului Mir",
+    "name:ru": "Мирский Замок",
+    "phone": "+375159628270",
+    "ref:whc": "625",
+    "roof:shape": "hipped",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "http://mirzamak.by",
+    "whc:criteria": "(ii)(iv)",
+    "whc:inscription_date": "2000",
+    "wikidata": "Q209643",
+    "wikipedia": "be:Мірскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.472922,
+     53.4511935
+    ]
+   },
+   "id": "relation/1579104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17944388",
+    "historic": "castle",
+    "name": "Мінскі турэмны замак",
+    "name:be": "Мінскі турэмны замак",
+    "name:ru": "Минский тюремный замок",
+    "type": "multipolygon",
+    "wikidata": "Q2567982",
+    "wikipedia": "be:Пішчалаўскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5481045,
+     53.8988625
+    ]
+   },
+   "id": "relation/17944388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/18245978",
+    "alt_name": "замак Баторыя",
+    "building:material": "brick",
+    "castle_type": "stately",
+    "historic": "castle",
+    "int_name": "Stary Zamak",
+    "name": "Стары замак",
+    "name:be": "Стары замак",
+    "name:de": "Altes Schloss",
+    "name:en": "Old Castle",
+    "name:pl": "Stary Zamek",
+    "name:ru": "Старый замок",
+    "name:uk": "Старий Замок",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "operator": "Гродзенскi дзяржаўны гісторыка-археалагічны музей",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "website": "https://museum-grodno.by",
+    "wikidata": "Q2659535",
+    "wikipedia": "en:Old Hrodna Castle",
+    "wikipedia:be": "Стары_замак,_Гродна"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.823021,
+     53.6773345
+    ]
+   },
+   "id": "relation/18245978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3814616",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Hrodzienskaja krepasć",
+    "name": "Гродзенская крэпасць",
+    "name:be": "Гродзенская крэпасць",
+    "name:en": "Grodno Fortress",
+    "name:ru": "Гродненская крепость",
+    "ruins": "yes",
+    "type": "site",
+    "wikidata": "Q13030525",
+    "wikipedia": "be:Гродзенская крэпасць"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7849785,
+     53.662846
+    ]
+   },
+   "id": "relation/3814616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5755161",
+    "addr:housenumber": "1",
+    "addr:street": "Замкавая вуліца",
+    "alt_name": "замок Гедимина",
+    "building": "yes",
+    "building:colour": "red",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/groups/lixmuseum/",
+    "contact:instagram": "https://www.instagram.com/lixmuseum/",
+    "contact:ok": "https://ok.ru/lixmuseum",
+    "contact:telegram": "https://t.me/lixmuseum",
+    "contact:vk": "vk.com/zamak.lida",
+    "description": "rating=1",
+    "email": "zamak.lida@gmail.com;lixmuseum@mail.ru",
+    "fax": "+375 154 602069",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/xtN5thshnQKSpzfM8",
+    "int_name": "Lidski zamak",
+    "mcrb:criteria": "1",
+    "name": "Лідскі замак",
+    "name:be": "Лідскі замак",
+    "name:en": "Lida castle",
+    "name:lt": "Lydos pilis",
+    "name:pl": "Zamek w Lidzie",
+    "name:ru": "Лидский замок",
+    "opening_hours": "Apr-Sep Tu-Su 10:00-19:00; Oct-Mar Tu-Su 09:00-18:00",
+    "operator": "Лидский историко-художественный музей",
+    "phone": "+375 154 606260;+375 154 541260;+375 29 3434773",
+    "ref:mcrb": "411Г000328",
+    "roof:colour": "brown",
+    "start_date": "1323..1325",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "url": "https://youtu.be/St6ytrJ2ocU",
+    "url:1": "https://youtu.be/K6eh47vSSOE?si=7VsRgT3gk3lplNIr",
+    "website": "https://lixmuseum.by",
+    "wikidata": "Q2634748",
+    "wikipedia": "be:Лідскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.302842,
+     53.887207
+    ]
+   },
+   "id": "relation/5755161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9165830",
+    "alt_name:de": "Festung Brest-Litowsk",
+    "alt_name:pl": "Twierdza Brześć",
+    "castle_type": "fortress",
+    "description": "Photos: https://openpoimap.org/?map=various&zoom=17&lat=52.08302&lon=23.65507&layers=B00FFFFFFFFFFFFFTFFFFFF",
+    "historic": "castle",
+    "name": "Брэсцкая крэпасць",
+    "name:be": "Брэсцкая крэпасць",
+    "name:de": "Brester Festung",
+    "name:en": "Brest Fortress",
+    "name:pl": "Twierdza brzeska",
+    "name:ru": "Брестская крепость",
+    "old_name": "крепость Брест-Литовск",
+    "old_name:ru": "крепость Брест-Литовск",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "url": "https://youtu.be/3Mshp815caM",
+    "url:0": "https://polska-org.pl/8054310,Brzesc_nad_Bugiem,Twierdza_Brzeska.html",
+    "url:1": "https://fotopolska.eu/64004,obiekt.html?map_z=18",
+    "url:2": "https://youtu.be/lw3mDJ0qdp0?si=0v-9SAmZqMbGMjTu",
+    "url:3": "https://youtu.be/S-JpO2T6rsY?si=ns_fisNzR7xsC3ve",
+    "wikidata": "Q23868",
+    "wikipedia": "be:Брэсцкая крэпасць",
+    "wikipedia:pl": "Obrona twierdzy brzeskiej (1939)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.654786,
+     52.081924
+    ]
+   },
+   "id": "relation/9165830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9251622",
+    "building:colour": "#cd794a",
+    "castle_type": "defensive",
+    "colour": "#cd794a",
+    "historic": "castle",
+    "int_name": "Navahrudski zamak",
+    "name": "Навагрудскі замак",
+    "name:be": "Навагрудскі замак",
+    "name:be-tarask": "Наваградзкі замак",
+    "name:en": "Navahrudak Castle",
+    "name:lt": "Naugarduko pilis",
+    "name:pl": "Zamek w Nowogródku",
+    "name:ru": "Новогрудский замок",
+    "ruins": "yes",
+    "source_ref": "https://globustut.by/novogrudok/index.htm#castle",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2468464",
+    "wikipedia": "be:Навагрудскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.827744,
+     53.6013425
+    ]
+   },
+   "id": "relation/9251622"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/102311129",
+    "access": "private",
+    "addr:city": "Прылукі",
+    "addr:housenumber": "2",
+    "addr:postcode": "223011",
+    "addr:street": "вуліца Міру",
+    "building": "yes",
+    "building:architecture": "neo-gothic",
+    "building:colour": "#B99769",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "description": "По некоторым сведениям, дворец мог быть перестроен из овеянного легендами \"заколдованного замка\" старого монастыря, стоявшего на этом месте. Рейтинг: увидеть интересно",
+    "description:ru": "По некоторым сведениям, дворец мог быть перестроен из овеянного легендами \"заколдованного замка\" старого монастыря, стоявшего на этом месте. Рейтинг: увидеть интересно",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/2cZX7R1aWPiRrFmi7",
+    "int_name": "Palac Huten-Čapskich",
+    "name": "Палац Гутэн-Чапскіх",
+    "name:be": "Палац Гутэн-Чапскіх",
+    "name:pl": "Pałac Hutten-Czapskich",
+    "name:ru": "Дворец Гуттен-Чапских",
+    "roof:colour": "#D3D3D3",
+    "roof:material": "metal",
+    "source_ref": "https://globustut.by/priluki_mi/index.htm#palace",
+    "start_date": "C19;1950s",
+    "tourism": "attraction",
+    "url": "https://youtu.be/SOli5_Adldk?si=NjvedJbTmjreONNU",
+    "wikipedia": "be:Прылуцкая сядзіба#Архітэктура"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.4505765,
+     53.7906325
+    ]
+   },
+   "id": "way/102311129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082583387",
+    "addr:housenumber": "24",
+    "castle_type": "manor",
+    "check_date": "2023-01-28",
+    "historic": "ruins",
+    "int_name": "Reštki fundamienta siadzibnaha doma Puzynaŭ",
+    "name": "Рэшткі фундамента сядзібнага дома Пузынаў",
+    "name:be": "Рэшткі фундамента сядзібнага дома Пузынаў",
+    "name:ru": "Остатки фундамента усадебного дома Пузынов",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/shimoneli/index.htm#manor_main",
+    "start_date": "~C19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3231945,
+     54.7635895
+    ]
+   },
+   "id": "way/1082583387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1102852544",
+    "building": "castle",
+    "building:colour": "#fee5df",
+    "building:levels": "3",
+    "contact:facebook": "GrodzenskiDzarzaunyGistorykaArhealagicnyMuzej",
+    "height": "16",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/p5gcC5aRByEHXoDb8",
+    "name": "Гродзенскі дзяржаўны гісторыка-археалагічны музей",
+    "name:be": "Гродзенскі дзяржаўны гісторыка-археалагічны музей",
+    "name:ru": "Гродненский государственный историко-археологический музей",
+    "opening_hours": "Tu-Sa 10:00-18:00",
+    "phone": "+375 152 71 86 88",
+    "roof:colour": "#c6543e",
+    "roof:height": "4.5",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "tourism": "museum",
+    "website": "https://grodno-museum.by",
+    "wheelchair": "limited",
+    "wheelchair:description": "call +375-29-6148235;+375-29-7766588;(+375 152) 71-86-88 to use the wheelchair lift"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.823083,
+     53.6770335
+    ]
+   },
+   "id": "way/1102852544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1105007034",
+    "access": "private",
+    "architect": "Тадэвуш Раствароўскі",
+    "building": "yes",
+    "building:architecture": "neo-renaissance",
+    "building:colour": "sandy",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "castle_type": "manor",
+    "height": "15",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "manor",
+    "int_name": "Siadzibny dom Bišeŭskich",
+    "mcrb:criteria": "213Г000874",
+    "name": "Сядзібны дом Бішэўскіх",
+    "name:be": "Сядзібны дом Бішэўскіх",
+    "name:en": "Bišeŭski manor house",
+    "name:lt": "Biševskio dvaras",
+    "name:pl": "Dwór Biszewskich",
+    "name:ru": "Усадебный дом Бишевских",
+    "ref:mcrb": "3",
+    "roof:colour": "brown",
+    "roof:material": "metal",
+    "roof:shape": "gambrel",
+    "source_ref": "https://globustut.by/lyntupy/index.htm#manor_house",
+    "start_date": "1907",
+    "tourism": "attraction",
+    "type": "building",
+    "wikidata": "Q18941723",
+    "wikipedia": "be:Сядзібна-паркавы комплекс Бішэўскіх (Лынтупы)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3069445,
+     55.0520365
+    ]
+   },
+   "id": "way/1105007034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1155723701",
+    "addr:housenumber": "44",
+    "addr:postcode": "225710",
+    "addr:street": "вуліца Леніна",
+    "building": "public",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Бутрымовічаў",
+    "name:be": "Палац Бутрымовічаў",
+    "name:ru": "Дворец Бутримовичей",
+    "wikidata": "Q11814740",
+    "wikipedia": "be:Палац Бутрымовічаў (Пінск)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.1133245,
+     52.114696
+    ]
+   },
+   "id": "way/1155723701"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1207119141",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Сядзібны дом",
+    "name:be": "Сядзібны дом",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.4715685,
+     52.529129
+    ]
+   },
+   "id": "way/1207119141"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/123458984",
+    "addr:city": "Мураванка",
+    "addr:housenumber": "7А",
+    "addr:postcode": "231503",
+    "addr:street": "Царкоўная вуліца",
+    "alt_name": "Маломожейковская церковь",
+    "amenity": "place_of_worship",
+    "building": "cathedral",
+    "building:colour": "red",
+    "building:levels": "2",
+    "building:material": "brick",
+    "castle_type": "defensive",
+    "denomination": "russian_orthodox",
+    "description:ru": "Церковь оборонительного типа, около 1524 г.",
+    "height": "14",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "mcrb:criteria": "0",
+    "name": "Царква абарончага тыпу Раства Багародзіцы",
+    "name:be": "Царква абарончага тыпу Раства Багародзіцы",
+    "name:en": "Church of the Nativity of the Mother of God",
+    "name:pl": "Cerkiew pw. NMP",
+    "name:ru": "Храм Рождества Пресвятой Богородицы",
+    "phone": "+375 29 5801189",
+    "ref:mcrb": "410Г000638",
+    "religion": "christian",
+    "roof:colour": "gray",
+    "roof:levels": "2",
+    "roof:material": "metal",
+    "start_date": "1524",
+    "tourism": "attraction",
+    "wikidata": "Q3919081",
+    "wikipedia": "be:Свята-Раства-Багародзіцкая царква (Мураванка)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.0000115,
+     53.697637
+    ]
+   },
+   "id": "way/123458984"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/130539006",
+    "access": "yes",
+    "alt_name:be": "Замак Сапегаў (руіны)",
+    "alt_name:en": "Halshany Sapieha castle",
+    "building": "castle",
+    "building:colour": "red",
+    "building:levels:underground": "3",
+    "building:material": "brick",
+    "castle_type": "defensive",
+    "description": "Построен в первой половине XVII в. как резиденция князя П. Сапеги. Даты строительства / обновления: 1-я половина XVII в. / 2019-21",
+    "description:ru": "Построен в первой половине XVII в. как резиденция князя П. Сапеги. Даты строительства / обновления: 1-я половина XVII в.",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "int_name": "Haĺšanski zamak Sapiehaŭ",
+    "name": "Гальшанскі замак Сапегаў",
+    "name:be": "Гальшанскі замак Сапегаў",
+    "name:en": "Halshany Sapieha Castle",
+    "name:lt": "Alšėnų Sapiegų pilis",
+    "name:pl": "Zamek Sapiehów w Holszanach",
+    "name:ru": "Гольшанский замок Сапег",
+    "ruins": "yes",
+    "start_date": "C17",
+    "tourism": "attraction",
+    "wikidata": "Q2026205",
+    "wikipedia": "be:Гальшанскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0203015,
+     54.251378
+    ]
+   },
+   "id": "way/130539006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1338294967",
+    "area": "yes",
+    "castle_type": "manor",
+    "historic": "ruins",
+    "int_name": "Siadziba Korvinaŭ-Milieŭskich (ruiny), XIX st.",
+    "name": "Сядзіба Корвінаў-Мілеўскіх (руіны), XIX ст.",
+    "name:be": "Сядзіба Корвінаў-Мілеўскіх (руіны), XIX ст.",
+    "name:pl": "Dwór Korwinów-Milewskich (ruiny), XIX w.",
+    "name:ru": "Усадебный дом Корвинов-Милевских (сохр. цокольный этаж) XIX в.",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/lazduny/index.htm",
+    "start_date": "C19",
+    "tourism": "attraction",
+    "wikipedia": "be:Сядзібна-паркавы ансамбль Корвін-Мілеўскіх (Лаздуны)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.973319,
+     53.968171
+    ]
+   },
+   "id": "way/1338294967"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1349546735",
+    "area": "yes",
+    "castle_type": "manor",
+    "check_date": "2025-01-05",
+    "description": "Сядзібны дом складаўся з 2-х частак: першы цагляны паверх (XVII ст., захаваліся руіны асобных сцен, арак і скляпенняў) і другі драўляны паверх (XVIII-XIX стст., не захаваўся). Разбураны ў 1960-70-я гг. Цяпер руіны закінутыя, цэгла ў вельмі дрэнным стане.",
+    "description:be": "Сядзібны дом складаўся з 2-х частак: першы цагляны паверх (XVII ст., захаваліся руіны асобных сцен, арак і скляпенняў) і другі драўляны паверх (XVIII-XIX стст., не захаваўся). Разбураны ў 1960-70-я гг. Цяпер руіны закінутыя, цэгла ў вельмі дрэнным стане.",
+    "description:ru": "Усадебный дом состоял из 2-х частей: первый кирпичный этаж (XVII в., сохранились руины отдельных стен, арок и сводов) и второй деревянный этаж (XVIII-XIX вв., не сохранился). Разрушен в 1960-70-е гг. Ныне руины заброшены, кирпич в очень плохом состоянии.",
+    "historic": "ruins",
+    "int_name": "Ruiny siadzibnaha doma (XVII-XIX stst.)",
+    "name": "Руіны сядзібнага дома (XVII-XIX стст.)",
+    "name:be": "Руіны сядзібнага дома (XVII-XIX стст.)",
+    "name:pl": "Ruiny dworu (XVII-XIX w.)",
+    "name:ru": "Руины усадебного дома (XVII-XIX вв.)",
+    "ruins": "castle",
+    "source": "Aftanazy R. «Dzieje rezydencji na dawnych kresach Rzeczypospolitej. Cz.I Wielkie Księstwo Litewskie. T.4 Województwo Wileńskie»",
+    "source_ref": "https://www.radzima.org/ru/mesto/mizhrechye.html",
+    "start_date": "C17..C19",
+    "tourism": "attraction",
+    "wikipedia": "be:Сядзіба ў Міжрэччы"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6298475,
+     55.754299
+    ]
+   },
+   "id": "way/1349546735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/140825796",
+    "access": "yes",
+    "addr:city": "Дукора",
+    "addr:housenumber": "15",
+    "addr:postcode": "222840",
+    "addr:street": "Школьная вуліца",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Ашторпаў",
+    "name:be": "Палац Ашторпаў",
+    "name:ru": "Дворец Ошторпов"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.965925,
+     53.6746435
+    ]
+   },
+   "id": "way/140825796"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446309657",
+    "building:part": "historic",
+    "castle_type": "palace",
+    "name": "Палац Сапегаў-Агінскіх",
+    "start_date": "1755",
+    "was:historic": "castle",
+    "wikidata": "Q122974879",
+    "wikipedia": "be:Палац Сапегаў — Агінскіх на Падоле (Гродна)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.826714,
+     53.6735245
+    ]
+   },
+   "id": "way/1446309657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1545719664",
+    "castle_type": "manor",
+    "check_date": "2026-07-28",
+    "description": "Оскерки, видимо, на фундаменте дома Снядецких, построили новый дом с использованием кирпича и полевого камня. Здание, от которого сохранились стены, местные жители называют \"палацем Оскерко\".",
+    "end_date": "1939",
+    "historic": "ruins",
+    "int_name": "Ruiny siadzibnaha domu Askierkaŭ (?)",
+    "name": "Руіны сядзібнага дому Аскеркаў",
+    "name:be": "Руіны сядзібнага дому Аскеркаў",
+    "name:ru": "Руины усадебного дома Оскерко",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/boltup/index.htm#hoz_road",
+    "start_date": "mid C19..late C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8353225,
+     54.3801585
+    ]
+   },
+   "id": "way/1545719664"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/155252099",
+    "addr:housenumber": "12",
+    "addr:street": "Камсамольская вуліца",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "building:levels": "7",
+    "denomination": "russian_orthodox",
+    "historic": "castle",
+    "name": "храм Святой Жываначальнай Тройцы",
+    "name:be": "храм Святой Жываначальнай Тройцы",
+    "name:ru": "храм Святой Живоначальной Троицы",
+    "religion": "christian"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.9908855,
+     55.46002
+    ]
+   },
+   "id": "way/155252099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/164095996",
+    "addr:city": "Залессе",
+    "building": "yes",
+    "building:colour": "white",
+    "castle_type": "palace",
+    "description": "Строительство: 1802 - 1822",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "name": "Палац Агінскіх",
+    "name:be": "Палац Агінскіх",
+    "name:en": "Ahinski palace",
+    "name:lt": "Oginskių dvaro rūmai",
+    "name:pl": "Pałac Ogińskich",
+    "name:ru": "Дворец Огинских",
+    "roof:colour": "green",
+    "roof:material": "metal",
+    "start_date": "1822"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5231435,
+     54.4200395
+    ]
+   },
+   "id": "way/164095996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/181144165",
+    "building": "yes",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8959495,
+     52.8599715
+    ]
+   },
+   "id": "way/181144165"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200308887",
+    "access": "permit",
+    "building": "palace",
+    "building:levels": "2",
+    "castle_type": "manor",
+    "description": "При советской власти в усадьбе располагалась школа-интернат, после провала крыши в конце ХХ века дом закрыт и заброшен. Даты строительства / обновления: конец XVIII-начало XIX вв. Рейтинг: увидеть по дороге",
+    "description:ru": "При советской власти в усадьбе располагалась школа-интернат, после провала крыши в конце ХХ века дом закрыт и заброшен. Даты строительства / обновления: конец XVIII-начало XIX вв. Рейтинг: увидеть по дороге",
+    "historic": "castle",
+    "int_name": "Palac Radzivilaŭ",
+    "name": "Палац Радзівілаў",
+    "name:be": "Палац Радзівілаў",
+    "name:pl": "Pałac Radziwiłłów",
+    "name:ru": "Дворец Радзивиллов",
+    "ref": "http://globustut.by",
+    "tourism": "attraction",
+    "wikidata": "Q18271136",
+    "wikipedia": "be:Палац Радзівілаў (Паланечка)",
+    "wikipedia:be-tarask": "Палацава-паркавы комплекс Радзівілаў (Паланечка)",
+    "wikipedia:ru": "Дворец Радзивиллов (Полонечка)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2581485,
+     53.3442205
+    ]
+   },
+   "id": "way/200308887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/206508071",
+    "access": "yes",
+    "addr:city": "Жылічы",
+    "addr:country": "BY",
+    "addr:district": "Кіраўскі раён",
+    "addr:housenumber": "5",
+    "addr:postcode": "213948",
+    "addr:region": "Магілёўская вобласць",
+    "addr:street": "вуліца Міру",
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "contact:email": "museyjilichi@tut.by",
+    "contact:phone": "+375-2237-74-846",
+    "contact:website": "http://museyjilichi.by/",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Палац Булгакаў “Добасна”",
+    "name:be": "Палац Булгакаў “Добасна”",
+    "name:de": "Bulgakow-Palast \"Dobosna\"",
+    "name:en": "Palace of Bulhaks “Dobasna”",
+    "name:ru": "Дворец Булгаков «Добосна»",
+    "roof:colour": "grey",
+    "roof:material": "metal",
+    "start_date": "1830",
+    "wheelchair": "no",
+    "wikidata": "Q5578101",
+    "wikipedia": "be:Палацава-паркавы комплекс Булгакаў (Жылічы)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.689223,
+     53.155784
+    ]
+   },
+   "id": "way/206508071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217703506",
+    "addr:housenumber": "15А",
+    "addr:street": "вуліца Урбановіча",
+    "alt_name": "Дворец Сапегов в Ружанах",
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "castle",
+    "material": "brick",
+    "name": "Палац Сапегаў у Ружанах",
+    "name:be": "Палац Сапегаў у Ружанах",
+    "name:en": "Ruzhany Palace",
+    "name:lt": "Sapiegų pilis",
+    "name:pl": "Pałac Sapiehów w Różanie",
+    "name:ru": "Замок Сапегов в Ружанах",
+    "ruins": "yes",
+    "start_date": "1786",
+    "tourism": "attraction",
+    "wikidata": "Q1591054",
+    "wikipedia": "be:Ружанскі палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8960885,
+     52.861425
+    ]
+   },
+   "id": "way/217703506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217703512",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "castle",
+    "material": "brick",
+    "name": "Паўднёвы корпус",
+    "name:be": "Паўднёвы корпус",
+    "name:ru": "Южный корпус",
+    "roof:levels": "2",
+    "roof:material": "roof_tiles",
+    "roof:orientation": "across",
+    "roof:shape": "gabled"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8970995,
+     52.8607465
+    ]
+   },
+   "id": "way/217703512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232699150",
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "check_date": "2024-06-30",
+    "historic": "castle",
+    "int_name": "Palac Horvataŭ",
+    "name": "Палац Горватаў",
+    "name:be": "Палац Горватаў",
+    "name:ru": "Дворец Горваттов",
+    "source_ref": "https://globustut.by/golovchicy_narovl/index.htm#mhouse",
+    "start_date": "C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.339402,
+     51.720685
+    ]
+   },
+   "id": "way/232699150"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238503832",
+    "addr:housenumber": "10/1",
+    "addr:street": "вуліца Міру",
+    "artist_name": "Уладзіслаў Марконі",
+    "building": "house",
+    "building:colour": "gray",
+    "building:material": "plaster",
+    "castle_type": "palace",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "mcrb:criteria": "412Г000627",
+    "name": "Палац Святаполк-Чэцвярцінскіх",
+    "name:be": "Палац Святаполк-Чэцвярцінскіх",
+    "name:ru": "Дворец Святополк-Четвертинских",
+    "ref:mcrb": "2",
+    "roof:colour": "gray",
+    "roof:material": "metal",
+    "ruins": "yes",
+    "start_date": "1908",
+    "tourism": "attraction",
+    "wikidata": "Q18907663",
+    "wikipedia": "be:Палацава-паркавы комплекс Святаполк-Чацвярцінскіх (Жалудок)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.957625,
+     53.60086
+    ]
+   },
+   "id": "way/238503832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239922750",
+    "access": "private",
+    "building": "yes",
+    "building:architecture": "classicism",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "check_date": "2024-06-30",
+    "contact:instagram": "https://www.instagram.com/panski_dom/",
+    "contact:tiktok": "https://tiktok.com/@panski_dom",
+    "contact:website": "https://panski-dom.by/",
+    "historic": "castle",
+    "int_name": "Palac Horvataŭ",
+    "name": "Палац Горватаў",
+    "name:be": "Палац Горватаў",
+    "name:en": "Horvatt palace",
+    "name:pl": "Pałac Horwattów",
+    "name:ru": "Дворец Горваттов",
+    "source_ref": "https://globustut.by/narovlya/index.htm#palace",
+    "start_date": "1850",
+    "tourism": "attraction",
+    "wikipedia": "be:Нараўлянская сядзіба"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.501195,
+     51.8062795
+    ]
+   },
+   "id": "way/239922750"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/240810360",
+    "access": "yes",
+    "addr:city": "Косава",
+    "addr:country": "BY",
+    "addr:district": "Івацэвіцкі раён",
+    "addr:housenumber": "108",
+    "addr:postcode": "225262",
+    "addr:region": "Брэсцкая вобласць",
+    "addr:street": "вуліца Тадэвуша Касцюшкі",
+    "alt_name:be": "Косаўскі замак",
+    "alt_name:en": "Kosava castle",
+    "alt_name:ru": "Коссовский замок",
+    "architect": "Францішак Яшчалд",
+    "architect:wikipedia": "be:Францішак Яшчалд",
+    "building": "yes",
+    "building:architecture": "gothic_revival",
+    "building:levels": "1",
+    "building:part": "yes",
+    "castle_type": "stately",
+    "contact:website": "https://zamok-kossovo.by/posetitelyam/dvorets-puslovskikh/",
+    "fee": "yes",
+    "height": "6",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:KosauskiZamak004.Jpg",
+    "image:0": "https://photos.app.goo.gl/LaocLFMUPKTsLAnR8",
+    "int_name": "Palac Pusloŭskich",
+    "name": "Палац Пуслоўскіх",
+    "name:be": "Палац Пуслоўскіх",
+    "name:en": "Pusłowski palace",
+    "name:pl": "Pałac Pusłowskich",
+    "name:ru": "Дворец Пусловских",
+    "roof:colour": "red",
+    "source_ref": "https://globustut.by/kossovo/index.htm#palace",
+    "start_date": "1838",
+    "tourism": "attraction",
+    "url": "https://youtu.be/cPU1xbJ3nw0?si=oPJrHg4wADvzAPvh",
+    "wikidata": "Q2656838",
+    "wikipedia": "be:Косаўскі палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.121513,
+     52.765558
+    ]
+   },
+   "id": "way/240810360"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241904758",
+    "building": "yes",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "description": "К 2006 г. дворцово-парковый комплекс передан от общевойсковой военной части пограничникам и КГБ. Теперь фотографировать дворец запрещается. Даты строительства / обновления: 1827 г. Рейтинг: увидеть интересно",
+    "historic": "castle",
+    "name": "Палац Рдултоўскіх",
+    "name:be": "Палац Рдултоўскіх",
+    "name:pl": "Pałac Rdułtowskich",
+    "name:ru": "Дворец Рдултовских",
+    "ref": "http://globustut.by",
+    "wikidata": "Q13031872",
+    "wikipedia": "be:Палацава-паркавы комплекс Рдултоўскіх (Сноў)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4130575,
+     53.2230955
+    ]
+   },
+   "id": "way/241904758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241904785",
+    "abandoned": "yes",
+    "addr:housenumber": "1",
+    "addr:street": "Клецкая вуліца",
+    "building": "yes",
+    "building:levels": "1",
+    "castle_type": "manor",
+    "description": "Даты строительства / обновления: середина XIX в. / начало XX в. Рейтинг: увидеть по дороге",
+    "description:ru": "Даты строительства / обновления: середина XIX в. / начало XX в. Рейтинг: увидеть по дороге",
+    "historic": "manor",
+    "name": "Сядзібны дом",
+    "name:be": "Сядзібны дом",
+    "name:ru": "Усадебный дом",
+    "ref": "http://globus.tut.by",
+    "start_date": "XIX"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.418773,
+     53.2150725
+    ]
+   },
+   "id": "way/241904785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/243087446",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "defensive",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "historic": "castle",
+    "name": "Любчанскі замак",
+    "name:be": "Любчанскі замак",
+    "name:de": "Schloss Ljubtscha",
+    "name:en": "Liubčanski castle",
+    "name:ru": "Любчанский замок",
+    "roof:colour": "gray",
+    "roof:shape": "gabled",
+    "start_date": "1581",
+    "tourism": "attraction",
+    "wikidata": "Q1985561",
+    "wikipedia": "be:Любчанскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0692325,
+     53.752196
+    ]
+   },
+   "id": "way/243087446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/253328186",
+    "building": "yes",
+    "building:material": "brick:wood",
+    "castle_type": "palace",
+    "historic": "manor",
+    "name": "Палацава-паркавы комплекс Сянажэцкіх-Войнічаў",
+    "name:be": "Палацава-паркавы комплекс Сянажэцкіх-Войнічаў",
+    "name:ru": "Дворцово-парковый комплекс Сеножецких-Войничей",
+    "start_date": "1830"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.13133,
+     52.570089
+    ]
+   },
+   "id": "way/253328186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275731173",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "description": "Старый Дворец Монюшко-Ваньковичей",
+    "historic": "castle",
+    "name": "Стары палац",
+    "name:be": "Стары палац",
+    "name:en": "Old palace",
+    "name:ru": "Старый дворец",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.017522,
+     53.750228
+    ]
+   },
+   "id": "way/275731173"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/278228458",
+    "access": "private",
+    "addr:city": "Дзятлава",
+    "addr:housenumber": "2А",
+    "addr:street": "вуліца Перамогі",
+    "alt_int_name": "Palac Soltanaŭ",
+    "alt_name": "Палац Солтанаў",
+    "alt_name:be": "Палац Солтанаў",
+    "alt_name:en": "Sołtan Palace",
+    "alt_name:lt": "Soltanų rūmai",
+    "alt_name:pl": "Pałac Sołtanów",
+    "alt_name:ru": "Дворец Солтанов",
+    "building": "yes",
+    "building:architecture": "rococo",
+    "building:colour": "lightgrey",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "castle_type": "palace",
+    "check_date": "2025-02-16",
+    "description": "Па некаторых звестках, палац быў пабудаваны яшчэ ў апошняй чвэрці XVII ст. на месцы драўлянага замка Астрожскіх, а ў 1751 г. быў перабудаваны ў стылі ракако. Цяпер зачынены.",
+    "description:be": "Па некаторых звестках, палац быў пабудаваны яшчэ ў апошняй чвэрці XVII ст. на месцы драўлянага замка Астрожскіх, а ў 1751 г. быў перабудаваны ў стылі ракако. Цяпер зачынены.",
+    "description:ru": "По некоторым данным, дворец был построен ещё в последней четверти XVII в. на месте деревянного замка Острожских, а в 1751 г. был перестроен в стиле рококо. Сейчас закрыт.",
+    "historic": "castle",
+    "int_name": "Palac Radzivilaŭ",
+    "name": "Палац Радзівілаў",
+    "name:be": "Палац Радзівілаў",
+    "name:en": "Radziwiłł Palace",
+    "name:lt": "Radvilų rūmai",
+    "name:pl": "Pałac Radziwiłłów",
+    "name:ru": "Дворец Радзивиллов",
+    "source": "Федорук А.Т. «Старинные усадьбы Гродненщины»;Aftanazy R. «Dzieje rezydencji na dawnych kresach Rzeczypospolitej. Cz.I Wielkie Księstwo Litewskie. T.2 Województwa brzesko-litewskie nowogródzkie»",
+    "source_ref": "https://globustut.by/dyatlovo/index.htm#palace",
+    "start_date": "late C17;1751",
+    "tourism": "attraction",
+    "wikidata": "Q18907658",
+    "wikipedia": "be:Палац Радзівілаў (Дзятлава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.396639,
+     53.462014
+    ]
+   },
+   "id": "way/278228458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288325608",
+    "architect": "Тадэвуш Раствароўскі",
+    "architect:wikidata": "Q2646591",
+    "architect:wikipedia": "be:Тадэвуш Раствароўскі",
+    "building": "yes",
+    "building:architecture": "neo-baroque",
+    "building:colour": "#E96B39",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "brick",
+    "castle_type": "stately",
+    "check_date": "2026-02-20",
+    "description": "Палац Ваньковічаў быў пабудаваны ў 1906 г. (па іншых дадзеных, каля 1910 г.) у стылі неа-барока. Складаўся з 3х карпусоў: сярэдняга аднапавярховага і двух бакавых двухпавярховых. Пры перабудове за савецкім часам сярэдняму корпусу надбудавалі другі паверх.",
+    "description:be": "Палац Ваньковічаў быў пабудаваны ў 1906 г. (па іншых дадзеных, каля 1910 г.) у стылі неа-барока. Складаўся з 3х карпусоў: сярэдняга аднапавярховага і двух бакавых двухпавярховых. Пры перабудове за савецкім часам сярэдняму корпусу надбудавалі другі паверх.",
+    "description:ru": "Дворец Ваньковичей был построен в 1906 г. (по другим данным, около 1910 г.) в стиле нео-барокко. Состоял из 3х корпусов: среднего одноэтажного и двух боковых двухэтажных. При перестройке в советское время среднему корпусу надстроили второй этаж.",
+    "historic": "castle",
+    "int_name": "Palac Vańkovičaŭ",
+    "name": "Палац Ваньковічаў",
+    "name:be": "Палац Ваньковічаў",
+    "name:pl": "Pałac Wańkowiczów",
+    "name:ru": "Дворец Ваньковичей",
+    "ruins": "yes",
+    "source_ref": "https://globustut.by/rudakov/index.htm#mhouse",
+    "start_date": "1906..1910",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.0638795,
+     51.8047285
+    ]
+   },
+   "id": "way/288325608"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/29125034",
+    "addr:city": "Гродна",
+    "addr:housenumber": "20",
+    "addr:street": "Замкавая вуліца",
+    "building": "public",
+    "building:architecture": "neoclassicism",
+    "building:colour": "white",
+    "building:levels": "4",
+    "castle_type": "stately",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/abY1GFAHqnHtMA1h6",
+    "int_name": "Novy Zamak",
+    "name": "Новы замак",
+    "name:be": "Новы замак",
+    "name:de": "Neues Schloss",
+    "name:en": "New Castle",
+    "name:pl": "Nowy Zamek",
+    "name:ru": "Новый замок",
+    "opening_hours": "Tu-Su 10:00-18:00",
+    "operator": "Гродзенскi дзяржаўны гісторыка-археалагічны музей",
+    "roof:colour": "gray",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "start_date": "1752",
+    "tourism": "attraction",
+    "website": "https://museum-grodno.by/",
+    "wikidata": "Q268433",
+    "wikipedia": "be:Новы замак (Гродна)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8251245,
+     53.676315
+    ]
+   },
+   "id": "way/29125034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293261050",
+    "access": "yes",
+    "addr:city": "Красны Бераг",
+    "addr:housenumber": "14",
+    "addr:street": "вуліца Леаніда Ісаева",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Сядзіба Козелаў-Паклеўскіх",
+    "name:be": "Сядзіба Козелаў-Паклеўскіх",
+    "name:en": "Koziel-Paklieŭski manor",
+    "name:ru": "Усадьба Козел-Поклевских",
+    "start_date": "1893",
+    "wikidata": "Q13031873",
+    "wikipedia": "be:Палацава-паркавы комплекс Козелаў-Паклеўскіх (Красны Бераг)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.784123,
+     52.9654105
+    ]
+   },
+   "id": "way/293261050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301653858",
+    "access": "private",
+    "building": "yes",
+    "building:colour": "white",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "check_date": "2025-08-17",
+    "description": "Палац, відаць, быў пабудаваны адначасова з комплексам у ~кан. XVIII ст. альбо па-/перабудаваны ўжо ў XIX ст. Навіцкімі. Рэканструяваны ў 1901 г. Разбураны ў 2СВ. Быў адноўлены ў 1950х пад санаторый. Зараз закалочаны, паўзакінуты. Столі часткова разбураныя",
+    "description:be": "Палац, відаць, быў пабудаваны адначасова з комплексам у ~кан. XVIII ст. альбо па-/перабудаваны ўжо ў XIX ст. Навіцкімі. Рэканструяваны ў 1901 г. Разбураны ў 2СВ. Быў адноўлены ў 1950х пад санаторый. Зараз закалочаны, паўзакінуты. Столі часткова разбураныя",
+    "description:ru": "Дворец, видимо, был построен одновременно с комплексом в ~кон. XVIII в. либо же по-/перестроен уже в XIX в. Новицкими. Реконструировался в 1901 г. Разрушен в 2МВ. Отстроен в 1950х под санаторий. Сейчас заколочен, полузаброшен. Потолки частично разрушены",
+    "disused": "yes",
+    "historic": "castle",
+    "int_name": "Palac Navickich",
+    "name": "Палац Навіцкіх",
+    "name:be": "Палац Навіцкіх",
+    "name:pl": "Pałac Nowickich",
+    "name:ru": "Дворец Новицких",
+    "source_ref": "https://globustut.by/sovejki_ly/index.htm#mhouse",
+    "start_date": "late C18..C19;1901;1950s",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.41165,
+     52.9169095
+    ]
+   },
+   "id": "way/301653858"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/347915714",
+    "access": "yes",
+    "building": "yes",
+    "building:architecture": "classicism",
+    "castle_type": "stately",
+    "end_date": "1914",
+    "historic": "ruins",
+    "int_name": "Ruiny palaca Hiĺzienaŭ i Šadurskich",
+    "name": "Руіны палаца Гільзенаў і Шадурскіх",
+    "name:be": "Руіны палаца Гільзенаў і Шадурскіх",
+    "name:en": "Ruins of the Gilzen and Shadursky Palace",
+    "name:ru": "Руины дворца Гильзенов и Шадурских",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/osveya/index.htm#palace",
+    "start_date": "1782",
+    "tourism": "attraction",
+    "wikidata": "Q17043470",
+    "wikipedia": "be:Асвейская сядзіба"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.118102,
+     56.014171
+    ]
+   },
+   "id": "way/347915714"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/370853847",
+    "access": "yes",
+    "alt_name:be": "Замак Хадкевічаў і Сапегаў у Быхаве",
+    "alt_name:ru": "Замок Ходкевичей и Сапег в Быхове",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "image": "https://img.tourister.ru/files/2/3/8/0/1/3/7/7/original.jpg;https://vetliva.ru/upload/adwex.minified/webp/5c9/90/5c904b72aa4d237432fe30e58c10ba9f.webp",
+    "name": "Быхаўскі замак",
+    "name:be": "Быхаўскі замак",
+    "name:en": "Bychaŭ castle",
+    "name:ru": "Быховский замок",
+    "ruins": "yes",
+    "start_date": "1560",
+    "tourism": "attraction",
+    "website": "https://bykhov.gov.by/region/istoricheskie-ob-ekty/itemlist/category/677-zamok",
+    "wikidata": "Q3920389",
+    "wikipedia": "be:Быхаўскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.2588925,
+     53.518027
+    ]
+   },
+   "id": "way/370853847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/371899758",
+    "access": "permit",
+    "architect": "Пётр Нонхарт",
+    "architect:wikipedia": "be:Пётр Нонхарт",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "int_name": "Dom-krepasć Nonchartaŭ",
+    "name": "Дом-крэпасць Нонхартаў",
+    "name:be": "Дом-крэпасць Нонхартаў",
+    "name:en": "Fortified manor house of Nonhart family",
+    "name:et": "Hajciuniški mõis",
+    "name:lt": "Nonhartų gynybinis dvaras",
+    "name:pl": "Dwór obronny (zamek) Nonhartów",
+    "name:ru": "Дом-крепость Нонхартов",
+    "source_ref": "https://globustut.by/gajtyunish/index.htm#housecastle",
+    "start_date": "1613",
+    "tourism": "attraction",
+    "wikidata": "Q13030661",
+    "wikipedia": "be:Дом-крэпасць Нонхартаў"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4332725,
+     54.2508885
+    ]
+   },
+   "id": "way/371899758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/374529089",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "ruins",
+    "int_name": "Siadziba Chaminskich (1881-1893)",
+    "name": "Сядзіба Хамінскіх (1881-1893)",
+    "name:be": "Сядзіба Хамінскіх (1881-1893)",
+    "name:pl": "Dwór Chamińskich (1881-1893)",
+    "name:ru": "Усадебный дом Хоминских (1881-1893)",
+    "ruins": "castle",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3644175,
+     54.947803
+    ]
+   },
+   "id": "way/374529089"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/380937389",
+    "historic": "castle",
+    "name": "Кляштар Святога Крыжа (1648-1689)",
+    "name:be": "Кляштар Святога Крыжа (1648-1689)",
+    "name:ru": "Монастырь картузианцев (1648-1689)",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9595205,
+     52.5332025
+    ]
+   },
+   "id": "way/380937389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/381722740",
+    "castle_type": "manor",
+    "historic": "ruins",
+    "int_name": "Siadzibny dom (ruiny)",
+    "name": "Сядзібны дом (руіны)",
+    "name:be": "Сядзібны дом (руіны)",
+    "name:pl": "Dwór (ruiny)",
+    "name:ru": "Усадебный дом (руины)",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/deshkovich/index.htm#mhouse",
+    "start_date": "~C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.03096,
+     53.1355535
+    ]
+   },
+   "id": "way/381722740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/381726199",
+    "amenity": "place_of_worship",
+    "building": "church",
+    "building:architecture": "gothic",
+    "building:colour": "#E96B39",
+    "building:material": "brick",
+    "castle_type": "fortified_church",
+    "contact:phone": "+375 29 7679998",
+    "contact:website": "https://orthos.org/eparhiya/blagochiniya-i-hramy/zelvenskoe/synkovichi",
+    "denomination": "russian_orthodox",
+    "historic": "church",
+    "int_name": "Carkva Sviatoha Archaniola Michala",
+    "material": "brick",
+    "name": "Царква Святога Арханёла Міхала",
+    "name:be": "Царква Святога Арханёла Міхала",
+    "name:de": "Kirche des Erzengels Michael",
+    "name:en": "Church of St. Michael",
+    "name:lt": "Šv. arkangelo Mykolo cerkvė",
+    "name:pl": "Cerkiew św. Michała Archanioła w Synkowiczach",
+    "name:ru": "Церковь Святого Архангела Михаила",
+    "name:uk": "Церква Святого Михаїла Архангела",
+    "religion": "christian",
+    "source_ref": "https://globustut.by/synkovichi/index.htm#church",
+    "start_date": "1407",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q2657165",
+    "wikipedia": "be:Свята-Міхайлаўская царква (Сынкавічы)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.157569,
+     53.1230535
+    ]
+   },
+   "id": "way/381726199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/381959943",
+    "addr:housenumber": "7",
+    "addr:street": "Паркавая вуліца",
+    "building": "house",
+    "building:levels": "3",
+    "castle_type": "stately",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/awWZ1ETmVSVMyXLx9",
+    "int_name": "Palac Bochvicaŭ",
+    "material": "brick",
+    "name": "Палац Бохвіцаў",
+    "name:be": "Палац Бохвіцаў",
+    "name:pl": "Pałac Bochwiców",
+    "name:ru": "Дворец Бохвицей (1906)",
+    "name:uk": "Палац Бохвицей (1906)",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "start_date": "1906",
+    "tourism": "attraction",
+    "url": "https://youtu.be/xrsZSeSu_Js?si=6X8EQgZ14QIMp1xb&t=206",
+    "url:0": "https://youtu.be/MxbkmsHTSnQ?si=1QACkqkMVNDnSAmn",
+    "website": "http://barturizm.by/pamyatniki-i-pamyatnye-mesta/parkovo-usadebnye-kompleksy/88-usadebnyj-kompleks-bokhvitsev-v-pavlinovo",
+    "wikidata": "Q4341420",
+    "wikipedia": "be:Паўлінава (Баранавіцкі раён)",
+    "wikipedia:be": "Паўлінава (Баранавіцкі раён)",
+    "wikipedia:be-tarask": "Паўлінава (Баранавіцкі раён)",
+    "wikipedia:pl": "Paulinowo (rejon baranowicki)",
+    "wikipedia:ru": "Павлиново (Барановичский район)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.816394,
+     53.027641
+    ]
+   },
+   "id": "way/381959943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/381966665",
+    "abandoned": "yes",
+    "building": "yes",
+    "building:architecture": "eclectic;neoclassicism",
+    "building:colour": "lightpink",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "check_date": "2026-08-05",
+    "description": "Сейчас на территории усадьбы располагается школа-интернат. Дворец заброшен, заколочен, разрушается.",
+    "historic": "castle",
+    "int_name": "Palac Katlubajaŭ",
+    "name": "Палац Катлубаяў",
+    "name:be": "Палац Катлубаяў",
+    "name:pl": "Pałac Kotłubajów",
+    "name:ru": "Дворец Котлубаев",
+    "source_ref": "https://globustut.by/yastrembel/index.htm#manor_house",
+    "start_date": "1897",
+    "tourism": "attraction",
+    "wikipedia": "be:Ястрамбельская сядзіба#Палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.959353,
+     53.0312365
+    ]
+   },
+   "id": "way/381966665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/385690368",
+    "abandoned:building": "yes",
+    "access": "no",
+    "architect": "Абрахам Антоні Гену (?)",
+    "building": "yes",
+    "building:architecture": "baroque",
+    "building:colour": "lightgrey",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "check_date": "2025-01-05",
+    "description": "Пабудаваны ў 1750-52 гг. (або ў 1768-69 гг.) Мікалаем Т. Лапацінскім. Гарэў у 1863, 1919 гг. Адбудаваны ў 1906, 1926 гг. З пач. XXI ст. перададзены каталікам, затым пачаў перабудоўвацца ў касцёл. Цяпер закансерваваны і закінуты. Рэстаўрацыя не вядзецца.",
+    "description:be": "Пабудаваны ў 1750-52 гг. (або ў 1768-69 гг.) Мікалаем Т. Лапацінскім. Гарэў у 1863, 1919 гг. Адбудаваны ў 1906, 1926 гг. З пач. XXI ст. перададзены каталікам, затым пачаў перабудоўвацца ў касцёл. Цяпер закансерваваны і закінуты. Рэстаўрацыя не вядзецца.",
+    "description:ru": "Построен в 1750-52 гг. (либо в 1768-69 гг.) Николаем Т. Лопатинским. Горел в 1863, 1919 гг. Отстроен в 1906, 1926 гг. С нач. XXI в. передан католикам, затем начал перестраиваться в костёл. Ныне законсервирован и заброшен. Реставрация не ведётся.",
+    "historic": "castle",
+    "int_name": "Palac Lapacinskich (siar. XVIII st., zakinuty)",
+    "name": "Палац Лапацінскіх (сяр. XVIII ст., закінуты)",
+    "name:be": "Палац Лапацінскіх (сяр. XVIII ст., закінуты)",
+    "name:pl": "Pałac Łopacińskich (poł. XVIII w., opuszczony)",
+    "name:ru": "Дворец Лопатинских (сер. XVIII в., заброшен)",
+    "source": "Aftanazy R. «Dzieje rezydencji na dawnych kresach Rzeczypospolitej. Cz.I Wielkie Księstwo Litewskie. T.4 Województwo Wileńskie»;Rąkowski G. «Kresowe rezydencje. Zamki pałace i dwory na dawnych ziemiach wschodnich II RP. T.1 Województwo wileńskie»",
+    "source_ref": "https://globustut.by/leonpol/index.htm#mhouse",
+    "start_date": "mid C18",
+    "tourism": "attraction",
+    "wikidata": "Q18380348",
+    "wikipedia": "be:Лявонпальская сядзіба"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7805005,
+     55.799885
+    ]
+   },
+   "id": "way/385690368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/40350893",
+    "architect": "Джузэпэ Сака",
+    "architect:wikipedia": "be:Джузэпэ Сака",
+    "building": "yes",
+    "building:architecture": "baroque;classicism",
+    "castle_type": "stately",
+    "historic": "castle",
+    "int_name": "Palac Valovičaŭ",
+    "name": "Палац Валовічаў",
+    "name:be": "Палац Валовічаў",
+    "name:en": "The Wołłowicz palace",
+    "name:lt": "Sviacko dvaras",
+    "name:pl": "Pałac Wołłowiczów",
+    "name:ru": "Дворец Воловичей",
+    "operator": "ОАО «Санаторий «Озерный»",
+    "source_ref": "https://globustut.by/svyatsk/index.htm#palace",
+    "start_date": "1779",
+    "tourism": "attraction",
+    "wikidata": "Q15732561",
+    "wikipedia": "be:Палацава-паркавы комплекс Валовічаў (Свяцк)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6611215,
+     53.7972525
+    ]
+   },
+   "id": "way/40350893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/461537765",
+    "building": "yes",
+    "building:architecture": "classicism",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "historic": "castle",
+    "int_name": "Palac Slatvinskich",
+    "name": "Палац Слатвінскіх",
+    "name:be": "Палац Слатвінскіх",
+    "name:pl": "Pałac Słotwińskich",
+    "name:ru": "Дворец Слотвинских",
+    "ruins": "yes",
+    "source_ref": "https://globustut.by/rovanichi/index.htm#palace",
+    "start_date": "1859",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6153285,
+     53.8844035
+    ]
+   },
+   "id": "way/461537765"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/491666659",
+    "building": "ruins",
+    "castle_type": "manor",
+    "description": "Усадебный дом представляет собой руины цокольного и остатки стен первого этажа.",
+    "historic": "ruins",
+    "int_name": "Siadzibny dom (ruiny)",
+    "name": "Сядзібны дом (руіны)",
+    "name:be": "Сядзібны дом (руіны)",
+    "name:ru": "Усадебный дом (руины)",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/ivenec/index.htm#manor_house",
+    "start_date": "early C20",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.734855,
+     53.884771
+    ]
+   },
+   "id": "way/491666659"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494786333",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Мазырскі замак",
+    "name:be": "Мазырскі замак",
+    "name:ru": "Мозырский замок"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2687675,
+     52.0480565
+    ]
+   },
+   "id": "way/494786333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/508960306",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Апорны пункт № 8 Гродзенскай крэпасці",
+    "name:be": "Апорны пункт № 8 Гродзенскай крэпасці",
+    "name:en": "Stronghold № 8 of Hrodna Fortress",
+    "name:ru": "Опорный пункт № 8 Гродненской крепости",
+    "ruins": "yes",
+    "website": "http://fortressgrodno.by/index.php?id=108"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.658246,
+     53.6244365
+    ]
+   },
+   "id": "way/508960306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/55689231",
+    "building": "yes",
+    "building:material": "brick",
+    "castle_type": "defensive",
+    "description": "31-метровая оборонно-сторожевая башня была построена между 1276 и 1288 годами «градорубом» Олексой по приказу владимиро-волынского князя Владимира Васильковича. Специалисты называют подобные сооружения донжонами – в Беларуси когда-то такие башни стояли в",
+    "height": "29.4",
+    "historic": "yes",
+    "image": "https://photos.app.goo.gl/DsTWXAVPmkJG2k2Q6",
+    "man_made": "tower",
+    "mapillary": "139726155364924",
+    "name": "Камянецкая вежа",
+    "name:be": "Камянецкая вежа",
+    "name:en": "Tower of Kamyanyets",
+    "name:pl": "Baszta Kamieniecka",
+    "name:ru": "Каменецкая башня",
+    "name:uk": "Кам'янецька вежа",
+    "roof:colour": "#ffdead",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "website": "http://belayavezha.kamenets.by/",
+    "wikidata": "Q1710170",
+    "wikipedia": "be:Камянецкая вежа"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8194575,
+     52.4047605
+    ]
+   },
+   "id": "way/55689231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/592594546",
+    "addr:housenumber": "7А",
+    "addr:street": "Паркавая вуліца",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "manor",
+    "int_name": "Flihieĺ",
+    "name": "Флігель",
+    "name:be": "Флігель",
+    "name:pl": "Skrzydło",
+    "name:ru": "Флигель"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8172895,
+     53.02709
+    ]
+   },
+   "id": "way/592594546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/593807768",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "ruins": "yes",
+    "source_ref": "https://globustut.by/murovana/index.htm#mhouse",
+    "start_date": "~mid C18;mid C19..late C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.9007765,
+     53.292546
+    ]
+   },
+   "id": "way/593807768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/596936627",
+    "access": "yes",
+    "addr:housenumber": "1А",
+    "addr:street": "Кастрычніцкая плошча",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Bycha%C5%AD._%D0%91%D1%8B%D1%85%D0%B0%D1%9E_%282007%29.jpg",
+    "ruins": "castle",
+    "start_date": "1560",
+    "website": "https://bykhov.gov.by/region/istoricheskie-ob-ekty/itemlist/category/677-zamok"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.259158,
+     53.5180675
+    ]
+   },
+   "id": "way/596936627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/598785443",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.500915,
+     54.2403525
+    ]
+   },
+   "id": "way/598785443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/599897374",
+    "building": "ruins",
+    "castle_type": "palace",
+    "demolished": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.1637815,
+     53.089534
+    ]
+   },
+   "id": "way/599897374"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/64742559",
+    "addr:city": "Гомель",
+    "addr:housenumber": "4",
+    "addr:street": "плошча Леніна",
+    "building": "yes",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Палац Румянцавых і Паскевічаў",
+    "name:be": "Палац Румянцавых і Паскевічаў",
+    "name:de": "Palast Rumjanzew und Paskevich",
+    "name:en": "Rumyantsev-Paskevich Palace",
+    "name:ru": "Дворец Румянцевых и Паскевичей",
+    "start_date": "1796",
+    "wikidata": "Q2384554",
+    "wikipedia": "be:Палац Румянцавых — Паскевічаў"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.016787,
+     52.422264
+    ]
+   },
+   "id": "way/64742559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/704880446",
+    "access": "unknown",
+    "castle_type": "stately",
+    "check_date": "2024-02-27",
+    "description": "Як мяркуецца, пабудаваны Андрэем Снядэцкім пасля 1858 г., з цэглы. Часткова захаваліся скляпеністыя падвалы.",
+    "description:be": "Як мяркуецца, пабудаваны Андрэем Снядэцкім пасля 1858 г., з цэглы. Часткова захаваліся скляпеністыя падвалы.",
+    "description:ru": "Предположительно построен Андреем Снядецким после 1858 г., из кирпича. Частично сохранились сводчатые подвалы.",
+    "historic": "ruins",
+    "int_name": "Palac (ruiny)",
+    "name": "Палац (руіны)",
+    "name:be": "Палац (руіны)",
+    "name:lt": "Rūmai (griuvėsiai)",
+    "name:pl": "Pałac (ruiny)",
+    "name:ru": "Дворец (руины)",
+    "ruins": "castle",
+    "source": "Федорук А.Т. «Старинные усадьбы Гродненщины»",
+    "source_ref": "https://globustut.by/rovnoe_pol/index.htm",
+    "start_date": "~mid C19",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.769267,
+     54.5034865
+    ]
+   },
+   "id": "way/704880446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/718817183",
+    "access": "private",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Новы палац",
+    "name:be": "Новы палац",
+    "name:en": "New palace",
+    "name:ru": "Новый дворец",
+    "roof:shape": "hipped",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.0168425,
+     53.750181
+    ]
+   },
+   "id": "way/718817183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/752240015",
+    "building": "yes",
+    "castle_type": "manor",
+    "description": "В мае 2014 г. деревянная часть усадебного дома сгорела.",
+    "historic": "ruins",
+    "int_name": "Ruiny siadzibnaha domu",
+    "name": "Руіны сядзібнага дому",
+    "name:be": "Руіны сядзібнага дому",
+    "name:ru": "Руины усадебного дома",
+    "ruins": "castle",
+    "source_ref": "https://globustut.by/cherepovsc/index.htm#mhouse",
+    "start_date": "1890",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.4298785,
+     55.158457
+    ]
+   },
+   "id": "way/752240015"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860357498",
+    "access": "private",
+    "architect": "Леанард Марконі (?)",
+    "building": "yes",
+    "building:architecture": "neoclassicism",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "castle_type": "stately",
+    "description": "Палац графа Умястоўскага — зменшаная копія Лазенкаўскага палаца ў Варшаве. 18 траўня 2012 года ў палацы здарыўся пажар. Цяпер рэстаўруецца.",
+    "description:be": "Палац графа Умястоўскага — зменшаная копія Лазенкаўскага палаца ў Варшаве. 18 траўня 2012 года ў палацы здарыўся пажар. Цяпер рэстаўруецца.",
+    "description:ru": "Дворец графа Уместовского — уменьшенная копия Лазенковского дворца в Варшаве. 18 мая 2012 года во дворце случился пожар. Сейчас реставрируется.",
+    "height": "0.1",
+    "historic": "castle",
+    "int_name": "Palac Umiastoŭskich (da 1877 h.)",
+    "name": "Палац Умястоўскіх (да 1877 г.)",
+    "name:be": "Палац Умястоўскіх (да 1877 г.)",
+    "name:en": "Umiastowski palace (before y. 1877)",
+    "name:lt": "Umiastovskio rūmai (iki 1877 m.)",
+    "name:pl": "Pałac Umiastowskich (do 1877 r.)",
+    "name:ru": "Дворец Уместовских (до 1877 г.)",
+    "source": "Aftanazy R. «Dzieje rezydencji na dawnych kresach Rzeczypospolitej. Cz.I Wielkie Księstwo Litewskie. T.4 Województwo Wileńskie»;Федорук А.Т. «Старинные усадьбы Гродненщины»",
+    "source:addr": "mapa.um.warszawa.pl",
+    "source:geometry": "geoportal.gov.pl:ortofoto",
+    "source_ref": "https://globustut.by/zhemyslavl/index.htm#manor_palace",
+    "start_date": "1870..1877",
+    "tourism": "attraction",
+    "wikipedia": "be:Жамыслаўская сядзіба#Палац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7653965,
+     54.1323775
+    ]
+   },
+   "id": "way/860357498"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/90674997",
+    "building": "gatehouse",
+    "building:levels": "1",
+    "castle_type": "fortress",
+    "height": "7",
+    "historic": "fortress_gate",
+    "location": "underground",
+    "material": "brick",
+    "name": "Паўднёвая (Мікалаеўская) брама",
+    "name:be": "Паўднёвая (Мікалаеўская) брама",
+    "name:ru": "Южные (Николаевские) ворота",
+    "roof:material": "earth",
+    "ruins": "yes",
+    "url": "https://brestcity.com/blog/yuzhnye-vorota-kreposti"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.65915,
+     52.0772745
+    ]
+   },
+   "id": "way/90674997"
+  }
+ ]
+}

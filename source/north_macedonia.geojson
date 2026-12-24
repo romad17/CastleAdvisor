@@ -1,0 +1,402 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:30Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10173766195",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "name": "Viničko Kale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.502757,
+     41.87681
+    ]
+   },
+   "id": "node/10173766195"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1999950887",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.249121,
+     41.405622
+    ]
+   },
+   "id": "node/1999950887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5932385385",
+    "addr:housenumber": "292 А",
+    "addr:postcode": "1000",
+    "addr:street": "Христо Татарчев",
+    "email": "aleksglavinov@gmail.com",
+    "historic": "castle",
+    "name": "Резиденцијата Главинов",
+    "name:en": "Residence Glavinov",
+    "name:mk": "Резиденција Главинов",
+    "opening_hours": "24/7",
+    "phone": "+38970403406"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.442219,
+     41.958616
+    ]
+   },
+   "id": "node/5932385385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6620184",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "landuse": "meadow",
+    "name": "Маркови Кули",
+    "name:en": "Marko's Towers",
+    "name:mk": "Маркови Кули",
+    "ruins": "wall",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1283784",
+    "wikipedia": "en:Markovi Kuli"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.538501,
+     41.361658
+    ]
+   },
+   "id": "relation/6620184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1109661815",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "ancient_roman",
+    "name": "Viničko Kale",
+    "ruins": "castle",
+    "wikidata": "Q3078451",
+    "wikipedia": "en:Viničko Kale"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.5026475,
+     41.877182
+    ]
+   },
+   "id": "way/1109661815"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1127758201",
+    "access": "unknown",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Битолска Тврдина",
+    "name:en": "Fortress of Bitola",
+    "name:mk": "Битолска Тврдина",
+    "wikidata": "Q3078416",
+    "wikipedia": "mk:Битолска тврдина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3312765,
+     41.0155655
+    ]
+   },
+   "id": "way/1127758201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303719327",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Маркови Кули",
+    "name:en": "Marko's Towers",
+    "name:mk": "Маркови Кули",
+    "wikidata": "Q15726665",
+    "wikipedia": "mk:Маркови Кули (Летевци)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6992335,
+     41.8381735
+    ]
+   },
+   "id": "way/1303719327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1312594768",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Свети Град",
+    "name:en": "Sveti Grad",
+    "name:mk": "Свети Град",
+    "wikidata": "Q12906904",
+    "wikipedia": "mk:Кале (Коџаџик)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.593299,
+     41.448175
+    ]
+   },
+   "id": "way/1312594768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1323655403",
+    "access": "yes",
+    "alt_name": "Луковица",
+    "alt_name:mk": "Lukovica",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "ele": "523",
+    "historic": "archaeological_site",
+    "historic:civilization": "ancient_roman",
+    "int_name": "Kalata",
+    "name": "Калата",
+    "name:en": "Kalata",
+    "name:mk": "Калата",
+    "source": "survey",
+    "source:ele": "https://ossp.katastar.gov.mk/OSSP/",
+    "source:type": "http://www.promacedonia.org/im3/im_delchevo.htm",
+    "start_date": "3rd century",
+    "wikidata": "Q43276459",
+    "wikipedia": "mk:Калата"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.590904,
+     41.9865455
+    ]
+   },
+   "id": "way/1323655403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1558101510",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "wikidata": "Q20567156",
+    "wikipedia": "mk:Велешка тврдина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.7894,
+     41.7012765
+    ]
+   },
+   "id": "way/1558101510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562527600",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "wikidata": "Q1262367"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432094,
+     42.00108
+    ]
+   },
+   "id": "way/1562527600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172158102",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "wikidata": "Q1262367"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433874,
+     42.000941
+    ]
+   },
+   "id": "way/172158102"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194640359",
+    "barrier": "city_wall",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.79732,
+     40.9965935
+    ]
+   },
+   "id": "way/194640359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33100249",
+    "historic": "castle",
+    "int_name": "Tetovsko Kale",
+    "name": "Тетовско Кале",
+    "name:en": "Tetovo Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.960082,
+     42.0193825
+    ]
+   },
+   "id": "way/33100249"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/34093752",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Samuilova tvrdina",
+    "name": "Самуилова тврдина",
+    "name:en": "Samuil's Fortress",
+    "name:it": "Fortezza di Samuele",
+    "name:pl": "Twierdza Samuela",
+    "opening_hours": "Tu-Su 09:00-15:00",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q1283801",
+    "wikimedia_commons": "Category:Samuil's Fortress, Ohrid",
+    "wikipedia": "mk:Самуилова тврдина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7910895,
+     41.1152415
+    ]
+   },
+   "id": "way/34093752"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/34321902",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433581,
+     42.0001395
+    ]
+   },
+   "id": "way/34321902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/474873958",
+    "alt_name": "Тврдина Кале",
+    "alt_name:mk": "Скопска тврдина",
+    "alt_name:sr": "Скопска тврђава",
+    "area": "yes",
+    "fee": "no",
+    "historic": "castle",
+    "int_name": "Skopsko Kale",
+    "name": "Скопско кале",
+    "name:en": "Skopje Fortress",
+    "name:it": "Fortezza di Kale",
+    "name:ru": "Крепость Скопье",
+    "name:sq": "Kalaja e Shkupit",
+    "name:sr": "Скопско кале",
+    "name:tr": "Üsküp Kalesi",
+    "opening_hours": "07:00-18:00",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1262367",
+    "wikimedia_commons": "Category:Skopje Fortress",
+    "wikipedia": "mk:Скопско Кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4335245,
+     42.0008135
+    ]
+   },
+   "id": "way/474873958"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/899461223",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Марков Ѕид",
+    "name:en": "Marko's Wall",
+    "wikidata": "Q123035162",
+    "wikipedia": "mk:Марков Ѕид (Прилепец)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5896205,
+     41.29937
+    ]
+   },
+   "id": "way/899461223"
+  }
+ ]
+}

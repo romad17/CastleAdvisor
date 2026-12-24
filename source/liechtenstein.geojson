@@ -1,0 +1,167 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:24:21Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1252853",
+    "access": "private",
+    "addr:city": "Vaduz",
+    "addr:country": "LI",
+    "addr:housename": "Schloss Vaduz",
+    "addr:housenumber": "150",
+    "addr:postcode": "9490",
+    "addr:street": "Fürst-Franz-Josef-Strasse",
+    "building": "yes",
+    "castle_type": "stately",
+    "description:en": "Palace and official residence of the Prince of Liechtenstein. Source: Wikipedia",
+    "description:fr": "Palais et résidence officielle du Prince de Liechtenstein.",
+    "ele": "570",
+    "height": "30",
+    "heritage": "yes",
+    "heritage:ref": "5512.0065",
+    "heritage:since": "1952-09-30",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "image": "https://photos.app.goo.gl/hZ2CaeWS6WeJoHq77",
+    "name": "Schloss Vaduz",
+    "name:de": "Schloss Vaduz",
+    "name:en": "Vaduz Castle",
+    "name:fr": "Château de Vaduz",
+    "name:uk": "Замок Вадуц",
+    "name:zh": "瓦杜茨城堡",
+    "old_name": "Hohenliechtenstein",
+    "source": "GeoImage.at",
+    "type": "multipolygon",
+    "wikidata": "Q694782",
+    "wikipedia": "de:Schloss Vaduz"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.524346,
+     47.139572
+    ]
+   },
+   "id": "relation/1252853"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220957383",
+    "alt_name": "Wildschloss",
+    "alt_name:de": "Wildschloss",
+    "alt_name:uk": "Вільдшлосс",
+    "castle_type": "defensive",
+    "ele": "864",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Ruine Schalun",
+    "name:de": "Ruine Schalun",
+    "name:uk": "Замок Шалун",
+    "ruins": "yes",
+    "wikidata": "Q2175416",
+    "wikimedia_commons": "Category:Burgruine Schalun",
+    "wikipedia": "de:Ruine Schalun"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5335625,
+     47.150905
+    ]
+   },
+   "id": "way/220957383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/39003399",
+    "alt_name": "Obere Burg Schellenberg;Hinterschloss",
+    "alt_name:de": "Obere Burg Schellenbergl;Hinterschloss",
+    "alt_name:uk": "Обере Бург Шеллєнберґ",
+    "castle_type": "defensive",
+    "ele": "664",
+    "historic": "castle",
+    "name": "Ruine Neu-Schellenberg",
+    "name:de": "Ruine Neu-Schellenberg",
+    "name:uk": "Руїни Ной-Шеллєнберґ",
+    "ruins": "yes",
+    "wikidata": "Q7074727",
+    "wikimedia_commons": "Category:Obere Burg Castle, Schellenberg, Liechtenstein",
+    "wikipedia": "de:Ruine Neu-Schellenberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.554133,
+     47.2327875
+    ]
+   },
+   "id": "way/39003399"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/437733962",
+    "addr:city": "Balzers",
+    "addr:country": "LI",
+    "addr:housenumber": "5",
+    "addr:postcode": "9496",
+    "addr:street": "Burgweg",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Burg Gutenberg",
+    "name:de": "Burg Gutenberg",
+    "name:fr": "Château de Gutenberg",
+    "name:uk": "Замок Гутенберг",
+    "opening_hours": "May 01-Oct 31: Su 10:00-17:00",
+    "website": "https://www.burg-gutenberg.li/",
+    "wikidata": "Q1012141",
+    "wikimedia_commons": "Category:Burg Gutenberg",
+    "wikipedia": "de:Burg Gutenberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.500446,
+     47.065626
+    ]
+   },
+   "id": "way/437733962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/62033426",
+    "alt_name": "Untere Burg Schellenberg",
+    "alt_name:de": "Untere Burg Schellenberg",
+    "alt_name:uk": "У́нтере Бурґ",
+    "barrier": "wall",
+    "castle_type": "defensive",
+    "ele": "590",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Ruine Alt-Schellenberg",
+    "name:de": "Ruine Alt-Schellenberg",
+    "name:uk": "Замок Альт-Шеллєнберґ",
+    "ruins": "yes",
+    "wikidata": "Q7897579",
+    "wikipedia": "de:Ruine Alt-Schellenberg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.5424705,
+     47.233209
+    ]
+   },
+   "id": "way/62033426"
+  }
+ ]
+}

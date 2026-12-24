@@ -1,0 +1,47 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:03Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/393226",
+    "building": "castle",
+    "castle_type": "palace",
+    "charge": "10€",
+    "email": "visites@palais.mc",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Palais princier de Monaco",
+    "name:de": "Fürstenpalast in Monaco",
+    "name:en": "Prince's Palace of Monaco",
+    "name:es": "Palacio del Príncipe de Mónaco",
+    "name:fr": "Palais princier de Monaco",
+    "name:id": "Istana Pangeran Monako",
+    "name:it": "Palazzo dei Principi di Monaco",
+    "name:pt": "Palácio do Príncipe do Mónaco",
+    "name:ru": "Княжеский дворец Монако",
+    "name:zh": "摩納哥親王宮",
+    "opening_hours": "10:00-18:00; Jul,Aug 10:00-19:00; Oct 17-Mar 25 off",
+    "phone": "+377 93 25 18 31",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.palais.mc/",
+    "wheelchair": "limited",
+    "wikidata": "Q1164788",
+    "wikimedia_commons": "Category:Princely Palace of Monaco",
+    "wikipedia": "en:Prince's Palace of Monaco"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.42015,
+     43.7312785
+    ]
+   },
+   "id": "relation/393226"
+  }
+ ]
+}

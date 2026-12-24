@@ -1,0 +1,2831 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:55Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10017660863",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Orlac",
+    "name:sr": "Орлац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.847374,
+     44.015572
+    ]
+   },
+   "id": "node/10017660863"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10264425780",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Marojevića gradina",
+    "name:sr": "Маројевића градина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.907777,
+     43.973153
+    ]
+   },
+   "id": "node/10264425780"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10874833829",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Hodidjed",
+    "name:sr": "Ходидјед"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.50039,
+     43.857781
+    ]
+   },
+   "id": "node/10874833829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1097108038",
+    "castle_type": "fortress",
+    "ele": "891",
+    "historic": "castle",
+    "name": "Kom",
+    "name:sr": "Ком",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.089349,
+     43.541726
+    ]
+   },
+   "id": "node/1097108038"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11081379998",
+    "castle_type": "fortress",
+    "defensive_works": "outer baily",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731398,
+     43.135363
+    ]
+   },
+   "id": "node/11081379998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11081768417",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Toričan fortress",
+    "name:sh": "Toričan",
+    "name:sr": "Торичан",
+    "ruins": "yes",
+    "type": "site",
+    "wikidata": "Q97241989",
+    "wikipedia": "en:Toričan fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.536243,
+     44.242909
+    ]
+   },
+   "id": "node/11081768417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11459436952",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Koštun"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.018601,
+     43.146773
+    ]
+   },
+   "id": "node/11459436952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12417039268",
+    "alt_name": "Hadžibegov grad;Tvrđava Hutovo",
+    "alt_name:en": "Hadžibeg's town",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "kons:decision_number": "05.1-35-63/04",
+    "kons:inscription_date": "5 May 2004",
+    "name": "Hutovski grad",
+    "name:en": "Hutovo Fortress",
+    "name:sh": "Hutovski grad",
+    "official_name": "Hutovo's town (Hajjibeg town), the historic site",
+    "ref:kons": "2417",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q19951033",
+    "wikipedia": "bs:Hutovo (tvrđava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80333,
+     42.950929
+    ]
+   },
+   "id": "node/12417039268"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12791022749",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gradac na Ilinjači",
+    "wikidata": "Q31365065",
+    "wikipedia": "bs:Gradac (Gornji Kotorac)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.352096,
+     43.803774
+    ]
+   },
+   "id": "node/12791022749"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12831813900",
+    "alt_name": "Stari grad Jezerski",
+    "historic": "castle",
+    "name": "Tvrđava Jezerski",
+    "wikidata": "Q31365435",
+    "wikipedia": "bs:Tvrđava Jezerski"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.098408,
+     44.979148
+    ]
+   },
+   "id": "node/12831813900"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13119518394",
+    "description": "Patrik's and Nancy's Latta castle",
+    "historic": "castle",
+    "loc_name": "Latta Castle",
+    "name": "Castello di Maria",
+    "name:cs": "Hrad Patrika a Nancy",
+    "name:en": "Castle of Nancy and Patrick",
+    "opening_hours": "Mo-Sa 09:00-15:00",
+    "wikidata": "Q139819194",
+    "wikimedia_commons": "Category:Latta Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.682342,
+     43.178125
+    ]
+   },
+   "id": "node/13119518394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13302946654",
+    "access": "private",
+    "addr:place": "Старо Слано",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Zamak Resulbegovića",
+    "name:bs": "Zamak Resulbegovića",
+    "name:en": "Resulbegovic's castle",
+    "name:hr": "Zamak Resulbegovića",
+    "name:sr": "Замак Ресулбеговића",
+    "name:sr-Latn": "Zamak Resulbegovića",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.235669,
+     42.759563
+    ]
+   },
+   "id": "node/13302946654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1497187894",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Veletin",
+    "name:sr": "Велетин",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.264581,
+     43.488892
+    ]
+   },
+   "id": "node/1497187894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1784688639",
+    "alt_name": "Turska kula",
+    "historic": "castle",
+    "name": "Lečićka kula",
+    "name:sr": "Лечићка кула"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.268706,
+     43.735935
+    ]
+   },
+   "id": "node/1784688639"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2024710334",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Franjevački dvor",
+    "name:sr": "Фрањевачки двор"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.697736,
+     43.227552
+    ]
+   },
+   "id": "node/2024710334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5244649154",
+    "building": "ruins",
+    "building:condition": "completely_ruinous",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Dvorac obitelji Maglašević",
+    "name:sr": "Дворац породице Маглашевић",
+    "source": "https://www.facebook.com/gradovrh/photos/a.371979432877919.87835.361417587267437/634694116606448/?type=3&theater"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.698594,
+     44.557545
+    ]
+   },
+   "id": "node/5244649154"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5514203522",
+    "historic": "castle",
+    "name:en": "Castle ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.202504,
+     42.657815
+    ]
+   },
+   "id": "node/5514203522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5674101437",
+    "historic": "castle",
+    "name": "Tvrđava Todorovo",
+    "name:sr": "Тврђава Тодорово",
+    "wikidata": "Q31365396",
+    "wikipedia": "bs:Tvrđava Todorovo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.926298,
+     45.087012
+    ]
+   },
+   "id": "node/5674101437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7371203300",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Drevni Grad Vrbovac",
+    "name:sr": "Древни град Врбовац"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.74585,
+     44.293906
+    ]
+   },
+   "id": "node/7371203300"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7787057779",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://www.palelive.com/wp-content/uploads/2017/04/mapa-borac.jpg",
+    "name": "Borač",
+    "name:sr": "Борач",
+    "name:sr-Latn": "Borač",
+    "website": "https://www.palelive.com/borac-prestolnica-pavlovica/",
+    "wikidata": "Q13081405",
+    "wikimedia_commons": "Category:Borač fortress",
+    "wikipedia": "en:Borač (fortress)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.964477,
+     43.755737
+    ]
+   },
+   "id": "node/7787057779"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7787246566",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Hum",
+    "name:sr": "Хум"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.386137,
+     43.872666
+    ]
+   },
+   "id": "node/7787246566"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7787331862",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://www.palelive.com/images/stories/razno/Stari%20grad/stari_grad.jpg",
+    "name": "Miljački grad",
+    "name:sr": "Миљацки град",
+    "website": "https://www.palelive.com/stari-grad-na-sastavcima-paljanske-i-mokranjske-miljacke/",
+    "wikidata": "Q12759650",
+    "wikipedia": "sr:Миљацки град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.498081,
+     43.835596
+    ]
+   },
+   "id": "node/7787331862"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8316169052",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Momčilova Kula",
+    "name:sr": "Момчилова кула",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.584431,
+     44.22652
+    ]
+   },
+   "id": "node/8316169052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8316813363",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Visuć grad",
+    "name:sr": "Висућ град",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.422578,
+     44.336273
+    ]
+   },
+   "id": "node/8316813363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8359275274",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "middle_age",
+    "name": "Medvedgrad",
+    "name:sr": "Медведград"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.824324,
+     44.027367
+    ]
+   },
+   "id": "node/8359275274"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9789396322",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Old Borač",
+    "name:sr": "Стари Борач"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.017578,
+     43.737156
+    ]
+   },
+   "id": "node/9789396322"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12252888",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Bijela tabija",
+    "name:bs": "Bijela tabija",
+    "name:hr": "Bijela tabija",
+    "name:mk": "Бела Тврдина",
+    "name:pl": "Biała twierdza",
+    "name:sr": "Бијела табија",
+    "name:sr-Latn": "Bijela tabija",
+    "name:tr": "Beyaz Kale",
+    "name:zh": "白堡",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1269707",
+    "wikipedia": "bs:Bijela tabija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4445495,
+     43.85937
+    ]
+   },
+   "id": "relation/12252888"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12252889",
+    "historic": "castle",
+    "name": "Žuta tabija",
+    "name:bs": "Žuta tabija",
+    "name:es": "Bastión Amarillo",
+    "name:hr": "Žuta tabija",
+    "name:mk": "Жолта Тврдина",
+    "name:pl": "Żółta twierdza",
+    "name:sr": "Жута табија",
+    "name:sr-Latn": "Žuta tabija",
+    "tourism": "viewpoint",
+    "type": "multipolygon",
+    "wikidata": "Q8502697",
+    "wikipedia": "en:Žuta Tabija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.437726,
+     43.861458
+    ]
+   },
+   "id": "relation/12252889"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14305323",
+    "building": "castle",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Mičevac fortress",
+    "type": "site",
+    "wikidata": "Q21099827"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3868765,
+     42.7054865
+    ]
+   },
+   "id": "relation/14305323"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14396277",
+    "access": "yes",
+    "archaeological_site": "city",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "http://kons.gov.ba/",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "image": "https://www.spiritofbosnia.org/wp-content/uploads/Poster-bobovac-Bosnian-final-2015.jpg",
+    "imagery_used": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Bobovac_city_plan_%28official_document%29.jpg",
+    "kons:decision_number": "01-277/02",
+    "kons:inscription_date": "6 November 2002",
+    "name": "Kraljevski grad Bobovac",
+    "name:en": "Royal City of Bobovac",
+    "name:hr": "Kraljevski grad Bobovac",
+    "official_name": "Srednjovjekovni kraljevski grad Bobovac",
+    "protect_class": "22",
+    "ref:kons": "754",
+    "ruins": "yes",
+    "source:imagery": "https://commons.wikimedia.org/wiki/File:Bobovac_city_plan_(official_document).jpg",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic;http://fmks.gov.ba/download/zzs/ns8/08.pdf",
+    "source_ref:url": "https://www.spiritofbosnia.org/wp-content/uploads/Poster-bobovac-Bosnian-final-2015.jpg",
+    "type": "multipolygon",
+    "wikidata": "Q33186",
+    "wikipedia": "en:Bobovac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.238135,
+     44.1370805
+    ]
+   },
+   "id": "relation/14396277"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15765482",
+    "building": "yes",
+    "castle_type": "fortress",
+    "fortification_type": "castle",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "8 October 2003",
+    "heritage:website": "kons.gov.ba",
+    "name": "Ljubuški Fortress",
+    "ref:kons": "1844",
+    "ref:source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=1844",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=1844",
+    "type": "site",
+    "wikidata": "Q25556753",
+    "wikipedia": "en:Ljubuški Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5581345,
+     43.20108
+    ]
+   },
+   "id": "relation/15765482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16126673",
+    "access": "yes",
+    "alt_name": "Old town Stolac",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "21 January 2003",
+    "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici",
+    "historic": "castle",
+    "historic:civilization": "ottoman;medieval",
+    "kons:inscription_date": "21 January 2003",
+    "name": "Vidoški",
+    "name:he": "העיר העתיקה של סטולאק",
+    "name:hr": "Stari grad Vidoški",
+    "name:sh": "Vidoški grad",
+    "note": "List of National Monuments of Bosnia and Herzegovina",
+    "ref:kons": "1314",
+    "ruins": "yes",
+    "short_name": "Stari grad Vidoški",
+    "type": "multipolygon",
+    "wikidata": "Q19406973",
+    "wikipedia": "en:Vidoski"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.956199,
+     43.080626
+    ]
+   },
+   "id": "relation/16126673"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16134226",
+    "access": "yes",
+    "alt_name": "Bona",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "6 December 2003",
+    "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "image": "https://commons.wikimedia.org/wiki/File:Stjepangrad_(03).jpg",
+    "kons:decision_number": "06-6-1029/03-5",
+    "kons:inscription_date": "6 December 2003",
+    "kons:official_name": "Old Fort of Blagaj (Stjepan grad), the historic site",
+    "loc_name": "Stjepan-grad",
+    "name": "Blagaj Fortress",
+    "name:bs": "Stari grad Blagaj",
+    "name:en": "Blagaj Fortress",
+    "name:he": "העיר העתיקה של בלאג'",
+    "name:hr": "Stari grad Blagaj",
+    "name:sr": "Стари град Благај",
+    "official_name": "Old Fort of Blagaj (Stjepan grad), the historic site",
+    "ref:kons": "1863",
+    "site": "historic",
+    "type": "multipolygon",
+    "wikidata": "Q4923842",
+    "wikimedia_commons": "File:Stjepangrad_(03).jpg",
+    "wikipedia": "en:Blagaj Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9026415,
+     43.2598535
+    ]
+   },
+   "id": "relation/16134226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16150039",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "25 January 2005",
+    "heritage:website": "kons.gov.ba",
+    "historic": "castle",
+    "kons:decision_number": "05.2-2-268/04-6",
+    "kons:inscription_date": "25 January 2005",
+    "name": "Travnička tvrđava",
+    "name:en": "Travnik Fortress",
+    "official_name:en": "Old Travnik fortress, the architectural ensemble",
+    "ref:kons": "2529",
+    "source": "https://www.researchgate.net/figure/Old-town-Travnik-foundation_fig1_228679896;https://tinyurl.com/4k3uk349;https://tinyurl.com/42ztj9kn",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2529",
+    "type": "multipolygon",
+    "wikidata": "Q12643835",
+    "wikipedia": "en:Travnik Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6707285,
+     44.229979
+    ]
+   },
+   "id": "relation/16150039"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16449548",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "ruins": "wall",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "type": "site",
+    "wikipedia": "en:Bobovac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2381425,
+     44.1370805
+    ]
+   },
+   "id": "relation/16449548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16514459",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "imagery_used": "https://upload.wikimedia.org/wikipedia/bs/7/79/Gradina2.JPG",
+    "kons:decision_number": "05.2-2-78/04-5",
+    "kons:inscription_date": "31 August 2005",
+    "kons:official_name": "Old Maglaj fort, the architectural ensemble",
+    "name": "Tvrđava Maglaj",
+    "name:bs": "Tvrđava Maglaj",
+    "name:en": "Maglaj Fortress",
+    "official_name": "Old Maglaj fort, the architectural ensemble",
+    "ref:kons": "2582",
+    "source:imagery": "https://3c3np.ba/tvrdjava-gradina-u-maglaju/",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2582",
+    "type": "boundary",
+    "wikidata": "Q3403257",
+    "wikipedia": "bs:Maglajska tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1023505,
+     44.5437855
+    ]
+   },
+   "id": "relation/16514459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16518938",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "kons:inscription_date": "2 November 2004",
+    "name": "Gradačačka tvrđava",
+    "name:bs": "Gradačačka tvrđava",
+    "name:en": "Dragon of Bosnia Castle",
+    "official_name:en": "Old fort of Gradačac with Gradaščevića tower, the historic site",
+    "ref:kons": "2509",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2509",
+    "type": "multipolygon",
+    "wikidata": "Q3403139",
+    "wikipedia": "bs:Gradačac Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425557,
+     44.877115
+    ]
+   },
+   "id": "relation/16518938"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16568933",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "kons:decision_number": "05.1-02.3-71/10-1",
+    "kons:inscription_date": "26 November 2010",
+    "name": "Kamičak",
+    "official_name": "Kamičak Fort, the historic site",
+    "ref:kons": "3304",
+    "ruins": "yes",
+    "type": "boundary",
+    "wikidata": "Q25556458",
+    "wikipedia": "bs:Kamičak (tvrđava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.772158,
+     44.6538515
+    ]
+   },
+   "id": "relation/16568933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16821352",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "ele": "398",
+    "fee": "no",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "name": "Sokolačka kula",
+    "ruins": "yes",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=6&lang=1&action=view&id=2976",
+    "start_date": "before 1395",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q25555219"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.8952555,
+     44.785541
+    ]
+   },
+   "id": "relation/16821352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17564155",
+    "alt_name:sh": "Gradina",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Tešanjska tvrđava",
+    "name:en": "Tešanj Castle",
+    "name:sh": "Tešanjska tvrđava",
+    "name:sr": "Тешањска тврђава",
+    "type": "multipolygon",
+    "wikidata": "Q3402418",
+    "wikipedia": "bs:Tešanjska tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.989353,
+     44.6137935
+    ]
+   },
+   "id": "relation/17564155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17569090",
+    "access": "yes",
+    "alt_name": "Gradina",
+    "castle_type": "fortress",
+    "description": "visiting is for free",
+    "fee": "no",
+    "heritage": "2",
+    "historic": "castle",
+    "kons:decision_number": "05.2-2-203/05-6",
+    "kons:inscription_date": "31 August 2005",
+    "kons:official_name": "Old Doboj fort, the architectural ensemble",
+    "name": "Tvrđava Gradina",
+    "name:bs": "Tvrđava Gradina",
+    "name:hr": "Tvrđava Gradina",
+    "name:sr": "Тврђава Градина",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "ref:kons": "2583",
+    "type": "multipolygon",
+    "wikidata": "Q3396154",
+    "wikipedia": "en:Fortress of Doboj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0876145,
+     44.737371
+    ]
+   },
+   "id": "relation/17569090"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17632419",
+    "access": "yes",
+    "alt_name": "Gradina Borak",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "archaeological_site",
+    "historic:civilization": "illyrian,medieval",
+    "name": "Tvrđava Kruševac",
+    "name:sr": "Тврђава Крушевац",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5998685,
+     43.3991975
+    ]
+   },
+   "id": "relation/17632419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19475186",
+    "alt_name": "Tvrđava Gavrankapetanovića",
+    "alt_name:en": "Fortress of Gavrankapetanović's",
+    "castle_type": "citadel",
+    "fortification_type": "citadel",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval,ottoman",
+    "name": "Počiteljska tvrđava",
+    "name:ar": "قلعة بوتشيتيل الحجرية التاريخية",
+    "name:bs": "Počiteljska tvrđava",
+    "name:en": "Počitelj Citadel",
+    "name:hu": "Počitelj erőd",
+    "tourism": "attraction",
+    "type": "site",
+    "wikidata": "Q3798371",
+    "wikipedia": "bs:Počiteljska tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7315735,
+     43.1353425
+    ]
+   },
+   "id": "relation/19475186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20663054",
+    "castle_type": "palace",
+    "description": "Vladarski dvor iz 14. i 15. stoljeća u Kraljevoj Sutjesci, arheološko područje",
+    "description:en": "Rulers’ court of the fourteenth and fifteenth centuries in Kraljeva Sutjeska, the archaeological site",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "8 October 2003",
+    "heritage:website": "http://old.kons.gov.ba/",
+    "historic": "castle",
+    "kons:decision_number": "06-6-42/03-3",
+    "kons:inscription_date": "8 October 2003",
+    "name": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:bs": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:en": "Royal court in Sutjeska",
+    "name:hr": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:sr": "Владарски двор у Краљевој Сутјесци",
+    "ref:kons": "1840",
+    "ruins": "yes",
+    "source": "https://books.google.ba/books/about/Bobovac_i_Kraljeva_Sutjeska.html?id=EFr1tAEACAAJ&redir_esc=y",
+    "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1840",
+    "type": "boundary",
+    "wikidata": "Q65075158",
+    "wikipedia": "en:Royal court in Sutjeska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2012425,
+     44.1219565
+    ]
+   },
+   "id": "relation/20663054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20676617",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "kons:decision_number": "05.2-2-67/05-4",
+    "kons:inscription_date": "March 16, 2005",
+    "kons:official_name": "Old Dobor fort, the architectural ensemble",
+    "name": "Stari grad Dobor",
+    "name:bs": "Stari grad Dobor",
+    "name:sr": "Стари град Добор",
+    "ref:kons": "2545",
+    "type": "multipolygon",
+    "wikidata": "Q12629913",
+    "wikipedia": "en:Dobor"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.26733,
+     44.9708475
+    ]
+   },
+   "id": "relation/20676617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20678377",
+    "building": "yes",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "http://kons.gov.ba/",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "kons:decision_number": "05.2-2-274/04-4",
+    "kons:inscription_date": "25 January 2005",
+    "kons:official_name": "Old Vranduk Fort, the architectural complex",
+    "name": "Vranduk Fortress",
+    "name:bs": "Tvrđava Vranduk",
+    "name:en": "Vranduk Fortress",
+    "protect_class": "22",
+    "ref:kons": "2528",
+    "source": "http://ijmrap.com/wp-content/uploads/2023/02/IJMRAP-V5N8P79Y23.pdf",
+    "source_ref": "https://www.researchgate.net/publication/302389147_Toward_Historic_Urban_Landscape_Approach_Serial_Properties_Along_the_Bosna_River",
+    "source_ref:url": "http://ijmrap.com/wp-content/uploads/2023/02/IJMRAP-V5N8P79Y23.pdf",
+    "type": "multipolygon",
+    "wikidata": "Q19406974",
+    "wikimedia_commons": "Category:Vranduk Fortress",
+    "wikipedia": "bs:Tvrđava Vranduk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.903921,
+     44.291563
+    ]
+   },
+   "id": "relation/20678377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20681514",
+    "barrier": "castle_wall",
+    "boundary": "protected_area",
+    "building": "historic",
+    "castle_type": "fortress",
+    "fortification_type": "castle",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:ref": "05.2-2-246/04-2",
+    "heritage:since": "2 November 2004",
+    "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2508?return=",
+    "historic": "castle",
+    "historic:period": "medieval;ottoman",
+    "kons:decision_number": "05.2-2-246/04-2",
+    "kons:inscription_date": "2 November 2004",
+    "kons:official_name": "Old Srebrenik Fort, the historic site",
+    "material": "limestone",
+    "name": "Srebrenik Fortress",
+    "name:bs": "Stari grad Srebrenik",
+    "name:en": "Srebrenik Fortress",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 08:00-20:00",
+    "ref:kons": "2508",
+    "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2508?return=",
+    "type": "boundary",
+    "wikidata": "Q3396162",
+    "wikipedia": "en:Srebrenik Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.531207,
+     44.7034825
+    ]
+   },
+   "id": "relation/20681514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20743923",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "towerhouse",
+    "historic": "castle",
+    "name": "Đerzelez's Tower",
+    "name:sh": "Đerzelezova kula",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6875685,
+     43.06627
+    ]
+   },
+   "id": "relation/20743923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5926964",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Bistrik Kula",
+    "type": "multipolygon",
+    "wikidata": "Q21734898",
+    "wikipedia": "sv:Bistrik Kula",
+    "wikipedia:de": "Bistrik Kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.43811,
+     43.842252
+    ]
+   },
+   "id": "relation/5926964"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1021809532",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "ele": "956",
+    "historic": "castle",
+    "name": "Stari grad Klobuk",
+    "name:bs": "Stari grad Klobuk",
+    "name:cnr": "Stari grad Klobuk",
+    "name:cnr-Cyrl": "Стари град Клобук",
+    "name:cnr-Latn": "Stari grad Klobuk",
+    "name:hr": "Stari grad Klobuk",
+    "name:sr": "Стари град Клобук",
+    "name:sr-Latn": "Stari grad Klobuk",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikipedia": "en:Klobuk fortress (Trebinje)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5481105,
+     42.704736
+    ]
+   },
+   "id": "way/1021809532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1067449029",
+    "building": "yes",
+    "castle": "historic",
+    "castle_type": "fortress",
+    "fortification_type": "castle",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Sokograd",
+    "ref:kons": "1656",
+    "ruins": "castle",
+    "wikidata": "Q13090499",
+    "wikimedia_commons": "Category:Sokograd Fortress (Šipovo)",
+    "wikipedia": "en:Sokograd (Pliva)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0318835,
+     44.2845575
+    ]
+   },
+   "id": "way/1067449029"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542931",
+    "access": "permissive",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6707195,
+     44.230043
+    ]
+   },
+   "id": "way/1071542931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082380452",
+    "access": "yes",
+    "building": "historic",
+    "castle_type": "fortress",
+    "historic": "manor"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5310525,
+     44.7035845
+    ]
+   },
+   "id": "way/1082380452"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/112578278",
+    "access": "yes",
+    "building": "castle",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Crvena tabija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.439817,
+     43.865481
+    ]
+   },
+   "id": "way/112578278"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1155341603",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Zvečaj",
+    "ruins": "yes",
+    "wikidata": "Q3078448",
+    "wikimedia_commons": "Category:Zvečaj fortress",
+    "wikipedia": "bs:Zvečaj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1596155,
+     44.6713815
+    ]
+   },
+   "id": "way/1155341603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293393",
+    "castle_type": "towerhouse",
+    "historic": "fort",
+    "historic:civilization": "medieval",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5580275,
+     43.2014385
+    ]
+   },
+   "id": "way/1165293393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1197826446",
+    "building": "yes",
+    "castle_type": "fortress",
+    "height": "0",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "kons.gov.ba",
+    "historic": "castle",
+    "historic:civilization": "medieval,ottoman",
+    "kons:inscription_date": "4 May 2004",
+    "name": "Stari grad Vinac",
+    "name:en": "Vinac Fortress",
+    "official_name": "Old town of Vinac, the historic site",
+    "operator": "JU Agency Jajce",
+    "operator:type": "public/government",
+    "operator:wikidata": "Q121294768",
+    "ref:kons": "2419",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2419",
+    "usage": "tourism",
+    "wikidata": "Q43948348"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2812455,
+     44.268229
+    ]
+   },
+   "id": "way/1197826446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1217232487",
+    "access": "yes",
+    "area": "yes",
+    "building": "fortress",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Pavlovac",
+    "site": "fortress",
+    "type": "building",
+    "wikidata": "Q21733496",
+    "wikimedia_commons": "Category:Pavlovac Fortress",
+    "wikipedia": "en:Pavlovac (fortress)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7789935,
+     43.752899
+    ]
+   },
+   "id": "way/1217232487"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1221236260",
+    "area": "yes",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3712,
+     44.606998
+    ]
+   },
+   "id": "way/1221236260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1229249396",
+    "access": "yes",
+    "alt_name": "Stari grad Kaštela (Pećine)",
+    "area": "yes",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "ruins",
+    "historic:civilization": "christian",
+    "kons:decision_number": "09-2.3-89/17-9",
+    "name": "Kaštela",
+    "ref:kons": "6993",
+    "ruins": "castle",
+    "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/6993?return=",
+    "wikidata": "Q25554891",
+    "wikipedia": "en:Kaštela fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9315845,
+     44.0209035
+    ]
+   },
+   "id": "way/1229249396"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1260770523",
+    "access": "yes",
+    "alt_name": "Samobor kula Herceg Stjepana Kosače",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "kons:decision_number": "05.2-2-257/05-7",
+    "kons:inscription_date": "20 Jan 2006",
+    "name": "Samobor on Drina Fortress",
+    "ref:kons": "2770",
+    "wikidata": "Q13090402",
+    "wikipedia": "en:Samobor Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1128735,
+     43.671166
+    ]
+   },
+   "id": "way/1260770523"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280586541",
+    "access": "yes",
+    "building": "hall",
+    "castle_type": "fortress",
+    "historic": "manor"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.530867,
+     44.7033365
+    ]
+   },
+   "id": "way/1280586541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1316163281",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Austro-Hungarian Empire",
+    "historic": "castle",
+    "name": "Tvrđava Petrina",
+    "name:bs": "Tvrđava Petrina",
+    "name:en": "Fort Petrina",
+    "name:hr": "Tvrđava Petrina",
+    "name:sr": "Тврђава Петрина",
+    "name:sr-Latn": "Tvrđava Petrina",
+    "start_date": "1880"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3574045,
+     42.6926755
+    ]
+   },
+   "id": "way/1316163281"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1328804364",
+    "castle_type": "castrum",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/8YfTfA4FrDUon6cP8",
+    "kons:decision_number": "05.2-02-45/04-5",
+    "kons:inscription_date": "4 May 2004",
+    "name": "Tvrđava Kastel",
+    "name:en": "Kastel fortress",
+    "name:sr": "Тврђава Кастел",
+    "name:sr-Latn": "Tvrđava Kastel",
+    "official_name": "Kastel fortress, the historic site",
+    "ref:kons": "2474",
+    "wikidata": "Q21746176",
+    "wikimedia_commons": "Category:Kastel fortress (Banja Luka)",
+    "wikipedia": "sr:Тврђава Кастел"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.190786,
+     44.766456
+    ]
+   },
+   "id": "way/1328804364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1385118052",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Stari grad Bužim",
+    "note": "Nacionalni spomenik BiH",
+    "ruins": "yes",
+    "wikidata": "Q3407103",
+    "wikimedia_commons": "Category:Bužim Castle",
+    "wikipedia": "bs:Bužimska tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0310575,
+     45.048325
+    ]
+   },
+   "id": "way/1385118052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1432615373",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Austro-Hungarian Empire",
+    "historic": "castle",
+    "name": "Tvrđava Kučino Brdo",
+    "name:bs": "Tvrđava Kučino Brdo",
+    "name:hr": "Tvrđava Kučino Brdo",
+    "name:sr": "Тврђава Кучино Брдо",
+    "name:sr-Latn": "Tvrđava Kučino Brdo",
+    "ruins": "fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.349662,
+     42.6861595
+    ]
+   },
+   "id": "way/1432615373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1435250715",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Austro-Hungarian Empire",
+    "historic": "castle",
+    "name": "Tvrđava Gumac",
+    "name:bs": "Tvrđava Gumac",
+    "name:en": "Fortress Gumac",
+    "name:hr": "Tvrđava Gumac",
+    "name:sr": "Тврђава Гумац",
+    "name:sr-Latn": "Tvrđava Gumac",
+    "name:uk": "Ґумацький австро-угорський форт"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3249295,
+     42.6936265
+    ]
+   },
+   "id": "way/1435250715"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446463406",
+    "access": "yes",
+    "alt_name": "Ključ Castle",
+    "area": "yes",
+    "building": "castle",
+    "building:architecture": "ottoman;vernacular",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "kons.gov.ba",
+    "historic": "manor",
+    "historic:civilization": "medieval;ottoman",
+    "name": "Ključ Fortress",
+    "official_name": "Old Ključ fort, the historic site",
+    "ref:kons": "2565",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=6&lang=4&action=view&id=2565",
+    "source_ref": "https://www.google.com/search?q=Stari+grad+Klju%C4%8D+i+Klju%C4%8Dka+d%C5%BEamija&gs_lcrp=EgZjaHJvbWUyBggAEEUYOagCALACAA#lpg=cid:CgIgAQ%3D%3D,ik:CAoSLEFGMVFpcE1tTlBGck44RmhqMHJQNERKazFrbXMwelUzTFRaR0QxRVR4QVlk",
+    "tourism": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q108919886",
+    "wikipedia": "en:Ključ Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.488426,
+     43.0935205
+    ]
+   },
+   "id": "way/1446463406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145229316",
+    "addr:housenumber": "3",
+    "addr:postcode": "78000",
+    "addr:street": "Aleja Svetog Save",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Eparhija banjalučka",
+    "name:sr": "Епархија бањалучка"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1956595,
+     44.7743405
+    ]
+   },
+   "id": "way/145229316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1521961879",
+    "access": "yes",
+    "building": "tower",
+    "castle_type": "towerhouse",
+    "historic": "fort",
+    "name": "Đerzelez's Tower",
+    "name:sh": "Đerzelezova kula",
+    "tower:type": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6876525,
+     43.066303
+    ]
+   },
+   "id": "way/1521961879"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1554564495",
+    "historic": "ruins",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2099355,
+     44.080695
+    ]
+   },
+   "id": "way/1554564495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1577453774",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Stari grad Teočak",
+    "name:en": "Teočak Fortress",
+    "name:sr": "Стари град Теочак",
+    "name:sr-Latn": "Stari grad Teočak",
+    "wikidata": "Q31082487"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0243055,
+     44.5997205
+    ]
+   },
+   "id": "way/1577453774"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/168012129",
+    "alt_name": "Stari grad Ljubuški",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Tvrđava hercega Stjepana",
+    "ruins": "yes",
+    "wikidata": "Q25556753",
+    "wikimedia_commons": "Category:Ljubuški Fortress",
+    "wikipedia": "bs:Tvrđava hercega Stjepana (Ljubuški)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5581345,
+     43.20108
+    ]
+   },
+   "id": "way/168012129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169365215",
+    "addr:housenumber": "80",
+    "addr:street": "Kralja Petra I Karađorđevića",
+    "alt_name": "Biskupska palača",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Biskupski ordinarijat Banja Luka"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.195505,
+     44.775388
+    ]
+   },
+   "id": "way/169365215"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172067542",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Gradina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4407905,
+     43.5038495
+    ]
+   },
+   "id": "way/172067542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/181388997",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "layer": "-1",
+    "location": "surface",
+    "name": "Visoki",
+    "wikidata": "Q3395456",
+    "wikimedia_commons": "Category:Old town of Visoki",
+    "wikipedia": "en:Old town of Visoki"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1763305,
+     43.9768375
+    ]
+   },
+   "id": "way/181388997"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184195012",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kapetanova kula",
+    "tourism": "museum"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.87039,
+     44.8140145
+    ]
+   },
+   "id": "way/184195012"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/192508342",
+    "building": "yes",
+    "castle_type": "towerhouse",
+    "historic": "tower",
+    "name": "Barutana"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.269263,
+     44.340659
+    ]
+   },
+   "id": "way/192508342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/206366888",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Velika kula Barice",
+    "wikidata": "Q64788696",
+    "wikimedia_commons": "Category:Barice Kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4425745,
+     43.88391
+    ]
+   },
+   "id": "way/206366888"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220247920",
+    "access": "yes",
+    "building": "ruins",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "height": "1",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Western Lower Palace",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.200902,
+     44.12176
+    ]
+   },
+   "id": "way/220247920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220247921",
+    "access": "yes",
+    "building": "ruins",
+    "building:levels": "1",
+    "castle_type": "manor",
+    "height": "1",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Annex of the Western Upper Palace",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.200759,
+     44.1221655
+    ]
+   },
+   "id": "way/220247921"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220247923",
+    "access": "yes",
+    "building": "ruins",
+    "building:levels": "1",
+    "castle_type": "palace",
+    "height": "1",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Western Upper Palace",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.200687,
+     44.1218885
+    ]
+   },
+   "id": "way/220247923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232344288",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Glamočka tvrđava",
+    "name:en": "Fortress of Glamoč",
+    "ruins": "yes",
+    "toilets:wheelchair": "no",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q5566582",
+    "wikimedia_commons": "Category:Glamoč Fortress",
+    "wikipedia": "bs:Glamočka tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8441625,
+     44.0419285
+    ]
+   },
+   "id": "way/232344288"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/237898195",
+    "historic": "castle",
+    "name": "Havala",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0888045,
+     44.5643665
+    ]
+   },
+   "id": "way/237898195"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/283589996",
+    "castle_type": "citadel",
+    "fortification_type": "citadel",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval,ottoman",
+    "name": "Počiteljska tvrđava",
+    "name:ar": "قلعة بوتشيتيل الحجرية التاريخية",
+    "name:bs": "Počiteljska tvrđava",
+    "name:en": "Počitelj Citadel",
+    "name:hu": "Počitelj erőd",
+    "tourism": "attraction",
+    "wikidata": "Q3798371",
+    "wikimedia_commons": "Category:Počitelj Fortress",
+    "wikipedia": "bs:Počiteljska tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731574,
+     43.1353415
+    ]
+   },
+   "id": "way/283589996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/284388178",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Zlatište"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.413517,
+     43.8436875
+    ]
+   },
+   "id": "way/284388178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/284940000",
+    "barrier": "wall",
+    "historic": "castle",
+    "name": "Đurđev grad",
+    "ruins": "yes",
+    "website": "http://zvornikturizam.org/v2/bs/rooms/srednjevjekovna-tvrdava-durdev-grad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0968575,
+     44.3755195
+    ]
+   },
+   "id": "way/284940000"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286248013",
+    "building": "castle",
+    "historic": "castle",
+    "name": "Tabija Zmajevac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.441378,
+     43.8664805
+    ]
+   },
+   "id": "way/286248013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301351242",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Tvrđava Ostrožac",
+    "name:pl": "Twierdza Ostrožac",
+    "tourism": "attraction",
+    "wikidata": "Q2968336",
+    "wikimedia_commons": "Category:Ostrožac Castle",
+    "wikipedia": "bs:Ostrožac (tvrđava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.9369275,
+     44.905294
+    ]
+   },
+   "id": "way/301351242"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339878120",
+    "access": "yes",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "kons.gov.ba",
+    "historic": "castle",
+    "kons:inscription_date": "8 November 2006",
+    "name": "Srebrenica",
+    "ref:kons": "2903",
+    "ref:source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2903",
+    "wikidata": "Q19951035",
+    "wikimedia_commons": "Category:Fortress of Srebrenica",
+    "wikipedia": "en:Srebrenica Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.3026075,
+     44.1010875
+    ]
+   },
+   "id": "way/339878120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/353443121",
+    "building": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Stari grad",
+    "wikidata": "Q7918954",
+    "wikimedia_commons": "Category:Velika Kladuša Castle",
+    "wikipedia": "bs:Velikokladuška tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.800174,
+     45.1819555
+    ]
+   },
+   "id": "way/353443121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/357511172",
+    "historic": "ruins",
+    "name": "Stari Grad Orašac",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.064485,
+     44.625533
+    ]
+   },
+   "id": "way/357511172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360909768",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval,ottoman;ottoman",
+    "image": "https://static.wixstatic.com/media/9a09e8_cb52c89e8d254d61b4b8046d2fcabd80~mv2.jpg/v1/fill/w_317,h_414,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01/9a09e8_cb52c89e8d254d61b4b8046d2fcabd80~mv2.webp",
+    "name": "Stari grad Ostrovica",
+    "name:sr": "Стари град Островица",
+    "ref:kons": "3387",
+    "wikidata": "Q17480886",
+    "wikipedia": "bs:Stari grad Ostrovica"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.08114,
+     44.5580435
+    ]
+   },
+   "id": "way/360909768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288065",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "citadel",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:ref": "1314",
+    "heritage:since": "21 January 2003",
+    "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "kons:inscription_date": "21 January 2003",
+    "material": "limestone",
+    "name": "Vidoški",
+    "note": "List of National Monuments of Bosnia and Herzegovina",
+    "ref:kons": "1314"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.955803,
+     43.0805875
+    ]
+   },
+   "id": "way/445288065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/588118276",
+    "castle_type": "fortress",
+    "fortification_type": "castle",
+    "heritage": "2",
+    "historic": "castle",
+    "kons:decision_number": "06-6-14/03-3",
+    "kons:inscription_date": "8 October 2003",
+    "material": "limestone",
+    "name": "Stari grad Dubrovnik",
+    "name:bs": "Stari grad Dubrovnik u Višnjici",
+    "name:en": "Dubrovnik Castle",
+    "official_name": "Old Dubrovnik Fort in Višnjica, the archaeological site",
+    "ref:kons": "1845",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=6&lang=4&action=view&id=1845",
+    "wikidata": "Q28729828",
+    "wikimedia_commons": "Category:Medieval Town of Dubrovnik (Bosnia and Herzegovina)",
+    "wikipedia": "bs:Stari grad Dubrovnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3358825,
+     43.993135
+    ]
+   },
+   "id": "way/588118276"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/601316397",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Biskupska palača Mostar",
+    "name:en": "Bishop's Ordinariate",
+    "name:fr": "Palais épiscopal catholique de Mostar",
+    "name:hr": "Biskupska palača Mostar",
+    "name:it": "Palazzo episcopale di Mostar",
+    "wikidata": "Q4918130",
+    "wikipedia": "en:Bishop's Ordinariate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7972355,
+     43.3393935
+    ]
+   },
+   "id": "way/601316397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/718098108",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "historic:period": "medieval;ottoman",
+    "kons:decision_number": "06.2-2.3-58/16-7",
+    "kons:inscription_date": "February 2, 2016",
+    "man_made": "tower",
+    "ref:kons": "7057",
+    "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/7057?return=",
+    "tower:type": "defensive",
+    "wikidata": "Q31082638",
+    "wikimedia_commons": "Category:Rmanj Fortress",
+    "wikipedia": "en:Rmanj Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1414805,
+     44.49076
+    ]
+   },
+   "id": "way/718098108"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/723769010",
+    "area": "yes",
+    "historic": "castle",
+    "name": "Klotijevac",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.325259,
+     43.993184
+    ]
+   },
+   "id": "way/723769010"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/745610641",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Bočac",
+    "name:sr": "Бочац",
+    "name:sr-Latn": "Bočac",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.160026,
+     44.5079
+    ]
+   },
+   "id": "way/745610641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/755919185",
+    "alt_name": "Pavlovića gradina",
+    "alt_name:sr": "Павловића градина",
+    "alt_name:sr-Latn": "Pavlovića gradina",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Gradina kod Pala",
+    "name:sr": "Градина код Пала",
+    "name:sr-Latn": "Gradina kod Pala",
+    "ruins": "yes",
+    "wikidata": "Q12957301",
+    "wikimedia_commons": "Category:Gradina (Gornje Pale)",
+    "wikipedia": "sr:Градина код Пала"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.574048,
+     43.7882945
+    ]
+   },
+   "id": "way/755919185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/782039492",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Konak Zaimovića"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7098245,
+     44.7583815
+    ]
+   },
+   "id": "way/782039492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/786532920",
+    "alt_name": "Tomaševića grad",
+    "alt_name:bs": "Stari grad Ključ",
+    "archaeological_site": "fortification",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "kons:inscription_date": "20 May 2003",
+    "material": "stone",
+    "name": "Tvrđava Ključ",
+    "name:bs": "Tvrđava Ključ",
+    "name:en": "Ključ Castle",
+    "ref:kons": "1329",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=1329",
+    "wikidata": "Q25554982",
+    "wikipedia": "bs:Ključ na Sani"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.786796,
+     44.5373835
+    ]
+   },
+   "id": "way/786532920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804442118",
+    "castle_type": "palace",
+    "description": "Vladarski dvor iz 14. i 15. stoljeća u Kraljevoj Sutjesci, arheološko područje",
+    "description:en": "Rulers’ court of the fourteenth and fifteenth centuries in Kraljeva Sutjeska, the archaeological site",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:since": "8 October 2003",
+    "heritage:website": "http://kons.gov.ba/",
+    "historic": "castle",
+    "kons:decision_number": "06-6-42/03-3",
+    "kons:inscription_date": "8 October 2003",
+    "name": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:bs": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:en": "Royal court in Sutjeska",
+    "name:hr": "Vladarski dvor u Kraljevoj Sutjesci",
+    "name:sr": "Владарски двор у Краљевој Сутјесци",
+    "ref:kons": "1840",
+    "ruins": "yes",
+    "source": "https://books.google.ba/books/about/Bobovac_i_Kraljeva_Sutjeska.html?id=EFr1tAEACAAJ&redir_esc=y",
+    "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1840",
+    "wikidata": "Q65075158",
+    "wikipedia": "en:Royal court in Sutjeska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2012425,
+     44.1219565
+    ]
+   },
+   "id": "way/804442118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804442123",
+    "access": "yes",
+    "building": "ruins",
+    "building:levels": "1",
+    "castle_type": "towerhouse",
+    "height": "1",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "material": "granite",
+    "name": "Great Palace",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2016695,
+     44.1220595
+    ]
+   },
+   "id": "way/804442123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/813240556",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Biskupska rezidencija u Vukodolu",
+    "wikidata": "Q65127973",
+    "wikipedia": "hr:Biskupska rezidencija u Vukodolu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7943525,
+     43.331797
+    ]
+   },
+   "id": "way/813240556"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816686364",
+    "access": "yes",
+    "building": "wall",
+    "castle_type": "citadel",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "tower:construction": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5581385,
+     43.201114
+    ]
+   },
+   "id": "way/816686364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833612476",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Strač",
+    "wikidata": "Q61128469",
+    "wikipedia": "sr:Тврђава Страч"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3565205,
+     42.677073
+    ]
+   },
+   "id": "way/833612476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833844416",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Golo Brdo",
+    "name:bs": "Tvrđava Golo Brdo",
+    "name:hr": "Tvrđava Golo Brdo",
+    "name:sr": "Тврћава Голо Брдо",
+    "name:sr-Latn": "Tvrđava Golo Brdo",
+    "website": "http://wikimapia.org/11860657/sr/Golo-brdo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.37633,
+     42.690667
+    ]
+   },
+   "id": "way/833844416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833844417",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.37577,
+     42.691975
+    ]
+   },
+   "id": "way/833844417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833844418",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3752205,
+     42.692694
+    ]
+   },
+   "id": "way/833844418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/908827443",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Komotin grad",
+    "name:en": "Komotin Castle",
+    "name:hr": "Tvrđava Komotin",
+    "name:la": "Komothyn",
+    "ruins": "yes",
+    "wikidata": "Q4862851",
+    "wikipedia": "bs:Komotin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3182805,
+     44.405244
+    ]
+   },
+   "id": "way/908827443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/91215977",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Gradina ili Gradac Ostaci srednjovjekovne utvrde.",
+    "historic": "castle",
+    "name": "Gradina",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.3696335,
+     44.1840735
+    ]
+   },
+   "id": "way/91215977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913184120",
+    "access": "yes",
+    "alt_name": "Kotor-grad;Hrvojev grad",
+    "building": "no",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Kotor",
+    "wikidata": "Q20573269",
+    "wikipedia": "bs:Kotor (tvrđava)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3710885,
+     44.607027
+    ]
+   },
+   "id": "way/913184120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913384903",
+    "building": "yes",
+    "castle_type": "watchtower",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.693932,
+     43.061483
+    ]
+   },
+   "id": "way/913384903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913384906",
+    "building": "ruins",
+    "castle_type": "watchtower",
+    "historic": "tower",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694216,
+     43.0613925
+    ]
+   },
+   "id": "way/913384906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914118347",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Kličanj",
+    "name:bs": "Tvrđava Kličanj",
+    "name:hr": "Tvrđava Kličanj",
+    "name:sr": "Тврђава Кличањ",
+    "name:sr-Latn": "Tvrđava Kličanj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.315203,
+     42.7208595
+    ]
+   },
+   "id": "way/914118347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914118348",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Gljiva",
+    "name:bs": "Tvrđava Gljiva",
+    "name:hr": "Tvrđava Gljiva",
+    "name:sr": "Тврђава Гљива",
+    "name:sr-Latn": "Tvrđava Gljiva"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.373023,
+     42.7364115
+    ]
+   },
+   "id": "way/914118348"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069177",
+    "alt_name:en": "Jajce Fortress",
+    "barrier": "city_wall",
+    "castle_type": "citadel",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "kons.gov.ba",
+    "historic": "castle",
+    "historic:civilization": "medieval;ottoman",
+    "kons:inscription_date": "21 January 2003",
+    "name": "Jajačka tvrđava",
+    "name:bs": "Jajačka tvrđava",
+    "name:en": "Citadel of the Walled city of Jajce",
+    "name:fr": "Forteresse de Jajce",
+    "name:mk": "Тврдина Јајце",
+    "name:sr": "Јајачка тврђава",
+    "official_name": "Fortress in Jajce, the architectural ensemble",
+    "ref:kons": "276",
+    "ref:source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=276",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=276;https://hrcak.srce.hr/file/394579;https://www.agencija-jajce.ba/wp-content/uploads/2017/04/tvrdjava-jajce-2017.jpg",
+    "wikidata": "Q3398816",
+    "wikimedia_commons": "Category:Jajce Castle",
+    "wikipedia": "bs:Jajačka tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2692175,
+     44.340736
+    ]
+   },
+   "id": "way/964069177"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/997953934",
+    "access": "yes",
+    "castle_type": "fortress",
+    "fortification_type": "castle",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "heritage",
+    "historic:civilization": "middle-ages",
+    "name": "Kozograd",
+    "ref:kons": "3925",
+    "ruins": "castle",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=6&lang=1&action=view&id=3925",
+    "type": "site",
+    "wikidata": "Q25554880",
+    "wikipedia": "en:Kozograd castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.898601,
+     43.9339005
+    ]
+   },
+   "id": "way/997953934"
+  }
+ ]
+}

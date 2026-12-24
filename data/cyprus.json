@@ -1,0 +1,20 @@
+[
+{"id":"node/14061623002","lat":34.98082,"lon":32.80568,"name":"1908","type":"other","cat":"unknown"},
+{"id":"node/6061207885","lat":35.126,"lon":33.94427,"name":"Бастион «Морские ворота»","type":"other","cat":"unknown"},
+{"id":"node/8358475756","lat":35.1351,"lon":33.41016,"name":"La Cava","type":"stately","cat":"unknown","ruin":true,"web":"https://www.cyprusisland.net/attractions/la-cava-medieval-castle-aronas-aglatzia"},
+{"id":"relation/20275426","lat":35.12769,"lon":33.94327,"name":"Otello Kalesi","others":["Othello's Tower"],"type":"defensive","cat":"public","wiki":"en:Othello Castle","wikidata":"Q7108569","category":"Category:Othello Castle","tourism":"attraction","access":"customers"},
+{"id":"relation/2740924","lat":35.31218,"lon":33.28058,"name":"Saint Hilarion Castle","others":["St. Hilarion Burg"],"type":"defensive","cat":"unknown","wiki":"en:Saint Hilarion Castle","wikidata":"Q2302532","tourism":"attraction"},
+{"id":"relation/7608187","lat":34.70595,"lon":32.5731,"name":"Medieval Castle","type":"other","cat":"unknown"},
+{"id":"way/102187375","lat":35.40639,"lon":33.92328,"name":"Kantara Kalesi","others":["Kantara Castle","Kantara Burg"],"type":"defensive","cat":"unknown","wiki":"tr:Kantara Kalesi","wikidata":"Q1271457","category":"Category:Kantara Castle","tourism":"attraction"},
+{"id":"way/102190298","lat":35.2874,"lon":33.41002,"name":"Bufavento Kalesi","others":["Buffavento Castle","Buffavento Burg"],"type":"defensive","cat":"unknown","wiki":"en:Buffavento Castle","wikidata":"Q301376","category":"Category:Buffavento (Burg)","tourism":"attraction"},
+{"id":"way/116724647","lat":34.91029,"lon":33.63767,"name":"Larnaca Castle","others":["Κάστρο Λάρνακας"],"type":"other","cat":"public","wikidata":"Q580797","web":"https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/EF5FF96FE92AF159422576E30021F7FD?OpenDocument","tourism":"museum","access":"yes","hours":"Apr 16-Sep 15 Mo-Fr 08:00-19:30; Apr 16-Sep 15 Sa-Su 09:30-19:30; Sep 16-Apr 15 Mo-Fr 08:00-17:00; Sep 16-Apr 15 Sa-Su 09:30-17:00","fee":"yes","wheelchair":"limited"},
+{"id":"way/1362059958","lat":35.06527,"lon":33.44076,"type":"other","cat":"unknown","ruin":true},
+{"id":"way/1392984181","lat":35.12142,"lon":33.9391,"name":"Ravelin","type":"fortress","cat":"unknown"},
+{"id":"way/154898919","lat":35.34163,"lon":33.32236,"name":"Girne Kalesi","others":["Kyrenia Castle"],"type":"defensive","cat":"unknown","wiki":"en:Kyrenia Castle","wikidata":"Q1408931","category":"Category:Kyrenia castle","hours":"Apr-Oct Mo-Su 08:00-19:00; Nov-Mar Mo-Su 08:00-17:00","fee":"yes"},
+{"id":"way/175830695","lat":34.67225,"lon":33.04167,"name":"Limassol Medieval Castle","others":["Μεσαιωνικό Κάστρο Λεμεσού","Kastell von Limassol"],"type":"defensive","cat":"unknown","wiki":"en:Limassol Castle","wikidata":"Q2247315","web":"https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lemesos-limassol-medieval-castle/","address":"Ριχάρδου και Βερεγγάριας, 3042 Λεμεσός","tourism":"attraction"},
+{"id":"way/217500353","lat":34.7576,"lon":32.40972,"name":"Saranta Kolones","type":"other","cat":"unknown","wiki":"en:Saranta Kolones","wikidata":"Q2224564","category":"Category:Saranda_Kolones","web":"https://www.visitpafos.org.cy/proud-heritage/archaeological-sites/","address":"Paphos","year":"1192","tourism":"attraction"},
+{"id":"way/336056043","lat":35.06519,"lon":33.44072,"name":"Ottoman Fortress","type":"other","cat":"unknown"},
+{"id":"way/8052789","lat":34.75366,"lon":32.40695,"name":"Paphos Castle","type":"other","cat":"unknown","wiki":"en:Paphos Castle","wikidata":"Q2505824","tourism":"attraction","hours":"Mo-Su 08:30-17:00","wheelchair":"no"},
+{"id":"way/83759314","lat":34.66524,"lon":32.93411,"name":"Castle of Kolossi","type":"defensive","cat":"unknown","ruin":true,"wiki":"en:Kolossi Castle","wikidata":"Q1584818","tourism":"attraction","hours":"Mo-Su 08:30-17:00","fee":"yes"},
+{"id":"way/906943545","lat":35.14175,"lon":33.74677,"name":"Sigur Kalesi","others":["Sigouri Castle"],"type":"other","cat":"unknown","ruin":true,"wiki":"tr:Sigur Kalesi","wikidata":"Q48791104","category":"Category:Sigouri Castle"}
+]

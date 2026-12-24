@@ -1,0 +1,1991 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:50Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10027593956",
+    "alt_name": "Kalaja e Bixhit",
+    "historic": "castle",
+    "name": "Kalaja e Lalmit",
+    "name:en": "Lalm Castle",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.729694,
+     41.304248
+    ]
+   },
+   "id": "node/10027593956"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10034121710",
+    "castle_type": "fortress",
+    "ele": "10",
+    "historic": "castle",
+    "name": "Kalaja e Bashtovës",
+    "name:en": "Fortress of Bashtovë",
+    "name:it": "Fortezza di Bashtovë",
+    "ruins": "yes",
+    "wikidata": "Q65349",
+    "wikimedia_commons": "Category:Bashtovë Fortress",
+    "wikipedia": "en:Fortress of Bashtovë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.496487,
+     41.046925
+    ]
+   },
+   "id": "node/10034121710"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10034195033",
+    "historic": "castle",
+    "name": "Kalaja e Pecës",
+    "name:en": "Peca Castle",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q113001582",
+    "wikipedia": "en:Peca Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.423311,
+     42.097065
+    ]
+   },
+   "id": "node/10034195033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10039574599",
+    "alt_name": "Kalaja e Skënderbeut",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kalaja e Rodonit",
+    "name:en": "Castle of Rodon",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q3301160",
+    "wikimedia_commons": "File:Kepi i Rodonit – Festung.jpg",
+    "wikipedia": "en:Castle of Rodon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.448062,
+     41.58585
+    ]
+   },
+   "id": "node/10039574599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10047757548",
+    "historic": "castle",
+    "name": "Kalaja e Shëngjinit",
+    "name:en": "Shëngjin Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.045583,
+     41.310608
+    ]
+   },
+   "id": "node/10047757548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10047815799",
+    "historic": "castle",
+    "name": "Kalaja e Skrepit",
+    "name:en": "Skrepi Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.105685,
+     41.332011
+    ]
+   },
+   "id": "node/10047815799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10047826005",
+    "alt_name": "Kalaja e Gurit të Bardhë",
+    "historic": "castle",
+    "name": "Kalaja e Petralbës",
+    "name:en": "Petralba Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.079401,
+     41.474664
+    ]
+   },
+   "id": "node/10047826005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10049677977",
+    "alt_name": "Kalaja e Corovodes",
+    "historic": "castle",
+    "name": "Kalaja e Skraparit",
+    "name:en": "Skrapar Castle",
+    "wikidata": "Q13040521",
+    "wikipedia": "en:Skrapar Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.207101,
+     40.496468
+    ]
+   },
+   "id": "node/10049677977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10049694706",
+    "historic": "castle",
+    "name": "Kalaja e Bodinit",
+    "name:en": "Bodini Castle",
+    "wikidata": "Q30322422",
+    "wikipedia": "sq:Kalaja e Bodinit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.879391,
+     41.164148
+    ]
+   },
+   "id": "node/10049694706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10049715760",
+    "historic": "castle",
+    "name": "Kalaja e Zharës",
+    "name:en": "Zharë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.988149,
+     40.300043
+    ]
+   },
+   "id": "node/10049715760"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10049744810",
+    "alt_name": "Kalaja e Daules",
+    "historic": "castle",
+    "name": "Kalaja e Daulit",
+    "ruins": "yes",
+    "wikidata": "Q42687345"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.776968,
+     41.613104
+    ]
+   },
+   "id": "node/10049744810"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10049795322",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Lashkizës",
+    "name:en": "Lashkizë Castle",
+    "wikidata": "Q30185327",
+    "wikipedia": "sq:Kalaja e Lashkizës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.289138,
+     41.821006
+    ]
+   },
+   "id": "node/10049795322"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10079801087",
+    "historic": "castle",
+    "name": "Kalaja e Xhaxhaj (Mbjeshovë)",
+    "wikidata": "Q16359251",
+    "wikipedia": "sq:Kalaja e Xhaxhaj"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8469,
+     40.694447
+    ]
+   },
+   "id": "node/10079801087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10079802458",
+    "historic": "castle",
+    "name": "Kalaja e Mbolanit",
+    "wikidata": "Q16359254",
+    "wikipedia": "sq:Kalaja e Mbolanit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.89936,
+     40.658867
+    ]
+   },
+   "id": "node/10079802458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10079881847",
+    "historic": "castle",
+    "name": "Muret e Kalasë së Triportit",
+    "name:en": "Triport Castle Walls",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.412951,
+     40.501393
+    ]
+   },
+   "id": "node/10079881847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10167724187",
+    "alt_name": "Porto Romano",
+    "historic": "castle",
+    "name": "Muret e Portës",
+    "wikidata": "Q30185473",
+    "wikipedia": "sq:Muret e Portës (Porto Romano)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.42208,
+     41.37415
+    ]
+   },
+   "id": "node/10167724187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10201998006",
+    "historic": "castle",
+    "name": "Kalaja e Skënderbeut (Petralba) në fshatin Gur i Bardhë",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.188079,
+     41.64922
+    ]
+   },
+   "id": "node/10201998006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202038478",
+    "historic": "castle",
+    "name": "Kalaja e Irmajt",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.779151,
+     41.52795
+    ]
+   },
+   "id": "node/10202038478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202043366",
+    "historic": "castle",
+    "name": "Kalaja Antike e Rubikut",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.77272,
+     41.763337
+    ]
+   },
+   "id": "node/10202043366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202047552",
+    "historic": "castle",
+    "name": "Kalaja Hisari në Domaj",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "wikidata": "Q42688144"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.387947,
+     41.96027
+    ]
+   },
+   "id": "node/10202047552"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202052407",
+    "castle_type": "fortress",
+    "description": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "historic": "castle",
+    "name": "Kalaja e Sebastes (Lac)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.727466,
+     41.628451
+    ]
+   },
+   "id": "node/10202052407"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10202058989",
+    "historic": "castle",
+    "name": "Kalaja e Ventrokut",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "wikidata": "Q30185138",
+    "wikipedia": "sq:Kalaja e Ventrokut"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.980013,
+     40.671228
+    ]
+   },
+   "id": "node/10202058989"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10224921641",
+    "castle_type": "fortress",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.77858,
+     40.348312
+    ]
+   },
+   "id": "node/10224921641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10584491538",
+    "historic": "castle",
+    "name": "Kalaja e Margëlliçit",
+    "name:en": "Margëlliç Castle",
+    "source": "https://vici.org/vici/69959/",
+    "wikidata": "Q3301192"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.667477,
+     40.671054
+    ]
+   },
+   "id": "node/10584491538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10584505919",
+    "historic": "castle",
+    "historic:civilization": "illyrian",
+    "name": "Kalaja e Prrenjasit",
+    "name:en": "Prrenjas Castle",
+    "source": "https://vici.org/vici/32990/",
+    "wikidata": "Q42683628",
+    "wikipedia": "sq:Kalaja e Prrenjasit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.107567,
+     40.851302
+    ]
+   },
+   "id": "node/10584505919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10620289216",
+    "historic": "castle",
+    "name": "Kalaja e Turrës",
+    "wikidata": "Q42684670"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.442008,
+     41.145944
+    ]
+   },
+   "id": "node/10620289216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11093632445",
+    "historic": "castle",
+    "name": "Onhezmus Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.006684,
+     39.874715
+    ]
+   },
+   "id": "node/11093632445"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11704864585",
+    "historic": "castle",
+    "name": "Kalaja e Dragotit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.034834,
+     40.947542
+    ]
+   },
+   "id": "node/11704864585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11704949701",
+    "historic": "castle",
+    "name": "Kalaja e Tomorrit",
+    "wikidata": "Q30232172"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.111124,
+     40.704708
+    ]
+   },
+   "id": "node/11704949701"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11708106624",
+    "historic": "castle",
+    "name": "Kalaja e Gajtanit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.577033,
+     42.06192
+    ]
+   },
+   "id": "node/11708106624"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11717269842",
+    "access": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Kështjella e Himarës",
+    "name:en": "Himarë Castle",
+    "wikidata": "Q33078394",
+    "wikipedia": "en:Himarë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.731672,
+     40.117779
+    ]
+   },
+   "id": "node/11717269842"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11725450951",
+    "historic": "castle",
+    "name": "Kalaja e Malathrese"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.105034,
+     39.698729
+    ]
+   },
+   "id": "node/11725450951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11725494882",
+    "historic": "castle",
+    "name": "Kalaja e Vagalatit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.122407,
+     39.727982
+    ]
+   },
+   "id": "node/11725494882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11796138705",
+    "access": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "illyrian",
+    "name": "Kalaja e Cfirit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.808534,
+     40.636721
+    ]
+   },
+   "id": "node/11796138705"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12078875104",
+    "historic": "castle",
+    "name": "Kalaja e Varoshit në Ndroq"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.660931,
+     41.254112
+    ]
+   },
+   "id": "node/12078875104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13821765342",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Vendodhja e Kalase se Korces"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.777488,
+     40.61691
+    ]
+   },
+   "id": "node/13821765342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13821765343",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Kalaja e Barcit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.808565,
+     40.621866
+    ]
+   },
+   "id": "node/13821765343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13904494267",
+    "historic": "castle",
+    "name": "Kalaja e Peqinit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.749763,
+     41.044846
+    ]
+   },
+   "id": "node/13904494267"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2349723041",
+    "historic": "castle",
+    "name": "Kalaja e Drishtit",
+    "name:en": "Drisht Castle",
+    "name:sq": "Kalaja e Drishtit",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q379009",
+    "wikimedia_commons": "Category:Drisht Fortress",
+    "wikipedia": "sq:Kalaja e Drishtit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.612136,
+     42.126722
+    ]
+   },
+   "id": "node/2349723041"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3664223267",
+    "access": "yes",
+    "alt_name:mk": "Белградско кале",
+    "historic": "castle",
+    "name": "Kalaja e Beratit",
+    "name:de": "Burg von Berat",
+    "name:en": "Berat Castle",
+    "name:it": "Castello di Berat",
+    "name:mk": "Белградска тврдина",
+    "name:pl": "Twierdza Berat",
+    "tourism": "attraction",
+    "wikidata": "Q2968550",
+    "wikimedia_commons": "Category:Berat Citadel",
+    "wikipedia": "sq:Kalaja e Beratit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.945527,
+     40.708442
+    ]
+   },
+   "id": "node/3664223267"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3845187200",
+    "addr:city": "Tirana",
+    "addr:street": "Shëtitorja Murat Toptani",
+    "alt_name": "Kalaja e Toptanëve",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Tiranës",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1106373",
+    "wikimedia_commons": "Category:Kalaja (Tirana)",
+    "wikipedia": "sq:Kalaja e Tiranës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.822575,
+     41.326545
+    ]
+   },
+   "id": "node/3845187200"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3940465261",
+    "historic": "castle",
+    "name": "Kalaja e Marshejt",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.482784,
+     42.248455
+    ]
+   },
+   "id": "node/3940465261"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3940465262",
+    "historic": "castle",
+    "name": "Kalaja e Ballezës",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent",
+    "tourism": "attraction",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.553172,
+     42.209718
+    ]
+   },
+   "id": "node/3940465262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3940465263",
+    "historic": "castle",
+    "name": "Kalaja e Beltojës",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.496112,
+     42.015492
+    ]
+   },
+   "id": "node/3940465263"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3940465264",
+    "alt_name": "Kalaja e Sardës",
+    "historic": "castle",
+    "name": "Kalaja e Shurdhahut",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent",
+    "tourism": "attraction",
+    "wikidata": "Q761667",
+    "wikipedia": "en:Shurdhah Island"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.653211,
+     42.06964
+    ]
+   },
+   "id": "node/3940465264"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3940465265",
+    "access": "yes",
+    "alt_name:en": "Denjë Castle",
+    "castle_type": "fortification",
+    "historic": "castle",
+    "name": "Kalaja e Vaut të Dejës",
+    "name:alt": "Kalaja e Denjës",
+    "name:en": "Vau i Dejës Castle",
+    "source": "bing;survey;gps",
+    "source_ref:url": "https://www.flickr.com/photos/134902422@N04/map?&fLat=41.9559&fLon=19.4337&zl=11&order_by=recent",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q7917234",
+    "wikimedia_commons": "Category:Kalaja e Denjës",
+    "wikipedia": "en:Vau i Dejës Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.623862,
+     42.013168
+    ]
+   },
+   "id": "node/3940465265"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4478340569",
+    "historic": "castle",
+    "name": "Kalaja e Durrësit",
+    "name:en": "Durrës Castle",
+    "name:it": "Castello di Durazzo",
+    "wikidata": "Q2969175",
+    "wikipedia": "en:Durrës Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.446214,
+     41.3103
+    ]
+   },
+   "id": "node/4478340569"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4753627987",
+    "access": "yes",
+    "historic": "castle",
+    "historic:civilization": "bronze-age",
+    "name": "Kalaja e Dorëzit",
+    "wikidata": "Q39262958",
+    "wikipedia": "en:Dorëzi Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.743433,
+     41.226325
+    ]
+   },
+   "id": "node/4753627987"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4916810487",
+    "historic": "castle",
+    "name": "Kalaja e Prezës",
+    "name:en": "Prezë Castle",
+    "tourism": "attraction",
+    "wikidata": "Q3302728",
+    "wikimedia_commons": "Category:Prezë Fortress",
+    "wikipedia": "en:Prezë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.672297,
+     41.431498
+    ]
+   },
+   "id": "node/4916810487"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4997408501",
+    "castle_type": "fortress",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Delvinës",
+    "name:en": "Delvinë Castle",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q113827361",
+    "wikipedia": "en:Delvinë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.090841,
+     39.946797
+    ]
+   },
+   "id": "node/4997408501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5188597284",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Treportit",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.403907,
+     40.501708
+    ]
+   },
+   "id": "node/5188597284"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5240728910",
+    "alt_name": "Kalaja e Palokastrës",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Paleokastrës",
+    "ruins": "yes",
+    "wikidata": "Q31665541",
+    "wikipedia": "sq:Kështjella e Paleokastrës"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.097819,
+     40.163826
+    ]
+   },
+   "id": "node/5240728910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5240731832",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Kardhiqit",
+    "name:en": "Kardhiq Castle",
+    "ruins": "yes",
+    "wikidata": "Q6369137",
+    "wikipedia": "en:Kardhiq Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.029318,
+     40.124843
+    ]
+   },
+   "id": "node/5240731832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5251967745",
+    "historic": "ruins",
+    "name": "Kalaja e Limarit",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.159736,
+     40.254413
+    ]
+   },
+   "id": "node/5251967745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5304404281",
+    "ele": "1025",
+    "historic": "castle",
+    "name": "Kalaja në Kodrën e Hollmit",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "wikidata": "Q42680884"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.667343,
+     40.376122
+    ]
+   },
+   "id": "node/5304404281"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5304404735",
+    "castle_type": "Kalaja e Leshnjës",
+    "historic": "castle",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.678308,
+     40.254852
+    ]
+   },
+   "id": "node/5304404735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6285801389",
+    "historic": "castle",
+    "name": "Kalaja e Shën Triadhës",
+    "name:en": "Saint Triad Castle",
+    "opening_hours": "24/7",
+    "tourism": "attraction",
+    "wikidata": "Q27955024",
+    "wikipedia": "sq:Kalaja e Shën Triadhës (Gjirokastër)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.159765,
+     40.103084
+    ]
+   },
+   "id": "node/6285801389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6861399593",
+    "alt_name": "Aulona Castle",
+    "historic": "castle",
+    "name": "Muret e Aulonës Antike",
+    "name:en": "The Walls of Ancient Aulon",
+    "tourism": "attraction",
+    "wikidata": "Q21589819",
+    "wikipedia": "hu:Aulón (Illíria)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.490282,
+     40.470373
+    ]
+   },
+   "id": "node/6861399593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9481427893",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kulla Salë e Markes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.375876,
+     41.582361
+    ]
+   },
+   "id": "node/9481427893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9749116973",
+    "historic": "castle",
+    "name": "Kalaja e Elbasanit",
+    "name:en": "Elbasan Castle",
+    "tourism": "attraction",
+    "wikidata": "Q2968210",
+    "wikimedia_commons": "Category:Elbasan Fortress",
+    "wikipedia": "en:Elbasan Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.08163,
+     41.11332
+    ]
+   },
+   "id": "node/9749116973"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14211590",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Kalaja e Tepelenës",
+    "name:en": "Tepelena Castle",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q28840618",
+    "wikipedia": "en:Tepelena Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.021294,
+     40.2991185
+    ]
+   },
+   "id": "relation/14211590"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19108056",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Kalaja e Ishmit",
+    "name:en": "Ishëm Castle",
+    "type": "multipolygon",
+    "wikidata": "Q6080750",
+    "wikipedia": "en:Ishëm Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5953085,
+     41.5392745
+    ]
+   },
+   "id": "relation/19108056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1047669882",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Venetian Acropolis Castle",
+    "name:it": "Castello veneziano sull'acropoli",
+    "name:uk": "Венеціанська фортеця Бутринті",
+    "wikidata": "Q113827411",
+    "wikimedia_commons": "Category:Butrint Castle",
+    "wikipedia": "en:Venetian Acropolis Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0200395,
+     39.7460595
+    ]
+   },
+   "id": "way/1047669882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115516086",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Gjirokastrës",
+    "name:it": "Castello di Argirocastro",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.140741,
+     40.0737055
+    ]
+   },
+   "id": "way/1115516086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1124215012",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Kalaja e Borshit",
+    "name:en": "Borsh Castle",
+    "name:sq": "Kalaja e Borshit",
+    "tourism": "attraction",
+    "wikidata": "Q3302719",
+    "wikimedia_commons": "Category:Borsh Fortress",
+    "wikipedia": "en:Borsh Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.856112,
+     40.0697935
+    ]
+   },
+   "id": "way/1124215012"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1168074113",
+    "access": "yes",
+    "building": "yes",
+    "ele": "736",
+    "historic": "castle",
+    "historic:civilization": "early_medieval",
+    "name": "Kalaja e Xhaxhaj (Mbjeshovë)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.847043,
+     40.6945155
+    ]
+   },
+   "id": "way/1168074113"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220377904",
+    "access": "yes",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Nivicës",
+    "ruins": "yes",
+    "wikidata": "Q42754869"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.900757,
+     40.235705
+    ]
+   },
+   "id": "way/1220377904"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1287774338",
+    "historic": "castle",
+    "name": "Kalaja e Këlcyrës",
+    "name:en": "Kelcyre Castle",
+    "source": "photographs;placement: Bing",
+    "wikidata": "Q113800527",
+    "wikipedia": "en:Kelcyre Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.177093,
+     40.308471
+    ]
+   },
+   "id": "way/1287774338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1380041993",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.62372,
+     42.0131945
+    ]
+   },
+   "id": "way/1380041993"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145178246",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Kalaja e Ali Pashë Tepelenës",
+    "name:de": "Festung des Ali Pascha Tepelena",
+    "name:en": "Ali Pasha Castle",
+    "name:sq": "Kalaja e Ali Pashë Tepelenës",
+    "name:tr": "Ali Paşa Kalesi",
+    "source": "knowledge",
+    "tourism": "attraction",
+    "wikidata": "Q3405245",
+    "wikimedia_commons": "File:Extract of Butrint - Alipasina pevnost z 18. stol uprostred bazin Vi.jpg",
+    "wikipedia": "en:Ali Pasha Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.9924635,
+     39.741598
+    ]
+   },
+   "id": "way/145178246"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/226764501",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Krujës",
+    "note": "Monument i mbrojtur në Shqipëri sipas Ministrisë së Kulturës së Shqipërisë",
+    "source:outline": "Bing Aerial Imagery"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7940875,
+     41.5070265
+    ]
+   },
+   "id": "way/226764501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/226764511",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Krujë Castle",
+    "landuse": "grass",
+    "name": "Kalaja e Krujës",
+    "name:en": "Krujë Castle",
+    "name:fr": "Château de Krujë",
+    "name:hu": "Krujai vár",
+    "tourism": "attraction",
+    "wikidata": "Q1409023",
+    "wikipedia": "en:Castle of Krujë"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7939935,
+     41.5068735
+    ]
+   },
+   "id": "way/226764511"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/246873424",
+    "access": "yes",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "description": "est 5th century to watch for Ottoman troops, dev 11th 12th centuries.",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Kalaja e Petrelës",
+    "name:en": "Petrela Castle",
+    "ruins": "yes",
+    "start_date": "5th century",
+    "tourism": "attraction",
+    "website": "https://kalajapetreles.mystrikingly.com/",
+    "wheelchair": "no",
+    "wikidata": "Q2741891",
+    "wikipedia": "en:Petrelë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.854561,
+     41.254849
+    ]
+   },
+   "id": "way/246873424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260968352",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Kalaja e Peqinit",
+    "name:en": "Peqin Castle",
+    "tourism": "attraction",
+    "wikidata": "Q3301768",
+    "wikipedia": "en:Peqin Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7497895,
+     41.0448655
+    ]
+   },
+   "id": "way/260968352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/283271857",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "landuse": "grass",
+    "layer": "1",
+    "name": "Kalaja e Lëkurësit",
+    "name:de": "Lëkurësi Burg",
+    "name:en": "Lëkurësi Castle",
+    "name:hu": "Lëkurësi Vár",
+    "name:pl": "Zamek Lekuresi",
+    "opening_hours": "Mo-Su 08:00-23:00",
+    "tourism": "attraction",
+    "wikidata": "Q3304541",
+    "wikimedia_commons": "Category:Lëkurësi Fortress",
+    "wikipedia": "en:Lëkurësi Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.025748,
+     39.8658575
+    ]
+   },
+   "id": "way/283271857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/319867343",
+    "addr:city": "Shkodër",
+    "addr:country": "AL",
+    "addr:postcode": "4001",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Barbakan - Main Fortified Entrance 15th cent.",
+    "payment:coins": "yes",
+    "payment:credit_cards": "no",
+    "payment:cryptocurrencies": "no",
+    "payment:debit_cards": "no",
+    "payment:electronic_purses": "no",
+    "payment:notes": "yes",
+    "ruins": "yes",
+    "source": "bing;mapbox-satellite;digitalglobe;survey;knowledge;local-info",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.494952,
+     42.0470355
+    ]
+   },
+   "id": "way/319867343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/319889243",
+    "alt_name": "Kalaja e Shkodrës",
+    "alt_name:en": "Shkoder Castle",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "gns:ADM1": "49",
+    "gns:CC1": "AL",
+    "gns:DSG": "CSTL",
+    "gns:FC": "S",
+    "gns:FULL_NAME": "Kalaja e Rozafatit",
+    "gns:FULL_NAME_ND": "Kalaja e Rozafatit",
+    "gns:GENERIC": "Kalaja",
+    "gns:JOG": "NK34-04",
+    "gns:MGRS": "34TCM7533456024",
+    "gns:MODIFY_DATE": "2005-03-31",
+    "gns:NT": "N",
+    "gns:RC": "2",
+    "gns:SORT_NAME": "KALAJAEROZAFATIT",
+    "gns:UFI": "9082236",
+    "gns:UNI": "9084312",
+    "gns:category": "S/CSTL",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/bRhuYJ87bV6iFKB49",
+    "int_name": "Rozafa",
+    "landuse": "grass",
+    "name": "Kalaja e Rozafës",
+    "name:de": "Burg Rozafa",
+    "name:en": "Rozafa Castle",
+    "name:hu": "Rozafa vára",
+    "name:it": "Castello di Rozafa",
+    "name:mk": "Росафаска тврдина",
+    "name:pl": "Zamek Rozafy",
+    "name:ru": "Крепость Розафа",
+    "name:sq": "Kalaja e Rozafës",
+    "name:sr": "Скадар на Бојани",
+    "name:sr-Latn": "Skadar na Bojani",
+    "ruins": "yes",
+    "short_name": "Rozafa",
+    "source": "bing;survey;gps",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q60491",
+    "wikipedia": "en:Rozafa Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.493557,
+     42.046526
+    ]
+   },
+   "id": "way/319889243"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/363523326",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Kalaja e Vigut",
+    "name:en": "Vig Castle",
+    "wikidata": "Q42698853"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.746213,
+     41.9419485
+    ]
+   },
+   "id": "way/363523326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/387238482",
+    "alt_name": "Lissus Castle",
+    "area": "yes",
+    "barrier": "city_wall",
+    "ele": "322",
+    "historic": "castle",
+    "landuse": "grass",
+    "material": "stone",
+    "name": "Kalaja e Lezhës",
+    "name:en": "Lezhë Castle",
+    "wikidata": "Q60529",
+    "wikipedia": "en:Lezhë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.6500595,
+     41.7836955
+    ]
+   },
+   "id": "way/387238482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/414667256",
+    "addr:city": "Shkodër",
+    "addr:country": "AL",
+    "addr:postcode": "4001",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Illyria Wall Tract 4th cent. B.C",
+    "ruins": "yes",
+    "source": "bing;mapbox-satellite;digitalglobe;survey;knowledge;local-info",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.4947785,
+     42.0471245
+    ]
+   },
+   "id": "way/414667256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/414667262",
+    "addr:city": "Shkodër",
+    "addr:country": "AL",
+    "addr:postcode": "4001",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Medieval House 14th - 15th cent.",
+    "ruins": "yes",
+    "source": "bing;mapbox-satellite;digitalglobe;survey;knowledge;local-info",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.49408,
+     42.047446
+    ]
+   },
+   "id": "way/414667262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/414667285",
+    "addr:city": "Shkodër",
+    "addr:country": "AL",
+    "addr:postcode": "4001",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Saranxha- medieval Cistern no 1. 14th cent",
+    "ruins": "yes",
+    "source": "bing;mapbox-satellite;digitalglobe;survey;knowledge;local-info",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.493613,
+     42.0468325
+    ]
+   },
+   "id": "way/414667285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/414667304",
+    "addr:city": "Shkodër",
+    "addr:country": "AL",
+    "addr:postcode": "4001",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Venetian Complex and Tower of Don Zhon",
+    "ruins": "yes",
+    "source": "bing;mapbox-satellite;digitalglobe;survey;knowledge;local-info",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.494595,
+     42.0472235
+    ]
+   },
+   "id": "way/414667304"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/457459228",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "illyrian",
+    "name": "Kalaja e Bejkovës",
+    "wikidata": "Q22008155"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6647695,
+     40.3537615
+    ]
+   },
+   "id": "way/457459228"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/460101750",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Dimali (Kalaja e Krotinës)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.8095175,
+     40.720539
+    ]
+   },
+   "id": "way/460101750"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463864710",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "source": "bing;mapbox;digitalglobe-satellite",
+    "source_ref:url": "https://www.flickr.com/photos/openstreetmap-albania/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.849478,
+     41.331361
+    ]
+   },
+   "id": "way/463864710"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/468404999",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Kalaja e Gjirokastrës",
+    "name:en": "Gjirokastër Castle",
+    "name:it": "Castello di Argirocastro",
+    "name:pl": "Zamek w Gjirokastrze",
+    "tourism": "attraction",
+    "wikidata": "Q636638",
+    "wikipedia": "en:Gjirokastër Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.140109,
+     40.0732055
+    ]
+   },
+   "id": "way/468404999"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/482549836",
+    "historic": "castle",
+    "name": "Kalaja e Varoshit në Ndroq",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.6609035,
+     41.2541495
+    ]
+   },
+   "id": "way/482549836"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/498238530",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "name": "Kalaja e Kaninës",
+    "name:en": "Kaninë Castle",
+    "natural": "scrub",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wall": "dry_stone",
+    "wheelchair": "no",
+    "wikidata": "Q3299266",
+    "wikipedia": "en:Kaninë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5216605,
+     40.4446705
+    ]
+   },
+   "id": "way/498238530"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/506380955",
+    "historic": "castle",
+    "name": "Kalaja në Vranisht",
+    "name:en": "Castle in Vranisht",
+    "wikidata": "Q33078309",
+    "wikipedia": "sq:Kështjella në Vranisht"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7161235,
+     40.2287145
+    ]
+   },
+   "id": "way/506380955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533347630",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Gjon Boçarit",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q3300443",
+    "wikipedia": "en:Castle of Gjon Boçari"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.5024305,
+     40.31125
+    ]
+   },
+   "id": "way/533347630"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539839576",
+    "alt_name": "Kalaja Ali Pashes Mahalla",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kalaja e Allamanit",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.1988605,
+     39.761028
+    ]
+   },
+   "id": "way/539839576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/695929411",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "name": "Kalaja e Libohovës",
+    "name:en": "Libohovë Castle",
+    "wikidata": "Q3302227",
+    "wikipedia": "en:Libohovë Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.2655295,
+     40.0314175
+    ]
+   },
+   "id": "way/695929411"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/86816488",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "description": "Venetian fortress",
+    "historic": "castle",
+    "name": "Kalaja Trekëndore",
+    "name:en": "Venetian Triangular Castle",
+    "ruins": "yes",
+    "start_date": "C15",
+    "website": "http://www.butrint.org/explore_14_2.php",
+    "wikidata": "Q57199986",
+    "wikipedia": "en:Venetian Triangular Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.0200225,
+     39.7425095
+    ]
+   },
+   "id": "way/86816488"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/86825930",
+    "access": "permissive",
+    "barrier": "wall",
+    "building": "yes",
+    "building:condition": "preserved",
+    "castle_type": "fortress",
+    "charge": "300 LEK",
+    "description": "Built by Ali Pasha of Tepelena",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Kalaja e Porto Palermos",
+    "name:en": "Porto Palermo Castle",
+    "name:hu": "Porto Palermoi erőd",
+    "name:sq": "Kalaja e Porto Palermos",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "source": "survey",
+    "start_date": "C19",
+    "toilets": "no",
+    "website": "https://porto-palermo.milinevsky.com",
+    "wheelchair": "no",
+    "wikidata": "Q1021796",
+    "wikipedia": "sq:Kalaja e Porto Palermos"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.7906955,
+     40.062174
+    ]
+   },
+   "id": "way/86825930"
+  }
+ ]
+}

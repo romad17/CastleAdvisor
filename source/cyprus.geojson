@@ -1,0 +1,463 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:57Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14061623002",
+    "addr:housenumber": "1908",
+    "historic": "castle",
+    "name": "1908"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.805677,
+     34.980818
+    ]
+   },
+   "id": "node/14061623002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6061207885",
+    "historic": "castle",
+    "name:ru": "Бастион «Морские ворота»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.94427,
+     35.126
+    ]
+   },
+   "id": "node/6061207885"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8358475756",
+    "castle_type": "castle",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "La Cava",
+    "ruins": "yes",
+    "website": "https://www.cyprusisland.net/attractions/la-cava-medieval-castle-aronas-aglatzia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.410162,
+     35.135098
+    ]
+   },
+   "id": "node/8358475756"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20275426",
+    "access": "customers",
+    "alt_name:it": "Torre di Otello",
+    "building": "yes",
+    "castle_type": "defensive",
+    "ele": "17",
+    "historic": "castle",
+    "historic:civilization": "Lusignan",
+    "image": "https://photos.app.goo.gl/vxjdsnGxfDvj7Rd19",
+    "name": "Otello Kalesi",
+    "name:el": "Πύργος του Οθέλλου",
+    "name:en": "Othello's Tower",
+    "name:it": "Castello di Otello",
+    "name:lt": "Pilis",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q7108569",
+    "wikimedia_commons": "Category:Othello Castle",
+    "wikipedia": "en:Othello Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.943275,
+     35.1276905
+    ]
+   },
+   "id": "relation/20275426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2740924",
+    "castle_type": "defensive",
+    "description": "Located in the Kyrenia Mountains, this location provided the castle with command of the pass road from Kyrenia to Nicosia. It is the best preserved ruin of the three former strongholds in the Kyrenia mountains, the other two being Kantara and Buffavento.",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Saint Hilarion Castle",
+    "name:cs": "Hrad sv. Hilariona",
+    "name:de": "St. Hilarion Burg",
+    "name:el": "Κάστρο του Αγίου Ιλαρίωνα",
+    "name:en": "Saint Hilarion Castle",
+    "name:es": "Castillo de San Hilarión",
+    "name:fr": "Château de Saint-Hilarion",
+    "name:it": "Castello di Sant'Ilario",
+    "name:ru": "Замок Святого Илариона",
+    "name:tr": "Saint Hilarion Kalesi",
+    "source": "http://www.gidnakipre.ru",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2302532",
+    "wikipedia": "en:Saint Hilarion Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.280583,
+     35.3121825
+    ]
+   },
+   "id": "relation/2740924"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7608187",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Medieval Castle",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.573096,
+     34.705952
+    ]
+   },
+   "id": "relation/7608187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/102187375",
+    "castle_type": "defensive",
+    "description": "It combines Byzantine and Frankish architectural elements, became derelict in 1525 and was dismantled in 1560. It gave its name to the nearby Kantara Monastery.",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "name": "Kantara Kalesi",
+    "name:de": "Kantara Burg",
+    "name:el": "Κάστρο της Καντάρας",
+    "name:en": "Kantara Castle",
+    "name:es": "Castillo de Kantara",
+    "name:fr": "Château de Kantara",
+    "name:it": "Castello di Kantara",
+    "name:tr": "Kantara Kalesi",
+    "tourism": "attraction",
+    "watch:djanda": "yes",
+    "wikidata": "Q1271457",
+    "wikimedia_commons": "Category:Kantara Castle",
+    "wikipedia": "tr:Kantara Kalesi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9232755,
+     35.406394
+    ]
+   },
+   "id": "way/102187375"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/102190298",
+    "area": "yes",
+    "castle_type": "defensive",
+    "description": "The exact date of its construction remains unknown, the most plausible theory being the Byzantine period. It combines Byzantine and Frankish architectural elements. It fell into disuse in the 14th century..",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "name": "Bufavento Kalesi",
+    "name:de": "Buffavento Burg",
+    "name:el": "Βουφαβέντο",
+    "name:en": "Buffavento Castle",
+    "name:es": "Castillo de Buffavento",
+    "name:fr": "Château de Buffavento",
+    "name:ru": "замок Буффавенто",
+    "name:tr": "Bufavento Kalesi",
+    "source": "http://gidnakipre.ru/zamok-buffavento/",
+    "tourism": "attraction",
+    "wikidata": "Q301376",
+    "wikimedia_commons": "Category:Buffavento (Burg)",
+    "wikipedia": "en:Buffavento Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.41002,
+     35.2873985
+    ]
+   },
+   "id": "way/102190298"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116724647",
+    "access": "yes",
+    "barrier": "wall",
+    "charge": "2.50 EUR",
+    "contact:website": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/EF5FF96FE92AF159422576E30021F7FD?OpenDocument",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Κάστρο Λάρνακας",
+    "name:el": "Κάστρο Λάρνακας",
+    "name:en": "Larnaca Castle",
+    "name:it": "Castello di Larnaca",
+    "name:ru": "Ларнакский замок",
+    "opening_hours": "Apr 16-Sep 15 Mo-Fr 08:00-19:30; Apr 16-Sep 15 Sa-Su 09:30-19:30; Sep 16-Apr 15 Mo-Fr 08:00-17:00; Sep 16-Apr 15 Sa-Su 09:30-17:00",
+    "panoramax": "32336af8-03d1-43e8-be44-c3907588b1f7",
+    "tourism": "museum",
+    "wheelchair": "limited",
+    "wikidata": "Q580797"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6376695,
+     34.910288
+    ]
+   },
+   "id": "way/116724647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1362059958",
+    "building": "ruins",
+    "historic": "ruins",
+    "historic:civilization": "ottoman",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.4407615,
+     35.0652665
+    ]
+   },
+   "id": "way/1362059958"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984181",
+    "castle_type": "fortress",
+    "defensive_works": "bastion",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/GULievFpSHDczk1G7",
+    "name": "Ravelin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.939099,
+     35.1214245
+    ]
+   },
+   "id": "way/1392984181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154898919",
+    "castle_type": "defensive",
+    "charge": "50 TL",
+    "check_date:charge": "2025-12-18",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Girne Kalesi",
+    "name:en": "Kyrenia Castle",
+    "name:ru": "Киренийский замок",
+    "name:tr": "Girne Kalesi",
+    "opening_hours": "Apr-Oct Mo-Su 08:00-19:00; Nov-Mar Mo-Su 08:00-17:00",
+    "wikidata": "Q1408931",
+    "wikimedia_commons": "Category:Kyrenia castle",
+    "wikipedia": "en:Kyrenia Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.322362,
+     35.3416345
+    ]
+   },
+   "id": "way/154898919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/175830695",
+    "addr:city": "Λεμεσός",
+    "addr:postcode": "3042",
+    "addr:street": "Ριχάρδου και Βερεγγάριας",
+    "building": "yes",
+    "castle_type": "defensive",
+    "description": "It is situated in the heart of the old town, just above the old harbour. According to tradition, this is where Richard the Lionheart married Berengaria of Navarre and crowned her Queen of England in 1191.",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Μεσαιωνικό Κάστρο Λεμεσού",
+    "name:de": "Kastell von Limassol",
+    "name:el": "Μεσαιωνικό Κάστρο Λεμεσού",
+    "name:en": "Limassol Medieval Castle",
+    "name:es": "Castillo Medieval de Limasol",
+    "name:ru": "Лимасольский замок",
+    "tourism": "attraction",
+    "website": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lemesos-limassol-medieval-castle/",
+    "wikidata": "Q2247315",
+    "wikipedia": "en:Limassol Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.041671,
+     34.672254
+    ]
+   },
+   "id": "way/175830695"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217500353",
+    "addr:city": "Paphos",
+    "building": "ruins",
+    "building:material": "stone",
+    "historic": "castle",
+    "name": "Saranta Kolones",
+    "name:de": "Saranta Kolones",
+    "name:el": "Κάστρο Σαράντα Κολώνες",
+    "name:en": "Saranta Kolones",
+    "name:it": "Castello di Saranta Kolones",
+    "opening_hours:url": "https://www.visitpafos.org.cy/proud-heritage/archaeological-sites/",
+    "start_date": "1192",
+    "tourism": "attraction",
+    "website": "https://www.visitpafos.org.cy/proud-heritage/archaeological-sites/",
+    "wikidata": "Q2224564",
+    "wikimedia_commons": "Category:Saranda_Kolones",
+    "wikipedia": "en:Saranta Kolones"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4097165,
+     34.757599
+    ]
+   },
+   "id": "way/217500353"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/336056043",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Ottoman Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.440719,
+     35.0651855
+    ]
+   },
+   "id": "way/336056043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/8052789",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Paphos Castle",
+    "name:el": "Κάστρο της Πάφου",
+    "name:en": "Paphos Castle",
+    "name:it": "Castello di Paphos",
+    "name:tr": "Baf Kalesi",
+    "opening_hours": "Mo-Su 08:30-17:00",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q2505824",
+    "wikipedia": "en:Paphos Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.406952,
+     34.75366
+    ]
+   },
+   "id": "way/8052789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/83759314",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Castle of Kolossi",
+    "name:el": "Κάστρο του Κολοσσιού",
+    "name:en": "Castle of Kolossi",
+    "name:it": "Castello di Limassol",
+    "name:ru": "замок Колосси",
+    "name:tr": "Koloş Kalesi",
+    "opening_hours": "Mo-Su 08:30-17:00",
+    "phone": "+35725934907",
+    "ruins": "yes",
+    "source": "http://gidnakipre.ru/zamok-kolossi/",
+    "tourism": "attraction",
+    "wikidata": "Q1584818",
+    "wikipedia": "en:Kolossi Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.934115,
+     34.6652405
+    ]
+   },
+   "id": "way/83759314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/906943545",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "name": "Sigur Kalesi",
+    "name:el": "Κάστρο της Σιγουρής",
+    "name:en": "Sigouri Castle",
+    "name:tr": "Sigur Kalesi",
+    "ruins": "castle",
+    "wikidata": "Q48791104",
+    "wikimedia_commons": "Category:Sigouri Castle",
+    "wikipedia": "tr:Sigur Kalesi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.746775,
+     35.141754
+    ]
+   },
+   "id": "way/906943545"
+  }
+ ]
+}

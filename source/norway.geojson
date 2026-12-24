@@ -1,0 +1,847 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:31Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1255223400",
+    "historic": "castle",
+    "name": "Audun Hugleikson borg",
+    "note": "No longer visible, now the site of the community house \"Borgja\" (litt. \"The castle\")",
+    "source": "Kapstad, A. C. (2000). \"Kongens sendebod\". Haugland forlag, Vassenden, Jølster. [ISBN 82-995698-1-8]"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.235525,
+     61.529616
+    ]
+   },
+   "id": "node/1255223400"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12924937501",
+    "historic": "castle",
+    "name": "Festningen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.185964,
+     65.450523
+    ]
+   },
+   "id": "node/12924937501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13686691161",
+    "access": "private",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Espen & June Palace",
+    "start_date": "2026.02.20"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.149597,
+     60.52927
+    ]
+   },
+   "id": "node/13686691161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/257891901",
+    "alt_name": "Nyholmen skanse",
+    "historic": "castle",
+    "name": "Nyholmen skandse",
+    "name:en": "Nyholms fort",
+    "wikidata": "Q11992830"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.367735,
+     67.28765
+    ]
+   },
+   "id": "node/257891901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/34515226",
+    "historic": "castle",
+    "name": "Munkholmen",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.382615,
+     63.451163
+    ]
+   },
+   "id": "node/34515226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4398874944",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:period": "medieval",
+    "name": "Tunsberghus",
+    "ruins": "yes",
+    "wikidata": "Q3267240"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.403849,
+     59.271797
+    ]
+   },
+   "id": "node/4398874944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/582909475",
+    "castle_type": "fortress",
+    "facebook": "https://www.facebook.com/oscarsborg/",
+    "historic": "castle",
+    "name": "Oscarsborg festning",
+    "wikimedia_commons": "File:Oscarsborg_02.JPG"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.607161,
+     59.673461
+    ]
+   },
+   "id": "node/582909475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8560356378",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Svelvik befestninger"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.41715,
+     59.616026
+    ]
+   },
+   "id": "node/8560356378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9405761948",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Havrå",
+    "ssr:stedsnr": "87321"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.575661,
+     60.439494
+    ]
+   },
+   "id": "node/9405761948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12267199",
+    "building": "palace",
+    "castle_type": "palace",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/jKvSFgui8MqxWi129",
+    "loc_name": "Slottet",
+    "name": "Det kongelige slott",
+    "name:de": "Königspalast",
+    "name:en": "Royal Palace",
+    "name:it": "Palazzo reale di Oslo",
+    "panoramax": "9f1c4690-4f7a-4af2-9cc5-ee327f8be3ad",
+    "ref:bygningsnr": "81416001",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://www.kongehuset.no/",
+    "wheelchair": "yes",
+    "wikidata": "Q863932",
+    "wikipedia": "en:Royal Palace, Oslo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7272355,
+     59.9171935
+    ]
+   },
+   "id": "relation/12267199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12391390",
+    "barrier": "city_wall",
+    "historic": "fortress",
+    "landuse": "military",
+    "name": "Akershus festning",
+    "name:de": "Festung Akershus",
+    "name:en": "Akershus fortress",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7372635,
+     59.9076
+    ]
+   },
+   "id": "relation/12391390"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13931023",
+    "access": "permissive",
+    "building": "castle",
+    "building:material": "stone",
+    "contact:facebook": "akershusslott",
+    "contact:instagram": "akershus_slott",
+    "ele": "27",
+    "email": "akershusslott.kontakt@mil.no",
+    "facebook": "www.facebook.com/akershusslott/",
+    "heritage": "yes",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/cEnMFe8yc9NApLg29",
+    "name": "Akershus slott",
+    "name:de": "Schloss Akershus",
+    "name:en": "Akershus castle",
+    "name:ja": "アーケシュフース城",
+    "name:ko": "아케르스후스 성",
+    "name:pt": "Castelo e Fortaleza de Akershus",
+    "name:ru": "Крепость Акерсхус",
+    "opening_hours": "Mo-Sa 10:00-16:00; Su 12:00-17:00",
+    "phone": "+47 23 09 39 17",
+    "ref:bygningsnr": "81441332",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://kultur.forsvaret.no/museer/akershus-slott",
+    "wikidata": "Q644464"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736113,
+     59.9066595
+    ]
+   },
+   "id": "relation/13931023"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14753793",
+    "building": "yes",
+    "castle_type": "manor",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Fritzøehus",
+    "start_date": "1863",
+    "type": "multipolygon",
+    "wikidata": "Q2368274"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.997468,
+     59.0409365
+    ]
+   },
+   "id": "relation/14753793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20425293",
+    "building": "yes",
+    "building:colour": "#a39f9e",
+    "building:material": "stone",
+    "castle_type": "fortress",
+    "height": "9.7",
+    "historic": "castle",
+    "name": "Huth fort",
+    "roof:colour": "#817963",
+    "roof:material": "grass",
+    "roof:shape": "flat",
+    "type": "multipolygon",
+    "wikidata": "Q11976198"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.901244,
+     59.2049155
+    ]
+   },
+   "id": "relation/20425293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1031550762",
+    "building": "house",
+    "building:levels": "3",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Villa Paus",
+    "name:nb": "Pausvillaen",
+    "ref:bygningsnr": "80011296",
+    "wikidata": "Q19385165",
+    "wikipedia": "no:Pausvillaen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6945325,
+     59.905641
+    ]
+   },
+   "id": "way/1031550762"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/108570306",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Skansen",
+    "tourism": "attraction",
+    "wikidata": "Q12000841",
+    "wikipedia": "no:Skansen (Tromsø)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.9642745,
+     69.652909
+    ]
+   },
+   "id": "way/108570306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/109270589",
+    "access": "permit",
+    "building": "farm",
+    "historic": "castle",
+    "ref:bygningsnr": "152909438",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0933665,
+     60.749192
+    ]
+   },
+   "id": "way/109270589"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/142710283",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Trøgstad fort",
+    "tourism": "attraction",
+    "website": "https://www.trogstad-fort.no/",
+    "wikidata": "Q19393412",
+    "wikipedia": "no:Trøgstad fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.345719,
+     59.6322015
+    ]
+   },
+   "id": "way/142710283"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150542667",
+    "access": "yes",
+    "access:conditional": "yes @ (Jun-Aug)",
+    "building": "public;castle",
+    "building:levels": "3",
+    "castle_type": "stately",
+    "description": "Royal summer palace. Built by Oscar I 1847 - 1852 and is \"finest example of Neo-Gothic architecture in Norway.\" Open as a museum since 1881.",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/719wAzebExCUYXno8",
+    "museum": "history;person",
+    "name": "Lystslottet Oscarshall",
+    "name:en": "Oscarshall palace",
+    "name:no": "Lystslottet Oscarshall",
+    "name:ru": "Дворец короля Оскара",
+    "opening_hours": "May-Aug Th-Su 11:00-16:00",
+    "operator": "Det Norske Kongehus",
+    "panoramax": "f85ef9ec-2128-497c-8b8d-1ec3ce3401c8",
+    "panoramax:0": "cd520208-f318-46d1-9e80-5f54cd97eedb",
+    "panoramax:1": "dff4168a-efb4-4eda-bbb6-07e47f2ffcce",
+    "panoramax:10": "e25a47ff-fdfa-4a2a-95bd-0bd4e60eb1c8",
+    "panoramax:11": "071d53ce-aaa3-4c42-9668-da2996ab5422",
+    "panoramax:12": "c4279b4b-ed75-4de5-b6c2-4ca7672e2668",
+    "panoramax:13": "6e6cef3c-b9f1-4669-93d3-9adce8176e7f",
+    "panoramax:14": "3093481c-4a12-42cc-a46f-e4048358bb72",
+    "panoramax:15": "6a89f372-ee2c-4d77-8193-aa190a032e6f",
+    "panoramax:16": "fbb54690-09b0-4021-8105-ab791a342a83",
+    "panoramax:17": "7f7c9145-7d8f-40ae-95fe-b6a6f92ad5a2",
+    "panoramax:18": "4217b285-e9cf-4107-a03c-e5fdf0694851",
+    "panoramax:19": "a6903211-540c-4428-9d46-a81e5dd53dfc",
+    "panoramax:2": "09d397ff-2c32-49cf-b998-043796ad4ac6",
+    "panoramax:20": "0be7ed03-f78f-4f46-8a46-264a35a4ec4f",
+    "panoramax:21": "853a6867-cb6a-426c-aa62-6ac9cbbbdb55",
+    "panoramax:22": "5c9c4cb4-9b8b-4ec5-bc8d-93b44f195fd6",
+    "panoramax:23": "fb45906f-f6ac-4cf6-9cc1-160414af8dd1",
+    "panoramax:24": "95a041f7-3e98-4bfc-8b7f-d2d0f98af50f",
+    "panoramax:25": "5d449357-a27f-4835-9868-55051281aac0",
+    "panoramax:26": "b5e1fbea-61a2-4ec7-88ac-dc34194ab261",
+    "panoramax:27": "c5c096d1-ebf6-4712-a6cc-80b9c92a6772",
+    "panoramax:28": "219e9971-0464-487a-8bdb-644aeb34617b",
+    "panoramax:29": "6edcaee3-ec60-412f-8f0e-cf99fc25c5b5",
+    "panoramax:3": "6f35ec81-97b5-43bb-b574-b6222f807d46",
+    "panoramax:30": "2f14ff17-e754-4463-a5f1-8402914ca1d8",
+    "panoramax:31": "2816a379-0f2e-413c-a1df-ef4425c6e10b",
+    "panoramax:32": "a30db140-8d5e-4161-a2c8-2997677dfc93",
+    "panoramax:33": "45a32af5-44ac-4b92-9c17-c3fc30df93a2",
+    "panoramax:34": "137a90f9-6605-4b2e-8c59-d6c50db0d851",
+    "panoramax:35": "5b73a9eb-c128-4f97-ab90-928a80034538",
+    "panoramax:36": "442674bc-870e-41ba-8c88-3385ccb83ec8",
+    "panoramax:37": "030ed445-b244-4bf3-a1a2-b42b5cd91826",
+    "panoramax:38": "7c1df71b-e7f3-41c6-b3a5-2c3490c1bb7c",
+    "panoramax:39": "d2b87f34-9070-45cd-82d4-ea729bc752b7",
+    "panoramax:4": "8e302e09-9b1b-42a1-add5-1450bf5e716b",
+    "panoramax:40": "6b3ae926-55f1-4754-b901-0af45f3bacaf",
+    "panoramax:41": "cf3c0b05-5880-48a2-9a08-c49089ebed58",
+    "panoramax:5": "99e34160-cdf7-4253-b919-d75340bb9754",
+    "panoramax:6": "c4c396e2-0287-4429-b356-e238c9da484c",
+    "panoramax:7": "efe88e09-db40-47ec-b76a-da507b18228e",
+    "panoramax:8": "e23bb882-5652-4485-b0c1-1e47e35a3881",
+    "panoramax:9": "738a7a9d-5bb8-469f-a221-f9d017c9d76f",
+    "payment:cards": "yes",
+    "payment:cash": "yes",
+    "payment:qr_code": "no",
+    "ref:bygningsnr": "81786186",
+    "tourism": "museum",
+    "website": "https://www.kongehuset.no/c79771/seksjonstekst/vis.html?tid=79776",
+    "wheelchair": "yes",
+    "wikidata": "Q1818601"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.692256,
+     59.910266
+    ]
+   },
+   "id": "way/150542667"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228874452",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fredriksten festning",
+    "name:en": "Fredriksten fortress",
+    "name:no": "Fredriksten festning",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1408884",
+    "wikipedia": "no:Fredriksten festning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.396511,
+     59.119911
+    ]
+   },
+   "id": "way/228874452"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228874509",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "description": "Forward fortification of Fredriksten",
+    "historic": "castle",
+    "name": "Overberget",
+    "wikidata": "Q11994498",
+    "wikimedia_commons": "File:Fredriksten Overberget.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4016225,
+     59.115147
+    ]
+   },
+   "id": "way/228874509"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/266299670",
+    "access": "unknown",
+    "alt_name": "Slottet",
+    "building": "yes",
+    "heritage": "yes",
+    "historic": "castle",
+    "name": "Stabekkslottet",
+    "panoramax": "e7040b01-6ca9-4f25-a39b-998cb9d37922",
+    "ref:bygningsnr": "6696376",
+    "start_date": "1851",
+    "website": "https://stabekkslottet.no",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.595151,
+     59.9161485
+    ]
+   },
+   "id": "way/266299670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274860591",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Rossevann festningsanlegg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.8663225,
+     58.126523
+    ]
+   },
+   "id": "way/274860591"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289950084",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Akerøy fort",
+    "wikidata": "Q3078124",
+    "wikipedia": "no:Akerøy fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8947225,
+     59.0501695
+    ]
+   },
+   "id": "way/289950084"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/29891073",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fredriksvern",
+    "wikidata": "Q5499579",
+    "wikipedia": "https://no.wikipedia.org/wiki/Fredriksvern"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.039728,
+     58.994793
+    ]
+   },
+   "id": "way/29891073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301501369",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "description": "Forward fortification of Fredriksten",
+    "historic": "castle",
+    "name": "Gyldenløve",
+    "wikidata": "Q11973463",
+    "wikimedia_commons": "File:Gyldenløve fort.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4051525,
+     59.120981
+    ]
+   },
+   "id": "way/301501369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/342259032",
+    "barrier": "wall",
+    "historic": "castle",
+    "name": "Steinvikholm slott",
+    "name:en": "Steinvikholm Castle",
+    "tourism": "attraction",
+    "wikidata": "Q1974677"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8131825,
+     63.5436755
+    ]
+   },
+   "id": "way/342259032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/364189559",
+    "alt_name": "Magasinbygget",
+    "building": "civic",
+    "description": "Museum about WWII resistance, fortress history and women's role in armed forces; free entry",
+    "fee": "yes",
+    "heritage": "fortress",
+    "historic": "castle",
+    "museum": "military",
+    "name": "Bergenhus Festningsmuseum",
+    "opening_hours": "Mo-Su 11:00-17:00; PH off",
+    "operator": "Norwegian Armed Forces Museum",
+    "subject:wikidata": "Q583428",
+    "tourism": "museum",
+    "website": "https://www.forsvarshistoriskmuseum.no/bergenhus-festning",
+    "wheelchair": "yes",
+    "wheelchair:description": "Indoor lift provides access to museum",
+    "wikidata": "Q101090471"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3214795,
+     60.399764
+    ]
+   },
+   "id": "way/364189559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/467622385",
+    "building": "civic",
+    "historic": "castle",
+    "name": "Baroniet Rosendal",
+    "name:de": "Baronie Rosendal",
+    "name:en": "Barony Rosendal",
+    "name:es": "Baronía Rosendal",
+    "ref:bygningsnr": "174455775",
+    "website": "https://baroniet.no/",
+    "wheelchair": "limited",
+    "wikidata": "Q808714",
+    "wikipedia": "no:Baroniet Rosendal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.028976,
+     59.9896455
+    ]
+   },
+   "id": "way/467622385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53014290",
+    "area": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kongsten Fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.9628885,
+     59.1978755
+    ]
+   },
+   "id": "way/53014290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/538808455",
+    "historic": "castle",
+    "name": "Erkebispegården",
+    "wheelchair": "yes",
+    "wikidata": "Q599602",
+    "wikipedia": "no:Erkebispegården i Trondheim"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.396018,
+     63.426044
+    ]
+   },
+   "id": "way/538808455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/556518539",
+    "building": "house",
+    "historic": "castle",
+    "ref:bygningsnr": "161674060"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.448217,
+     59.399036
+    ]
+   },
+   "id": "way/556518539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/636728337",
+    "castle_type": "fortress",
+    "description": "Forward fortification of Fredriksten",
+    "historic": "castle",
+    "name": "Stortårnet",
+    "wikidata": "Q31288852",
+    "wikimedia_commons": "File:Fredriksten Stortaarnet.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3993655,
+     59.1172815
+    ]
+   },
+   "id": "way/636728337"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88196568",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "layer": "1",
+    "source": "bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.383234,
+     63.4510095
+    ]
+   },
+   "id": "way/88196568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/882567819",
+    "building": "cabin",
+    "historic": "castle",
+    "ref:bygningsnr": "20860006"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3383295,
+     61.1671605
+    ]
+   },
+   "id": "way/882567819"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913114963",
+    "barrier": "retaining_wall",
+    "historic": "fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7370395,
+     59.909177
+    ]
+   },
+   "id": "way/913114963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/938500680",
+    "access": "customers",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "image": "https://www.visitnorefjell.com/assets/components/phpthumbof/cache/dscn6438.4347558b8138fe9505e75ce3f7a93780.c1f1d605eb77c9ecd45a02ec6b101f67.jpg",
+    "name": "Nastadborgen",
+    "ref:bygningsnr": "15044985",
+    "start_date": "~2021",
+    "website": "https://visitsigdal.no/firmaer/nastadborgen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.287878,
+     60.238804
+    ]
+   },
+   "id": "way/938500680"
+  }
+ ]
+}

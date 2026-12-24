@@ -1,0 +1,1513 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:11Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10178931286",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Presjeka",
+    "name:cnr": "Presjeka",
+    "name:cnr-Cyrl": "Пресјека",
+    "name:cnr-Latn": "Presjeka",
+    "name:sr": "Пресјека",
+    "name:sr-Latn": "Presjeka",
+    "ruined": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.00609,
+     42.191917
+    ]
+   },
+   "id": "node/10178931286"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14031399901",
+    "historic": "castle",
+    "name:en": "Old turkish watchtower ruins",
+    "ruins": "yes",
+    "wikidata": "Q141403924"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.02577,
+     42.135894
+    ]
+   },
+   "id": "node/14031399901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2225294539",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Spuž",
+    "name:cnr": "Spuž",
+    "name:cnr-Cyrl": "Спуж",
+    "name:cnr-Latn": "Spuž",
+    "name:sr": "Спуж",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.198286,
+     42.513761
+    ]
+   },
+   "id": "node/2225294539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5257625880",
+    "alt_name": "Hercegov grad",
+    "castle_type": "fortress",
+    "ele": "927",
+    "historic": "castle",
+    "name": "Soko",
+    "name:cnr": "Soko",
+    "name:cnr-Cyrl": "Соко",
+    "name:cnr-Latn": "Soko",
+    "name:sr": "Соко",
+    "wikidata": "Q16089357",
+    "wikipedia": "en:Sokol Fortress (Piva)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.851535,
+     43.343845
+    ]
+   },
+   "id": "node/5257625880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6573727485",
+    "historic": "castle",
+    "name:cnr": "Gradina",
+    "name:cnr-Cyrl": "Градина",
+    "name:cnr-Latn": "Gradina",
+    "name:en": "Gradina",
+    "name:sr": "Градина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.693353,
+     42.520233
+    ]
+   },
+   "id": "node/6573727485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6936486985",
+    "historic": "castle",
+    "name": "Stari grad",
+    "name:de": "Altstadt",
+    "name:en": "Old town",
+    "name:fr": "Vieille ville",
+    "name:ru": "Старый город"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.837527,
+     42.277311
+    ]
+   },
+   "id": "node/6936486985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/697886429",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/ZYvFJPGLSsQjqvL1A",
+    "name": "Castello"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.937252,
+     42.205109
+    ]
+   },
+   "id": "node/697886429"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8959491326",
+    "historic": "castle",
+    "name:en": "Ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.643282,
+     42.489473
+    ]
+   },
+   "id": "node/8959491326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9704178517",
+    "historic": "castle",
+    "name:en": "Tumbarice utvrđenje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.885186,
+     42.801485
+    ]
+   },
+   "id": "node/9704178517"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9741047184",
+    "man_made": "tower",
+    "ruins": "castle",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.00254,
+     42.42925
+    ]
+   },
+   "id": "node/9741047184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/10383454",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Ulcinj - Kalaja e Ulqinit",
+    "name:cnr": "Tvrđava Ulcinj",
+    "name:cnr-Cyrl": "Тврђава Улцињ",
+    "name:cnr-Latn": "Tvrđava Ulcinj",
+    "name:sq": "Kalaja e Ulqinit",
+    "name:sr": "Тврђава Улцињ",
+    "name:sr-Latn": "Tvrđava Ulcinj",
+    "type": "multipolygon",
+    "wikidata": "Q15232844",
+    "wikipedia": "en:Ulcinj Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.201126,
+     41.9238
+    ]
+   },
+   "id": "relation/10383454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15505766",
+    "alt_name": "Žabljak",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Žabljak Crnojevića",
+    "name:cnr": "Žabljak Crnojevića",
+    "name:cnr-Cyrl": "Жабљак Црнојевића",
+    "name:cnr-Latn": "Žabljak Crnojevića",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q393311",
+    "wikipedia": "en:Žabljak Crnojevića"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1565485,
+     42.3170045
+    ]
+   },
+   "id": "relation/15505766"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1019099571",
+    "access": "yes",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Crni Krš",
+    "name:cnr": "Crni krš",
+    "name:cnr-Cyrl": "Црни крш",
+    "name:cnr-Latn": "Crni krš",
+    "name:sr": "Црни крш",
+    "name:sr-Latn": "Crni Krš"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.123625,
+     42.141602
+    ]
+   },
+   "id": "way/1019099571"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1060233747",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "layer": "-1",
+    "name": "Soko Grad",
+    "name:cnr": "Soko Grad",
+    "name:cnr-Latn": "Soko Grad",
+    "ruined": "yes",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.002971,
+     42.4290095
+    ]
+   },
+   "id": "way/1060233747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/108314982",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Austrian-Hungarian fortress",
+    "historic": "castle",
+    "name": "Unter-Grkavac",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.707808,
+     42.5489255
+    ]
+   },
+   "id": "way/108314982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/108314984",
+    "alt_name": "Ober-Grkavac",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Austrian-Hungarian fortress",
+    "historic": "castle",
+    "name": "Wachhaus Ober Grakovac",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7011355,
+     42.549954
+    ]
+   },
+   "id": "way/108314984"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1102810071",
+    "building": "yes",
+    "historic": "castle",
+    "man_made": "windmill",
+    "name": "Vetreni mlin",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.492196,
+     42.5275945
+    ]
+   },
+   "id": "way/1102810071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1118620443",
+    "historic": "castle",
+    "name": "Illyrian Fort Rizon",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6936835,
+     42.5203415
+    ]
+   },
+   "id": "way/1118620443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1144328801",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "venetian",
+    "inscription": "Ђурђевац (тврђава) / Дурджевац (крепость) / Ðurđevac",
+    "name": "Ђурђевац (тврђава)",
+    "name:cnr": "Đurđevac (tvrđava)",
+    "name:cnr-Cyrl": "Ђурђевац (тврђава)",
+    "name:cnr-Latn": "Đurđevac (tvrđava)",
+    "ruins": "castle",
+    "wikidata": "Q16082874",
+    "wikipedia": "sr:Ђурђевац (тврђава)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8258045,
+     42.3324315
+    ]
+   },
+   "id": "way/1144328801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1335025666",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "layer": "-1",
+    "name": "Ruins of Austrian field fortifications  WW1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7199235,
+     42.433788
+    ]
+   },
+   "id": "way/1335025666"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1337673461",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Kavač (1878-1886)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.756696,
+     42.4092645
+    ]
+   },
+   "id": "way/1337673461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1337674091",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Škaljari Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.760835,
+     42.4088955
+    ]
+   },
+   "id": "way/1337674091"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1370842089",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Batterie Alt Radišević"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6528145,
+     42.391599
+    ]
+   },
+   "id": "way/1370842089"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1377312511",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Greben"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6913265,
+     42.531222
+    ]
+   },
+   "id": "way/1377312511"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145949099",
+    "access": "yes",
+    "building": "yes",
+    "building:levels": "20",
+    "castle_type": "fortress",
+    "charge": "4 EUR",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Forte Mare",
+    "name:cnr": "Forte Mare",
+    "name:cnr-Cyrl": "Форте Маре",
+    "name:cnr-Latn": "Forte Mare",
+    "name:sr": "Форте Маре",
+    "opening_hours": "09:00-21:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5360435,
+     42.45004
+    ]
+   },
+   "id": "way/145949099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145949506",
+    "barrier": "city_wall",
+    "building": "yes",
+    "castle_type": "fortress",
+    "charge": "4 EUR",
+    "fee": "yes",
+    "fee:conditional": "no @ age < 10",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:Twierdza_Kanli_Kula_w_Herceg_Novi.jpg",
+    "int_name": "Kanli Kula",
+    "name": "Kanli Kula",
+    "name:cnr": "Kanli Kula",
+    "name:cnr-Cyrl": "Канли Кула",
+    "name:cnr-Latn": "Kanli Kula",
+    "name:sr": "Канли Кула",
+    "opening_hours": "May 09:00-19:00; Jun-Aug 09:00-21:00; Sep 09:00-19:00; Oct 09:00-17:00",
+    "source:opening_hours": "entrance",
+    "wall": "castle_wall",
+    "wikimedia_commons": "File:Twierdza_Kanli_Kula_w_Herceg_Novi.jpg",
+    "wikipedia": "en:Kanli Kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5379345,
+     42.452335
+    ]
+   },
+   "id": "way/145949506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501228281",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ježevići",
+    "name:cnr": "Ježevići",
+    "name:cnr-Cyrl": "Јежевићи",
+    "name:cnr-Latn": "Ježevići",
+    "name:sr": "Јежевићи",
+    "name_alt": "Gendarmeriekaserne Jezevic 1883 Old Police-station Ježević (Fort Ježevići)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.748381,
+     42.5039335
+    ]
+   },
+   "id": "way/1501228281"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501233895",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Wachhaus Goli Vrh (ruins)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.730823,
+     42.532935
+    ]
+   },
+   "id": "way/1501233895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234910",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.712831,
+     42.5460825
+    ]
+   },
+   "id": "way/1501234910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234911",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.712804,
+     42.5458845
+    ]
+   },
+   "id": "way/1501234911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234912",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7129335,
+     42.545693
+    ]
+   },
+   "id": "way/1501234912"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234913",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7130485,
+     42.5459955
+    ]
+   },
+   "id": "way/1501234913"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234914",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.713178,
+     42.545835
+    ]
+   },
+   "id": "way/1501234914"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234915",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.713291,
+     42.5456495
+    ]
+   },
+   "id": "way/1501234915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234916",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7132585,
+     42.545465
+    ]
+   },
+   "id": "way/1501234916"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234917",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.713193,
+     42.545593
+    ]
+   },
+   "id": "way/1501234917"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234918",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7129445,
+     42.5459525
+    ]
+   },
+   "id": "way/1501234918"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501234919",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gendarmirie-Kaserne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.713078,
+     42.5457845
+    ]
+   },
+   "id": "way/1501234919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501236531",
+    "building": "austrian_fort",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Grkavac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7180595,
+     42.5433825
+    ]
+   },
+   "id": "way/1501236531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501348652",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Austrian fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7159135,
+     42.5475855
+    ]
+   },
+   "id": "way/1501348652"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501706977",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Ledenice (ruins)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7030025,
+     42.531256
+    ]
+   },
+   "id": "way/1501706977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501831501",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Sv. Nikola"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.706848,
+     42.5301295
+    ]
+   },
+   "id": "way/1501831501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1502279658",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Westfort Jankov vrh"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.657069,
+     42.591033
+    ]
+   },
+   "id": "way/1502279658"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1502279736",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ostfort Jankov vrh"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6596265,
+     42.5899575
+    ]
+   },
+   "id": "way/1502279736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161896444",
+    "historic": "castle",
+    "name": "Citadela",
+    "name:cnr": "Citadela",
+    "name:cnr-Cyrl": "Цитадела",
+    "name:cnr-Latn": "Citadela",
+    "name:pl": "Cytadela",
+    "name:ru": "Цитадель",
+    "name:sr": "Цитадела",
+    "wikidata": "Q65055472"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8382605,
+     42.277046
+    ]
+   },
+   "id": "way/161896444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/164382485",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palata Bujovic",
+    "name:en": "Bujović Palace",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "start_date": "1694",
+    "wikidata": "Q20526458",
+    "wikipedia": "hr:Palača Bujović"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.695659,
+     42.487935
+    ]
+   },
+   "id": "way/164382485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165389713",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "addr:street": "Trg Od Brašna",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "description": "The Buca palace is situated opposite to the palace Pima. Today’s look of this palace does not depict the historical importance of the family Buca, one of the most eminent families in Kotor",
+    "historic": "castle",
+    "name": "Palata Buča",
+    "name:cnr": "Palata Buča",
+    "name:cnr-Cyrl": "Палата Буча",
+    "name:cnr-Latn": "Palata Buča",
+    "name:en": "The Buca palace",
+    "name:ru": "Дворец Буча",
+    "name:sr": "Палата Буча",
+    "name:uk": "Палац Буча"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7704235,
+     42.4242195
+    ]
+   },
+   "id": "way/165389713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/175500962",
+    "addr:street": "Džona Džeksona",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Dvorac Kralja Nikole",
+    "name:cnr": "Dvorac Kralja Nikole",
+    "name:cnr-Latn": "Dvorac Kralja Nikole",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.250257,
+     42.4379755
+    ]
+   },
+   "id": "way/175500962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/197926358",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "addr:street": "Trg od Oružja",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "description": "he Palace Bizanti with one façade is turned to Square of Arms and with the other overlooking the street leading to Square of Flour. It was built in the fourteenth century.",
+    "historic": "castle",
+    "name": "Palata Bizanti",
+    "name:cnr": "Palata Bizanti",
+    "name:cnr-Cyrl": "Палата Бизанти",
+    "name:cnr-Latn": "Palata Bizanti",
+    "name:en": "The Palace Bizanti",
+    "name:ru": "Дворец Бизанти",
+    "name:sr": "Палата Бизанти"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.770479,
+     42.424548
+    ]
+   },
+   "id": "way/197926358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/197926362",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "addr:street": "Trg od Brašna",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "description": "The Pima Palace, built after the 1667 earthquake, dominates the square with its beauty. The palace portal with the terrace was built in the Renaissance style while the windows and upper balcony which lies on the twelve consoles were built in the Baroque..",
+    "historic": "castle",
+    "name": "Palata Pima",
+    "name:en": "The Pima Palace",
+    "name:ru": "Дворец Пима",
+    "name:uk": "Палац Піма",
+    "wikidata": "Q136243291"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.770776,
+     42.424283
+    ]
+   },
+   "id": "way/197926362"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/197926373",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "description": "The palace Grgurina belonged to the noble family Grgurina. It was built in the eighteenth century in the Baroque style, with the façade on which dominate stone balconies with balustrades",
+    "historic": "castle",
+    "name": "Palata Grgurina",
+    "name:cnr": "Palata Grgurina",
+    "name:cnr-Cyrl": "Палата Гргурина",
+    "name:cnr-Latn": "Palata Grgurina",
+    "name:de": "Grgurina-Palast",
+    "name:en": "The Grgurina Palace",
+    "name:ru": "Дворец Гргурина",
+    "name:sr": "Палата Гргурина",
+    "start_date": "C18"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.771426,
+     42.4251175
+    ]
+   },
+   "id": "way/197926373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207500288",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tursko"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5241155,
+     42.426333
+    ]
+   },
+   "id": "way/207500288"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207500290",
+    "building": "collapsed",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kabala"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.55052,
+     42.4198485
+    ]
+   },
+   "id": "way/207500290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207897931",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Sveti Križ",
+    "name:it": "Santa Croce",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.699535,
+     42.4872375
+    ]
+   },
+   "id": "way/207897931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207978617",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Povrsnica",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6896355,
+     42.5286365
+    ]
+   },
+   "id": "way/207978617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/208140256",
+    "access": "yes",
+    "area": "yes",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Tvrđava Mogren",
+    "name:de": "Burg Mogren",
+    "name:en": "Fortress Mogren",
+    "name:fr": "Fort Mogren",
+    "name:ru": "Крепость Могрен"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8270995,
+     42.2751385
+    ]
+   },
+   "id": "way/208140256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/210722592",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Stari grad Bar",
+    "name:cnr": "Stari grad Bar",
+    "name:cnr-Cyrl": "Стари град Бар",
+    "name:cnr-Latn": "Stari grad Bar",
+    "name:en": "Old Bar Fortress",
+    "name:sr": "Стари град Бар",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "wikidata": "Q12759645",
+    "wikipedia": "sr:Стари Град Бар"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.135305,
+     42.093267
+    ]
+   },
+   "id": "way/210722592"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/213210983",
+    "building": "collapsed",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Dvrsnik"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6621195,
+     42.619588
+    ]
+   },
+   "id": "way/213210983"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/258614035",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Nehaj",
+    "name:cnr": "Nehaj",
+    "name:cnr-Cyrl": "Нехај",
+    "name:cnr-Latn": "Nehaj",
+    "name:ru": "Нехай",
+    "name:sr": "Нехај",
+    "name:sr-Latn": "Nehaj",
+    "ruins": "yes",
+    "wheelchair": "no",
+    "wikidata": "Q1561821",
+    "wikipedia": "sr:Хај-Нехај"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0312975,
+     42.15056
+    ]
+   },
+   "id": "way/258614035"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/303138707",
+    "building": "yes",
+    "castle_type": "palace",
+    "check_date": "2026-08-07",
+    "historic": "castle",
+    "name": "Palača Smekja",
+    "name:en": "Smekja Palace",
+    "name:it": "Palazzo Smecchia",
+    "stars": "5",
+    "start_date": "1936",
+    "tourism": "hotel",
+    "wikidata": "Q20526465",
+    "wikipedia": "sr:Palata Smekija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6974355,
+     42.4870755
+    ]
+   },
+   "id": "way/303138707"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/303232231",
+    "alt_name": "Biskupija",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palača Zmajević",
+    "name:en": "Zmajević Palace",
+    "wikidata": "Q20526481",
+    "wikipedia": "hr:Palača Zmajević"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.697397,
+     42.487843
+    ]
+   },
+   "id": "way/303232231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305481245",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palata Drago",
+    "name:cnr": "Palata Drago",
+    "name:cnr-Cyrl": "Палата Драго",
+    "name:cnr-Latn": "Palata Drago",
+    "name:de": "Drago-Palast",
+    "name:en": "The Drago Palace",
+    "name:ru": "Дворец Драго",
+    "name:sr": "Палата Драго",
+    "name:sr-Latn": "Palata Drago",
+    "name:uk": "Палац Драго",
+    "start_date": "C15..C17",
+    "wikidata": "Q136243330"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.771402,
+     42.4244425
+    ]
+   },
+   "id": "way/305481245"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/319683747",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Guardhouse"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5494105,
+     42.422989
+    ]
+   },
+   "id": "way/319683747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/351486047",
+    "castle_type": "fortress",
+    "civilization": "ottoman",
+    "historic": "castle",
+    "name": "Bedem",
+    "name:cnr": "Bedem",
+    "name:cnr-Cyrl": "Бедем",
+    "name:cnr-Latn": "Bedem",
+    "name:sr": "Бедем",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.941838,
+     42.7745655
+    ]
+   },
+   "id": "way/351486047"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/416527985",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Tvrđava Tabija",
+    "name:cnr": "Tvrđava Tabija",
+    "name:cnr-Cyrl": "Тврђава Табија",
+    "name:cnr-Latn": "Tvrđava Tabija",
+    "name:sr": "Тврђава Табија",
+    "name:sr-Latn": "Tvrđava Tabija",
+    "ruined": "yes",
+    "wikidata": "Q97240303",
+    "wikipedia": "hr:Tabija (Sutomore)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0437275,
+     42.1371195
+    ]
+   },
+   "id": "way/416527985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/516870749",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palača Visković"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7002315,
+     42.4852745
+    ]
+   },
+   "id": "way/516870749"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/57782972",
+    "access": "no",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fort Španjola",
+    "name:cnr": "Fort Španjola",
+    "name:cnr-Cyrl": "Форт Шпањола",
+    "name:cnr-Latn": "Fort Španjola",
+    "name:ru": "Крепость Шпаньола",
+    "name:sr": "Форт Шпањола"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5339405,
+     42.456418
+    ]
+   },
+   "id": "way/57782972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/615887198",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Luštica",
+    "name:cnr": "Luštica",
+    "name:cnr-Cyrl": "Луштица",
+    "name:cnr-Latn": "Luštica",
+    "name:ru": "Крепость Луштица",
+    "name:sr": "Луштица"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.551675,
+     42.414083
+    ]
+   },
+   "id": "way/615887198"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/742692191",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Tvrđava Sutorman"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1101735,
+     42.1575985
+    ]
+   },
+   "id": "way/742692191"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/748648482",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Obod",
+    "name:cnr": "Obod",
+    "name:cnr-Cyrl": "Обод",
+    "name:cnr-Latn": "Obod",
+    "name:sr": "Обод"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.022976,
+     42.3539645
+    ]
+   },
+   "id": "way/748648482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/800666693",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Ruins of Austro-Hungarian fort built ca. 1880\n",
+    "historic": "castle",
+    "name": "Kula Međureč",
+    "name:en": "Medzhurech Fort",
+    "ruined": "yes",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.240191,
+     42.0417505
+    ]
+   },
+   "id": "way/800666693"
+  }
+ ]
+}

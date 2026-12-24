@@ -1,0 +1,337 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:11Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8541832843",
+    "castle_type": "fortress",
+    "description": "Aici se afla cetatea ceto-dacică de refugiu. Diametrul circa 60 m., tip palisadă. Actualmente s-a păstrat numai şanţul de apărare pe alocuri adîncimea 1,5-2m.",
+    "historic": "castle",
+    "name": "Fostă cetate geto-dacică din secolul III-IV î.Hr.",
+    "name:ru": "Следы гетского укрепления III в. до н.э.",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.739735,
+     47.035113
+    ]
+   },
+   "id": "node/8541832843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12593748",
+    "access": "yes",
+    "addr:city": "Soroca",
+    "addr:country": "MD",
+    "addr:district": "Raionul Soroca",
+    "addr:housenumber": "78",
+    "addr:street": "Strada Independenței",
+    "barrier": "city_wall",
+    "building": "public",
+    "building:colour": "lightgrey",
+    "building:material": "sandstone",
+    "building:roof": "none",
+    "castle_type": "fortress",
+    "height": "21",
+    "historic": "castle",
+    "historic:period": "medieval",
+    "name": "Cetatea Soroca",
+    "name:be": "Сарокская крэпасць",
+    "name:bg": "Сорокска крепост",
+    "name:de": "Festung Soroca",
+    "name:en": "Soroca Fort",
+    "name:es": "Fuerte de Soroca",
+    "name:fr": "Forteresse de Soroca",
+    "name:it": "Fortezza di Soroca",
+    "name:ka": "სოროკის ციხესიმაგრე",
+    "name:lv": "Sorokas cietoksnis",
+    "name:pl": "Twierdza w Sorokach",
+    "name:ru": "Сорокская Крепость",
+    "name:uk": "Сороцька фортеця",
+    "name:zh": "索羅卡要塞",
+    "start_date": "1499",
+    "type": "multipolygon",
+    "wikidata": "Q2374273",
+    "wikimedia_commons": "File:Soroca Fort (n°2)..JPG",
+    "wikipedia": "ro:Cetatea Soroca"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.305252,
+     48.1613265
+    ]
+   },
+   "id": "relation/12593748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7612783",
+    "addr:city": "Бендеры",
+    "addr:country": "MD",
+    "addr:housenumber": "2",
+    "addr:postcode": "MD-3200",
+    "addr:street": "улица Панина",
+    "building": "yes",
+    "height": "0",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/n7PVf6eBnvUtKZYh7",
+    "mapillary": "311604787126390",
+    "name": "Цитадель Бендерской крепости",
+    "name:ba": "Бендеры ҡәлғәһе",
+    "name:be": "Бендэрская крэпасць",
+    "name:de": "Festung von Bendery",
+    "name:en": "Tighina Fortress",
+    "name:es": "Fortaleza de Bender",
+    "name:fr": "Forteresse de Tighina",
+    "name:ka": "ბენდერის ციხესიმაგრე",
+    "name:md": "Четатя Бендер",
+    "name:ro": "Cetatea Tighina",
+    "name:ru": "Цитадель Бендерской крепости",
+    "name:tr": "Bender Kalesi",
+    "name:uk": "Бендерська Фортеця",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "url": "https://youtu.be/u5ce_ErL_Vc?si=DD0e2l0n_ETwLDXA",
+    "website": "http://www.bendery-fortress.com/",
+    "wikidata": "Q1968281",
+    "wikipedia": "ru:Бендерская крепость"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.4874915,
+     46.838007
+    ]
+   },
+   "id": "relation/7612783"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/115257647",
+    "addr:city": "Anenii Noi;Bulboaca",
+    "addr:country": "MD",
+    "addr:housenumber": "1",
+    "addr:postcode": "MD-6512",
+    "addr:street": "Dacia;Strada Dacia",
+    "building": "yes",
+    "building:levels": "3",
+    "castle_type": "palace",
+    "contact:email": "office@castelmimi.md",
+    "contact:facebook": "CastelMimi.md",
+    "contact:phone": "+373 682 21 140",
+    "craft": "winery",
+    "historic": "castle",
+    "name": "Castelul Mimi",
+    "name:ru": "Замок Мими",
+    "phone": "+373 682 21 140",
+    "tourism": "attraction",
+    "website": "http://mimi.md",
+    "wikidata": "Q105969627",
+    "wikipedia": "ro:Fabrica de vin a familiei Mimi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2922475,
+     46.892312
+    ]
+   },
+   "id": "way/115257647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116061824",
+    "addr:city": "Hîncești",
+    "addr:country": "MD",
+    "addr:housenumber": "51",
+    "addr:street": "Mitropolit Varlaam",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Complexul istorico-arhitectural „Manuc Bey”",
+    "name:en": "Mansion of Manuc Bey",
+    "name:pl": "Pałac Manuc Bey",
+    "name:ro": "Complexul istorico-arhitectural „Manuc Bey”",
+    "name:ru": "Дворец Манук-Бея",
+    "opening_hours": "Tu-Su 08:00-17:00",
+    "tourism": "museum",
+    "website": "http://www.manucbey.md",
+    "wikidata": "Q4155884",
+    "wikipedia": "ro:Conacul lui Manuc Bei"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.582152,
+     46.8256345
+    ]
+   },
+   "id": "way/116061824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1201404728",
+    "building": "yes",
+    "castle_type": "palace",
+    "construction_date": "1997-2019",
+    "historic": "castle",
+    "name": "Castelul Crăiței Prutului"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.168605,
+     45.737898
+    ]
+   },
+   "id": "way/1201404728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134803001",
+    "building": "yes",
+    "castle_type": "fortress",
+    "description": "Aici se afla cetatea ceto-dacică de refugiu. Diametrul circa 60 m., tip palisadă. Actualmente s-a păstrat numai şanţul de apărare pe alocuri adîncimea 1,5-2m.",
+    "historic": "castle",
+    "name": "Fostă cetate geto-dacică din secolul III-IV î.Hr.",
+    "name:ru": "Следы гетского укрепления III в. до н.э."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.739739,
+     47.0351175
+    ]
+   },
+   "id": "way/134803001"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41434940",
+    "addr:city": "Chișinău",
+    "addr:country": "MD",
+    "addr:district": "Municipiul Chișinău",
+    "addr:housenumber": "16",
+    "addr:postcode": "MD-2012",
+    "addr:street": "Strada Maria Cebotari",
+    "building": "yes",
+    "castle_type": "palace",
+    "height": "9",
+    "historic": "castle",
+    "name": "Palatul Republicii",
+    "name:bg": "Дворец на Републиката",
+    "name:de": "Palast der Republik",
+    "name:en": "Palace of the Republic",
+    "name:fr": "Palais de la République",
+    "name:ru": "Дворец Республики",
+    "website": "https://palatulrepublicii.md/",
+    "wikidata": "Q65217626",
+    "wikipedia": "ro:Palatul Republicii Moldova"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.824738,
+     47.024279
+    ]
+   },
+   "id": "way/41434940"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/705157271",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Curtea Domnească „Lăpușna”"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.4102905,
+     46.884358
+    ]
+   },
+   "id": "way/705157271"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/742478606",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.6641615,
+     47.459017
+    ]
+   },
+   "id": "way/742478606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/775341701",
+    "access": "private",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Castelul Familiei Stati"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.7096585,
+     47.0390085
+    ]
+   },
+   "id": "way/775341701"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/83052164",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Бендерская крепость",
+    "name:de": "Festung Bendery",
+    "name:en": "Bendery Fortress",
+    "name:es": "Fortaleza de Bender",
+    "name:md": "Четатя Бендер",
+    "name:ro": "Cetatea Bender",
+    "name:ru": "Бендерская крепость",
+    "name:uk": "Бендерська Фортеця",
+    "wikidata": "Q1968281",
+    "wikipedia": "ru:Бендерская крепость"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.485532,
+     46.8372505
+    ]
+   },
+   "id": "way/83052164"
+  }
+ ]
+}

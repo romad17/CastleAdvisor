@@ -1,0 +1,2989 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:22:55Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10889059663",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "крепост Вишеград"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.327284,
+     41.992226
+    ]
+   },
+   "id": "node/10889059663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10889059670",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийска крепост „Асар“"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.662303,
+     41.519281
+    ]
+   },
+   "id": "node/10889059670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10889059671",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Средновековна крепост „Хисар“"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.650111,
+     41.532752
+    ]
+   },
+   "id": "node/10889059671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10889059672",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийска крепост „Таш аул“"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.654416,
+     41.53928
+    ]
+   },
+   "id": "node/10889059672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11056326005",
+    "historic": "castle",
+    "name:en": "Chertigrad"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.145328,
+     42.851565
+    ]
+   },
+   "id": "node/11056326005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11088920115",
+    "historic": "castle",
+    "name": "крепост Моняк (Мнеакос)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.461462,
+     41.623028
+    ]
+   },
+   "id": "node/11088920115"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11310577237",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Калето"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.90168,
+     42.412138
+    ]
+   },
+   "id": "node/11310577237"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1153519720",
+    "historic": "castle",
+    "historic:civilization": "roman",
+    "name": "Крепост Состра",
+    "wikidata": "Q12294189",
+    "wikipedia": "bg:Состра"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.673494,
+     42.985017
+    ]
+   },
+   "id": "node/1153519720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11749588184",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Градището",
+    "name:bg": "Градището",
+    "name:en": "Gradishteto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.544939,
+     42.043276
+    ]
+   },
+   "id": "node/11749588184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11792897011",
+    "access": "yes",
+    "historic": "ruins",
+    "historic:civilization": "ancient_roman",
+    "inscription": "Римско тържище Дискодуратере",
+    "name": "Дискодуратере",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.372852,
+     43.002426
+    ]
+   },
+   "id": "node/11792897011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11822198781",
+    "access": "yes",
+    "historic": "ruins",
+    "name": "Минин чукар",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.391197,
+     42.965842
+    ]
+   },
+   "id": "node/11822198781"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11843733783",
+    "access": "yes",
+    "description": "Имаме два периода – тракийски от ІV-ІІІ век Пр. Хр. От него са открити много части от характерна керамика. Вторият период е късно античния – ІV-V век. Открити са монети, фибули, костена апликация, прешлени за вретено и др.",
+    "historic": "ruins",
+    "historic:civilization": "ancient_roman",
+    "name": "Крепост \"Градът\"",
+    "ruins": "castle",
+    "source": "Регионален Исторически Музей - Габрово"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.378749,
+     42.964219
+    ]
+   },
+   "id": "node/11843733783"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12372249660",
+    "castle_type": "castrum",
+    "description": "Почти несъществуваща, отнесена от Дунава и иманяри",
+    "name": "Римски Кастел Дортикум!",
+    "was:historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.705644,
+     44.199268
+    ]
+   },
+   "id": "node/12372249660"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12578682965",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "крепост Саралъка"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.962269,
+     43.385255
+    ]
+   },
+   "id": "node/12578682965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13274642314",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Исар тепе",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-blatska-krepost-isar-tepe/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.877729,
+     41.537464
+    ]
+   },
+   "id": "node/13274642314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13274642315",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "name": "Крепост Градец",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-ognyanovo-krepost-gradets/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.793674,
+     41.618632
+    ]
+   },
+   "id": "node/13274642315"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13274642316",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Градище",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-dabnitsa-krepost-gradishte-sv-arhangel/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.839754,
+     41.57986
+    ]
+   },
+   "id": "node/13274642316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13392837689",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Шишманова Крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.893394,
+     43.702796
+    ]
+   },
+   "id": "node/13392837689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13398103788",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Момина кула"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.708903,
+     41.556214
+    ]
+   },
+   "id": "node/13398103788"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13398103789",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Градище",
+    "wikidata": "Q21538552",
+    "wikipedia": "bg:Градище (Господинци)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.741617,
+     41.654715
+    ]
+   },
+   "id": "node/13398103789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13398103791",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Судинград"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.733388,
+     41.530658
+    ]
+   },
+   "id": "node/13398103791"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13804978527",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Каменишкото кале",
+    "website": "https://www.bulgariancastles.com/gr-batak-krepost-kamenishkoto-kale/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.243016,
+     41.895575
+    ]
+   },
+   "id": "node/13804978527"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13804978551",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийска крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.339755,
+     41.644043
+    ]
+   },
+   "id": "node/13804978551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13804978552",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийска крепост Виденица",
+    "website": "https://www.bulgariancastles.com/s-chala-krepost-na-vr-videnitsa/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.280978,
+     41.609085
+    ]
+   },
+   "id": "node/13804978552"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13804978554",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "thracian",
+    "name": "Крепост Турлатемечи",
+    "website": "https://www.bulgariancastles.com/s-borino-krepost-turlatemechi/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.310584,
+     41.682867
+    ]
+   },
+   "id": "node/13804978554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14119793702",
+    "addr:housenumber": "6",
+    "addr:postcode": "4180",
+    "addr:street": "Васил Петрович",
+    "historic": "castle",
+    "name": "Вила \"Бояна\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.708265,
+     42.504783
+    ]
+   },
+   "id": "node/14119793702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14458093371",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Антична крепост Калето"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.057791,
+     41.648685
+    ]
+   },
+   "id": "node/14458093371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14461871330",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "name": "Късноантична крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.041682,
+     41.713525
+    ]
+   },
+   "id": "node/14461871330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14492293140",
+    "alt_name": "Землънград",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост \"Земенско кале\"",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.709218,
+     42.437213
+    ]
+   },
+   "id": "node/14492293140"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1562656562",
+    "historic": "castle",
+    "name": "White Fortress",
+    "source": "https://en.wikipedia.org/wiki/White_Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.933443,
+     41.406608
+    ]
+   },
+   "id": "node/1562656562"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1671131363",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Хисарлъка",
+    "name:ru": "Крепость Хисарлъка",
+    "ruins": "yes",
+    "wikidata": "Q12298083",
+    "wikipedia": "bg:Хисарлъка (крепост)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.691636,
+     42.27463
+    ]
+   },
+   "id": "node/1671131363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1935184184",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ловешка средновековна крепост \"Хисаря\"",
+    "tourism": "attraction",
+    "website": "https://lovech-museum.bg/loveshka-krepost",
+    "wikidata": "Q12285006",
+    "wikipedia": "bg:Ловешка средновековна крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.715647,
+     43.127887
+    ]
+   },
+   "id": "node/1935184184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4350531189",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.403473,
+     42.668463
+    ]
+   },
+   "id": "node/4350531189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4388661966",
+    "addr:city": "Могилица",
+    "addr:postcode": "4761",
+    "historic": "castle",
+    "int_name": "Agushevi Konatsi",
+    "name": "Агушеви конаци",
+    "name:en": "Agushevi Konatsi",
+    "opening_hours": "Mo-Su 09:30-13:00, 13:30-18:00",
+    "phone": "+359 88 939 9919",
+    "tourism": "attraction",
+    "website": "https://agushevitekonaci.com/",
+    "wikidata": "Q12271186",
+    "wikipedia": "en:Agushevi konatsi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.635948,
+     41.495732
+    ]
+   },
+   "id": "node/4388661966"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4484672289",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.321122,
+     42.748488
+    ]
+   },
+   "id": "node/4484672289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4851641622",
+    "historic": "castle",
+    "name": "Крепост Левке",
+    "name:bg": "Крепост Левке",
+    "name:en": "Castle Levke",
+    "website": "https://www.bulgariancastles.com/bg/node/1554"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.993982,
+     42.180421
+    ]
+   },
+   "id": "node/4851641622"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5116628125",
+    "addr:city": "Кула",
+    "addr:postcode": "3800",
+    "historic": "castle",
+    "name": "Крепост \"Кастра Мартис\"",
+    "name:sr": "Кастра Мартис",
+    "wheelchair": "yes",
+    "wikidata": "Q1049811",
+    "wikipedia": "bg:Кастра Мартис"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.524049,
+     43.890652
+    ]
+   },
+   "id": "node/5116628125"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5682645118",
+    "historic": "castle",
+    "name": "крепост Кулата"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.223184,
+     43.035588
+    ]
+   },
+   "id": "node/5682645118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5820946496",
+    "alt_name": "Калето",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост „Берковско кале“",
+    "ruins": "yes",
+    "wikipedia": "bg:Берковско_кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.125746,
+     43.241796
+    ]
+   },
+   "id": "node/5820946496"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5923678773",
+    "addr:city": "Батак",
+    "addr:postcode": "4580",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "thracians",
+    "name": "Ташбоазко кале",
+    "name:bg": "Ташбоазко кале",
+    "name:tr": "Taş boğaz fortress",
+    "website": "https://www.bulgariancastles.com/gr-batak-krepost-tashboazko-kale/",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.133391,
+     41.813209
+    ]
+   },
+   "id": "node/5923678773"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6295824259",
+    "historic": "castle",
+    "name": "Крепост Градище"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.965204,
+     42.003549
+    ]
+   },
+   "id": "node/6295824259"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6365328469",
+    "historic": "castle",
+    "name": "Арап табия"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.503009,
+     43.887919
+    ]
+   },
+   "id": "node/6365328469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6549639948",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Крънско кале",
+    "name:hu": "Krinszko vára",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q12284177",
+    "wikipedia": "bg:Крън (крепост)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.382593,
+     42.692
+    ]
+   },
+   "id": "node/6549639948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6776888585",
+    "historic": "castle",
+    "name": "Стар виадукт",
+    "name:en": "Aquaduct"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.968389,
+     43.249575
+    ]
+   },
+   "id": "node/6776888585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7112518685",
+    "access": "yes",
+    "historic": "castle",
+    "name": "Крумовско кале",
+    "name:de": "Krum'sche Festung",
+    "name:en": "Krum's Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.848085,
+     43.338542
+    ]
+   },
+   "id": "node/7112518685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7112519285",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Орман табия",
+    "name:en": "Orman Fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.901106,
+     43.243835
+    ]
+   },
+   "id": "node/7112519285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7112751587",
+    "historic": "castle",
+    "name": "Аспарухов вал",
+    "name:de": "Asparuch'scher Mauer",
+    "name:en": "Asparuh's Wall",
+    "wikidata": "Q29968323"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.905713,
+     43.180315
+    ]
+   },
+   "id": "node/7112751587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7112801485",
+    "historic": "castle",
+    "name": "Южна крепостна кула",
+    "name:de": "Südliche Festungsturm",
+    "name:en": "Southern tower",
+    "name:hu": "Déli torony"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.692977,
+     42.422211
+    ]
+   },
+   "id": "node/7112801485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7178172585",
+    "historic": "castle",
+    "name": "Южна антична градска крепостна стена",
+    "name:de": "Südliche antike Stadtmauer",
+    "name:en": "Southern ancient city wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.693252,
+     42.422283
+    ]
+   },
+   "id": "node/7178172585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7208478497",
+    "addr:city": "Харманли",
+    "addr:postcode": "6450",
+    "historic": "castle",
+    "name": "Долното кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.875393,
+     41.911848
+    ]
+   },
+   "id": "node/7208478497"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7218580721",
+    "addr:city": "Висока поляна",
+    "addr:postcode": "6678",
+    "historic": "castle",
+    "name": "Крепост Хисара"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.510791,
+     41.648367
+    ]
+   },
+   "id": "node/7218580721"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/776002326",
+    "amenity": "bar",
+    "historic": "castle",
+    "name": "Camelot"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.700672,
+     42.691144
+    ]
+   },
+   "id": "node/776002326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8460400836",
+    "access": "yes",
+    "castle_type": "castle",
+    "historic": "ruins",
+    "name": "Парнарово кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.328885,
+     42.432717
+    ]
+   },
+   "id": "node/8460400836"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8854688522",
+    "castle_type": "fortress",
+    "description": "Aнтично кале, наричано от местните \"Градено градище\", Изградено на хълмче над Банянска река (Сазлийка) от едри ломени мергели без спойка. Има приблизително кръгла форма с приблизителни размери 60х45 m. При обхода на място установихме и основите на няколко",
+    "historic": "heritage",
+    "historic:era": "neo-chalcolithic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.527652,
+     42.416491
+    ]
+   },
+   "id": "node/8854688522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9504594937",
+    "historic": "ruins",
+    "name": "Тракийска крепост",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.234494,
+     43.023147
+    ]
+   },
+   "id": "node/9504594937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/980636990",
+    "fee": "yes",
+    "historic": "castle",
+    "importance": "Bulgarian 100",
+    "name": "Шуменска крепост",
+    "name:de": "Festung Schumen",
+    "name:en": "Shumen Fortress",
+    "name:mk": "Шуменска тврдина",
+    "payment:cash": "yes",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "https://museum-shumen.eu/bg/museums-and-reserves/shumenska-krepost/",
+    "wheelchair": "no",
+    "wikidata": "Q1408968",
+    "wikipedia": "bg:Шуменска крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.89461,
+     43.262534
+    ]
+   },
+   "id": "node/980636990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12099397",
+    "castle_type": "castrum",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "historic:period": "principate",
+    "ruins": "wall",
+    "start_date": "0050",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q1049806",
+    "wikipedia": "de:Castra rubra"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0913645,
+     41.9323735
+    ]
+   },
+   "id": "relation/12099397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1250432",
+    "access": "yes",
+    "addr:city": "Видин",
+    "addr:street": "ул. Баба Вида",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "importance": "Bulgarian 100",
+    "name": "Баба Вида",
+    "name:de": "Festung Baba Wida",
+    "name:en": "Baba Vida",
+    "name:ro": "Baba Vida",
+    "ref": "13",
+    "type": "multipolygon",
+    "wheelchair": "no",
+    "wikidata": "Q59893",
+    "wikipedia": "Баба Вида",
+    "wikipedia:en": "Baba Vida",
+    "wikipedia:ro": "Baba Vida"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.886369,
+     43.992972
+    ]
+   },
+   "id": "relation/1250432"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12790103",
+    "description": "Средновековна крепост от периода когато града се е казвал Иринополис, построена от имератрица Ирина през VIII в.",
+    "historic": "castle",
+    "name": "кале \"Цветни рид\"",
+    "source": "http://www.protobulgarians.com/Stara%20Zagora%20-%20istoriya/Irinopul%20-%20zapazeno%20nazvanie.htm",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.634124,
+     42.4666155
+    ]
+   },
+   "id": "relation/12790103"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20339741",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "layer": "-1",
+    "name": "Крепост Хисарлъка",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.691611,
+     42.27529
+    ]
+   },
+   "id": "relation/20339741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4819441",
+    "alt_name": "Неутзикон",
+    "building": "yes",
+    "castle_type": "fortress",
+    "email": "office@visitsvilengrad.com",
+    "height": "6",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "importance": "Bulgarian 100",
+    "name": "Мезешка крепост",
+    "name:el": "Νεούτζικον",
+    "name:en": "Neutzikon (Mezek Fortress)",
+    "name:en_1": "Mezek Medieval fortress",
+    "phone": "+359 88 600 0726",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "http://visitsvilengrad.com/?page_id=45",
+    "wikidata": "Q20499342",
+    "wikipedia": "bg:Мезешка крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.083644,
+     41.7375375
+    ]
+   },
+   "id": "relation/4819441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1035992033",
+    "access": "yes",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "description": "Късноантична и средновековна крепост - укрепено селище",
+    "historic": "castle",
+    "historic:period": "late_antiquity",
+    "name": "Калето",
+    "source": "local knowledge;survey",
+    "source:link": "https://bnr.bg/post/101381590/tainite-na-halma-kaleto-pri-troanskoto-selo-debnevo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8497095,
+     42.9603835
+    ]
+   },
+   "id": "way/1035992033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/123106459",
+    "historic": "castle",
+    "name": "Крепост Урвич",
+    "name:bg": "Крепост Урвич",
+    "name:en": "Urvich fortress",
+    "ruins": "yes",
+    "wikidata": "Q3396481"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.4245195,
+     42.558005
+    ]
+   },
+   "id": "way/123106459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1238844509",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8302245,
+     42.55033
+    ]
+   },
+   "id": "way/1238844509"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1306394415",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Ковачевско кале",
+    "wikidata": "Q6434816",
+    "wikipedia": "bg:Ковачевско кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.1449895,
+     43.3590445
+    ]
+   },
+   "id": "way/1306394415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1337940292",
+    "building": "ruins",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.038603,
+     42.0076235
+    ]
+   },
+   "id": "way/1337940292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1395470724",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Средновековна крепост Извора",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-kochan-krepost-v-m-izvor/",
+    "wikimedia_commons": "File:Izora 2.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0297135,
+     41.6234625
+    ]
+   },
+   "id": "way/1395470724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1395470727",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Тракийска крепост Мараша",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-vaklinovo-krepost/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.047603,
+     41.6197225
+    ]
+   },
+   "id": "way/1395470727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1395470728",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Тракийска крепост Падибога",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-vaklinovo-krepost-padi-boga/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.054952,
+     41.614902
+    ]
+   },
+   "id": "way/1395470728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446741128",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Антична и средновековна крепост",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-osina-krepost/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0819285,
+     41.6205805
+    ]
+   },
+   "id": "way/1446741128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446741129",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепостна кула",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-osina-krepost/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.082248,
+     41.6212505
+    ]
+   },
+   "id": "way/1446741129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446741130",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепостна кула",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-osina-krepost/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0822025,
+     41.6213975
+    ]
+   },
+   "id": "way/1446741130"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446741131",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепостна кула",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-osina-krepost/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.082494,
+     41.622787
+    ]
+   },
+   "id": "way/1446741131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446750757",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Kрепост Градище",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-bogolin-krepost-gradishte/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.9539995,
+     41.5497925
+    ]
+   },
+   "id": "way/1446750757"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446750760",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Кальота",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-valkosel-krepost-kaleto-kalota/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.9606565,
+     41.4948075
+    ]
+   },
+   "id": "way/1446750760"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446750761",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "name": "Късноантична крепост",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-pletena-krepost-pletena/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.959878,
+     41.6320295
+    ]
+   },
+   "id": "way/1446750761"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446750762",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "name": "Крепост Калето",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-satovcha-krepost-kaleto/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.023913,
+     41.6875735
+    ]
+   },
+   "id": "way/1446750762"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446756404",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Сигнално охранителна кула",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-zmeitsa-ohranitelna-kula-na-vis-maltepe/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.212009,
+     41.6639655
+    ]
+   },
+   "id": "way/1446756404"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446756405",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Крали Маркова бърчина",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-zmeitsa-krepost-krali-markova-barchina/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.193971,
+     41.682268
+    ]
+   },
+   "id": "way/1446756405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446756406",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Хисарлъка",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/gr-dospat-krepost-hisarlaka/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.155588,
+     41.645919
+    ]
+   },
+   "id": "way/1446756406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446788202",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Крепост и светилище Каука",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/gr-dospat-krepost-na-v-kalpaka/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1395625,
+     41.640308
+    ]
+   },
+   "id": "way/1446788202"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446788203",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Крепост и светилище \"Подшилената бърчина\"",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/gr-dospat-krepost-ili-kula-na-vr-podshilenata-barchina/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1614955,
+     41.6830865
+    ]
+   },
+   "id": "way/1446788203"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446788204",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Крепост Миленау",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-ablanitsa-krepost-v-m-milenau-milenovo/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.900793,
+     41.5105735
+    ]
+   },
+   "id": "way/1446788204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446788205",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "iron-age",
+    "name": "Крепост Градешки камък",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/s-gorno-dryanovo-krepost-gradeshki-kamak/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8384225,
+     41.6627075
+    ]
+   },
+   "id": "way/1446788205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446788206",
+    "archaeological_site": "fortification",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Манастира",
+    "ruins": "yes",
+    "website": "https://www.bulgariancastles.com/gr-sarnitsa-krepost-v-m-manastira/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.007135,
+     41.7296675
+    ]
+   },
+   "id": "way/1446788206"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1470391273",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Чуката"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.012914,
+     41.476319
+    ]
+   },
+   "id": "way/1470391273"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042044",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийско светилище и крепост Дженевра",
+    "website": "https://www.bulgariancastles.com/gr-batak-trakijsko-svetilishte-i-krepost-dzhenevra/",
+    "wikidata": "Q20498254",
+    "wikipedia": "bg:Дженевра"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.2135765,
+     41.759262
+    ]
+   },
+   "id": "way/1510042044"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042045",
+    "archaeological_site": "fortification",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Средновековна крепост Манастира",
+    "website": "https://www.bulgariancastles.com/gr-batak-krepost-manastira-2/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.108489,
+     41.861745
+    ]
+   },
+   "id": "way/1510042045"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042046",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Тракийска и средновековна крепост Манастира",
+    "website": "https://www.bulgariancastles.com/gr-batak-krepost-manastira/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0901035,
+     41.8247785
+    ]
+   },
+   "id": "way/1510042046"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042047",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Късноантична крепост Калето"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.048509,
+     41.8262115
+    ]
+   },
+   "id": "way/1510042047"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042048",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "thracian",
+    "name": "Тракийска крепост Калето",
+    "name:en": "Thracian fortress Kaleto",
+    "website": "https://www.bulgariancastles.com/gr-batak-krepost-kaleto-nad-reka-cherni-dol/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.2834495,
+     41.7322615
+    ]
+   },
+   "id": "way/1510042048"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510042049",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "thracian",
+    "name": "Тракийска крепост Голямото кале",
+    "name:en": "Golyamo Kale",
+    "website": "https://www.bulgariancastles.com/s-borino-krepost-golyamoto-kale/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.303767,
+     41.717259
+    ]
+   },
+   "id": "way/1510042049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1531887826",
+    "building": "fort",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "layer": "-1",
+    "name": "Западна стена на Сердика",
+    "name:bg": "Западна стена на Сердика",
+    "name:en": "Western Wall of Serdica",
+    "name:es": "Muro Occidental",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.320456,
+     42.6987525
+    ]
+   },
+   "id": "way/1531887826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1534332399",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "ruins": "wall",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.304128,
+     42.039038
+    ]
+   },
+   "id": "way/1534332399"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1534332411",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "ruins": "wall",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.303877,
+     42.038697
+    ]
+   },
+   "id": "way/1534332411"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1565023847",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Калие"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.74195,
+     41.691086
+    ]
+   },
+   "id": "way/1565023847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/157740218",
+    "addr:housename": "Царски дворец",
+    "addr:housenumber": "1",
+    "addr:place": "пл. Княз Александър I",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name:it": "Palazzo Reale",
+    "roof:levels": "1",
+    "start_date": "1882",
+    "wikidata": "Q6057793",
+    "wikimedia_commons": "Category:Royal Palace (Sofia)",
+    "wikipedia": "bg:Царски дворец (София)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.327216,
+     42.6963535
+    ]
+   },
+   "id": "way/157740218"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1589198846",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Крепост Калето"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.9431805,
+     41.502446
+    ]
+   },
+   "id": "way/1589198846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1590452928",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Крепост Градището"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.030202,
+     41.510485
+    ]
+   },
+   "id": "way/1590452928"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1590536025",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Късноантична и средновековна крепост \"Гарвана\""
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.056989,
+     41.745578
+    ]
+   },
+   "id": "way/1590536025"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/159685838",
+    "alt_name": "Дворец на кралица Мария",
+    "building": "yes",
+    "castle_type": "stately",
+    "description": "Дворец на кралица Мария",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Вила \"Тихото гнездо\"",
+    "name:en": "Balchik Palace \"Quiet Nest\"",
+    "name:ro": "Castelul Reginei Maria din Balcic „Cuibul Singuratic”",
+    "name:tr": "Tenha Yuva",
+    "phone": "+359 89 786 0310",
+    "start_date": "1937",
+    "tourism": "attraction",
+    "website": "https://dvoreca.com",
+    "wikidata": "Q3334309",
+    "wikipedia": "bg:Балчишки дворец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1456565,
+     43.403182
+    ]
+   },
+   "id": "way/159685838"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/203829495",
+    "alt_name": "Kaleto",
+    "fixme": "de memoire",
+    "historic": "castle",
+    "importance": "Bulgarian 100",
+    "loc_name": "Калето",
+    "name": "Белоградчишка крепост",
+    "name:cs": "Bělogradčiská pevnost",
+    "name:en": "Belogradchik Fortress",
+    "ruins": "yes",
+    "surface": "grass",
+    "website": "https://belogradchishki-skali.com",
+    "wikidata": "Q2915222",
+    "wikipedia": "bg:Белоградчишка крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.678045,
+     43.6229805
+    ]
+   },
+   "id": "way/203829495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229049906",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.9005515,
+     43.254729
+    ]
+   },
+   "id": "way/229049906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232425973",
+    "addr:city": "Белчин",
+    "addr:postcode": "2025",
+    "alt_name": "Късноантична крепост Цари Мали град",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/tsarimaligrad",
+    "contact:instagram": "https://www.instagram.com/tsarimali",
+    "email": "carimaligrad@yahoo.com",
+    "historic": "castle",
+    "importance": "Bulgarian 100",
+    "name": "Цари Мали град",
+    "name:en": "Tsari Mali Grad",
+    "phone": "+359 886 614 814",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "http://www.carimaligrad.com/",
+    "wikidata": "Q40780238",
+    "wikipedia": "bg:Цари Мали град"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3818405,
+     42.3540035
+    ]
+   },
+   "id": "way/232425973"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/246396394",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "int_name": "Gradishte",
+    "name": "Градище",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9000425,
+     42.7115585
+    ]
+   },
+   "id": "way/246396394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/246540335",
+    "historic": "archaeological_site",
+    "name": "Римска крепост",
+    "name:en": "Roman fortress",
+    "ruins": "castle",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.703154,
+     42.501104
+    ]
+   },
+   "id": "way/246540335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/249568790",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Алибеев конак",
+    "name:en": "Alibeev’s town- hall",
+    "note": "Започнат е да се строи през 1780г. и е завършен окончателно през 1885г."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7249205,
+     41.5729075
+    ]
+   },
+   "id": "way/249568790"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/256189968",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Дворец Врана",
+    "name:de": "Schloss Wrana",
+    "name:en": "Vrana Palace",
+    "source": "Bing",
+    "website": "https://place.bg/%D0%BF%D0%B0%D1%80%D0%BA-%D0%BC%D1%83%D0%B7%D0%B5%D0%B9-%D0%B2%D1%80%D0%B0%D0%BD%D0%B0/",
+    "wikidata": "Q2465811",
+    "wikimedia_commons": "Category:Vrana Palace",
+    "wikipedia": "bg:Врана (дворец)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.432261,
+     42.640038
+    ]
+   },
+   "id": "way/256189968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275150043",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "http://commons.wikimedia.org/wiki/File:Перистера (крепост).jpg",
+    "importance": "Bulgarian 100",
+    "name": "Крепост \"Перистера\"",
+    "ruins": "wall",
+    "tourism": "attraction",
+    "website": "https://www.krepost-peristera.bgsait.com/",
+    "wikidata": "Q17607291",
+    "wikipedia": "bg:Перистера (крепост)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.3043325,
+     42.0389215
+    ]
+   },
+   "id": "way/275150043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275700309",
+    "castle_type": "fortress",
+    "charge": "5BGN (2022/05/24)",
+    "fee": "yes",
+    "historic": "castle",
+    "importance": "Bulgarian 100",
+    "name": "Крепост Меджиди Табия",
+    "name:de": "Festung Silistra",
+    "name:en": "Mezhidi Tabia Fortress",
+    "payment:cash": "yes",
+    "source": "Bing",
+    "tourism": "attraction",
+    "wikidata": "Q15124493",
+    "wikipedia": "bg:Меджиди табия"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.2568175,
+     44.1022855
+    ]
+   },
+   "id": "way/275700309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/278512478",
+    "alt_name": "Крепост Копсис",
+    "alt_name:bg": "Анево кале",
+    "castle_type": "fortress",
+    "ele": "921",
+    "historic": "castle",
+    "layer": "1",
+    "name": "Аневско кале",
+    "name:bg": "Аневско кале",
+    "name:en": "Anevsko kale",
+    "start_date": "early C12",
+    "wikidata": "Q3396507",
+    "wikipedia": "bg:Аневско кале"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7328895,
+     42.6820625
+    ]
+   },
+   "id": "way/278512478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/297002890",
+    "access": "customers",
+    "addr:city": "Асеновград",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "charge": "4BGN 2022/10/26",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "thracian",
+    "image": "http://commons.wikimedia.org/wiki/File:Asens_Fortress_TB_9.jpg",
+    "importance": "Bulgarian 100",
+    "name": "Асенова крепост",
+    "name:en": "Asen's Fortress",
+    "opening_hours": "We-Su 10:00-18:00",
+    "payment:cash": "yes",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "https://www.asenovakrepost.eu",
+    "wikidata": "Q2991256",
+    "wikipedia": "en:Asen's Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8734765,
+     41.9866845
+    ]
+   },
+   "id": "way/297002890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308853592",
+    "historic": "castle",
+    "historic_1": "archaeological_site",
+    "name": "Трапезица",
+    "name:en": "Trapezitza",
+    "tourism": "attraction",
+    "wikidata": "Q20499022",
+    "wikipedia": "bg:Трапезица"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6461635,
+     43.0853755
+    ]
+   },
+   "id": "way/308853592"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/309038059",
+    "charge": "4BGN 2022/05/22",
+    "description": "Римска крепост Сексагинта Приста",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "ancient_roman",
+    "historic_1": "archaeological_site",
+    "name": "Сексагинта Приста",
+    "name:en": "Sexaginta Prista",
+    "note": "Сексагинта Приста означава в превод Пристанище на шейсетте кораба.",
+    "payment:cash": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q12293503",
+    "wikipedia": "bg:Сексагинта Приста"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.944863,
+     43.8460745
+    ]
+   },
+   "id": "way/309038059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/315123411",
+    "alt_name": "Топлица",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Свети Дух",
+    "wikidata": "Q12293167",
+    "wikipedia": "bg:Свети Дух (крепост)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.348086,
+     41.9399465
+    ]
+   },
+   "id": "way/315123411"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/315373173",
+    "area": "yes",
+    "ele": "100",
+    "historic": "castle",
+    "name": "Крепост Червен",
+    "name:ro": "Ruinele cetății medievale Roșu Cerven",
+    "tourism": "attraction",
+    "wikidata": "Q3366992",
+    "wikipedia": "en:Cherven (fortress)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.021711,
+     43.6227665
+    ]
+   },
+   "id": "way/315373173"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/321959507",
+    "building": "yes",
+    "castle_type": "castrum",
+    "historic": "fort",
+    "layer": "1",
+    "name": "Состра",
+    "name:en": "Sostra",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikipedia": "bg:Состра"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.6733695,
+     42.9850145
+    ]
+   },
+   "id": "way/321959507"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/353235068",
+    "access": "customers",
+    "building": "yes",
+    "castle_type": "stately",
+    "charge": "10 EUR",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "https://zamaka.bg/wp-content/uploads/2018/03/CastleView.jpg",
+    "name": "Замъкът в Равадиново",
+    "name:en": "Ravadinovo Castle",
+    "name:fr": "Château de Ravadinovo",
+    "name:ru": "Замок Влюблённый в ветер",
+    "start_date": "1996",
+    "toilets": "customers",
+    "wikidata": "Q65160623",
+    "wikipedia": "bg:Влюбен във вятъра"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.672253,
+     42.389121
+    ]
+   },
+   "id": "way/353235068"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/355690026",
+    "building": "castle",
+    "historic": "castle",
+    "historic:civilization": "bulgarian",
+    "name": "Царски Дворец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.652608,
+     43.083745
+    ]
+   },
+   "id": "way/355690026"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/36187884",
+    "addr:city": "Велико Търново",
+    "castle:foundations:start_date": "XII в.",
+    "castle_type": "defensive",
+    "contact:facebook": "https://www.facebook.com/profile.php?id=61554936094533",
+    "date": "IX в.",
+    "historic": "castle",
+    "historic_1": "archaeological_site",
+    "importance": "Bulgarian 100",
+    "name": "Царевец",
+    "name:en": "Tsarevets",
+    "name:ru": "Царевец",
+    "phone": "+359 88 605 6565",
+    "start_date": "V-VII в.",
+    "tourism": "attraction",
+    "website": "https://www.tsarevets.eu/",
+    "wheelchair": "limited",
+    "wikidata": "Q512147",
+    "wikipedia": "bg:Царевец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.650474,
+     43.0835635
+    ]
+   },
+   "id": "way/36187884"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/374100429",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Никополска крепост",
+    "tourism": "attraction",
+    "wikidata": "Q12288828",
+    "wikipedia": "bg:Никополска крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.892691,
+     43.7031575
+    ]
+   },
+   "id": "way/374100429"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/415089623",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Кипилово Кале",
+    "name:en": "Kipilovo Fortress",
+    "wikidata": "Q110130946",
+    "wikipedia": "en:Kipilovo Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2442785,
+     42.8692695
+    ]
+   },
+   "id": "way/415089623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/419880709",
+    "alt_name": "Matochina Fortress",
+    "building": "yes",
+    "building:levels": "4",
+    "castle_type": "defensive",
+    "height": "20",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "historic:period": "medieval",
+    "name": "Букелон",
+    "name:el": "Βουκέλου",
+    "name:en": "Boukelon",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "wikidata": "Q2255470",
+    "wikimedia_commons": "Category:Bukelon Fortress",
+    "wikipedia": "bg:Маточинска крепост"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.546855,
+     41.8536225
+    ]
+   },
+   "id": "way/419880709"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/426883013",
+    "castle_type": "defensive",
+    "description": "Крепост Лютица - мраморния град През 2018 г. са открити златни монети.",
+    "historic": "castle",
+    "historic:civilization": "byzantine",
+    "name": "Лютица",
+    "name:bg": "Крепост Лютица",
+    "name:en": "Lutitsa fortress",
+    "tourism": "attraction",
+    "wikidata": "Q3242128"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.062947,
+     41.5024465
+    ]
+   },
+   "id": "way/426883013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/431340894",
+    "building": "yes",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Царски дворец Кричим",
+    "name:en": "Royal Palace Krichim",
+    "opening_hours": "Mo-Su,PH 08:15-10:00,10:15-12:00,13:00-14:45,15:00-17:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.5183935,
+     42.0993005
+    ]
+   },
+   "id": "way/431340894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/441826138",
+    "area": "no",
+    "barrier": "wall",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0224075,
+     43.623169
+    ]
+   },
+   "id": "way/441826138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/441829808",
+    "historic": "castle",
+    "name": "Феодален дворец"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0211735,
+     43.622513
+    ]
+   },
+   "id": "way/441829808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/442075297",
+    "addr:housenumber": "1",
+    "addr:street": "бул. Христо Ботев",
+    "building": "castle",
+    "building:levels": "3",
+    "building:material": "stone",
+    "check_date": "2026-05-17",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/MechshiiteTower-Vratsa-Bulgaria06.jpg",
+    "int_name": "Kulata na Meshchiite",
+    "name": "Кулата на Мешчиите",
+    "name:de": "Uhrturm",
+    "wikidata": "Q12284282",
+    "wikimedia_commons": "Category:Meshtchiite Tower",
+    "wikipedia": "bg:Кула на Мешчиите"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5477835,
+     43.202483
+    ]
+   },
+   "id": "way/442075297"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/442075300",
+    "building": "castle",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Кулата на Куртпашовци",
+    "tower:type": "defensive",
+    "wikidata": "Q12284415",
+    "wikipedia": "en:Tower of Kurt Pasha"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5476985,
+     43.2008705
+    ]
+   },
+   "id": "way/442075300"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/442886210",
+    "historic": "castle",
+    "name": "Крепостта Ряховец",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.649449,
+     43.1341545
+    ]
+   },
+   "id": "way/442886210"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/450175134",
+    "historic": "castle",
+    "name": "Вишеград",
+    "name:en": "Vishegrad",
+    "ruins": "yes",
+    "wikidata": "Q58480782",
+    "wikipedia": "bg:Вишеград (крепост)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.407971,
+     41.6165425
+    ]
+   },
+   "id": "way/450175134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/465636902",
+    "area": "yes",
+    "description": "Късноантична и средновековна крепост \"Кастрици\". През 2015 е реставрирана на югозападната част на крепостта.",
+    "historic": "castle",
+    "name": "Крепост \"Кастрици\"",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.005501,
+     43.221779
+    ]
+   },
+   "id": "way/465636902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478788466",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "historic:civilization": "medieval",
+    "layer": "2",
+    "name": "Крепост \"Устра\"",
+    "ruins": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q544262",
+    "wikimedia_commons": "Category:Ustra",
+    "wikipedia": "bg:Устра"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.225709,
+     41.470245
+    ]
+   },
+   "id": "way/478788466"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494981763",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "ele": "1080",
+    "historic": "castle",
+    "int_name": "Tsepina",
+    "name": "крепост Цепина",
+    "name:de": "Festung Zepina",
+    "ruins": "yes",
+    "wikidata": "Q191385",
+    "wikipedia": "de:Zepina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1239095,
+     42.085734
+    ]
+   },
+   "id": "way/494981763"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/499605056",
+    "castle_type": "citadel",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Форт Ялдъз табия",
+    "ruins": "castle",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9914435,
+     43.82414
+    ]
+   },
+   "id": "way/499605056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/499607218",
+    "castle_type": "citadel",
+    "historic": "castle",
+    "historic:civilization": "ottoman",
+    "name": "Крепост \"Левент табия\"",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9578855,
+     43.8249645
+    ]
+   },
+   "id": "way/499607218"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/505127979",
+    "building": "no",
+    "description": "Перперикон - дворецът ",
+    "historic": "castle",
+    "historic:civilization": "thracian",
+    "name": "Перперикон",
+    "name:el": "Περπερικον",
+    "name:en": "Perperikon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4643985,
+     41.715644
+    ]
+   },
+   "id": "way/505127979"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/509293083",
+    "historic": "castle",
+    "name": "Крепост \"Маркели\"",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.895724,
+     42.6377585
+    ]
+   },
+   "id": "way/509293083"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/524763324",
+    "historic": "castle",
+    "name": "Latin fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.6755265,
+     43.621849
+    ]
+   },
+   "id": "way/524763324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/563699937",
+    "historic": "castle",
+    "name": "Бялград"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.9553765,
+     41.3979695
+    ]
+   },
+   "id": "way/563699937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/693701910",
+    "building": "palace",
+    "name": "Дворец Царска Бистрица",
+    "tourism": "attraction",
+    "wikidata": "Q12071563"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5957805,
+     42.2581
+    ]
+   },
+   "id": "way/693701910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819938553",
+    "heritage": "2",
+    "heritage:operator": "niich",
+    "historic": "ruins",
+    "name": "Крепост Петрича (Петрич кале)",
+    "name:de": "Petritsch-Festung",
+    "name:en": "Petrich fortress",
+    "name:tr": "Petriç kale",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6434495,
+     43.16269
+    ]
+   },
+   "id": "way/819938553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/893808583",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.752626,
+     42.640356
+    ]
+   },
+   "id": "way/893808583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/893808584",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7521715,
+     42.640368
+    ]
+   },
+   "id": "way/893808584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/949021183",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "ruins",
+    "historic:civilization": "byzantine",
+    "ruins": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6339945,
+     42.4664705
+    ]
+   },
+   "id": "way/949021183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/949021186",
+    "castle_type": "monastery",
+    "fortification_type": "wall",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6419985,
+     42.46513
+    ]
+   },
+   "id": "way/949021186"
+  }
+ ]
+}

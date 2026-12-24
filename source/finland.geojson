@@ -1,0 +1,654 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:23:00Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11591394504",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Gustav Adolf Rauniolinnoitus, Hangon linnoitus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.969177,
+     59.808305
+    ]
+   },
+   "id": "node/11591394504"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13113983337",
+    "access": "yes",
+    "castle_type": "fortification",
+    "historic": "fort",
+    "name": "Ruusutorpan maalinnoitus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.80333,
+     60.215835
+    ]
+   },
+   "id": "node/13113983337"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13113983338",
+    "access": "yes",
+    "alt_name": "Pääkaupunkiseudun 1. maailmansodan linnoitteet",
+    "castle_type": "fortification",
+    "historic": "fort",
+    "name": "Pääkaupunkiseudun I. maailmansodan linnoitteet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.80288,
+     60.215374
+    ]
+   },
+   "id": "node/13113983338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4427992659",
+    "historic": "castle",
+    "name": "Nastolan Aurinkolinna",
+    "name:en": "Nastola Suncastle",
+    "name:fi": "Nastolan Aurinkolinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.919253,
+     60.945823
+    ]
+   },
+   "id": "node/4427992659"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4759888322",
+    "historic": "castle",
+    "name": "igloo 5",
+    "name:fi": "igloo 5"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.274707,
+     68.329991
+    ]
+   },
+   "id": "node/4759888322"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/11335890",
+    "addr:city": "Savonlinna",
+    "addr:country": "FI",
+    "building": "yes",
+    "castle_type": "defensive",
+    "fee": "yes",
+    "fee:icom_member": "no",
+    "historic": "castle",
+    "name": "Olavinlinna",
+    "name:de": "Olafsburg",
+    "name:sv": "Olofsborg",
+    "old_name": "Novum Castrum",
+    "opening_hours": "10:00-17:00; Sep-May: Mo off",
+    "start_date": "before 1532",
+    "start_date:construction": "1475",
+    "type": "multipolygon",
+    "website": "https://visitsavonlinna.fi/olavinlinna/",
+    "website:de": "http://visitsavonlinna.fi/de/olavinlinna/",
+    "website:en": "http://visitsavonlinna.fi/en/olavinlinna/",
+    "wheelchair": "limited",
+    "wikidata": "Q251272",
+    "wikipedia": "fi:Olavinlinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.901007,
+     61.8639
+    ]
+   },
+   "id": "relation/11335890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13181581",
+    "boundary": "protected_area",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Loviisan linnoitus",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2300385,
+     60.461358
+    ]
+   },
+   "id": "relation/13181581"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15882655",
+    "building": "castle",
+    "building:levels": "8",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Hämeen linna",
+    "name:da": "Tavastehus slott",
+    "name:fi": "Hämeen linna",
+    "name:it": "Castello di Häme",
+    "name:no": "Tavastehus slott",
+    "name:sv": "Tavastehus slott",
+    "old_name": "Tavastia",
+    "start_date": "before 1308",
+    "type": "multipolygon",
+    "wheelchair": "limited",
+    "wikidata": "Q1012561",
+    "wikipedia": "fi:Hämeen linna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4597535,
+     61.003628
+    ]
+   },
+   "id": "relation/15882655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/1622785",
+    "access": "yes",
+    "castle_type": "fortress",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "heritage:since": "1991",
+    "historic": "castle",
+    "image": "http://commons.wikimedia.org/wiki/File:Suomenlinna.jpg",
+    "name": "Suomenlinnan linnoitus",
+    "name:en": "Fortress of Suomenlinna",
+    "name:fi": "Suomenlinnan linnoitus",
+    "name:sv": "Sveaborgs fästning",
+    "ref:whc": "583",
+    "start_date": "1750s",
+    "type": "multipolygon",
+    "whc:criteria": "4",
+    "whc:inscription_date": "1991",
+    "wheelchair": "no",
+    "wikidata": "Q1292442",
+    "wikipedia": "fi:Suomenlinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.979564,
+     60.144643
+    ]
+   },
+   "id": "relation/1622785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2123871",
+    "addr:city": "Helsinki",
+    "addr:housenumber": "1",
+    "addr:postcode": "00170",
+    "addr:street": "Pohjoisesplanadi",
+    "architect": "Carl Ludvig Engel",
+    "building": "palace",
+    "building:colour": "yellow",
+    "building:levels": "3",
+    "building:material": "plaster",
+    "castle_type": "palace",
+    "historic": "castle",
+    "loc_name": "Pressan linna",
+    "name": "Presidentinlinna",
+    "name:da": "Præsidentpaladset",
+    "name:de": "Präsidentenpalais",
+    "name:en": "Presidential Palace",
+    "name:fi": "Presidentinlinna",
+    "name:fr": "Palais présidentiel",
+    "name:is": "Forsetahöllin",
+    "name:no": "Presidentens slott",
+    "name:ru": "Президентский дворец",
+    "name:sv": "Presidentens slott",
+    "name:zh": "總統府",
+    "old_name:fi": "Keisarillinen palatsi",
+    "old_name:sv": "Kejserliga palatset",
+    "roof:material": "metal",
+    "roof:shape": "many",
+    "start_date": "1817",
+    "type": "multipolygon",
+    "wikidata": "Q608346",
+    "wikipedia": "fi:Presidentinlinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9563115,
+     60.1684255
+    ]
+   },
+   "id": "relation/2123871"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2763653",
+    "access": "yes",
+    "building": "ruins",
+    "castle_type": "castle",
+    "fee": "yes",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Raaseporin linna",
+    "name:en": "Raseborg Castle",
+    "name:fi": "Raaseporin linna",
+    "name:ru": "Замок Разеборг",
+    "name:sv": "Raseborgs slott",
+    "start_date": "before 1378",
+    "tourism": "museum",
+    "type": "multipolygon",
+    "wikidata": "Q1013619",
+    "wikipedia": "fi:Raaseporin linna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6510405,
+     59.991655
+    ]
+   },
+   "id": "relation/2763653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/115159750",
+    "access": "yes",
+    "alt_name": "Kuusiston linna;Kuusiston linnanrauniot",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Kuusiston piispanlinna",
+    "name:en": "Kuusisto castle",
+    "name:fi": "Kuusiston piispanlinna",
+    "name:sv": "Kustö biskopsborg",
+    "opening_hours": "24/7",
+    "ruins": "castle",
+    "start_date": "1200-1300",
+    "tourism": "attraction",
+    "website": "http://museovirastorestauroi.nba.fi/linnat/kuusiston-linna",
+    "wikidata": "Q3773755",
+    "wikipedia": "fi:Kuusiston piispanlinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.474836,
+     60.407738
+    ]
+   },
+   "id": "way/115159750"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1176910226",
+    "access": "yes",
+    "building": "yes",
+    "historic": "castle",
+    "historic:civilization": "modern",
+    "material": "wood",
+    "name": "Seikkailupuisto"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.041428,
+     61.267758
+    ]
+   },
+   "id": "way/1176910226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/157938455",
+    "access": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kärnäkosken linnoitus",
+    "name:en": "Kärnäkoski Fortress",
+    "name:fi": "Kärnäkosken linnoitus",
+    "source": "bing;survey",
+    "start_date": "1791",
+    "website": "http://www.partakoskenkylat.fi/fi/matkailu/karnakosken_linnoitus",
+    "wikidata": "Q5482919",
+    "wikipedia": "fi:Kärnäkosken linnoitus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.710637,
+     61.262273
+    ]
+   },
+   "id": "way/157938455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/230385754",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Kastelholms slott",
+    "name:fi": "Kastelholman linna",
+    "name:it": "Castello di Kastelholm",
+    "name:sv": "Kastelholms slott",
+    "opening_hours": "May 02-Sep 30 10:00-17:00",
+    "website": "https://www.kastelholm.ax",
+    "wheelchair": "no",
+    "wikidata": "Q1735335",
+    "wikimedia_commons": "Category:Kastelholm Castle",
+    "wikipedia": "sv:Kastelholms slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.080626,
+     60.23286
+    ]
+   },
+   "id": "way/230385754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/337145155",
+    "architect": "Lars Sonck",
+    "building": "residential",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Villa Kultaranta",
+    "name:fi": "Villa Kultaranta",
+    "name:sv": "Villa Gullranda",
+    "roof:shape": "flat"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.999175,
+     60.467547
+    ]
+   },
+   "id": "way/337145155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361399394",
+    "access": "permissive",
+    "addr:city": "Svartå",
+    "addr:housenumber": "89",
+    "addr:postcode": "10360",
+    "addr:street": "Hållsnäsvägen",
+    "alt_name": "Mustion kartano",
+    "alt_name:fi": "Mustion kartano",
+    "building": "yes",
+    "building:colour": "#e8cb64",
+    "building:levels": "3",
+    "building:material": "wood",
+    "castle_type": "manor",
+    "height": "14",
+    "historic": "manor",
+    "name": "Svartå slott",
+    "name:fi": "Mustion linna",
+    "name:sv": "Svartå slott",
+    "roof:colour": "#5d5b5b",
+    "roof:height": "2",
+    "roof:shape": "mansard",
+    "start_date": "1792",
+    "website": "https://mustionlinna.fi/",
+    "wikidata": "Q10684561",
+    "wikipedia": "fi:Mustion linna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.839133,
+     60.1580335
+    ]
+   },
+   "id": "way/361399394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/466736288",
+    "addr:city": "Turku",
+    "addr:housenumber": "80",
+    "addr:postcode": "20100",
+    "addr:street": "Linnankatu",
+    "castle_type": "fortress",
+    "email": "turunlinna@turku.fi",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Turun linna",
+    "name:en": "Turku Castle",
+    "name:fi": "Turun linna",
+    "name:fr": "Château de Turku",
+    "name:it": "Castello di Turku",
+    "name:ja": "トゥルク城",
+    "name:pl": "Zamek w Turku",
+    "name:ru": "Замок Турку",
+    "name:sv": "Åbo slott",
+    "name:zh-Hans": "图尔库城堡",
+    "name:zh-Hant": "圖爾庫城堡",
+    "opening_hours": "Tu-Su 10:00-17:00",
+    "source:topology": "Turun maastokartta",
+    "start_date": "1280s",
+    "tourism": "attraction",
+    "website": "https://turunlinna.fi/",
+    "wheelchair": "limited",
+    "wikidata": "Q136893",
+    "wikipedia": "fi:Turun linna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2287485,
+     60.4353545
+    ]
+   },
+   "id": "way/466736288"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/547705091",
+    "access": "private",
+    "addr:city": "Siuntio",
+    "addr:city:sv": "Sjundeå",
+    "addr:housenumber": "684",
+    "addr:postcode": "02580",
+    "addr:street": "Karskogintie",
+    "addr:street:sv": "Karskogvägen",
+    "building": "yes",
+    "description": "yksityinen - private",
+    "historic": "castle",
+    "name": "Sjundbyn Linna",
+    "name:fi": "Sjundbyn Linna",
+    "name:sv": "Sjundby Slott"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.264589,
+     60.141228
+    ]
+   },
+   "id": "way/547705091"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/592332977",
+    "access": "permissive",
+    "addr:city": "Siuntio kk",
+    "addr:city:fi": "Siuntio kk",
+    "addr:city:sv": "Sjundeå kby",
+    "addr:housenumber": "51a",
+    "addr:postcode": "02570",
+    "addr:street": "Suitia",
+    "alt_name": "Suitian kartano",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Suitian Linna",
+    "name:fi": "Suitian Linna",
+    "name:sv": "Svidja Slott",
+    "wikidata": "Q10686307",
+    "wikipedia": "fi:Suitian kartano"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1949585,
+     60.188682
+    ]
+   },
+   "id": "way/592332977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/73518272",
+    "access": "yes",
+    "building": "castle",
+    "castle_type": "fortress",
+    "fee": "no",
+    "historic": "castle",
+    "name": "Taavetin linnoitus",
+    "tourism": "attraction",
+    "wall": "stone",
+    "wikidata": "Q11895926",
+    "wikipedia": "fi:Taavetin linnoitus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5575415,
+     60.922678
+    ]
+   },
+   "id": "way/73518272"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/810724903",
+    "boundary": "protected_area",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Bastion Ungern"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.237806,
+     60.46119
+    ]
+   },
+   "id": "way/810724903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/810724907",
+    "boundary": "protected_area",
+    "building": "yes",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Bastion Rosen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2376715,
+     60.4631615
+    ]
+   },
+   "id": "way/810724907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/84461169",
+    "historic": "ruins",
+    "name": "Brahelinna",
+    "ruins": "castle",
+    "wikidata": "Q3643555",
+    "wikipedia": "fi:Brahelinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.272074,
+     61.4969375
+    ]
+   },
+   "id": "way/84461169"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96201075",
+    "area": "yes",
+    "barrier": "retaining_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Kyminlinna",
+    "name:sv": "Kymmeneborg",
+    "wikidata": "Q3387921",
+    "wikipedia": "fi:Kyminlinna"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.888502,
+     60.5072015
+    ]
+   },
+   "id": "way/96201075"
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:09Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/316010470",
+    "historic": "castle",
+    "image": "https://kvr.kpd.lt/KvrWcf/LabbisServiceKvr.svc/GetImageThumb/1849E5A2-580F-4E09-ACAA-BC9815D9327C/208",
+    "name": "Medininkų pilis",
+    "name:be": "Медніцкі замак",
+    "name:de": "Schloss Medinkai",
+    "name:it": "Castello di Medininkai",
+    "name:lt": "Medininkų pilis",
+    "name:pl": "Zamek w Miednikach Królewskich",
+    "ref:lt:kpd": "1030",
+    "website": "https://trakaimuziejus.lt/medininku_pilis/",
+    "wikidata": "Q2652794",
+    "wikipedia": "lt:Medininkų pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.650005,
+     54.539627
+    ]
+   },
+   "id": "node/316010470"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/325130082",
+    "access": "yes",
+    "alt_name:cs": "Gediminasův hrad",
+    "alt_name:es": "Castillo alto",
+    "alt_name:fr": "Château haut",
+    "alt_name:sk": "Gediminasov hrad",
+    "castle_type": "defensive",
+    "fee": "no",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Vilniaus aukštutinė pilis",
+    "name:be": "Верхні замак",
+    "name:cs": "Horní hrad",
+    "name:de": "Obere Burg Wilna",
+    "name:en": "Vilnius Upper Castle",
+    "name:es": "Castillo superior",
+    "name:fr": "Château supérieur",
+    "name:lt": "Vilniaus aukštutinė pilis",
+    "name:lv": "Augšējā pils",
+    "name:pl": "Zamek Górny",
+    "name:pt": "Castelo superior",
+    "name:ru": "Верхний замок",
+    "name:sk": "Horný hrad",
+    "name:uk": "Верхній Замок",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1497616",
+    "wikipedia": "lt:Gedimino pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.291021,
+     54.68688
+    ]
+   },
+   "id": "node/325130082"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3542571490",
+    "addr:city": "Pilis I",
+    "addr:contact": "yes",
+    "addr:housenumber": "53",
+    "addr:postcode": "74464",
+    "addr:street": "Vytėnų g.",
+    "historic": "castle",
+    "image": "https://lt.wikipedia.org/wiki/Panemun%C4%97s_pilis#/media/File:Panemunes_pilis.JPG",
+    "name": "Panemunės pilis",
+    "name:de": "Schloss Panemune",
+    "name:en": "Panemunė Castle",
+    "name:lt": "Panemunės pilis",
+    "name:lv": "Panemunes pils",
+    "name:pl": "Zamek Giełgudów",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1023846",
+    "wikipedia": "lt:Panemunės pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.98642,
+     55.099258
+    ]
+   },
+   "id": "node/3542571490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/420538199",
+    "access": "customers",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Trakų pusiasalio pilis",
+    "name:ar": "قلعة شبه جزيرة تراكاي",
+    "name:az": "Trakai yarımadasının qalası",
+    "name:be": "Троцкі паўастраўны замак",
+    "name:be-tarask": "Троцкі замак на паўвысьпе",
+    "name:bg": "Замъкът на полуостров Тракай",
+    "name:ca": "Castell de la península de Trakai",
+    "name:cs": "Hrad na poloostrově Trakai",
+    "name:da": "Trakai-halvøens slot",
+    "name:de": "Halbinselburg Trakai",
+    "name:en": "Trakai Peninsula Castle",
+    "name:es": "Castillo de la península de Trakai",
+    "name:et": "Trakai poolsaare linnus",
+    "name:fa": "قلعه شبه‌جزیره تراکای",
+    "name:fi": "Trakain niemimaan linna",
+    "name:fr": "Château de la péninsule de Trakai",
+    "name:hr": "Dvorac na Trakajskom poluotoku",
+    "name:hy": "Տրակայ թերակղզու ամրոց",
+    "name:id": "Kastil Semenanjung Trakai",
+    "name:is": "Trakai skagans kastali",
+    "name:it": "Castello della penisola di Trakai",
+    "name:ka": "ტრაკაის ნახევარკუნძულის ციხე",
+    "name:kk": "Тракай түбегі сарайы",
+    "name:lb": "Trakai Hallefinsel Schlass",
+    "name:ln": "Château ya Péninsule ya Trakai",
+    "name:lt": "Trakų pusiasalio pilis",
+    "name:ltg": "Trakai pussolys piļs .",
+    "name:lv": "Traķu pussalas pils",
+    "name:mk": "Замокот на полуостровот Тракаи",
+    "name:ms": "Istana Semenanjung Trakai",
+    "name:mt": "Kastell tal-Peniżola Trakai",
+    "name:nl": "Kasteel op het schiereiland Trakai",
+    "name:pl": "Zamek na Półwyspie w Trokach",
+    "name:pt": "Castelo da Península de Trakai",
+    "name:ro": "Castelul Peninsula Trakai",
+    "name:ru": "Тракайский полуостровной замок",
+    "name:sk": "Hrad na polostrove Trakai",
+    "name:sl": "Grad na polotoku Trakai",
+    "name:sq": "Kalaja e Gadishullit Trakai",
+    "name:sr": "Замак на Тракајском полуострву",
+    "name:sv": "Trakai halvön slott",
+    "name:tr": "Trakai Yarımadası Kalesi",
+    "name:zh": "特拉凱半島城堡",
+    "ref:lt:kpd": "22719",
+    "tourism": "attraction",
+    "url": "https://web.archive.org/web/20181021214156/http://www.seniejitrakai.lt/place-lt-9/",
+    "wikidata": "Q3436990",
+    "wikipedia": "lt:Trakų pusiasalio pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.936922,
+     54.64629
+    ]
+   },
+   "id": "node/420538199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9790043116",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Klaipėdos pilis",
+    "name:de": "Klaipeda-/Memelburg",
+    "name:en": "Klaipeda Castle",
+    "name:lt": "Klaipėdos pilis",
+    "name:ru": "Клайпедский замок",
+    "name:uk": "Клайпедський замок",
+    "ruins": "yes",
+    "wikidata": "Q931757"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.129037,
+     55.70561
+    ]
+   },
+   "id": "node/9790043116"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3111261",
+    "access": "customers",
+    "alt_name:be": "Троцкі астраўны замак",
+    "building": "castle",
+    "building:colour": "#D9C3B7",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://web.archive.org/web/20210507042622im_/http://www.seniejitrakai.lt/assets/Parko-gidas/_resampled/SetWidth536-1002.jpg",
+    "name": "Trakų salos pilis",
+    "name:ar": "قلعة جزيرة تراكاي",
+    "name:az": "Trakay adası qalası",
+    "name:bat-smg": "Trakū saluos pėlės",
+    "name:bg": "Островен замък в Тракай",
+    "name:ca": "Castell de l'illa de Trakai",
+    "name:cs": "Hrad na ostrově Trakai",
+    "name:da": "Trakai-øens slot",
+    "name:de": "Wasserburg von Trakai",
+    "name:el": "Κάστρο του νησιού Τρακάι",
+    "name:en": "Trakai Island Castle",
+    "name:es": "Castillo de la isla de Trakai",
+    "name:et": "Trakai saare loss",
+    "name:eu": "Trakai uharteko gaztelua",
+    "name:fi": "Trakain saaren linna",
+    "name:fo": "Trakai oyggjaslott",
+    "name:fr": "Château de l'île de Trakai",
+    "name:fy": "Trakai eilân kastiel",
+    "name:ga": "Oileán Trakai caisleán",
+    "name:he": "טירת האי טראקאי",
+    "name:hr": "Dvorac na otoku Trakaiu",
+    "name:hu": "Trakai-szigeti vár",
+    "name:hy": "Տրակայ կղզու ամրոց",
+    "name:id": "Kastil Pulau Trakai",
+    "name:is": "Trakai eyja kastali",
+    "name:it": "Castello dell'isola di Trakai",
+    "name:ja": "トラカイ島の城",
+    "name:ka": "ტრაკაის კუნძულის ციხე",
+    "name:kk": "Тракай аралының қамалы",
+    "name:ko": "트라카이 섬 성",
+    "name:lb": "Trakai Insel Schlass",
+    "name:lt": "Trakų salos pilis",
+    "name:ltg": "Trakai solys piļs .",
+    "name:lv": "Traķu salas pils",
+    "name:mk": "Замокот на островот Тракаи",
+    "name:ms": "Istana Pulau Trakai",
+    "name:mt": "Il-Kastell tal-Gżira Trakai",
+    "name:nl": "Kasteel van het eiland Trakai",
+    "name:no": "Trakai øya slott",
+    "name:pl": "Zamek na wyspie w Trokach",
+    "name:pt": "Castelo da Ilha de Trakai",
+    "name:ro": "Castelul Insula Trakai",
+    "name:ru": "Тракайский островной замок",
+    "name:sl": "Otoški grad Trakai",
+    "name:sq": "Kalaja e ishullit Trakai",
+    "name:sr": "Замак острва Тракаи",
+    "name:sv": "Hrad na ostrove Trakai",
+    "name:szl": "Zōmek na Wyspie Trakai",
+    "name:tr": "Trakai Adası Kalesi",
+    "name:uk": "Тракайський острівний замок",
+    "name:vi": "Lâu đài đảo Trakai",
+    "name:zh": "特拉凱島城堡",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "https://trakaimuziejus.lt/",
+    "wikidata": "Q1482013",
+    "wikipedia": "lt:Trakų salos pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9341,
+     54.652727
+    ]
+   },
+   "id": "relation/3111261"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4515110",
+    "addr:city": "Norviliškės",
+    "addr:housenumber": "64",
+    "addr:postcode": "17145",
+    "addr:street": "Pilies g.",
+    "building": "yes",
+    "castle_type": "defensive",
+    "email": "info@pilys-dvarai.lt",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Norviliskes_Castle.jpg",
+    "name": "Norviliškių pilis",
+    "name:de": "Schloss Norveliskiu",
+    "name:lt": "Norviliškių pilis",
+    "name:pl": "Zamek w Narwiliszkach",
+    "name:ru": "Норвилишский замок",
+    "name:uk": "Норвіліський замок",
+    "phone": "+370 (8)-682 533 53",
+    "ref:lt:kpd": "906",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2970158",
+    "wikipedia": "lt:Norviliškių pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7815065,
+     54.2362815
+    ]
+   },
+   "id": "relation/4515110"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4524895",
+    "addr:city": "Raudondvaris",
+    "addr:contact": "yes",
+    "addr:housenumber": "1",
+    "addr:postcode": "54127",
+    "addr:street": "Pilies tak.",
+    "alt_name": "Raudondvario pilis",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Raudondvario dvaras",
+    "name:de": "Schloss Raudondvaris",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "website": "http://www.raudondvariodvaras.lt",
+    "wikidata": "Q2970344",
+    "wikipedia": "lt:Raudondvario dvaras (Kaunas)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.784517,
+     54.943182
+    ]
+   },
+   "id": "relation/4524895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/59508",
+    "alt_name:be": "Горны замак",
+    "alt_name:fr": "Château haut",
+    "building": "yes",
+    "building:colour": "#A0522D",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Aukštutinė pilis",
+    "name:be": "Верхні замак",
+    "name:de": "Obere Burg",
+    "name:en": "Upper Castle",
+    "name:es": "Castillo superior",
+    "name:fr": "Château supérieur",
+    "name:lt": "Aukštutinė pilis",
+    "name:lv": "Augšējā pils",
+    "name:pl": "Zamek Górny",
+    "name:pt": "Castelo superior",
+    "name:ru": "Верхний замок",
+    "name:uk": "Верхній замок",
+    "roof:colour": "#A0522D",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.292172,
+     54.6869845
+    ]
+   },
+   "id": "relation/59508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7330354",
+    "addr:city": "Kaunas",
+    "addr:housenumber": "17",
+    "addr:postcode": "44322",
+    "addr:street": "Pilies g.",
+    "building": "yes",
+    "colour": "#905060",
+    "email": "edukacijuskyrius@kaunomuziejus.lt",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Kaunas_castle_20160603.jpg",
+    "name": "Kauno pilis",
+    "name:ca": "Castell de Kaunas",
+    "name:de": "Kaunaer Burg",
+    "name:en": "Kaunas Castle",
+    "name:fr": "Château de Kaunas",
+    "name:it": "Castello di Kaunas",
+    "name:lt": "Kauno pilis",
+    "name:pl": "Zamek w Kownie",
+    "name:ru": "Каунасский замок",
+    "name:uk": "Каунаський замок",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa 10:00-17:00",
+    "phone": "+370 37208 220",
+    "type": "multipolygon",
+    "website": "https://kaunomuziejus.lt/",
+    "wikidata": "Q2468497",
+    "wikipedia": "lt:Kauno pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8847875,
+     54.8989245
+    ]
+   },
+   "id": "relation/7330354"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167518137",
+    "addr:city": "Biržai",
+    "addr:housenumber": "3",
+    "addr:postcode": "41175",
+    "addr:street": "Radvilos g.",
+    "alt_name": "Biržų pilis",
+    "alt_name:de": "Schloss Birsen",
+    "alt_name:en": "Biržai Castle",
+    "alt_name:lv": "Biržu pils",
+    "alt_name:pl": "Zamek w Birżach",
+    "building": "yes",
+    "description": "Bastioninio tipo tvirtovė, geriausiai išsilaikiusi šiaurės rytų Europoje ir vienintelė Lietuvoje. Renesansinė bastioninė pilis, istorijos ir architektūros paminklas.",
+    "email": "sela@birzumuziejus.lt",
+    "fee": "yes",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Lithuania_Bir%C5%BCe_Radziwi%C5%82%C5%82_Castle.jpg",
+    "museum_type": "municipal",
+    "name": "Biržų Radvilų pilis",
+    "name:en": "Biržai Radziwiłł Castle",
+    "name:lt": "Biržų Radvilų pilis",
+    "name:lv": "Radzivilu pils Biržos",
+    "name:pl": "Zamek Radziwiłłów w Birżach",
+    "official_name": "Biržų krašto muziejus Sėla",
+    "opening_hours": "We-Sa 10:00-18:30; Tu,Su 10:00-17:30",
+    "phone": "+370 450 33390",
+    "tourism": "museum",
+    "website": "https://www.birzumuziejus.lt/",
+    "wikidata": "Q2659104",
+    "wikipedia": "lt:Biržų pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7533575,
+     56.204869
+    ]
+   },
+   "id": "way/167518137"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172507647",
+    "addr:city": "Raudonė",
+    "addr:contact": "yes",
+    "addr:housenumber": "1",
+    "addr:street": "Pilies g.",
+    "building": "castle",
+    "historic": "castle",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Raudones_pilis_pavasari.jpg",
+    "name": "Raudonės pilis",
+    "name:de": "Schloss Raudone",
+    "ref:lt:kpd": "22713",
+    "tourism": "attraction",
+    "wikidata": "Q2970356",
+    "wikipedia": "lt:Raudonės pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.130377,
+     55.0968425
+    ]
+   },
+   "id": "way/172507647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24569542",
+    "addr:city": "Vilnius",
+    "addr:housenumber": "5",
+    "addr:street": "Arsenalo g.",
+    "building": "yes",
+    "email": "pilis@lnm.lt",
+    "fee": "yes",
+    "height": "20",
+    "historic": "castle",
+    "image": "http://www.lnm.lt/wp-content/uploads/2015/12/gedimino-pilis-fot-baltenas.jpg",
+    "man_made": "tower",
+    "museum_type": "national",
+    "name": "Gedimino pilis",
+    "name:be": "Вежа Гедыміна",
+    "name:de": "Gediminas-Turm",
+    "name:en": "Gediminas Tower",
+    "name:es": "Torre de Gediminas",
+    "name:fr": "Tour Gediminas",
+    "name:lt": "Gedimino pilis",
+    "name:pl": "Wieża Giedymina",
+    "name:ru": "Башня Гедимина",
+    "name:uk": "Вежа Гедиміна",
+    "opening_hours": "May 1-Sep 30 10:00-19:00; Oct 1-Apr 30 10:00-17:00",
+    "phone": "+370 5 261 7453",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "website": "https://www.lnm.lt/",
+    "wheelchair": "yes",
+    "wikidata": "Q1497616",
+    "wikipedia": "lt:Gedimino pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2906845,
+     54.686759
+    ]
+   },
+   "id": "way/24569542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305294728",
+    "description": "Pastatyta 1844–1847 metais.",
+    "historic": "castle",
+    "image": "https://lt.wikipedia.org/wiki/Taurag%C4%97s_pilis#/media/File:Taurages_dvaras.jpg",
+    "name": "Tauragės pilis",
+    "wikidata": "Q16473929",
+    "wikipedia": "lt:Tauragės pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.284224,
+     55.252662
+    ]
+   },
+   "id": "way/305294728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/52710382",
+    "addr:city": "Vilnius",
+    "addr:housenumber": "3",
+    "addr:postcode": "01143",
+    "addr:street": "Katedros a.",
+    "alt_name": "Žemutinė pilis",
+    "alt_name:de": "Untere Burg",
+    "alt_name:es": "Castillo Inferior",
+    "alt_name:fr": "Château bas",
+    "alt_name:lt": "Žemutinė pilis",
+    "alt_name:lv": "Lejas pils",
+    "alt_name:pl": "Zamek Dolny",
+    "building": "yes",
+    "castle_type": "stately",
+    "email": "info@valdovurumai.lt",
+    "fee": "yes",
+    "height": "10",
+    "historic": "castle",
+    "image": "http://media.valdovurumai.lt/images/e3dd14d5c9dced1c8861bb680c36a550_lg.jpg",
+    "museum_type": "national",
+    "name": "Valdovų rūmai",
+    "name:af": "Grootvorstepaleis van Litaue",
+    "name:be": "Ніжні замак",
+    "name:de": "Großfürstliches Schloss",
+    "name:en": "Palace of the Grand Dukes of Lithuania",
+    "name:es": "Palacio de los Grandes Duques",
+    "name:fr": "Château inférieur",
+    "name:lt": "Valdovų rūmai",
+    "name:lv": "Valdnieku pils",
+    "name:pl": "Pałac Władców",
+    "name:pt": "Castelo inferior",
+    "name:ru": "Дворец Великих князей Литовских",
+    "name:uk": "Палац Великих князів Литовських",
+    "official_name": "Lietuvos Didžiosios Kunigaikštystės valdovų rūmai Vilniaus žemutinėje pilyje",
+    "opening_hours": "Tu-Fr 10:00-18:00; Sa-Su 10:00-16:00",
+    "phone": "+370 5 212 7476",
+    "roof:colour": "#696969",
+    "source": "extrapolation",
+    "tourism": "museum",
+    "website": "https://www.valdovurumai.lt/",
+    "wheelchair": "yes",
+    "wikidata": "Q1284847",
+    "wikipedia": "lt:Lietuvos didžiųjų kunigaikščių rūmai"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.289048,
+     54.686203
+    ]
+   },
+   "id": "way/52710382"
+  }
+ ]
+}

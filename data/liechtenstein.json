@@ -1,0 +1,7 @@
+[
+{"id":"relation/1252853","lat":47.13957,"lon":9.52435,"name":"Schloss Vaduz","others":["Vaduz Castle"],"type":"stately","cat":"private","wiki":"de:Schloss Vaduz","wikidata":"Q694782","address":"Fürst-Franz-Josef-Strasse 150, 9490 Vaduz","heritage":"yes","access":"private"},
+{"id":"way/220957383","lat":47.15091,"lon":9.53356,"name":"Ruine Schalun","others":["Wildschloss"],"type":"defensive","cat":"unknown","ruin":true,"wiki":"de:Ruine Schalun","wikidata":"Q2175416","category":"Category:Burgruine Schalun"},
+{"id":"way/39003399","lat":47.23279,"lon":9.55413,"name":"Ruine Neu-Schellenberg","others":["Obere Burg Schellenberg","Hinterschloss"],"type":"defensive","cat":"unknown","ruin":true,"wiki":"de:Ruine Neu-Schellenberg","wikidata":"Q7074727","category":"Category:Obere Burg Castle, Schellenberg, Liechtenstein"},
+{"id":"way/437733962","lat":47.06563,"lon":9.50045,"name":"Burg Gutenberg","type":"defensive","cat":"unknown","wiki":"de:Burg Gutenberg","wikidata":"Q1012141","category":"Category:Burg Gutenberg","web":"https://www.burg-gutenberg.li/","address":"Burgweg 5, 9496 Balzers","hours":"May 01-Oct 31: Su 10:00-17:00"},
+{"id":"way/62033426","lat":47.23321,"lon":9.54247,"name":"Ruine Alt-Schellenberg","others":["Untere Burg Schellenberg"],"type":"defensive","cat":"unknown","ruin":true,"wiki":"de:Ruine Alt-Schellenberg","wikidata":"Q7897579"}
+]

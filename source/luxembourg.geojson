@@ -1,0 +1,1595 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T15:25:09Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13519983036",
+    "access": "private",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Burgruine Berbourg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.391672,
+     49.731774
+    ]
+   },
+   "id": "node/13519983036"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1726572604",
+    "historic": "castle",
+    "name": "Schloss Remich"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.380786,
+     49.556964
+    ]
+   },
+   "id": "node/1726572604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1737371233",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Château de Walferdange",
+    "name:lb": "Walfer Schlass",
+    "website": "https://walfer.lu/virtual_visit/chateau/",
+    "wikidata": "Q3247774",
+    "wikipedia": "lb:Walfer Schlass"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.133815,
+     49.660395
+    ]
+   },
+   "id": "node/1737371233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/258816379",
+    "access": "private",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "name": "Château de Septfontaines",
+    "wikidata": "Q7452263",
+    "wikipedia": "lb:Buerg Simmer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.963836,
+     49.700729
+    ]
+   },
+   "id": "node/258816379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4843193923",
+    "historic": "castle",
+    "name": "Château de Birtrange",
+    "name:de": "Schloss Birtringen",
+    "name:en": "Castle Birtrange",
+    "name:fr": "Château de Birtrange",
+    "name:lb": "Schlass Biertreng",
+    "place": "isolated_dwelling",
+    "wikidata": "Q13104959"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.089094,
+     49.826338
+    ]
+   },
+   "id": "node/4843193923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12663111",
+    "access": "private",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Villa Baldauff",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1246605,
+     49.6086335
+    ]
+   },
+   "id": "relation/12663111"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13507289",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château de Stradtbredimus",
+    "name:en": "Stadtbredimus Castle",
+    "name:fr": "Château de Stradtbredimus",
+    "name:lb": "Schlass Stadbriedemes",
+    "type": "site",
+    "wikidata": "Q7596529",
+    "wikipedia": "lb:Schlass Stadbriedemes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3682115,
+     49.564115
+    ]
+   },
+   "id": "relation/13507289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21252828",
+    "access": "private",
+    "addr:city": "Ansembourg",
+    "addr:housenumber": "10",
+    "addr:postcode": "7411",
+    "addr:street": "Rue de la Vallée",
+    "alt_name": "Grand Château d'Ansembourg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Nouveau Château d'Ansembourg",
+    "name:de": "Schloss Ansemburg",
+    "name:lb": "Schlass Aansebuerg",
+    "place": "isolated_dwelling",
+    "ref:caclr": "126824",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q2240075",
+    "wikipedia": "fr:Grand château d'Ansembourg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0466215,
+     49.700678
+    ]
+   },
+   "id": "relation/21252828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/2742371",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Clervaux",
+    "type": "multipolygon",
+    "wikidata": "Q5131949"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0302215,
+     50.0544435
+    ]
+   },
+   "id": "relation/2742371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4230179",
+    "alt_name": "Château de Colmar-Berg",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Berg",
+    "name:lb": "Schlass Bierg",
+    "place": "isolated_dwelling",
+    "type": "multipolygon",
+    "wikidata": "Q615735",
+    "wikipedia": "lb:Schlass Bierg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0876925,
+     49.8146865
+    ]
+   },
+   "id": "relation/4230179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8427057",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "name": "Buerg Hesper",
+    "name:en": "Hesperange Castle",
+    "name:fr": "Château de Hesperange",
+    "name:lb": "Buerg Hesper",
+    "ruins": "yes",
+    "type": "multipolygon",
+    "wikidata": "Q10956982",
+    "wikipedia": "lb:Buerg Hesper"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1543755,
+     49.572907
+    ]
+   },
+   "id": "relation/8427057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/102962477",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Gréiveschlass",
+    "source_ref": "http://www.ksf.lu",
+    "tourism": "attraction",
+    "wikipedia": "de:Schloss Koerich"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.950231,
+     49.6695215
+    ]
+   },
+   "id": "way/102962477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/107087762",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Schengen",
+    "source": "Bing",
+    "tourism": "hotel",
+    "website": "https://www.chateauschengen.lu/",
+    "wikidata": "Q7431167",
+    "wikipedia": "fr:Schengen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.365845,
+     49.4701105
+    ]
+   },
+   "id": "way/107087762"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/107444901",
+    "addr:city": "Luxembourg",
+    "addr:housenumber": "326",
+    "addr:postcode": "2441",
+    "addr:street": "Rue de Rollingergrund",
+    "building": "yes",
+    "building:levels": "2",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château de Septfontaines",
+    "name:it": "Castello di Septfontaines",
+    "name:lb": "Schlass Siweburen",
+    "ref:caclr": "14396",
+    "roof:levels": "1",
+    "website": "http://www.chateaudeseptfontaines.com/",
+    "wikidata": "Q2970684",
+    "wikimedia_commons": "Category:Château de Septfontaines (Luxembourg City)",
+    "wikipedia": "en:Château de Septfontaines"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.105077,
+     49.6257185
+    ]
+   },
+   "id": "way/107444901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/115366898",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château de Meysembourg",
+    "name:de": "Schloss Meysembourg",
+    "name:en": "Meysembourg Castle",
+    "name:fr": "Château de Meysembourg",
+    "name:lb": "Meesebuerger Schlass",
+    "name:nl": "Kasteel van Meysembourg",
+    "tourism": "castle",
+    "wikidata": "Q6826580",
+    "wikipedia": "lb:Schlass Meesebuerg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.188932,
+     49.7704475
+    ]
+   },
+   "id": "way/115366898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/120496476",
+    "access": "private",
+    "addr:city": "Lauterborn",
+    "addr:country": "LU",
+    "addr:housenumber": "7",
+    "addr:place": "Lauterborn",
+    "addr:postcode": "6562",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château de Lauterborn",
+    "name:lb": "Schlass Lauterbur",
+    "ref:caclr": "180702",
+    "wikidata": "Q16764602",
+    "wikipedia": "lb:Schlass Lauterbuer"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.387224,
+     49.796188
+    ]
+   },
+   "id": "way/120496476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/121100746",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Buerg Beefort",
+    "name:de": "Mittelalterburg Beaufort",
+    "name:en": "Beaufort Medieval Castle",
+    "name:fr": "Château médiéval de Beaufort",
+    "name:lb": "Buerg Beefort",
+    "name:nl": "Middeleeuwse burcht Beaufort",
+    "note": "No house number",
+    "opening_hours": "Apr-Nov 09:00-17:30",
+    "operator": "SIT Beaufort",
+    "ref:caclr": "missing",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "website": "http://www.chateau-beaufort.lu/",
+    "wikidata": "Q1010933"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.28658,
+     49.833621
+    ]
+   },
+   "id": "way/121100746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/121112291",
+    "building": "no",
+    "historic": "castle",
+    "name": "Château d'Esch-sur-Sûre",
+    "note": "do not add building to the entire area, it's not the case",
+    "wikidata": "Q2968219"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.934384,
+     49.9110475
+    ]
+   },
+   "id": "way/121112291"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1253534993",
+    "access": "private",
+    "building": "yes",
+    "castle_type": "castle",
+    "historic": "castle",
+    "name": "Wëntrenger Schlass",
+    "name:fr": "Château de Wintrange",
+    "name:lb": "Wëntrenger Schlass",
+    "wikidata": "Q8026629",
+    "wikipedia": "lb:Schlass Wëntreng"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.353832,
+     49.5021795
+    ]
+   },
+   "id": "way/1253534993"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/144913824",
+    "access": "private",
+    "barrier": "wall",
+    "castle_type": "chateau",
+    "historic": "castle",
+    "landuse": "residential",
+    "name": "Château de Bettendorf",
+    "name:lb": "Schlass Bettenduerf",
+    "wikidata": "Q4898419",
+    "wikipedia": "lb:Schlass Bettenduerf"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.22026,
+     49.8760545
+    ]
+   },
+   "id": "way/144913824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/146811861",
+    "addr:city": "Bettembourg",
+    "addr:housenumber": "13",
+    "addr:postcode": "3217",
+    "addr:street": "Rue du Château",
+    "amenity": "townhall",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Bettembourg",
+    "name:de": "Schloss Bettemburg",
+    "toilets:wheelchair": "no",
+    "wheelchair": "limited",
+    "wikidata": "Q1821671"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.096782,
+     49.517332
+    ]
+   },
+   "id": "way/146811861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/147365851",
+    "access": "private",
+    "building": "yes",
+    "description": "Private castle, not opened to public!",
+    "historic": "castle",
+    "name": "Vieux Château d'Ansembourg",
+    "name:de": "Burg Ansemburg",
+    "place": "isolated_dwelling",
+    "wikidata": "Q4770630"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.03819,
+     49.702999
+    ]
+   },
+   "id": "way/147365851"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/147961644",
+    "addr:city": "Manternach",
+    "addr:housenumber": "1",
+    "addr:place": "Syrdall Schlass",
+    "addr:postcode": "6851",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "ref:caclr": "246813"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.4086895,
+     49.7073835
+    ]
+   },
+   "id": "way/147961644"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501558510",
+    "access": "private",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Schlass Schraasseg",
+    "name:de": "Schloss Schrassig",
+    "name:fr": "Château Schrassig"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.25825,
+     49.6114545
+    ]
+   },
+   "id": "way/1501558510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/153629463",
+    "addr:city": "Wiltz",
+    "addr:housenumber": "35",
+    "addr:postcode": "9516",
+    "addr:street": "Rue du Château",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Wiltz",
+    "ref:caclr": "228231",
+    "wikidata": "Q2244220"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.938514,
+     49.9664675
+    ]
+   },
+   "id": "way/153629463"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/158431647",
+    "addr:city": "Fischbach",
+    "addr:housenumber": "33",
+    "addr:postcode": "7430",
+    "addr:street": "Rue Grande-Duchesse Charlotte",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Château de Fischbach",
+    "name:de": "Schloss Fischbach",
+    "name:en": "Fischbach Castle",
+    "name:fr": "Château de Fischbach",
+    "name:lb": "Schlass Fëschbech",
+    "place": "isolated_dwelling",
+    "ref:caclr": "239672",
+    "wikidata": "Q3247067",
+    "wikipedia": "lb:Schlass Fëschbech"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1868485,
+     49.747598
+    ]
+   },
+   "id": "way/158431647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/158690799",
+    "access": "private",
+    "alt_name": "Schüttbuerger Schlass",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "landuse": "residential",
+    "name": "Schüttbuerg",
+    "name:de": "Schüttburg",
+    "name:fr": "Schuttbourg",
+    "name:lb": "Schëttbuerg",
+    "wikidata": "Q7433058",
+    "wikipedia": "lb:Schüttbuerg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.026492,
+     49.9643745
+    ]
+   },
+   "id": "way/158690799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161482859",
+    "access": "private",
+    "addr:city": "Luxembourg",
+    "addr:housenumber": "40",
+    "addr:postcode": "1322",
+    "addr:street": "Rue des Cerisiers",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château de Limpertsberg",
+    "ref:caclr": "15637"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1273165,
+     49.6253165
+    ]
+   },
+   "id": "way/161482859"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161863480",
+    "addr:city": "Luxembourg",
+    "addr:country": "LU",
+    "addr:housename": "Château de Beggen",
+    "addr:housenumber": "116A",
+    "addr:postcode": "2145",
+    "addr:street": "Rue Cyprien Merjai",
+    "building": "yes",
+    "country": "RU",
+    "diplomatic": "embassy",
+    "embassy": "yes",
+    "historic": "castle",
+    "name": "Ambassade de Russie",
+    "name:de": "Botschaft von Russland",
+    "name:en": "Embassy of Russia",
+    "name:fr": "Ambassade de Russie",
+    "name:ru": "Посольство России",
+    "office": "diplomatic",
+    "opening_hours": "Mo-Fr 08:30-12:30,14:00-18:00",
+    "phone": "+352 42-23-33",
+    "ref:caclr": "223267",
+    "source": "bing",
+    "target": "LU",
+    "website": "https://ambruslu.mid.ru",
+    "wikidata": "Q5369844",
+    "wikipedia": "fr:Ambassade de Russie au Luxembourg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.13776,
+     49.64337
+    ]
+   },
+   "id": "way/161863480"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165276719",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Hollenfels",
+    "name:de": "Burg Hollenfels",
+    "note": "Aligned to Geoportail's 2013/2016 imageries which are clearly photo shots with lesser tilted angle, satellite photos with tilted angles on hills deform the position.",
+    "wikidata": "Q1012473",
+    "wikipedia": "en:Hollenfels Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.051591,
+     49.7121035
+    ]
+   },
+   "id": "way/165276719"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173529236",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3216365,
+     49.8182025
+    ]
+   },
+   "id": "way/173529236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173529237",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3207205,
+     49.8186695
+    ]
+   },
+   "id": "way/173529237"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/175227338",
+    "addr:city": "Bettembourg",
+    "addr:housenumber": "41",
+    "addr:postcode": "3253",
+    "addr:street": "Route de Luxembourg",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "ref:caclr": "41876"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.09749,
+     49.5215505
+    ]
+   },
+   "id": "way/175227338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/187498698",
+    "addr:city": "Erpeldange-sur-Sûre",
+    "addr:country": "LU",
+    "addr:housenumber": "21",
+    "addr:postcode": "9145",
+    "addr:street": "Porte des Ardennes",
+    "amenity": "townhall",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château d'Erpeldange",
+    "name:de": "Schloss Erpeldange",
+    "ref:caclr": "133654",
+    "wikidata": "Q1378791",
+    "wikipedia": "en:Erpeldange Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1116545,
+     49.860082
+    ]
+   },
+   "id": "way/187498698"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/191609796",
+    "contact:website": "https://castle-vianden.lu/",
+    "historic": "castle",
+    "landuse": "commercial",
+    "name": "Château de Vianden",
+    "name:de": "Burg Vianden",
+    "note": "aligned to Lidar Hillshade (no tilting)",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "source": "Lidar Hillshade",
+    "tourism": "attraction",
+    "wikidata": "Q1014402",
+    "wikipedia": "fr:Château de Vianden"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.202832,
+     49.934877
+    ]
+   },
+   "id": "way/191609796"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195665501",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "ssmn",
+    "heritage:ref": "Le château d’Aspelt, y inclus le mobilier faisant immeuble par destination, inscrit au cadastre de la commune de Frisange, section A d’Aspelt, sous les numéros 382/2991, 373, 379, 383/925 et 380",
+    "heritage:since": "2011-12-02",
+    "historic": "castle",
+    "name": "Château d'Aspelt",
+    "wheelchair": "no",
+    "wikidata": "Q4807794",
+    "wikipedia": "lb:Schlass Uespelt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.222583,
+     49.524815
+    ]
+   },
+   "id": "way/195665501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/216593388",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Betzdorf",
+    "place": "locality",
+    "wikidata": "Q753353"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.3307275,
+     49.6940705
+    ]
+   },
+   "id": "way/216593388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/238287081",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Villa Berlaymont"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0320835,
+     50.055403
+    ]
+   },
+   "id": "way/238287081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/243623706",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "historic:civilization": "middle-ages",
+    "name": "Château de Bourglinster",
+    "name:de": "Schloss Burglinster",
+    "name:en": "Bourglinster Castle",
+    "name:fr": "Château de Bourglinster",
+    "name:lb": "Schlass Buerglënster",
+    "website": "https://www.visitluxembourg.com/en/place/castle/bourglinster-castle",
+    "wheelchair": "no",
+    "wikidata": "Q4950162",
+    "wikipedia": "en:Bourglinster Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2172965,
+     49.702565
+    ]
+   },
+   "id": "way/243623706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/257355244",
+    "castle_type": "manor",
+    "demolished:building": "yes",
+    "historic": "castle",
+    "name": "Château de Weymerich",
+    "name:fr": "Château de Weymerich",
+    "name:lb": "Schlass Weymerich",
+    "wikidata": "Q99036329",
+    "wikipedia": "lb:Schlass Weimerech"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2728185,
+     49.702673
+    ]
+   },
+   "id": "way/257355244"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26749823",
+    "building": "no",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "landuse": "grass",
+    "name": "Buerg Fiels",
+    "name:de": "Burg Fels",
+    "name:en": "Larochette Castle",
+    "name:fr": "Château de Larochette",
+    "name:lb": "Buerg Fiels",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q1011703"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.217235,
+     49.785614
+    ]
+   },
+   "id": "way/26749823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294907664",
+    "addr:city": "Beaufort",
+    "addr:country": "LU",
+    "addr:housenumber": "24",
+    "addr:postcode": "6313",
+    "addr:street": "Rue du Château",
+    "building": "yes",
+    "castle_type": "chateau",
+    "historic": "castle",
+    "name": "Schlass Beefort",
+    "name:de": "Renaissanceschloss Beaufort",
+    "name:en": "Beaufort Renaissance Castle",
+    "name:fr": "Château Renaissance de Beaufort",
+    "name:lb": "Schlass Beefort",
+    "name:nl": "Renaissanceslot Beaufort",
+    "ruins": "no",
+    "tourism": "attraction",
+    "wikidata": "Q13104958",
+    "wikipedia": "lb:Schlass Beefort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2858105,
+     49.833803
+    ]
+   },
+   "id": "way/294907664"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/306126606",
+    "historic": "castle",
+    "name": "Château d'Useldange",
+    "name:de": "Burg Useldingen",
+    "ruins": "yes",
+    "toilets:wheelchair": "yes",
+    "tourism": "attraction",
+    "wheelchair": "yes",
+    "wikidata": "Q1014354",
+    "wikipedia": "lb:Buerg Useldeng"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9803045,
+     49.7681975
+    ]
+   },
+   "id": "way/306126606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/31315571",
+    "addr:city": "Differdange",
+    "addr:country": "LU",
+    "addr:housenumber": "1",
+    "addr:postcode": "4524",
+    "addr:street": "Impasse du Château",
+    "alt_name": "Miami University John E. Dolibois Eurpean Center",
+    "building": "university",
+    "contact:facebook": "https://www.facebook.com/pages/Miami-Universitys-John-E-Dolibois-European-Center-in-Luxembourg-MUDEC/138094896238294?ref=br_rs",
+    "historic": "castle",
+    "loc_name": "Château de Differdange",
+    "loc_name:lb": "Déifferdenger Schlass",
+    "name": "Miami University John E. Dolibois European Campus",
+    "operator": "Miami University",
+    "phone": "+352 58 22 22-1",
+    "short_name": "MUDEC",
+    "website": "http://www.units.miamioh.edu/luxembourg/",
+    "wheelchair": "limited",
+    "wikipedia": "lb:Déifferdenger Schlass"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8890155,
+     49.521353
+    ]
+   },
+   "id": "way/31315571"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/314299205",
+    "addr:city": "Mersch",
+    "addr:housename": "Château de Mersch",
+    "addr:postcode": "7556",
+    "addr:street": "Place Saint-Michel",
+    "amenity": "townhall",
+    "building": "public",
+    "contact:email": "info@mersch.lu",
+    "contact:facebook": "https://www.facebook.com/GemengMiersch",
+    "contact:fax": "+352 32 8013",
+    "contact:phone": "+352 32 5023-1",
+    "contact:website": "https://www.mersch.lu",
+    "historic": "castle",
+    "name": "Administration communale",
+    "wheelchair": "limited",
+    "wikidata": "Q2409751"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.103164,
+     49.7478745
+    ]
+   },
+   "id": "way/314299205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365612056",
+    "building": "ruins",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Heringerbuerg",
+    "name:de": "Heringerburg",
+    "wikidata": "Q17322245",
+    "wikipedia": "de:Heringerburg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.307648,
+     49.793681
+    ]
+   },
+   "id": "way/365612056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365869897",
+    "building": "yes",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.038764,
+     49.465712
+    ]
+   },
+   "id": "way/365869897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/366555754",
+    "building": "ruins",
+    "historic": "castle",
+    "tourism": "attraction",
+    "wikidata": "Q3029261",
+    "wikipedia": "lb:Gehaansbierg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0599285,
+     49.49049
+    ]
+   },
+   "id": "way/366555754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/369978923",
+    "building": "yes",
+    "historic": "castle",
+    "name": "Château de Sanem",
+    "wikidata": "Q7417572",
+    "wikipedia": "lb:Schlass Suessem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9259845,
+     49.543271
+    ]
+   },
+   "id": "way/369978923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/410917158",
+    "alt_name:de": "Schloss Brandenbourg",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Brandenbourg_Castle_01_Luxembourg.jpg",
+    "name": "Buerg Branebuerg",
+    "name:ca": "castell de Brandenburg",
+    "name:de": "Burg Brandenbourg",
+    "name:en": "Brandenbourg Castle",
+    "name:es": "Castillo de Brandenburgo",
+    "name:fr": "Chatêau de Brandenbourg",
+    "name:lb": "Buerg Branebuerg",
+    "ruins": "yes",
+    "wikidata": "Q3913561",
+    "wikipedia": "lb:Buerg Branebuerg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.137651,
+     49.912879
+    ]
+   },
+   "id": "way/410917158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/426571991",
+    "access": "permissive",
+    "addr:city": "Colpach-Bas",
+    "addr:housenumber": "2",
+    "addr:postcode": "8527",
+    "addr:street": "Am Schlasspark",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Château de Colpach",
+    "wikidata": "Q5149278"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8258535,
+     49.7594185
+    ]
+   },
+   "id": "way/426571991"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/439354564",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Château de Schoenfels",
+    "name:de": "Schloss Schönfels",
+    "name:lb": "Schlass Schëndels",
+    "wikidata": "Q7431957",
+    "wikipedia": "lb:Schlass Schëndels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0932035,
+     49.7196705
+    ]
+   },
+   "id": "way/439354564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/439354566",
+    "building": "yes",
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Wehrturm Schlass Schëndels",
+    "name:de": "Schloss Schönfels",
+    "name:lb": "Schlass Schëndels",
+    "wikidata": "Q7431957",
+    "wikipedia": "lb:Schlass Schëndels"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0928815,
+     49.71935
+    ]
+   },
+   "id": "way/439354566"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/448046857",
+    "addr:city": "Bourscheid",
+    "addr:place": "Buurschter Schlass",
+    "addr:postcode": "9140",
+    "addr:street": "Schlasswee",
+    "barrier": "city_wall",
+    "building": "yes",
+    "castle_type": "defensive",
+    "description": "Bourscheid Castle. A big medieval castle on top of a hill with many towers and a splendid view of the surrounding nature.",
+    "fee": "yes",
+    "historic": "castle",
+    "name": "Buurschter Schlass",
+    "name:fr": "Château de Bourscheid",
+    "name:lb": "Buurschter Schlass",
+    "phone": "990570",
+    "ref:caclr": "243669",
+    "website": "https://www.castle-bourscheid.lu/wp5/de/",
+    "wheelchair": "yes",
+    "wikidata": "Q1011162",
+    "wikipedia": "en:Bourscheid Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0792255,
+     49.90558
+    ]
+   },
+   "id": "way/448046857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/479506384",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Koerich Castle",
+    "source_ref": "http://www.ksf.lu",
+    "tourism": "attraction",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9504485,
+     49.669537
+    ]
+   },
+   "id": "way/479506384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/480065004",
+    "building": "ruins",
+    "castle_type": "stately",
+    "designation": "Watchtower of the castle",
+    "historic": "castle",
+    "name": "Verluerekascht"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2180445,
+     49.7837935
+    ]
+   },
+   "id": "way/480065004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/522465725",
+    "addr:city": "Eisenborn",
+    "addr:housenumber": "1",
+    "addr:postcode": "6196",
+    "addr:street": "Rue de la Forêt",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Eesebuerer Schlass",
+    "name:de": "Eisenborner Schloss",
+    "name:en": "Eisenborn Castle",
+    "name:fr": "Château d'Eisenborn",
+    "name:lb": "Eesebuerer Schlass",
+    "ref:caclr": "162551",
+    "wikidata": "Q66759401",
+    "wikipedia": "lb:Eesebuerer Schlass"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.185024,
+     49.691862
+    ]
+   },
+   "id": "way/522465725"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/525620798",
+    "addr:city": "Koedange",
+    "addr:country": "LU",
+    "addr:housename": "Château de Koedange",
+    "addr:place": "Château de Koedange",
+    "addr:postcode": "6155",
+    "building": "house",
+    "building:levels": "3",
+    "castle_type": "manor",
+    "historic": "castle",
+    "nohousenumber": "yes",
+    "note:caclr": "No house number",
+    "ref:caclr": "232490",
+    "wikidata": "Q62422415",
+    "wikipedia": "lb:Schlass Kéideng"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2081635,
+     49.7328565
+    ]
+   },
+   "id": "way/525620798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/574539449",
+    "access": "customers",
+    "addr:city": "Urspelt",
+    "addr:country": "LU",
+    "addr:housenumber": "1",
+    "addr:postcode": "9774",
+    "addr:street": "Am Schlass",
+    "alt_name": "Château d'Urspelt",
+    "building": "yes",
+    "contact:website": "http://www.chateau-urspelt.lu",
+    "historic": "castle",
+    "name": "Schlass Ischpelt",
+    "name:fr": "Château d'Urspelt",
+    "note": "No house number",
+    "ref:caclr": "247588",
+    "stars": "4",
+    "tourism": "hotel",
+    "wikipedia": "lb:Schlass Ischpelt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0455635,
+     50.075508
+    ]
+   },
+   "id": "way/574539449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733861479",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Château Helfent"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.079192,
+     49.6041605
+    ]
+   },
+   "id": "way/733861479"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804231645",
+    "historic": "castle",
+    "landuse": "commercial",
+    "wikidata": "Q1012473",
+    "wikipedia": "lb:Buerg Huelmes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.05151,
+     49.712136
+    ]
+   },
+   "id": "way/804231645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/820507048",
+    "building": "ruins",
+    "historic": "castle",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.974195,
+     49.9602045
+    ]
+   },
+   "id": "way/820507048"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836167643",
+    "building": "yes",
+    "castle_type": "manor",
+    "historic": "castle",
+    "name": "Buerg Stolzebuerg",
+    "name:de": "Burg Stolzemburg",
+    "name:fr": "Cchâteau de Stolzembourg",
+    "name:lb": "Buerg Stolzebuerg",
+    "wikidata": "Q7618689",
+    "wikipedia": "lb:Buerg Stolzebuerg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1661305,
+     49.965791
+    ]
+   },
+   "id": "way/836167643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/838358972",
+    "building": "ruins",
+    "castle_type": "defensive",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1656815,
+     49.9659655
+    ]
+   },
+   "id": "way/838358972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860028406",
+    "building": "ruins",
+    "historic": "castle",
+    "name": "Schuerelserschlass",
+    "wikimedia_commons": "Category:Schuerels Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.881574,
+     49.8305645
+    ]
+   },
+   "id": "way/860028406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/938089263",
+    "building": "tower",
+    "description": "This tower is the only remnant from the demolished castle",
+    "fixme": "access",
+    "historic": "castle",
+    "name": "Château Berwart",
+    "ruins": "yes",
+    "source": "Lidar Hillshade",
+    "website": "https://www.industrie.lu/ChateauBerwartEschAlzette.html",
+    "wikimedia_commons": "Category:Berwart_Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9870405,
+     49.4992135
+    ]
+   },
+   "id": "way/938089263"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/9653074",
+    "building": "public",
+    "building:levels": "4",
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Palais Grand Ducal",
+    "name:de": "Großherzogliches Palais",
+    "name:en": "Grand Ducal Palace",
+    "name:fr": "Palais Grand Ducal",
+    "name:he": "ארמון הדוכס הגדול",
+    "name:it": "Palazzo Granducale di Lussemburgo",
+    "name:lb": "Groussherzogleche Palais",
+    "name:ru": "Дворец великого князя",
+    "name:zh": "大公府",
+    "roof:levels": "3",
+    "tourism": "attraction",
+    "wikidata": "Q1205254",
+    "wikimedia_commons": "Category:Grand Ducal Palace (Luxembourg)",
+    "wikipedia": "lb:Groussherzogleche Palais"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.132913,
+     49.610988
+    ]
+   },
+   "id": "way/9653074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/98695337",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9845665,
+     49.8504565
+    ]
+   },
+   "id": "way/98695337"
+  }
+ ]
+}

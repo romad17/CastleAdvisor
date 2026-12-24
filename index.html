@@ -15,10 +15,7 @@
     <meta property="og:url" content="https://ca.dreyer.bz/">
     <meta property="og:image" content="https://ca.dreyer.bz/preview.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
-        integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc=" crossorigin="">
+    <link rel="stylesheet" href="lib/leaflet.css">
     <style>
         body {
             margin: 0;
@@ -346,10 +343,8 @@
     <div id="map"></div>
     <div id="message" class="message" role="status" hidden></div>
 
-    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
-        integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg=" crossorigin=""></script>
+    <script src="lib/leaflet.js"></script>
+    <script src="lib/supercluster.min.js"></script>
     <script>
         // ── Helpers ─────────────────────────────────────────────────────────
 
@@ -442,7 +437,7 @@
             filter.boxes = {};
             for (const option of filter.options) {
                 const box = el('input', { type: 'checkbox', checked: true });
-                box.addEventListener('change', applyFilters);
+                box.addEventListener('change', updateClusters);
                 filter.boxes[option.value] = box;
                 fieldset.append(el('label', { className: 'filter-item' },
                     box,
@@ -464,11 +459,6 @@
             return FILTERS.every(filter => filter.boxes[filter.valueOf(castle)].checked);
         }
 
-        function applyFilters() {
-            clusters.clearLayers();
-            clusters.addLayers([...castles.values()].filter(passesFilters).map(castle => castle.marker));
-        }
-
         // ── Map ─────────────────────────────────────────────────────────────
 
         const map = L.map('map', { zoomControl: false });
@@ -479,15 +469,88 @@
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         }).addTo(map);
 
-        const clusters = L.markerClusterGroup({
-            maxClusterRadius: 50,
-            showCoverageOnHover: false,
-            iconCreateFunction: cluster => {
-                const count = cluster.getChildCount();
-                const size = count < 10 ? 32 : count < 100 ? 38 : 46;
-                return L.divIcon({ className: 'cluster-icon', html: String(count), iconSize: [size, size] });
+        // There are tens of thousands of castles. Supercluster groups them, and
+        // only the groups and castles in view become markers.
+        const LAST_CLUSTER_ZOOM = 16; // Closer than this, every castle has its own marker
+        const markers = new Map(); // "castle id" or "group key" -> marker on the map
+        let clusters = null;
+
+        function updateClusters() {
+            clusters = new Supercluster({ radius: 80, extent: 256, maxZoom: LAST_CLUSTER_ZOOM, minPoints: 2 });
+            clusters.load([...castles.values()].filter(passesFilters).map(castle => ({
+                type: 'Feature',
+                properties: castle,
+                geometry: { type: 'Point', coordinates: [castle.lon, castle.lat] }
+            })));
+            drawMarkers();
+        }
+
+        // Several countries often arrive together, so group their updates
+        let updateTimer;
+        function updateClustersSoon() {
+            clearTimeout(updateTimer);
+            updateTimer = setTimeout(updateClusters, 50);
+        }
+
+        function drawMarkers() {
+            if (!clusters) return;
+            const view = map.getBounds().pad(0.2);
+            const box = [
+                Math.max(view.getWest(), -180), Math.max(view.getSouth(), -90),
+                Math.min(view.getEast(), 180), Math.min(view.getNorth(), 90)
+            ];
+            const wanted = new Map();
+            for (const point of clusters.getClusters(box, map.getZoom())) {
+                const [lon, lat] = point.geometry.coordinates;
+                const key = point.properties.cluster
+                    ? `group ${point.properties.point_count} ${lat} ${lon}`
+                    : point.properties.id;
+                wanted.set(key, point);
             }
-        }).addTo(map);
+            for (const [key, marker] of markers) {
+                if (wanted.has(key)) continue;
+                marker.remove();
+                markers.delete(key);
+            }
+            for (const [key, point] of wanted) {
+                if (markers.has(key)) continue;
+                const marker = point.properties.cluster ? groupMarker(point) : castleMarker(point.properties);
+                markers.set(key, marker.addTo(map));
+            }
+        }
+
+        function groupMarker(point) {
+            const [lon, lat] = point.geometry.coordinates;
+            const count = point.properties.point_count;
+            const size = count < 10 ? 32 : count < 100 ? 38 : count < 1000 ? 46 : 54;
+            const marker = L.marker([lat, lon], {
+                alt: `${count} castles, zoom in`,
+                icon: L.divIcon({ className: 'cluster-icon', html: String(count), iconSize: [size, size] })
+            });
+            const source = clusters; // The ids are only valid in the index they came from
+            marker.on('click', () => {
+                const zoom = source.getClusterExpansionZoom(point.properties.cluster_id);
+                map.setView([lat, lon], Math.max(zoom, map.getZoom() + 1));
+            });
+            return marker;
+        }
+
+        function castleMarker(castle) {
+            const marker = L.marker([castle.lat, castle.lon], {
+                alt: titleOf(castle),
+                icon: L.divIcon({
+                    className: `castle-icon access-${castle.cat}${castle.ruin ? ' ruin' : ''}`,
+                    html: TYPES[castle.type].emoji,
+                    iconSize: [32, 32]
+                })
+            });
+            marker.castle = castle;
+            marker.bindPopup(() => popupContent(castle), popupOptions);
+            if (canHover) {
+                marker.bindTooltip(el('span', {}, titleOf(castle)), { direction: 'top', offset: [0, -14] });
+            }
+            return marker;
+        }
 
         const LocateControl = L.Control.extend({
             options: { position: 'bottomright' },
@@ -531,29 +594,14 @@
             return countries;
         });
         const getSearchIndex = once(async () => (await getJson('data/search.json')).map(
-            ([id, name, others, country, city]) => ({
-                id, name, country, city,
+            ([id, name, others, country, city, known]) => ({
+                id, name, country, city, known,
                 keys: [name, ...others].filter(Boolean).map(normalize)
             })));
 
         function addCastles(list) {
-            for (const castle of list) {
-                castle.marker = L.marker([castle.lat, castle.lon], {
-                    alt: titleOf(castle),
-                    icon: L.divIcon({
-                        className: `castle-icon access-${castle.cat}${castle.ruin ? ' ruin' : ''}`,
-                        html: TYPES[castle.type].emoji,
-                        iconSize: [32, 32]
-                    })
-                });
-                castle.marker.castle = castle;
-                castle.marker.bindPopup(() => popupContent(castle), popupOptions);
-                if (canHover) {
-                    castle.marker.bindTooltip(el('span', {}, titleOf(castle)), { direction: 'top', offset: [0, -14] });
-                }
-                castles.set(castle.id, castle);
-            }
-            clusters.addLayers(list.filter(passesFilters).map(castle => castle.marker));
+            for (const castle of list) castles.set(castle.id, castle);
+            updateClustersSoon();
         }
 
         async function loadDataInView() {
@@ -772,6 +820,7 @@
         });
         map.on('moveend', () => {
             updateHash();
+            drawMarkers();
             loadDataInView();
         });
 
@@ -787,12 +836,17 @@
                 const castle = castles.get(id);
 
                 // Turn on any filter that hides this castle
-                if (!passesFilters(castle)) {
-                    for (const filter of FILTERS) filter.boxes[filter.valueOf(castle)].checked = true;
-                    applyFilters();
+                for (const filter of FILTERS) filter.boxes[filter.valueOf(castle)].checked = true;
+                clearTimeout(updateTimer);
+                updateClusters();
+
+                // Go close enough for the castle to have its own marker
+                for (let zoom = 15; zoom <= LAST_CLUSTER_ZOOM + 1; zoom++) {
+                    map.setView([castle.lat, castle.lon], zoom, { animate: false });
+                    drawMarkers();
+                    if (markers.has(id)) break;
                 }
-                map.setView(castle.marker.getLatLng(), 15, { animate: false });
-                clusters.zoomToShowLayer(castle.marker, () => castle.marker.openPopup());
+                markers.get(id).openPopup();
             } catch (err) {
                 console.error(err);
                 showMessage('The castle could not be loaded. Please try again.');
@@ -821,6 +875,7 @@
 
         const searchInput = document.getElementById('castle-search');
         const searchResults = document.getElementById('search-results');
+        const collator = new Intl.Collator(); // Much faster than localeCompare
         let results = [];
         let selected = -1;
 
@@ -880,7 +935,7 @@
 
             results = index.map(entry => ({ entry, score: rank(entry, query) }))
                 .filter(r => r.score >= 0)
-                .sort((a, b) => a.score - b.score || a.entry.name.localeCompare(b.entry.name))
+                .sort((a, b) => a.score - b.score || b.entry.known - a.entry.known || collator.compare(a.entry.name, b.entry.name))
                 .slice(0, 10).map(r => r.entry);
             selected = -1;
             searchInput.removeAttribute('aria-activedescendant');
