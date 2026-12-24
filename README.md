@@ -14,6 +14,16 @@ The country then appears on the map and in search. The scripts need Python 3 and
 
 You can also export a country yourself from [Overpass Turbo](https://overpass-turbo.eu/), using `out center` so every castle is a point, and save it as `source/<country>.geojson`. Austria, Israel, Lebanon, Romania, Switzerland and the United Kingdom were made by hand, so `fetch_osm.py` does not touch them.
 
+## City walls, gates and towers
+
+These are separate files, which the site only loads when a visitor turns them on under Filters. `python tools/fetch_osm.py --walls italy` downloads them into `source/walls/`; without names it downloads every country that is missing. The build merges the many pieces of a city wall into one place.
+
+## Links to the Bavarian Monument Atlas
+
+`python tools/link_blfd.py` finds the official page of each place in Bavaria and saves the page numbers in `source/blfd.json`. It only looks up places that are not in that file. If the links stop working, delete the file and run it again; this takes about half an hour.
+
+After either script, run `python tools/build_data.py`.
+
 ## Run it locally
 
 Browsers block data loading from `file://`, so use a local server:

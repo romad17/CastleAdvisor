@@ -1,0 +1,15 @@
+[
+{"id":"way/1030355063","lat":47.30615,"lon":28.99459,"name":"Valul de apărare a cetățuei getice","type":"wall","cat":"unknown","tourism":"attraction"},
+{"id":"way/1030355064","lat":47.30973,"lon":28.96601,"name":"Val de apărare medieval","type":"wall","cat":"unknown","tourism":"attraction"},
+{"id":"way/568889191","lat":47.13891,"lon":28.89775,"type":"wall","cat":"unknown"},
+{"id":"way/717361789","lat":47.01033,"lon":28.8352,"type":"wall","cat":"unknown"},
+{"id":"relation/12647826","lat":48.16151,"lon":28.30518,"type":"tower","cat":"unknown"},
+{"id":"relation/12647827","lat":48.16144,"lon":28.30551,"type":"tower","cat":"unknown"},
+{"id":"relation/12647828","lat":48.16114,"lon":28.30521,"type":"tower","cat":"unknown"},
+{"id":"relation/12647829","lat":48.16132,"lon":28.30499,"type":"tower","cat":"unknown"},
+{"id":"relation/12647830","lat":48.16125,"lon":28.30545,"type":"tower","cat":"unknown"},
+{"id":"relation/12647832","lat":48.16123,"lon":28.3055,"type":"gate","cat":"unknown"},
+{"id":"way/1178006544","lat":46.70599,"lon":28.94001,"name":"Cetatea Sfântului Ilie","type":"tower","cat":"unknown"},
+{"id":"way/753419512","lat":48.07431,"lon":28.02876,"type":"gate","cat":"unknown"},
+{"id":"way/835818609","lat":46.88438,"lon":28.41081,"type":"gate","cat":"unknown"}
+]

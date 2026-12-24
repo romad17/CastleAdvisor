@@ -1,0 +1,567 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:09:15Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2077349684",
+    "historic": "tower",
+    "line_attachment": "suspension",
+    "material": "reinforced_concrete",
+    "power": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.623676,
+     60.9048
+    ]
+   },
+   "id": "node/2077349684"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2077353804",
+    "historic": "tower",
+    "material": "reinforced_concrete",
+    "power": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.620291,
+     60.903978
+    ]
+   },
+   "id": "node/2077353804"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4241396017",
+    "historic": "tower",
+    "material": "reinforced_concrete",
+    "power": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.616693,
+     60.90304
+    ]
+   },
+   "id": "node/4241396017"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9922583786",
+    "building": "castle",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.47453,
+     60.40798
+    ]
+   },
+   "id": "node/9922583786"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15440575",
+    "building": "tower",
+    "building:material": "concrete",
+    "description": "2. Maailmansodan aikainen ilmatorjuntatorni",
+    "description:en": "A WWII era air defense tower",
+    "height": "16",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Rajamäen Tykkitornit",
+    "name:fi": "Rajamäen Tykkitornit",
+    "roof:material": "concrete",
+    "start_date": "1940",
+    "tower:construction": "concrete",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7550995,
+     60.5332325
+    ]
+   },
+   "id": "relation/15440575"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1010711392",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4581585,
+     61.0037445
+    ]
+   },
+   "id": "way/1010711392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1040593075",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.459021,
+     61.002709
+    ]
+   },
+   "id": "way/1040593075"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/113835619",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4482575,
+     61.021953
+    ]
+   },
+   "id": "way/113835619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/113835640",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4481045,
+     61.0221345
+    ]
+   },
+   "id": "way/113835640"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1189622875",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.460611,
+     61.003571
+    ]
+   },
+   "id": "way/1189622875"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1195647954",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.837224,
+     60.1570365
+    ]
+   },
+   "id": "way/1195647954"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1254321614",
+    "alt_name": "TR 49",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "modern",
+    "layer": "1",
+    "name": "Finlaysonin portti",
+    "name:en": "Finlayson Gate",
+    "name:fi": "Finlaysonin portti",
+    "start_date": "1922",
+    "wikidata": "Q98593556"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.758887,
+     61.5007825
+    ]
+   },
+   "id": "way/1254321614"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/125747846",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4576765,
+     61.004373
+    ]
+   },
+   "id": "way/125747846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1312627618",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Kalevankankaan hautausmaan pääportti",
+    "start_date": "1937"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7884595,
+     61.4935805
+    ]
+   },
+   "id": "way/1312627618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131334850",
+    "access": "yes",
+    "addr:city": "Kouvola",
+    "addr:street": "Näkötornintie",
+    "building": "tower",
+    "building:levels": "4",
+    "fee": "yes",
+    "height": "20",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Elvingin näkötorni",
+    "start_date": "1905",
+    "step_count": "81",
+    "tourism": "attraction",
+    "tower:construction": "stone",
+    "tower:type": "observation",
+    "wheelchair": "no",
+    "wikidata": "Q11857622",
+    "wikipedia": "fi:Elvingin torni"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.806998,
+     61.152764
+    ]
+   },
+   "id": "way/131334850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1427713726",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Vanhankauppalan portti"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.056948,
+     61.771435
+    ]
+   },
+   "id": "way/1427713726"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/190390947",
+    "building": "yes",
+    "height": "12",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Kellotapuli",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4490715,
+     60.7211745
+    ]
+   },
+   "id": "way/190390947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449728741",
+    "barrier": "city_wall",
+    "height": "5",
+    "historic": "ruins",
+    "historic:civilization": "romantic",
+    "material": "stone",
+    "name": "Tekorauniot",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.448857,
+     61.0106875
+    ]
+   },
+   "id": "way/449728741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/456332807",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6511705,
+     59.991303
+    ]
+   },
+   "id": "way/456332807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/456332808",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.650697,
+     59.991433
+    ]
+   },
+   "id": "way/456332808"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/456332809",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.651307,
+     59.991291
+    ]
+   },
+   "id": "way/456332809"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/527089426",
+    "alt_name": "Lempäälän kirkon tapuli",
+    "alt_name:fi": "Lempäälän kirkon tapuli",
+    "building": "yes",
+    "construction_date": "1787",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Kellotapuli",
+    "name:fi": "Kellotapuli",
+    "start_date": "1787",
+    "tower:construction": "wood",
+    "tower:type": "bell_tower",
+    "wikidata": "Q64031001"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.751132,
+     61.3130605
+    ]
+   },
+   "id": "way/527089426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/534257923",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.457422,
+     61.003524
+    ]
+   },
+   "id": "way/534257923"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/589878712",
+    "building": "tower",
+    "height": "10",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:type": "observation"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.9115505,
+     60.8912965
+    ]
+   },
+   "id": "way/589878712"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/615368311",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.222546,
+     60.215965
+    ]
+   },
+   "id": "way/615368311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/681642831",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.456764,
+     61.0039655
+    ]
+   },
+   "id": "way/681642831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/790849370",
+    "barrier": "city_wall",
+    "material": "wood",
+    "wall": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.458226,
+     61.0037815
+    ]
+   },
+   "id": "way/790849370"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88317929",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.4608525,
+     61.0028645
+    ]
+   },
+   "id": "way/88317929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88317935",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.458939,
+     61.004146
+    ]
+   },
+   "id": "way/88317935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/99226765",
+    "addr:city": "Iitti",
+    "addr:housename": "Kellotapuli",
+    "addr:postcode": "47520",
+    "addr:street": "Iitintie",
+    "building": "tower",
+    "building:levels": "3",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Kellotapuli",
+    "name:en": "Bell tower",
+    "name:fi": "Kellotapuli",
+    "source": "Bing",
+    "tower:type": "bell_tower",
+    "wikidata": "Q18662910",
+    "wikipedia": "fi:Iitin kirkko"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.401555,
+     60.9374685
+    ]
+   },
+   "id": "way/99226765"
+  }
+ ]
+}

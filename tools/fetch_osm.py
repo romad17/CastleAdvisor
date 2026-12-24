@@ -2,6 +2,8 @@
 
 Usage:  python tools/fetch_osm.py              countries not in source/ yet
         python tools/fetch_osm.py malta italy  these, replacing what is there
+        python tools/fetch_osm.py --walls ...  city walls, gates and towers
+                                               instead, into source/walls/
 
 Run tools/build_data.py afterwards.
 
@@ -22,9 +24,13 @@ from pathlib import Path
 SOURCE = Path(__file__).resolve().parent.parent / "source"
 SERVER = "https://qlever.dev/api/osm-planet"
 
-# File name -> ISO country code. Austria, Israel, Lebanon, Romania, Switzerland
-# and the UK were exported by hand, so they are not fetched here.
-# Iceland is missing because OpenStreetMap has no castles there.
+# Castles for these were exported by hand, so only their walls are fetched.
+BY_HAND = {
+    "austria": "AT", "israel": "IL", "lebanon": "LB", "romania": "RO",
+    "switzerland": "CH", "uk": "GB",
+}
+# File name -> ISO country code. Iceland is missing because OpenStreetMap has no
+# castles there.
 COUNTRIES = {
     "albania": "AL", "andorra": "AD", "belarus": "BY", "belgium": "BE",
     "bosnia": "BA", "bulgaria": "BG", "croatia": "HR", "cyprus": "CY",
@@ -50,11 +56,24 @@ PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
 PREFIX qlss: <https://qlever.cs.uni-freiburg.de/spatialSearch/>
 """
-# Everything tagged as a castle that lies in or touches the country. Some, like
-# Versailles, are only tagged as a building; those must have a Wikidata item,
-# because the rest are mostly wings and outbuildings. QLever
-# fails with an internal error if the UNIONs are written with VALUES instead.
+# What counts as a castle. Some, like Versailles, are only tagged as a building;
+# those must have a Wikidata item, because the rest are mostly wings and
+# outbuildings. QLever fails with an internal error if the UNIONs are written
+# with VALUES instead.
 CASTLES = """
+        { ?castle osmkey:historic "castle" } UNION { ?castle osmkey:historic "fortress" }
+        UNION { ?castle osmkey:historic "palace" } UNION { ?castle osmkey:castle_type ?type }
+        UNION { ?castle osmkey:ruins "castle" } UNION { ?castle osmkey:ruins "fortress" }
+        UNION { ?castle osmkey:building "palace" . ?castle osmkey:wikidata ?item }
+        UNION { ?castle osmkey:building "castle" . ?castle osmkey:wikidata ?item }
+"""
+WALLS = """
+        { ?castle osmkey:historic "citywalls" } UNION { ?castle osmkey:barrier "city_wall" }
+        UNION { ?castle osmkey:historic "city_gate" } UNION { ?castle osmkey:building "city_gate" }
+        UNION { ?castle osmkey:historic "tower" } UNION { ?castle osmkey:tower:type "defensive" }
+"""
+# Every such place that lies in or touches the country
+PLACES = """
 SELECT DISTINCT ?castle (geof:envelope(?shape) AS ?box) WHERE {
   ?country osmkey:ISO3166-1 "%s" ; osmkey:boundary "administrative" ; osmkey:admin_level 2 ;
            geo:hasGeometry/geo:asWKT ?border .
@@ -63,11 +82,7 @@ SELECT DISTINCT ?castle (geof:envelope(?shape) AS ?box) WHERE {
              qlss:left ?border ; qlss:right ?shape ; qlss:payload ?castle .
     {
       { SELECT DISTINCT ?castle WHERE {
-        { ?castle osmkey:historic "castle" } UNION { ?castle osmkey:historic "fortress" }
-        UNION { ?castle osmkey:historic "palace" } UNION { ?castle osmkey:castle_type ?type }
-        UNION { ?castle osmkey:ruins "castle" } UNION { ?castle osmkey:ruins "fortress" }
-        UNION { ?castle osmkey:building "palace" . ?castle osmkey:wikidata ?item }
-        UNION { ?castle osmkey:building "castle" . ?castle osmkey:wikidata ?item }
+        %s
       } }
       ?castle geo:hasGeometry/geo:asWKT ?shape
     }
@@ -107,9 +122,9 @@ def osm_id(url):
     return "/".join(url.split("/")[-2:])
 
 
-def fetch(code):
+def fetch(code, tags_wanted):
     centers = {}
-    for castle, box in query(CASTLES % code):
+    for castle, box in query(PLACES % (code, tags_wanted)):
         numbers = [float(n) for n in re.findall(r"-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?", box)]
         lons, lats = numbers[::2], numbers[1::2]
         lat, lon = (min(lats) + max(lats)) / 2, (min(lons) + max(lons)) / 2
@@ -117,7 +132,7 @@ def fetch(code):
             centers[osm_id(castle)] = [round(lon, 7), round(lat, 7)]
 
     if not centers:
-        raise RuntimeError("no castles found, so the old file was kept")
+        raise RuntimeError("nothing found, so no file was written")
 
     tags = {castle: {} for castle in centers}
     ids = sorted(centers)
@@ -138,15 +153,21 @@ def fetch(code):
 
 
 def main():
-    names = sys.argv[1:] or [n for n in COUNTRIES if not (SOURCE / f"{n}.geojson").exists()]
-    unknown = [n for n in names if n not in COUNTRIES]
+    walls = "--walls" in sys.argv
+    countries = COUNTRIES | BY_HAND if walls else COUNTRIES
+    folder = SOURCE / "walls" if walls else SOURCE
+    folder.mkdir(exist_ok=True)
+    names = [n for n in sys.argv[1:] if n != "--walls"] or [
+        n for n in countries if not (folder / f"{n}.geojson").exists()
+    ]
+    unknown = [n for n in names if n not in countries]
     if unknown:
-        sys.exit(f"Not in COUNTRIES: {', '.join(unknown)}")
+        sys.exit(f"Not in the country list: {', '.join(unknown)}")
 
     failed = []
     for name in names:
         try:
-            features = fetch(COUNTRIES[name])
+            features = fetch(countries[name], WALLS if walls else CASTLES)
         except RuntimeError as err:
             print(f"{name}: {err}", flush=True)
             failed.append(name)
@@ -160,8 +181,8 @@ def main():
             "features": features,
         }
         text = json.dumps(geojson, ensure_ascii=False, indent=1)
-        (SOURCE / f"{name}.geojson").write_text(text, encoding="utf-8", newline="\n")
-        print(f"{name}: {len(features)} castles", flush=True)
+        (folder / f"{name}.geojson").write_text(text, encoding="utf-8", newline="\n")
+        print(f"{name}: {len(features)} places", flush=True)
     if failed:
         sys.exit(f"Failed: {', '.join(failed)}")
 

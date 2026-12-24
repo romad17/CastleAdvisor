@@ -1,0 +1,13 @@
+[
+{"id":"way/732441637","lat":41.90369,"lon":12.45151,"type":"wall","cat":"unknown"},
+{"id":"node/1435574747","lat":41.90397,"lon":12.45757,"name":"Porta di Sant'Anna","others":["Saint Anna Gate","St.-Anna-Tor"],"type":"gate","cat":"limited","category":"Category:Porta Sant'Anna (Vatican City)","access":"permit","wheelchair":"yes"},
+{"id":"node/1490313730","lat":41.90176,"lon":12.45502,"name":"Arcus de Campanis","others":["Arch of the Bells"],"type":"gate","cat":"unknown","wikidata":"Q16529937","category":"Category:Arco delle Campane (Vatican City)"},
+{"id":"way/1527128600","lat":41.90052,"lon":12.45118,"name":"Valico della ferrovia","type":"gate","cat":"unknown","category":"Category:Vatican Railway Gate"},
+{"id":"way/1527652398","lat":41.9031,"lon":12.45424,"name":"Arco della Sentinella","type":"gate","cat":"unknown"},
+{"id":"way/1527657922","lat":41.90414,"lon":12.45529,"type":"gate","cat":"unknown"},
+{"id":"way/176719116","lat":41.90516,"lon":12.4542,"name":"Torre dei Venti","others":["Tower of the Winds","Turm der Winde","Torre Gregoriana"],"type":"tower","cat":"unknown","wiki":"it:Torre Gregoriana","wikidata":"Q2460920","category":"Category:Torre dei Venti, Vatican City"},
+{"id":"way/50981047","lat":41.90377,"lon":12.45666,"name":"Torre di Nicolo V","others":["Nicholas V's Tower","Nikolausturm"],"type":"tower","cat":"unknown"},
+{"id":"way/629811456","lat":41.90325,"lon":12.45463,"name":"Torre Borgia","others":["Borgia Tower","Borgia-Turm"],"type":"tower","cat":"unknown"},
+{"id":"way/662653404","lat":41.90251,"lon":12.44824,"type":"tower","cat":"unknown"},
+{"id":"way/662659523","lat":41.90568,"lon":12.45081,"name":"Torre del Gallinaro","others":["Gallinaro Tower","Gallinaro-Turm"],"type":"tower","cat":"unknown"}
+]

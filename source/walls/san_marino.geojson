@@ -1,0 +1,522 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:15:15Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290310789",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4114525,
+     43.9011165
+    ]
+   },
+   "id": "way/290310789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/398138101",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.447749,
+     43.934313
+    ]
+   },
+   "id": "way/398138101"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59329674",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.450754,
+     43.933065
+    ]
+   },
+   "id": "way/59329674"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/59329678",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4494455,
+     43.9340485
+    ]
+   },
+   "id": "way/59329678"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766506618",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4469505,
+     43.936304
+    ]
+   },
+   "id": "way/766506618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766506620",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Porta della Rupe"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4447645,
+     43.9381675
+    ]
+   },
+   "id": "way/766506620"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533306",
+    "building": "yes",
+    "historic": "yes",
+    "image": "https://photos.app.goo.gl/Ppvs6ZPQgg7jF6vR9",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449307,
+     43.9350565
+    ]
+   },
+   "id": "way/766533306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533307",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4490315,
+     43.9352165
+    ]
+   },
+   "id": "way/766533307"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533308",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4494745,
+     43.934773
+    ]
+   },
+   "id": "way/766533308"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533309",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4490615,
+     43.9348305
+    ]
+   },
+   "id": "way/766533309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533310",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449807,
+     43.9338175
+    ]
+   },
+   "id": "way/766533310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533311",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449115,
+     43.9343085
+    ]
+   },
+   "id": "way/766533311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533313",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4510375,
+     43.93265
+    ]
+   },
+   "id": "way/766533313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533314",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.451353,
+     43.932443
+    ]
+   },
+   "id": "way/766533314"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766533315",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.450408,
+     43.933303
+    ]
+   },
+   "id": "way/766533315"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766535144",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4447795,
+     43.9374565
+    ]
+   },
+   "id": "way/766535144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766535145",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4450655,
+     43.937085
+    ]
+   },
+   "id": "way/766535145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766535146",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.446019,
+     43.9360345
+    ]
+   },
+   "id": "way/766535146"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766535147",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.446415,
+     43.9356525
+    ]
+   },
+   "id": "way/766535147"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766535148",
+    "addr:postcode": "47890",
+    "addr:street": "Piazzale Lo Stradone",
+    "building": "yes",
+    "historic": "city_gate",
+    "man_made": "tower",
+    "name": "Porta San Francesco",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.446793,
+     43.9352215
+    ]
+   },
+   "id": "way/766535148"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766536129",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.448228,
+     43.934491
+    ]
+   },
+   "id": "way/766536129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766536130",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.448298,
+     43.934853
+    ]
+   },
+   "id": "way/766536130"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/766536131",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4485285,
+     43.9347205
+    ]
+   },
+   "id": "way/766536131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/768607821",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.447265,
+     43.934853
+    ]
+   },
+   "id": "way/768607821"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781919046",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449286,
+     43.935224
+    ]
+   },
+   "id": "way/781919046"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781919053",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.449276,
+     43.9352665
+    ]
+   },
+   "id": "way/781919053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781919058",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.448978,
+     43.93545
+    ]
+   },
+   "id": "way/781919058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781922929",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.451322,
+     43.932502
+    ]
+   },
+   "id": "way/781922929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781922931",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4516115,
+     43.9323485
+    ]
+   },
+   "id": "way/781922931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781925372",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.444481,
+     43.938267
+    ]
+   },
+   "id": "way/781925372"
+  }
+ ]
+}

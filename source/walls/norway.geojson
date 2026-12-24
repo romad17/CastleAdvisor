@@ -1,0 +1,1557 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:15:10Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1797137877",
+    "aeroway:light": "obstacle",
+    "aeroway:light:character": "fixed",
+    "aeroway:light:colour": "red",
+    "balloon:memorial": "mooring_tower",
+    "disused:aeroway:balloon": "mooring_tower",
+    "ele": "6",
+    "height": "37",
+    "historic": "tower",
+    "name": "Vadsø luftskipsmast",
+    "name:de": "Luftschiffmast",
+    "note": "airship_mooring",
+    "source": "Kartverket Luftfartshindre",
+    "tower:construction": "lattice",
+    "wikipedia": "en:Norge (airship)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.764611,
+     70.066011
+    ]
+   },
+   "id": "node/1797137877"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2376071289",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.398312,
+     59.119779
+    ]
+   },
+   "id": "node/2376071289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2409835465",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.395225,
+     59.119644
+    ]
+   },
+   "id": "node/2409835465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2600498856",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.397506,
+     59.119837
+    ]
+   },
+   "id": "node/2600498856"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12391390",
+    "barrier": "city_wall",
+    "historic": "fortress",
+    "landuse": "military",
+    "name": "Akershus festning",
+    "name:de": "Festung Akershus",
+    "name:en": "Akershus fortress",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "limited"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7372635,
+     59.9076
+    ]
+   },
+   "id": "relation/12391390"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1033573301",
+    "barrier": "city_wall",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     13.70458,
+     66.8679665
+    ]
+   },
+   "id": "way/1033573301"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1041075706",
+    "building": "yes",
+    "historic": "yes",
+    "image": "https://photos.app.goo.gl/2LTLAUpXJGKAwvuD6",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "url": "https://youtu.be/RjWWveoOZpc?t=210"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.117064,
+     59.6081965
+    ]
+   },
+   "id": "way/1041075706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1063474470",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3940465,
+     59.1192755
+    ]
+   },
+   "id": "way/1063474470"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1069377342",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2090685,
+     60.403976
+    ]
+   },
+   "id": "way/1069377342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/107958893",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/BhYuvDw6HcJ1skCu8",
+    "layer": "1",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7322905,
+     59.9220895
+    ]
+   },
+   "id": "way/107958893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111833881",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736145,
+     59.908711
+    ]
+   },
+   "id": "way/111833881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111833909",
+    "building:material": "stone",
+    "building:part": "yes",
+    "height": "18",
+    "image": "https://photos.app.goo.gl/b3AmzVDkgEFpv3tD8",
+    "man_made": "tower",
+    "name": "Jomfrutårnet",
+    "name:de": "Jungfrauenturm",
+    "name:en": "Virgins Tower",
+    "roof:height": "6",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736579,
+     59.906233
+    ]
+   },
+   "id": "way/111833909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111843172",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.740064,
+     59.904031
+    ]
+   },
+   "id": "way/111843172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111843176",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.741073,
+     59.90408
+    ]
+   },
+   "id": "way/111843176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1157737706",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.718104,
+     58.8211645
+    ]
+   },
+   "id": "way/1157737706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1178630796",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/PGgNA7xuFtBunSnK8"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.4137705,
+     60.924546
+    ]
+   },
+   "id": "way/1178630796"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131498019",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.734928,
+     59.91005
+    ]
+   },
+   "id": "way/131498019"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/132344915",
+    "building": "tower",
+    "building:levels": "3",
+    "height": "17",
+    "historic": "tower",
+    "material": "stone",
+    "name": "Slottsfjelltårnet",
+    "start_date": "1888",
+    "tourism": "attraction",
+    "wheelchair": "no",
+    "wikidata": "Q65236276",
+    "wikimedia_commons": "File:Slottsfjell_Tower.JPG",
+    "wikipedia": "no:Slottsfjelltårnet"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.404294,
+     59.271981
+    ]
+   },
+   "id": "way/132344915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1395510773",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/qwZ2W5JHcrodwj5M9",
+    "shop": "ticket"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.0738305,
+     60.453414
+    ]
+   },
+   "id": "way/1395510773"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1411814325",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.556655,
+     60.8884255
+    ]
+   },
+   "id": "way/1411814325"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1412315500",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/d1a3Ph7kJqAhp6dg7"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6966585,
+     59.9025975
+    ]
+   },
+   "id": "way/1412315500"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1490281014",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3060485,
+     59.2207335
+    ]
+   },
+   "id": "way/1490281014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1571054205",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.037771,
+     58.994231
+    ]
+   },
+   "id": "way/1571054205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1571054218",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.039244,
+     58.9931995
+    ]
+   },
+   "id": "way/1571054218"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1571054226",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0361325,
+     58.9953275
+    ]
+   },
+   "id": "way/1571054226"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1571054227",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.036924,
+     58.995218
+    ]
+   },
+   "id": "way/1571054227"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165253011",
+    "barrier": "city_wall",
+    "name": "Dronningens bastion"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.3772365,
+     63.4295625
+    ]
+   },
+   "id": "way/165253011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165253012",
+    "barrier": "city_wall",
+    "name": "Kongens bastion"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.377202,
+     63.430668
+    ]
+   },
+   "id": "way/165253012"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184069215",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.150858,
+     58.188256
+    ]
+   },
+   "id": "way/184069215"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184341852",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1401045,
+     58.1875545
+    ]
+   },
+   "id": "way/184341852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184341853",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.140131,
+     58.1872905
+    ]
+   },
+   "id": "way/184341853"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/190647454",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.93608,
+     58.938303
+    ]
+   },
+   "id": "way/190647454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/191807429",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2554465,
+     62.6492465
+    ]
+   },
+   "id": "way/191807429"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205759578",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Ferjeporten"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.9531975,
+     59.2045845
+    ]
+   },
+   "id": "way/205759578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205759583",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Kommandantporten",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.9499975,
+     59.2024445
+    ]
+   },
+   "id": "way/205759583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205759587",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Mellomporten",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.9515685,
+     59.2035065
+    ]
+   },
+   "id": "way/205759587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228874452",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Fredriksten festning",
+    "name:en": "Fredriksten fortress",
+    "name:no": "Fredriksten festning",
+    "tourism": "attraction",
+    "wheelchair": "limited",
+    "wikidata": "Q1408884",
+    "wikipedia": "no:Fredriksten festning"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.396511,
+     59.119911
+    ]
+   },
+   "id": "way/228874452"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228874509",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "description": "Forward fortification of Fredriksten",
+    "historic": "castle",
+    "name": "Overberget",
+    "wikidata": "Q11994498",
+    "wikimedia_commons": "File:Fredriksten Overberget.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4016225,
+     59.115147
+    ]
+   },
+   "id": "way/228874509"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228961049",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3973105,
+     59.1197635
+    ]
+   },
+   "id": "way/228961049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228962844",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.394791,
+     59.1197465
+    ]
+   },
+   "id": "way/228962844"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228963618",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3931315,
+     59.119988
+    ]
+   },
+   "id": "way/228963618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/228963619",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.395086,
+     59.1204065
+    ]
+   },
+   "id": "way/228963619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229853941",
+    "barrier": "city_wall",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7417295,
+     59.905012
+    ]
+   },
+   "id": "way/229853941"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24875051",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7368665,
+     59.906507
+    ]
+   },
+   "id": "way/24875051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/254256039",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.396834,
+     59.120645
+    ]
+   },
+   "id": "way/254256039"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289950084",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Akerøy fort",
+    "wikidata": "Q3078124",
+    "wikipedia": "no:Akerøy fort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8947225,
+     59.0501695
+    ]
+   },
+   "id": "way/289950084"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289950085",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.8944825,
+     59.050246
+    ]
+   },
+   "id": "way/289950085"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289950087",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.894496,
+     59.050412
+    ]
+   },
+   "id": "way/289950087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290617528",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1401265,
+     58.1870925
+    ]
+   },
+   "id": "way/290617528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301501369",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "description": "Forward fortification of Fredriksten",
+    "historic": "castle",
+    "name": "Gyldenløve",
+    "wikidata": "Q11973463",
+    "wikimedia_commons": "File:Gyldenløve fort.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.4051525,
+     59.120981
+    ]
+   },
+   "id": "way/301501369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/320681129",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7367725,
+     59.907086
+    ]
+   },
+   "id": "way/320681129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/364096599",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3968735,
+     59.120067
+    ]
+   },
+   "id": "way/364096599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/470191029",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.3993655,
+     59.1173345
+    ]
+   },
+   "id": "way/470191029"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492727028",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.0160635,
+     59.9340695
+    ]
+   },
+   "id": "way/492727028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492939070",
+    "barrier": "city_wall",
+    "layer": "-1",
+    "material": "soil",
+    "ruins": "building"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.9067145,
+     69.6860985
+    ]
+   },
+   "id": "way/492939070"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051377",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.739847,
+     59.9079385
+    ]
+   },
+   "id": "way/528051377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051378",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.739644,
+     59.907734
+    ]
+   },
+   "id": "way/528051378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051379",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.73904,
+     59.907042
+    ]
+   },
+   "id": "way/528051379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051380",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7385595,
+     59.906451
+    ]
+   },
+   "id": "way/528051380"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051381",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7384805,
+     59.9056975
+    ]
+   },
+   "id": "way/528051381"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051383",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.738496,
+     59.904898
+    ]
+   },
+   "id": "way/528051383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051384",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.738974,
+     59.904429
+    ]
+   },
+   "id": "way/528051384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528051385",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7418955,
+     59.90467
+    ]
+   },
+   "id": "way/528051385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528052420",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7428415,
+     59.9056575
+    ]
+   },
+   "id": "way/528052420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528052421",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.743318,
+     59.9066335
+    ]
+   },
+   "id": "way/528052421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528052422",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7419755,
+     59.90498
+    ]
+   },
+   "id": "way/528052422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539436071",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0371435,
+     58.9964975
+    ]
+   },
+   "id": "way/539436071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/592419641",
+    "building": "residential",
+    "building:material": "stone",
+    "height": "12",
+    "heritage": "yes",
+    "image": "https://photos.app.goo.gl/6FhpofZ3WZPXQJG27",
+    "man_made": "tower",
+    "name": "Munks tårn",
+    "ref:bygningsnr": "81441391",
+    "roof:colour": "#a8c2a4",
+    "roof:height": "4",
+    "roof:material": "copper",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7366065,
+     59.9058595
+    ]
+   },
+   "id": "way/592419641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630247740",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7385655,
+     59.907254
+    ]
+   },
+   "id": "way/630247740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630249979",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736626,
+     59.9063345
+    ]
+   },
+   "id": "way/630249979"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630253430",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7367055,
+     59.908475
+    ]
+   },
+   "id": "way/630253430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630254587",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7366955,
+     59.9080165
+    ]
+   },
+   "id": "way/630254587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630254852",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7367795,
+     59.9073725
+    ]
+   },
+   "id": "way/630254852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/630517733",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7371385,
+     59.908671
+    ]
+   },
+   "id": "way/630517733"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/669390498",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7359695,
+     59.9095805
+    ]
+   },
+   "id": "way/669390498"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/669390499",
+    "building:colour": "#ffcb7e",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "31",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Romeriketårnet",
+    "roof:height": "2.5",
+    "roof:material": "copper",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7360625,
+     59.9069365
+    ]
+   },
+   "id": "way/669390499"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/680774405",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.0415085,
+     58.992657
+    ]
+   },
+   "id": "way/680774405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/69821316",
+    "foot": "designated",
+    "highway": "cycleway",
+    "historic": "city_gate",
+    "name": "Mellomporten",
+    "segregated": "no",
+    "source": "Lovdata.no",
+    "surface": "sett",
+    "tunnel": "building_passage"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.9515595,
+     59.203501
+    ]
+   },
+   "id": "way/69821316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/69821318",
+    "access": "yes",
+    "barrier": "sally_port",
+    "building": "office",
+    "description": "Vaktlokale 1695",
+    "heritage": "yes",
+    "historic": "city_gate",
+    "name": "Vollportvakten",
+    "ref:bygningsnr": "193869548"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.956424,
+     59.203195
+    ]
+   },
+   "id": "way/69821318"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/707085370",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.256394,
+     60.1702095
+    ]
+   },
+   "id": "way/707085370"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/707085371",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.256353,
+     60.1701825
+    ]
+   },
+   "id": "way/707085371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819252922",
+    "building": "religious",
+    "historic": "city_gate",
+    "ref:bygningsnr": "159788563"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.9480655,
+     60.697929
+    ]
+   },
+   "id": "way/819252922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/87985027",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.410188,
+     63.4276845
+    ]
+   },
+   "id": "way/87985027"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/88196568",
+    "barrier": "city_wall",
+    "historic": "castle",
+    "layer": "1",
+    "source": "bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.383234,
+     63.4510095
+    ]
+   },
+   "id": "way/88196568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/904553014",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "31",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Blåtårnet",
+    "name:en": "Blue Tower",
+    "roof:height": "2.5",
+    "roof:material": "copper",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736225,
+     59.906492
+    ]
+   },
+   "id": "way/904553014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913114957",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.735267,
+     59.9084875
+    ]
+   },
+   "id": "way/913114957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913114960",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.738393,
+     59.9079465
+    ]
+   },
+   "id": "way/913114960"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913114961",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.738566,
+     59.9072755
+    ]
+   },
+   "id": "way/913114961"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913114962",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.736822,
+     59.9088495
+    ]
+   },
+   "id": "way/913114962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/948643976",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.748399,
+     59.9151235
+    ]
+   },
+   "id": "way/948643976"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/948643987",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.748698,
+     59.91545
+    ]
+   },
+   "id": "way/948643987"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/948643990",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7487775,
+     59.915422
+    ]
+   },
+   "id": "way/948643990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/948643992",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.747943,
+     59.9148605
+    ]
+   },
+   "id": "way/948643992"
+  }
+ ]
+}

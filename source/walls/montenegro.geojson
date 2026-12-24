@@ -1,0 +1,1294 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:59Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12260770307",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata Pizanela",
+    "name:en": "Pizanela Gate",
+    "name:fr": "Porte Pizanela",
+    "website": "https://cultureroutes-budva.me/vrata-pizanela/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.838827,
+     42.277665
+    ]
+   },
+   "id": "node/12260770307"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1750980572",
+    "barrier": "sally_port",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.537177,
+     42.451707
+    ]
+   },
+   "id": "node/1750980572"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1916657262",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata od fratara",
+    "name:cnr": "Vrata od fratara",
+    "name:cnr-Cyrl": "Врата од фратара",
+    "name:cnr-Latn": "Vrata od fratara",
+    "name:fr": "Porte des Frères",
+    "name:sr": "Врата од фратара"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.836852,
+     42.278103
+    ]
+   },
+   "id": "node/1916657262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/330276435",
+    "alt_name": "Severna vrata",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata od Rijeke",
+    "name:cnr": "Vrata od Rijeke",
+    "name:cnr-Cyrl": "Врата од Ријеке",
+    "name:cnr-Latn": "Vrata od Rijeke",
+    "name:en": "River Gate (North Gate)",
+    "name:es": "Puerta Norte (del Río)",
+    "name:fr": "Porte de la rivière (Porte du Nord)",
+    "name:pl": "Brama Rzeczna Północna",
+    "name:ru": "Речные (Северные) ворота",
+    "name:sr-Latn": "Vrata od Rijeke",
+    "name:tr": "Kuzey Kapısı",
+    "name:uk": "Річна брама (Північна)",
+    "wikidata": "Q136236443"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.772159,
+     42.426251
+    ]
+   },
+   "id": "node/330276435"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3793865610",
+    "barrier": "entrance",
+    "charge": "2€",
+    "fee": "yes",
+    "foot": "yes",
+    "historic": "city_gate",
+    "opening_hours": "Mo-Sa 10:00-18:00"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.134873,
+     42.094138
+    ]
+   },
+   "id": "node/3793865610"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/421915233",
+    "barrier": "sally_port",
+    "description": "Entrance gate to Kotor (Old Town)",
+    "historic": "city_gate",
+    "inscription": "Tuđe Nećemo Svoje Ne Damo Tito 21-XI-1944",
+    "int_name": "Sea Gate (Main Gate)",
+    "name": "Vrata od Mora",
+    "name:cnr": "Vrata od Mora",
+    "name:cnr-Cyrl": "Врата од Мора",
+    "name:cnr-Latn": "Vrata od Mora",
+    "name:de": "Meerestor",
+    "name:en": "Sea Gate (Main Gate)",
+    "name:fr": "Porte de la mer (Porte de l’Ouest)",
+    "name:pl": "Brama Morska",
+    "name:ru": "Морские ворота",
+    "name:sr-Latn": "Vrata od Mora",
+    "name:uk": "Морська брама",
+    "start_date": "1555",
+    "wikidata": "Q136236513",
+    "wikimedia_commons": "File:Sea Gate, Kotor.JPG"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.769704,
+     42.424737
+    ]
+   },
+   "id": "node/421915233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/428600762",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Porta di Terra Ferma"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.836692,
+     42.278441
+    ]
+   },
+   "id": "node/428600762"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6833249088",
+    "alt_name": "Južna vrata",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata od Gurdića",
+    "name:cnr": "Vrata od Gurdića",
+    "name:cnr-Cyrl": "Врата од Гурдића",
+    "name:cnr-Latn": "Vrata od Gurdića",
+    "name:en": "Gurdić Gate",
+    "name:ru": "Ворота Гурдича",
+    "name:sr": "Врата од Гурдића",
+    "name:sr-Latn": "Vrata od Gurdića",
+    "name:uk": "Брама Гурдича",
+    "wikidata": "Q136236521"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.77174,
+     42.422266
+    ]
+   },
+   "id": "node/6833249088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/705252730",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata kod Kapetanije",
+    "name:en": "Port authority Gate",
+    "name:fr": "Porte de la Capitainerie",
+    "website": "https://cultureroutes-budva.me/vrata-kod-kapetanije/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.838795,
+     42.278634
+    ]
+   },
+   "id": "node/705252730"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7080628840",
+    "barrier": "sally_port",
+    "height": "1.4",
+    "historic": "city_gate",
+    "name": "Vrata od Murava",
+    "name:cnr": "Vrata od Murava",
+    "name:cnr-Cyrl": "Врата од Мурава",
+    "name:cnr-Latn": "Vrata od Murava",
+    "name:en": "Murava Gate",
+    "name:fr": "Porte de Murav",
+    "name:sr": "Врата од Мурава",
+    "website": "https://cultureroutes-budva.me/vrata-od-murava/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.837304,
+     42.277894
+    ]
+   },
+   "id": "node/7080628840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/720932769",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Gvozdena vrata",
+    "name:en": "Iron Gate",
+    "name:fr": "Porte de Fer",
+    "name:pl": "Żelazna Brama"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.837176,
+     42.278776
+    ]
+   },
+   "id": "node/720932769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/720932790",
+    "barrier": "sally_port",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.838424,
+     42.27877
+    ]
+   },
+   "id": "node/720932790"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/776704661",
+    "barrier": "sally_port",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.538118,
+     42.451596
+    ]
+   },
+   "id": "node/776704661"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/778100221",
+    "barrier": "sally_port",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.201912,
+     41.922938
+    ]
+   },
+   "id": "node/778100221"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/778100224",
+    "barrier": "sally_port",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.201043,
+     41.924842
+    ]
+   },
+   "id": "node/778100224"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/854402756",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Vrata od pizane",
+    "name:en": "Pizana Gate",
+    "website": "https://cultureroutes-budva.me/vrata-od-pizane/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.838121,
+     42.278811
+    ]
+   },
+   "id": "node/854402756"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9741047184",
+    "man_made": "tower",
+    "ruins": "castle",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.00254,
+     42.42925
+    ]
+   },
+   "id": "node/9741047184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17341981",
+    "building": "yes",
+    "historic": "citywalls",
+    "name": "cisterna",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0305405,
+     42.150736
+    ]
+   },
+   "id": "relation/17341981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17342013",
+    "building": "yes",
+    "historic": "citywalls",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.03056,
+     42.1506385
+    ]
+   },
+   "id": "relation/17342013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1086702033",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5339405,
+     42.456418
+    ]
+   },
+   "id": "way/1086702033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1086705167",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.533869,
+     42.456107
+    ]
+   },
+   "id": "way/1086705167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1155586957",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.891837,
+     42.255964
+    ]
+   },
+   "id": "way/1155586957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1160184155",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0885105,
+     42.0802165
+    ]
+   },
+   "id": "way/1160184155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1221695756",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2003125,
+     41.9234685
+    ]
+   },
+   "id": "way/1221695756"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1260567586",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0310745,
+     42.150293
+    ]
+   },
+   "id": "way/1260567586"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220642",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0305345,
+     42.1506795
+    ]
+   },
+   "id": "way/1262220642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220645",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.030641,
+     42.150678
+    ]
+   },
+   "id": "way/1262220645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220647",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.030612,
+     42.150611
+    ]
+   },
+   "id": "way/1262220647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220648",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.03163,
+     42.150132
+    ]
+   },
+   "id": "way/1262220648"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220649",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0314645,
+     42.150122
+    ]
+   },
+   "id": "way/1262220649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220650",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0308885,
+     42.150379
+    ]
+   },
+   "id": "way/1262220650"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262220652",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.030703,
+     42.1504975
+    ]
+   },
+   "id": "way/1262220652"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262225034",
+    "highway": "path",
+    "historic": "city_gate",
+    "incline": "100%",
+    "smoothness": "impassable",
+    "surface": "rock",
+    "tracktype": "grade2",
+    "tunnel": "building_passage"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.03058,
+     42.1506265
+    ]
+   },
+   "id": "way/1262225034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262225035",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0314675,
+     42.150324
+    ]
+   },
+   "id": "way/1262225035"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1262225037",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.030634,
+     42.15055
+    ]
+   },
+   "id": "way/1262225037"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129640682",
+    "barrier": "city_wall",
+    "source": "bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.201405,
+     41.924731
+    ]
+   },
+   "id": "way/129640682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/129640685",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2011895,
+     41.9230385
+    ]
+   },
+   "id": "way/129640685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/130226188",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Kula Balšića - Kulla e Ballshajve",
+    "name:cnr": "Kula Balšića",
+    "name:cnr-Cyrl": "Кула Балшића",
+    "name:cnr-Latn": "Kula Balšića",
+    "name:sq": "Kulla e Ballshajve",
+    "name:sr": "Кула Балшића",
+    "name:sr-Latn": "Kula Balšića",
+    "tower:type": "defensive",
+    "wikidata": "Q16360820",
+    "wikipedia": "sq:Kulla e Balshajve"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.20163,
+     41.9247635
+    ]
+   },
+   "id": "way/130226188"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1324960976",
+    "building": "yes",
+    "height": "10.6",
+    "man_made": "tower",
+    "name": "Kula Gradenigo",
+    "name:en": "Gradenigo Bastion",
+    "name:fr": "Bastion Gradenigo",
+    "start_date": "XV",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8368385,
+     42.278842
+    ]
+   },
+   "id": "way/1324960976"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1324960977",
+    "building": "yes",
+    "height": "9.2",
+    "man_made": "tower",
+    "name": "Murava Bastion",
+    "tower:type": "defensive",
+    "website": "https://cultureroutes-budva.me/kula-murava/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.836583,
+     42.278271
+    ]
+   },
+   "id": "way/1324960977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1324960978",
+    "building": "yes",
+    "height": "7.5",
+    "man_made": "tower",
+    "name": "Repeno Bastion",
+    "name:fr": "Bastion Repeno",
+    "tower:type": "defensive",
+    "website": "https://cultureroutes-budva.me/kula-repeno/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8391795,
+     42.278469
+    ]
+   },
+   "id": "way/1324960978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1370839893",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6903525,
+     42.4759455
+    ]
+   },
+   "id": "way/1370839893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1370839894",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.688441,
+     42.4740595
+    ]
+   },
+   "id": "way/1370839894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/145949506",
+    "barrier": "city_wall",
+    "building": "yes",
+    "castle_type": "fortress",
+    "charge": "4 EUR",
+    "fee": "yes",
+    "fee:conditional": "no @ age < 10",
+    "historic": "castle",
+    "image": "https://commons.wikimedia.org/wiki/File:Twierdza_Kanli_Kula_w_Herceg_Novi.jpg",
+    "int_name": "Kanli Kula",
+    "name": "Kanli Kula",
+    "name:cnr": "Kanli Kula",
+    "name:cnr-Cyrl": "Канли Кула",
+    "name:cnr-Latn": "Kanli Kula",
+    "name:sr": "Канли Кула",
+    "opening_hours": "May 09:00-19:00; Jun-Aug 09:00-21:00; Sep 09:00-19:00; Oct 09:00-17:00",
+    "source:opening_hours": "entrance",
+    "wall": "castle_wall",
+    "wikimedia_commons": "File:Twierdza_Kanli_Kula_w_Herceg_Novi.jpg",
+    "wikipedia": "en:Kanli Kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5379345,
+     42.452335
+    ]
+   },
+   "id": "way/145949506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1464599145",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Kampana Tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.768924,
+     42.4256425
+    ]
+   },
+   "id": "way/1464599145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1465360394",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7698445,
+     42.4244625
+    ]
+   },
+   "id": "way/1465360394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1505386142",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "gendarmerie_kaserne_vratlo",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.54541,
+     42.4930855
+    ]
+   },
+   "id": "way/1505386142"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1508449018",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.941838,
+     42.7745655
+    ]
+   },
+   "id": "way/1508449018"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1508449021",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.9416145,
+     42.7749975
+    ]
+   },
+   "id": "way/1508449021"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1509484361",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "21cm_morser_batterie_španjola",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5348545,
+     42.456284
+    ]
+   },
+   "id": "way/1509484361"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1516453604",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.678064,
+     42.4104975
+    ]
+   },
+   "id": "way/1516453604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1535048605",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7722755,
+     42.422288
+    ]
+   },
+   "id": "way/1535048605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1535264989",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7735885,
+     42.421613
+    ]
+   },
+   "id": "way/1535264989"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1535652853",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7719405,
+     42.426165
+    ]
+   },
+   "id": "way/1535652853"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/165389727",
+    "addr:city": "Kotor",
+    "addr:postcode": "85330",
+    "addr:street": "Trg od Oružja",
+    "building": "yes",
+    "building:levels": "4",
+    "description": "The Tower of Town Guards, the lean-to the Duke’s Palace, is an evident example of military architecture – built to serve the military purpose only. It was built of high-quality stone against the interior side of western wall.",
+    "man_made": "tower",
+    "name": "Kula gradske straže",
+    "name:de": "Turm der Stadtwache",
+    "name:en": "The Tower of Town Guards",
+    "start_date": "C18",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7697875,
+     42.4247335
+    ]
+   },
+   "id": "way/165389727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172529806",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.135649,
+     42.0922985
+    ]
+   },
+   "id": "way/172529806"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207434564",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7719365,
+     42.4243145
+    ]
+   },
+   "id": "way/207434564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207898935",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.6995735,
+     42.487043
+    ]
+   },
+   "id": "way/207898935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207898943",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.699304,
+     42.487143
+    ]
+   },
+   "id": "way/207898943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/210722592",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Stari grad Bar",
+    "name:cnr": "Stari grad Bar",
+    "name:cnr-Cyrl": "Стари град Бар",
+    "name:cnr-Latn": "Stari grad Bar",
+    "name:en": "Old Bar Fortress",
+    "name:sr": "Стари град Бар",
+    "opening_hours": "Mo-Sa 10:00-18:00",
+    "wikidata": "Q12759645",
+    "wikipedia": "sr:Стари Град Бар"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.135305,
+     42.093267
+    ]
+   },
+   "id": "way/210722592"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/269997330",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7701015,
+     42.425795
+    ]
+   },
+   "id": "way/269997330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305641943",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.77161,
+     42.42238
+    ]
+   },
+   "id": "way/305641943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/36862527",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "height": "10",
+    "historic": "fort",
+    "landuse": "residential",
+    "material": "stone",
+    "name": "Tvrđava Stari grad",
+    "name:cnr": "Stari grad Budva",
+    "name:cnr-Cyrl": "Стари град Будва",
+    "name:cnr-Latn": "Stari grad Budva",
+    "name:en": "Old Town Budva",
+    "name:sk": "Budva Staré mesto",
+    "name:sr": "Стари град Будва",
+    "wikipedia": "en:Budva#Old Town"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.837891,
+     42.2779175
+    ]
+   },
+   "id": "way/36862527"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/464274163",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.092578,
+     42.244499
+    ]
+   },
+   "id": "way/464274163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/742692189",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1101975,
+     42.1575985
+    ]
+   },
+   "id": "way/742692189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/742692190",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1098495,
+     42.157528
+    ]
+   },
+   "id": "way/742692190"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/755698670",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Bajova kula",
+    "name:cnr": "Bajova kula",
+    "name:cnr-Cyrl": "Бајова кула",
+    "name:cnr-Latn": "Bajova kula",
+    "name:sr": "Бајова кула",
+    "tower:type": "defensive",
+    "wikidata": "Q126366592"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.7346155,
+     42.483923
+    ]
+   },
+   "id": "way/755698670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/927149305",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.773356,
+     42.4217715
+    ]
+   },
+   "id": "way/927149305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/961925752",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.197953,
+     42.5138335
+    ]
+   },
+   "id": "way/961925752"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/961925753",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.197431,
+     42.5141565
+    ]
+   },
+   "id": "way/961925753"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/961925754",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.196779,
+     42.51388
+    ]
+   },
+   "id": "way/961925754"
+  }
+ ]
+}

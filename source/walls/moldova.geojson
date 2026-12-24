@@ -1,0 +1,465 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:58Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12593748",
+    "access": "yes",
+    "addr:city": "Soroca",
+    "addr:country": "MD",
+    "addr:district": "Raionul Soroca",
+    "addr:housenumber": "78",
+    "addr:street": "Strada Independenței",
+    "barrier": "city_wall",
+    "building": "public",
+    "building:colour": "lightgrey",
+    "building:material": "sandstone",
+    "building:roof": "none",
+    "castle_type": "fortress",
+    "height": "21",
+    "historic": "castle",
+    "historic:period": "medieval",
+    "name": "Cetatea Soroca",
+    "name:be": "Сарокская крэпасць",
+    "name:bg": "Сорокска крепост",
+    "name:de": "Festung Soroca",
+    "name:en": "Soroca Fort",
+    "name:es": "Fuerte de Soroca",
+    "name:fr": "Forteresse de Soroca",
+    "name:it": "Fortezza di Soroca",
+    "name:ka": "სოროკის ციხესიმაგრე",
+    "name:lv": "Sorokas cietoksnis",
+    "name:pl": "Twierdza w Sorokach",
+    "name:ru": "Сорокская Крепость",
+    "name:uk": "Сороцька фортеця",
+    "name:zh": "索羅卡要塞",
+    "start_date": "1499",
+    "type": "multipolygon",
+    "wikidata": "Q2374273",
+    "wikimedia_commons": "File:Soroca Fort (n°2)..JPG",
+    "wikipedia": "ro:Cetatea Soroca"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.305252,
+     48.1613265
+    ]
+   },
+   "id": "relation/12593748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647826",
+    "building": "yes",
+    "building:colour": "#CCC1B6",
+    "building:part": "yes",
+    "height": "27",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.3051815,
+     48.1615105
+    ]
+   },
+   "id": "relation/12647826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647827",
+    "building": "yes",
+    "building:colour": "#CCC1B6",
+    "building:part": "yes",
+    "height": "27",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.3055055,
+     48.1614445
+    ]
+   },
+   "id": "relation/12647827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647828",
+    "building": "yes",
+    "building:colour": "#CCC1B6",
+    "building:part": "yes",
+    "height": "27",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.3052095,
+     48.1611425
+    ]
+   },
+   "id": "relation/12647828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647829",
+    "building": "yes",
+    "building:colour": "#CCC1B6",
+    "building:part": "yes",
+    "height": "27",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.304987,
+     48.1613215
+    ]
+   },
+   "id": "relation/12647829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647830",
+    "building": "yes",
+    "building:colour": "lightgrey",
+    "building:part": "yes",
+    "height": "27",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.305455,
+     48.16125
+    ]
+   },
+   "id": "relation/12647830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12647832",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.305504,
+     48.161227
+    ]
+   },
+   "id": "relation/12647832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1030355063",
+    "area": "yes",
+    "historic": "citywalls",
+    "name": "Valul de apărare a cetățuei getice",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9945875,
+     47.306146
+    ]
+   },
+   "id": "way/1030355063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1030355064",
+    "area": "yes",
+    "historic": "citywalls",
+    "name": "Val de apărare medieval",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9660055,
+     47.309725
+    ]
+   },
+   "id": "way/1030355064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1058547671",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.89719,
+     47.139079
+    ]
+   },
+   "id": "way/1058547671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1058547672",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.897821,
+     47.138242
+    ]
+   },
+   "id": "way/1058547672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1058547676",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8977515,
+     47.1389065
+    ]
+   },
+   "id": "way/1058547676"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115909052",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8360785,
+     47.0104455
+    ]
+   },
+   "id": "way/1115909052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115909053",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.835729,
+     47.010818
+    ]
+   },
+   "id": "way/1115909053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1178006544",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Cetatea Sfântului Ilie",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.9400105,
+     46.70599
+    ]
+   },
+   "id": "way/1178006544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26426099",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8352035,
+     47.0103315
+    ]
+   },
+   "id": "way/26426099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/568889191",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8967415,
+     47.1382025
+    ]
+   },
+   "id": "way/568889191"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/716892260",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.835594,
+     47.0109335
+    ]
+   },
+   "id": "way/716892260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/717361782",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.836235,
+     47.009996
+    ]
+   },
+   "id": "way/717361782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/717361786",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.835596,
+     47.011022
+    ]
+   },
+   "id": "way/717361786"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/717361787",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.8348235,
+     47.010065
+    ]
+   },
+   "id": "way/717361787"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/717361788",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.834165,
+     47.010502
+    ]
+   },
+   "id": "way/717361788"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/717361789",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.83497,
+     47.011063
+    ]
+   },
+   "id": "way/717361789"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/753419512",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.0287625,
+     48.0743125
+    ]
+   },
+   "id": "way/753419512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/835818609",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.4108125,
+     46.8843755
+    ]
+   },
+   "id": "way/835818609"
+  }
+ ]
+}

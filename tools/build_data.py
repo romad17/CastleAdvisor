@@ -2,13 +2,17 @@
 
 Usage:  python tools/build_data.py
 
-Reads   source/<country>.geojson
+Reads   source/<country>.geojson        castles
+        source/walls/<country>.geojson  city walls, gates and towers
+        source/blfd.json        pages in the Bavarian Monument Atlas
 Writes  data/<country>.json    castles of one country, only the fields shown
+        data/walls/<country>.json  the same for walls, gates and towers
         data/countries.json    list of available countries and their bounds
         data/search.json       every castle name, so search covers all countries
 """
 
 import json
+import math
 import re
 import unicodedata
 from pathlib import Path
@@ -47,6 +51,8 @@ TYPES = {
     "mansion": "manor",
     "maison": "manor",
 }
+
+WALL_TYPES = ("wall", "gate", "tower")
 
 # "visit" is about visiting the castle itself, so it wins over "access".
 VISIT = {
@@ -195,6 +201,20 @@ def address(p):
     return ", ".join(x for x in (line1, line2) if x)
 
 
+def load_blfd():
+    path = SOURCE / "blfd.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+
+
+BLFD = load_blfd()  # from tools/link_blfd.py
+
+
+def blfd_page(place_id):
+    """The part of the Bavarian Monument Atlas address that differs."""
+    page = BLFD.get(place_id)
+    return f"koid={page['page']}&objtyp={page['type']}" if page else ""
+
+
 def slug(text):
     text = unicodedata.normalize("NFD", text)
     text = "".join(c for c in text if not unicodedata.combining(c))
@@ -230,6 +250,7 @@ def convert(feature, country):
         "web": website(p),
         "address": address(p),
     }
+    castle["blfd"] = blfd_page(castle["id"])
     castle.update({key: p.get(tag) for key, tag in COPIED.items()})
     return {k: v for k, v in castle.items() if v}, p.get("addr:city", "")
 
@@ -240,53 +261,173 @@ def write(path, rows):
     path.write_text("[\n" + ",\n".join(lines) + "\n]\n", encoding="utf-8", newline="\n")
 
 
-def main():
-    OUT.mkdir(exist_ok=True)
-    countries, search, seen = [], [], set()
+def wall_type(p):
+    if "city_gate" in (p.get("historic"), p.get("building")):
+        return "gate"
+    if p.get("historic") == "citywalls" or p.get("barrier") == "city_wall":
+        return "wall"
+    if p.get("tower:type", "defensive") in ("defensive", "watchtower"):
+        return "tower"
+    return ""  # bell towers, water towers and so on
 
-    for source in sorted(SOURCE.glob("*.geojson")):
-        key = source.stem
-        features = json.loads(source.read_text(encoding="utf-8-sig"))["features"]
-        known = {
-            f["properties"].get("wikidata")
-            for f in features
-            if not only_building(f["properties"])
+
+def meters(a, b):
+    """Distance between two places, good enough for a few kilometres."""
+    north = (a["lat"] - b["lat"]) * 111_320
+    east = (a["lon"] - b["lon"]) * 111_320 * math.cos(math.radians(a["lat"]))
+    return math.hypot(north, east)
+
+
+class Nearby:
+    """Finds places close to a point without comparing it with all of them."""
+
+    CELL = 0.05  # degrees; more than 2 km everywhere in Europe
+
+    def __init__(self, places):
+        self.cells = {}
+        for place in places:
+            self.cells.setdefault(self.cell(place), []).append(place)
+
+    def cell(self, place):
+        return int(place["lat"] // self.CELL), int(place["lon"] // self.CELL)
+
+    def find(self, place, distance):
+        row, col = self.cell(place)
+        for r in (row - 1, row, row + 1):
+            for c in (col - 1, col, col + 1):
+                for other in self.cells.get((r, c), ()):
+                    if meters(place, other) <= distance:
+                        yield other
+
+
+def groups(places, distance):
+    """Split places into groups whose members are linked by short distances."""
+    nearby, left = Nearby(places), {p["id"] for p in places}
+    for start in places:
+        if start["id"] not in left:
+            continue
+        left.remove(start["id"])
+        group, queue = [], [start]
+        while queue:
+            place = queue.pop()
+            group.append(place)
+            for other in nearby.find(place, distance):
+                if other["id"] in left:
+                    left.remove(other["id"])
+                    queue.append(other)
+        yield group
+
+
+def merge_walls(pieces, castles):
+    """One entry per city wall: OpenStreetMap often has dozens of pieces."""
+    by_name = {}
+    for piece in pieces:
+        name = piece.get("name", "")
+        if len(name) < 3:  # sections of a wall can be named "A", "B" and so on
+            piece = {k: v for k, v in piece.items() if k != "name"}
+            name = ""
+        by_name.setdefault(name, []).append(piece)
+    unnamed = by_name.pop("", [])
+
+    walls = []
+    for same_name in by_name.values():
+        walls += groups(same_name, 2000)
+    # Pieces without a name belong to a named wall close by, or to a castle
+    named = Nearby([piece for wall in walls for piece in wall])
+    castle = Nearby(castles)
+    unnamed = [
+        piece
+        for piece in unnamed
+        if not any(named.find(piece, 700)) and not any(castle.find(piece, 150))
+    ]
+    walls += groups(unnamed, 700)
+
+    merged = []
+    for wall in walls:
+        middle = {
+            "lat": sum(p["lat"] for p in wall) / len(wall),
+            "lon": sum(p["lon"] for p in wall) / len(wall),
         }
-        castles = []
-        for feature in features:
-            p = feature["properties"]
-            if only_building(p) and p.get("wikidata") in known:
-                continue  # the castle is also mapped as a whole
-            castle, city = convert(feature, key)
-            if castle["id"] in seen:  # border castles can be in two exports
-                continue
+        # Keep the piece with the most information, but put the pin on the
+        # piece closest to the middle, so it is on the wall
+        best = max(wall, key=lambda p: ("wiki" in p, "wikidata" in p, len(p), p["id"]))
+        pin = min(wall, key=lambda p: (meters(p, middle), p["id"]))
+        merged.append(best | {"lat": pin["lat"], "lon": pin["lon"]})
+    return merged
+
+
+def read_places(source, seen):
+    """Yield (castle, city, raw tags) for everything not in another country."""
+    for feature in json.loads(source.read_text(encoding="utf-8-sig"))["features"]:
+        castle, city = convert(feature, source.stem)
+        if castle["id"] not in seen:  # border castles can be in two exports
             seen.add(castle["id"])
-            castles.append(castle)
+            yield castle, city, feature["properties"]
+
+
+def build_castles(source, seen, cities):
+    places = list(read_places(source, seen))
+    known = {p.get("wikidata") for _, _, p in places if not only_building(p)}
+    castles = []
+    for castle, city, p in places:
+        if only_building(p) and p.get("wikidata") in known:
+            continue  # the castle is also mapped as a whole
+        castles.append(castle)
+        cities[castle["id"]] = city
+    return castles
+
+
+def build_walls(source, seen, cities, castles):
+    pieces, others = [], []
+    if not source.exists():
+        return []
+    for place, city, p in read_places(source, seen):
+        place["type"] = wall_type(p)
+        cities[place["id"]] = city
+        if place["type"] == "wall":
+            pieces.append(place)
+        elif place["type"]:
+            others.append(place)
+    return merge_walls(pieces, castles) + others
+
+
+def main():
+    (OUT / "walls").mkdir(parents=True, exist_ok=True)
+    countries, search, seen, cities = [], [], set(), {}
+
+    sources = sorted(SOURCE.glob("*.geojson"))
+    castles_in = {s.stem: build_castles(s, seen, cities) for s in sources}
+    for key, castles in castles_in.items():
+        if not castles:
+            print(f"{key}: no castles, skipped")
+            continue
+        walls = build_walls(SOURCE / "walls" / f"{key}.geojson", seen, cities, castles)
+        for castle in castles + walls:
             search.append(
                 [
                     castle["id"],
                     castle.get("name", ""),
                     castle.get("others", []),
                     len(countries),
-                    city,
+                    cities[castle["id"]],
                     int("wiki" in castle or "wikidata" in castle),
+                    *([castle["type"]] if castle["type"] in WALL_TYPES else []),
                 ]
             )
-        if not castles:
-            print(f"{key}: no castles, skipped")
-            continue
 
         write(OUT / f"{key}.json", castles)
-        lats = [c["lat"] for c in castles]
-        lons = [c["lon"] for c in castles]
+        write(OUT / "walls" / f"{key}.json", walls)
+        lats = [c["lat"] for c in castles + walls]
+        lons = [c["lon"] for c in castles + walls]
         countries.append(
             {
                 "name": COUNTRY_NAMES.get(key, key.replace("_", " ").title()),
                 "file": f"data/{key}.json",
+                "walls": f"data/walls/{key}.json",
                 "bounds": [[min(lats), min(lons)], [max(lats), max(lons)]],
             }
         )
-        print(f"{key}: {len(castles)} castles")
+        print(f"{key}: {len(castles)} castles, {len(walls)} walls, gates and towers")
 
     write(OUT / "countries.json", countries)
     write(OUT / "search.json", search)

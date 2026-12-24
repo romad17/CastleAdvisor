@@ -366,8 +366,8 @@
             return el('a', { href: url, target: '_blank', rel: 'noopener' }, text);
         }
 
-        async function getJson(url) {
-            const res = await fetch(url);
+        async function getJson(url, options) {
+            const res = await fetch(url, options);
             if (!res.ok) throw new Error(`Failed to load ${url}: ${res.status}`);
             return res.json();
         }
@@ -399,7 +399,10 @@
             defensive: { emoji: '🛡️', label: 'Defensive' },
             fortress: { emoji: '🏯', label: 'Fortress' },
             manor: { emoji: '🏡', label: 'Manor' },
-            other: { emoji: '📍', label: 'Other' }
+            other: { emoji: '📍', label: 'Other' },
+            wall: { emoji: '🧱', label: 'City wall', extra: true },
+            gate: { emoji: '🚪', label: 'City gate', extra: true },
+            tower: { emoji: '♜', label: 'Tower', extra: true }
         };
         const ACCESS = {
             public: 'Public',
@@ -412,7 +415,7 @@
             {
                 title: 'Type',
                 valueOf: castle => castle.type,
-                options: Object.entries(TYPES).map(([value, t]) => ({ value, label: t.label, emoji: t.emoji }))
+                options: Object.entries(TYPES).map(([value, t]) => ({ value, ...t }))
             },
             {
                 title: 'Access',
@@ -436,8 +439,12 @@
             const fieldset = el('fieldset', {}, el('legend', {}, filter.title));
             filter.boxes = {};
             for (const option of filter.options) {
-                const box = el('input', { type: 'checkbox', checked: true });
-                box.addEventListener('change', updateClusters);
+                // City walls, gates and towers are off until someone asks for them
+                const box = el('input', { type: 'checkbox', checked: !option.extra });
+                box.addEventListener('change', () => {
+                    updateClusters();
+                    loadDataInView();
+                });
                 filter.boxes[option.value] = box;
                 fieldset.append(el('label', { className: 'filter-item' },
                     box,
@@ -474,6 +481,7 @@
         const LAST_CLUSTER_ZOOM = 16; // Closer than this, every castle has its own marker
         const markers = new Map(); // "castle id" or "group key" -> marker on the map
         let clusters = null;
+        let openCastle = null; // The one whose popup is open
 
         function updateClusters() {
             clusters = new Supercluster({ radius: 80, extent: 256, maxZoom: LAST_CLUSTER_ZOOM, minPoints: 2 });
@@ -507,8 +515,11 @@
                     : point.properties.id;
                 wanted.set(key, point);
             }
+            // A place keeps its marker while its popup is open, even when it would
+            // be grouped with castles that have just loaded
+            const keep = openCastle && passesFilters(openCastle) ? openCastle.id : null;
             for (const [key, marker] of markers) {
-                if (wanted.has(key)) continue;
+                if (wanted.has(key) || key === keep) continue;
                 marker.remove();
                 markers.delete(key);
             }
@@ -524,7 +535,7 @@
             const count = point.properties.point_count;
             const size = count < 10 ? 32 : count < 100 ? 38 : count < 1000 ? 46 : 54;
             const marker = L.marker([lat, lon], {
-                alt: `${count} castles, zoom in`,
+                alt: `${count} places, zoom in`,
                 icon: L.divIcon({ className: 'cluster-icon', html: String(count), iconSize: [size, size] })
             });
             const source = clusters; // The ids are only valid in the index they came from
@@ -590,12 +601,13 @@
             const countries = await getJson('data/countries.json');
             for (const country of countries) {
                 country.load = once(async () => addCastles(await getJson(country.file)));
+                country.loadWalls = once(async () => addCastles(await getJson(country.walls)));
             }
             return countries;
         });
         const getSearchIndex = once(async () => (await getJson('data/search.json')).map(
-            ([id, name, others, country, city, known]) => ({
-                id, name, country, city, known,
+            ([id, name, others, country, city, known, wall]) => ({
+                id, name, country, city, known, wall,
                 keys: [name, ...others].filter(Boolean).map(normalize)
             })));
 
@@ -604,11 +616,16 @@
             updateClustersSoon();
         }
 
+        function wallsWanted() {
+            return Object.keys(TYPES).some(type => TYPES[type].extra && FILTERS[0].boxes[type].checked);
+        }
+
         async function loadDataInView() {
             try {
                 const view = map.getBounds();
                 const inView = (await getCountries()).filter(c => view.intersects(c.bounds));
-                await Promise.all(inView.map(c => c.load()));
+                const walls = wallsWanted();
+                await Promise.all(inView.flatMap(c => walls ? [c.load(), c.loadWalls()] : [c.load()]));
             } catch (err) {
                 console.error(err);
                 showMessage('Some castles could not be loaded. Move the map to try again.');
@@ -618,7 +635,9 @@
         // ── Popup ───────────────────────────────────────────────────────────
 
         function titleOf(castle) {
-            return castle.name || `Unnamed ${castle.ruin ? 'ruin' : 'castle'}`;
+            if (castle.name) return castle.name;
+            const type = TYPES[castle.type];
+            return type.extra ? type.label : `Unnamed ${castle.ruin ? 'ruin' : 'castle'}`;
         }
 
         const plain = value => value.replace(/_/g, ' ').replace(/\s*;\s*/g, ', ');
@@ -682,13 +701,17 @@
                 photo,
                 details(castle),
                 castle.summary && el('p', {}, castle.summary),
-                el('div', { className: 'links' }, wikiSlot, link(castle.web, 'Website'), copy));
+                el('div', { className: 'links' }, wikiSlot, link(castle.web, 'Website'),
+                    link(castle.blfd && `https://geoportal.bayern.de/denkmalatlas/searchResult.html?${castle.blfd}&top=1`,
+                        'Monument record (BLfD)'),
+                    copy));
         }
 
         // ── Photos and Wikipedia links ──────────────────────────────────────
 
         const wikiApi = (host, params) => getJson(`https://${host}/w/api.php?` +
-            new URLSearchParams({ format: 'json', formatversion: 2, origin: '*', ...params }));
+            new URLSearchParams({ format: 'json', formatversion: 2, origin: '*', ...params }),
+            { signal: AbortSignal.timeout(6000) }); // Do not keep the visitor waiting
 
         const commonsUrl = file =>
             `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=500`;
@@ -775,6 +798,7 @@
                 const img = el('img', { alt });
                 img.onload = () => resolve(img);
                 img.onerror = () => reject(new Error(`Photo not available: ${url}`));
+                setTimeout(img.onerror, 12000);
                 img.src = url;
             });
         }
@@ -800,8 +824,6 @@
 
         const DEFAULT_VIEW = [[47.5162, 14.5501], 7]; // Austria
         const castleHash = id => `#castle=${encodeURIComponent(id).replace(/%2F/g, '/')}`;
-        let openCastle = null;
-
         function updateHash() {
             const { lat, lng } = map.getCenter();
             const hash = openCastle
@@ -817,6 +839,7 @@
         map.on('popupclose', () => {
             openCastle = null;
             updateHash();
+            setTimeout(drawMarkers); // It may belong in a group again
         });
         map.on('moveend', () => {
             updateHash();
@@ -832,7 +855,7 @@
                     showMessage('This castle is not on the map.');
                     return;
                 }
-                await countries[entry.country].load();
+                await (entry.wall ? countries[entry.country].loadWalls() : countries[entry.country].load());
                 const castle = castles.get(id);
 
                 // Turn on any filter that hides this castle
@@ -944,7 +967,8 @@
                 return showResults(el('div', { className: 'search-message' }, 'No castles found'));
             }
             showResults(...results.map((entry, i) => {
-                const place = [entry.city, countries[entry.country].name].filter(Boolean).join(', ');
+                const place = [entry.wall && TYPES[entry.wall].label, entry.city, countries[entry.country].name]
+                    .filter(Boolean).join(', ');
                 const item = el('div', { className: 'search-result-item', id: `result-${i}`, role: 'option', 'aria-selected': 'false' },
                     entry.name, el('small', {}, place));
                 item.addEventListener('click', () => choose(entry));

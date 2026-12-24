@@ -1,0 +1,761 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:18:46Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12326117006",
+    "historic": "city_gate",
+    "historic:civilization": "british_colonial",
+    "name": "Famagusta Kapi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.939554,
+     35.12146
+    ]
+   },
+   "id": "node/12326117006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679438",
+    "man_made": "tower",
+    "name": "San Luca Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.935856,
+     35.127339
+    ]
+   },
+   "id": "node/12894679438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679439",
+    "defensive_works": "bastion",
+    "image": "https://photos.app.goo.gl/ou6ujDwjbTHCCK577",
+    "man_made": "tower",
+    "name": "Martinengo Bastion",
+    "name:ru": "Бастион Мартиненго",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.935267,
+     35.128104
+    ]
+   },
+   "id": "node/12894679439"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679440",
+    "man_made": "tower",
+    "name": "Pulacazara Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.936302,
+     35.126336
+    ]
+   },
+   "id": "node/12894679440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679441",
+    "man_made": "tower",
+    "name": "Moratto Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.937453,
+     35.124366
+    ]
+   },
+   "id": "node/12894679441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679442",
+    "man_made": "tower",
+    "name": "Diocare Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.938398,
+     35.122892
+    ]
+   },
+   "id": "node/12894679442"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679467",
+    "man_made": "tower",
+    "name": "Santa Napa Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.942104,
+     35.121228
+    ]
+   },
+   "id": "node/12894679467"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679468",
+    "man_made": "tower",
+    "name": "Andruzzi Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.943697,
+     35.121294
+    ]
+   },
+   "id": "node/12894679468"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679469",
+    "man_made": "tower",
+    "name": "Camposanto Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.945752,
+     35.121965
+    ]
+   },
+   "id": "node/12894679469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12894679545",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Del Mezzo Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.937555,
+     35.129066
+    ]
+   },
+   "id": "node/12894679545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2141994906",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.291836,
+     35.312117
+    ]
+   },
+   "id": "node/2141994906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5169540294",
+    "alt_name": "Tower of Queen Alice de Champagne",
+    "man_made": "tower",
+    "name": "North-east Tower (Lusignan)",
+    "name:ru": "Северо-восточная башня (Лузиньянская)",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.322766,
+     35.342133
+    ]
+   },
+   "id": "node/5169540294"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9327752558",
+    "man_made": "tower",
+    "name": "North-west Tower",
+    "name:ru": "Северо-западная башня",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.321672,
+     35.342293
+    ]
+   },
+   "id": "node/9327752558"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9327752559",
+    "man_made": "tower",
+    "name": "South-east Tower (Venetian)",
+    "name:ru": "Юго-восточная башня (Венецианская)",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.323088,
+     35.341023
+    ]
+   },
+   "id": "node/9327752559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9327752560",
+    "man_made": "tower",
+    "name": "South-west Tower",
+    "name:ru": "Юго-западный бастион",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.321798,
+     35.341027
+    ]
+   },
+   "id": "node/9327752560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/17704543",
+    "barrier": "city_wall",
+    "height": "12",
+    "historic": "citywalls",
+    "historic:civilization": "venetian",
+    "historic:period": "medieval",
+    "material": "stone",
+    "name": "Εντός των Τειχών Πόλη της Λευκωσίας - Lefkoşa Surları",
+    "name:de": "Altstadt",
+    "name:el": "Παλιά Πόλη",
+    "name:en": "Nicosia within the walls",
+    "name:tr": "Lefkoşa Surları",
+    "start_date": "1570",
+    "type": "multipolygon",
+    "wikidata": "Q7919752",
+    "wikipedia": "en:Walls of Nicosia"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.3638815,
+     35.175737
+    ]
+   },
+   "id": "relation/17704543"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1086932111",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "name": "Πύλη Πάφου",
+    "name:el": "Πύλη Πάφου",
+    "name:en": "Paphos Gate",
+    "name:es": "Puerta de Pafos",
+    "name:tr": "Baf Kapısı",
+    "wikidata": "Q6024651"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.356726,
+     35.1737305
+    ]
+   },
+   "id": "way/1086932111"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1099695474",
+    "barrier": "city_wall",
+    "height": "10",
+    "historic": "citywalls",
+    "historic:civilization": "venetian",
+    "historic:period": "medieval",
+    "material": "stone",
+    "name": "Mağusa Surları",
+    "name:el": "Εντός των Τειχών Πόλη της Αμμοχώστου",
+    "name:en": "Famagusta within the walls",
+    "wikidata": "Q23641867",
+    "wikipedia": "en:Fortifications of Famagusta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.941264,
+     35.125401
+    ]
+   },
+   "id": "way/1099695474"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1298185477",
+    "barrier": "city_wall",
+    "name:cs": "Byzantské opevnění"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.8993685,
+     35.180315
+    ]
+   },
+   "id": "way/1298185477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300875823",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.6374725,
+     34.910343
+    ]
+   },
+   "id": "way/1300875823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300875824",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.637845,
+     34.9103945
+    ]
+   },
+   "id": "way/1300875824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1349586475",
+    "building": "yes",
+    "description": "Cut into the fortified wall by British Colonial administration in the 20th century to provide access to the newly built port north of the walled city.",
+    "historic": "city_gate",
+    "historic:civilization": "british_colonial",
+    "image": "https://photos.app.goo.gl/kGQqXt7VFJuaUgXSA",
+    "name": "Yenikapi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9395955,
+     35.128794
+    ]
+   },
+   "id": "way/1349586475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1349762219",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "ottoman",
+    "name": "Cambulat Kapi"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.946959,
+     35.1233025
+    ]
+   },
+   "id": "way/1349762219"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1350045628",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/1NxywpXUk9KopKgd6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.3576,
+     35.1752315
+    ]
+   },
+   "id": "way/1350045628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984179",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9392435,
+     35.1215585
+    ]
+   },
+   "id": "way/1392984179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984180",
+    "man_made": "tower",
+    "name": "Rivettina Bastion",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9392135,
+     35.1215605
+    ]
+   },
+   "id": "way/1392984180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984182",
+    "historic": "city_gate",
+    "historic:civilization": "venetial",
+    "name": "Canbulat Gate & Bastion"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9475505,
+     35.122978
+    ]
+   },
+   "id": "way/1392984182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984183",
+    "historic": "city_gate",
+    "historic:civilization": "venetian",
+    "image": "https://photos.app.goo.gl/DGnQxpoXoGrQmBvK8",
+    "name": "Porta del Mare Bastion",
+    "name:en": "Sea Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.944602,
+     35.1259935
+    ]
+   },
+   "id": "way/1392984183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984184",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.9431145,
+     35.127107
+    ]
+   },
+   "id": "way/1392984184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1392984186",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Diamante Bastion",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.940353,
+     35.1295905
+    ]
+   },
+   "id": "way/1392984186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/149915736",
+    "alt_name:tr": "D'Avila Burcu",
+    "area": "yes",
+    "defensive_works": "bastion",
+    "historic": "citywalls",
+    "name": "D'Avila",
+    "name:ar": "دافيلا",
+    "name:el": "Δ'Αβιλα",
+    "name:en": "D'Avila",
+    "name:tr": "Kara İsmail Burcu",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.3616325,
+     35.1692325
+    ]
+   },
+   "id": "way/149915736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204181145",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.2814355,
+     35.31156
+    ]
+   },
+   "id": "way/204181145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204181148",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.281352,
+     35.311428
+    ]
+   },
+   "id": "way/204181148"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204181158",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.279763,
+     35.3124635
+    ]
+   },
+   "id": "way/204181158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204181161",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.2817065,
+     35.3120475
+    ]
+   },
+   "id": "way/204181161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204181167",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.280716,
+     35.3118985
+    ]
+   },
+   "id": "way/204181167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217500441",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.409691,
+     34.757632
+    ]
+   },
+   "id": "way/217500441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24984205",
+    "barrier": "city_wall",
+    "name": "City Walls",
+    "name:it": "Mura cittadine",
+    "natural": "cliff"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     32.4075075,
+     34.762692
+    ]
+   },
+   "id": "way/24984205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/255063675",
+    "building": "yes",
+    "fee": "no",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/ywiJoP3nmVBMvd1w7",
+    "museum": "history",
+    "name": "Πύλη Αμμοχώστου",
+    "name:el": "Πύλη Αμμοχώστου",
+    "name:en": "Famagusta Gate",
+    "name:ru": "Ворота Фамагусты",
+    "name:tr": "Mağusa Kapısı",
+    "opening_hours:signed": "no",
+    "panoramax": "6711d92a-0f68-454e-84d2-087cfbe50eb4",
+    "wikidata": "Q6046232"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.371194,
+     35.1742385
+    ]
+   },
+   "id": "way/255063675"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307764211",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Girne Kapısı",
+    "name:en": "Kyrenia Gate",
+    "name:es": "Puerta de Kirenia",
+    "name:tr": "Girne Kapısı",
+    "panoramax": "614d5484-356e-46d0-b998-6c248e833209",
+    "tourism": "information",
+    "wikidata": "Q6452341",
+    "wikimedia_commons": "Category:Kyrenia Gate",
+    "wikipedia": "tr:Girne Kapısı"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.3618015,
+     35.1816415
+    ]
+   },
+   "id": "way/307764211"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/760243800",
+    "area": "yes",
+    "barrier": "city_wall",
+    "material": "stone",
+    "name": "Molo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     33.944161,
+     35.1280745
+    ]
+   },
+   "id": "way/760243800"
+  }
+ ]
+}

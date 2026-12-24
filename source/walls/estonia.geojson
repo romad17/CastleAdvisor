@@ -1,0 +1,4771 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:09:14Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5679557797",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.103776,
+     58.905362
+    ]
+   },
+   "id": "node/5679557797"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5679557798",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.103303,
+     58.905585
+    ]
+   },
+   "id": "node/5679557798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5679557799",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.538383,
+     58.947514
+    ]
+   },
+   "id": "node/5679557799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5884550937",
+    "description": "Preserved section of Berlin Wall",
+    "heritage": "yes",
+    "historic": "citywalls",
+    "name": "Berliini müür",
+    "name:de": "Segment der Berliner Mauer",
+    "name:en": "Berlin Wall",
+    "name:hu": "Berlini fal",
+    "tourism": "attraction",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.73967,
+     59.43251
+    ]
+   },
+   "id": "node/5884550937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16693894",
+    "barrier": "city_wall",
+    "heritage": "4",
+    "heritage:operator": "Muinsuskaitseamet",
+    "heritage:website": "https://register.muinas.ee/public.php?menuID=monument&action=view&id=14713",
+    "historic": "citywalls",
+    "name": "Viljandi linnamüür",
+    "name:de": "Stadtmauer Fellin",
+    "name:en": "Viljandi city ​​wall",
+    "site": "yes",
+    "type": "site",
+    "website": "https://www.puhkaeestis.ee/et/viljandi-keskaegne-linnamuur?_ga=2.85305501.56287561.1699904300-1308634600.1671554106",
+    "wikipedia": "et:Viljandi linnamüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5992525,
+     58.36254
+    ]
+   },
+   "id": "relation/16693894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628443",
+    "building": "yes",
+    "historic": "citywalls",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.744607,
+     59.434782
+    ]
+   },
+   "id": "relation/21628443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628444",
+    "building": "yes",
+    "historic": "citywalls",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7422845,
+     59.439402
+    ]
+   },
+   "id": "relation/21628444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628445",
+    "building": "yes",
+    "historic": "citywalls",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7423865,
+     59.439748
+    ]
+   },
+   "id": "relation/21628445"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628446",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "7",
+    "addr:street": "Kooli",
+    "building": "yes",
+    "height": "24.2",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Loewenschede torn",
+    "name:be": "Башня Лёвэншэдэ",
+    "name:de": "Loewenschede-Turm",
+    "name:et": "Loewenschede torn",
+    "name:fi": "Loewenscheden torni",
+    "roof:colour": "#d07d38",
+    "roof:height": "7",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2012",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12368923",
+    "wikipedia": "et:Loewenschede torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7432095,
+     59.4405455
+    ]
+   },
+   "id": "relation/21628446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628448",
+    "building": "yes",
+    "historic": "citywalls",
+    "material": "stone",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7451025,
+     59.4409885
+    ]
+   },
+   "id": "relation/21628448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628449",
+    "building": "yes",
+    "historic": "citywalls",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.744746,
+     59.440814
+    ]
+   },
+   "id": "relation/21628449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21628450",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "27",
+    "addr:postcode": "10133",
+    "addr:street": "Laboratooriumi",
+    "building": "yes",
+    "height": "26.5",
+    "historic": "yes",
+    "maaamet:ETAK": "485712",
+    "man_made": "tower",
+    "name": "Köismäe torn",
+    "name:be": "Вежа Кёйсмяэ (Вяровачнай гары)",
+    "name:de": "Reeperbahnturm",
+    "name:et": "Köismäe torn",
+    "name:ru": "башня Кёйсмяэ",
+    "roof:colour": "#d07d38",
+    "roof:height": "7.5",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q4080259",
+    "wikipedia": "et:Köismäe torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.744802,
+     59.440882
+    ]
+   },
+   "id": "relation/21628450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502075",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "31",
+    "addr:postcode": "10133",
+    "addr:street": "Laboratooriumi",
+    "building": "yes",
+    "height": "22.5",
+    "historic": "yes",
+    "maaamet:ETAK": "585158",
+    "man_made": "tower",
+    "name": "Eppingi torn",
+    "name:be": "Вежа Эпінгі",
+    "name:de": "Epping-Turm",
+    "name:et": "Eppingi torn",
+    "name:fi": "Eppingin torni",
+    "name:ru": "башня Эппинги",
+    "roof:colour": "#d07d38",
+    "roof:height": "7",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12362209"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7460585,
+     59.441551
+    ]
+   },
+   "id": "relation/3502075"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502076",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "33",
+    "addr:housenumber2": "29",
+    "addr:housenumber3": "31",
+    "addr:street": "Laboratooriumi",
+    "building": "yes",
+    "historic": "citywalls",
+    "maaamet:orig_tunnus": "78401:101:0163",
+    "source:addr": "Maa-amet 2013",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746427,
+     59.44172
+    ]
+   },
+   "id": "relation/3502076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502079",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "4c",
+    "addr:street": "Suurtüki",
+    "building": "yes",
+    "historic": "citywalls",
+    "maaamet:ETAK": "563789",
+    "source:addr": "Maa-amet 2012",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7457835,
+     59.441361
+    ]
+   },
+   "id": "relation/3502079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502080",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "70",
+    "addr:postcode": "10133",
+    "addr:street": "Pikk",
+    "building": "yes",
+    "height": "20",
+    "historic": "yes",
+    "int_name": "Fat Margaret's Tower",
+    "maaamet:ETAK": "578896",
+    "man_made": "tower",
+    "name": "Paks Margareeta",
+    "name:be": "Тоўстая Маргарыта",
+    "name:de": "Dicke Margarethe",
+    "name:en": "Fat Margaret's Tower",
+    "name:fi": "Paksun Margareetan torni",
+    "name:fr": "Tour « Grosse Marguerite »",
+    "name:ru": "башня Толстая Маргарита",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q282994",
+    "wikipedia": "et:Paks Margareeta"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749558,
+     59.442553
+    ]
+   },
+   "id": "relation/3502080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502081",
+    "building": "yes",
+    "historic": "city_gate",
+    "int_name": "Coast Gate",
+    "layer": "1",
+    "name": "Suur Rannavärav",
+    "name:be": "Вялікая марская брама",
+    "name:de": "Große Strandpforte",
+    "name:en": "Coast Gate",
+    "name:et": "Suur Rannavärav",
+    "name:fi": "Suuri rantaportti",
+    "name:fr": "Porte maritime",
+    "name:it": "Porta della Costa",
+    "name:ru": "Большие Морские ворота",
+    "type": "multipolygon",
+    "wikidata": "Q12375571"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749282,
+     59.442526
+    ]
+   },
+   "id": "relation/3502081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502082",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "70",
+    "addr:street": "Pikk",
+    "building": "yes",
+    "historic": "yes",
+    "maaamet:ETAK": "595387",
+    "man_made": "tower",
+    "source:addr": "Maa-amet 2012",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7491665,
+     59.442537
+    ]
+   },
+   "id": "relation/3502082"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502086",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "11",
+    "addr:postcode": "10130",
+    "addr:street": "Lossi plats",
+    "building": "yes",
+    "height": "27",
+    "historic": "yes",
+    "maaamet:ETAK": "585307",
+    "man_made": "tower",
+    "name": "Neitsitorn",
+    "name:be": "Дзявочая вежа",
+    "name:ca": "Torre de la Donzella",
+    "name:de": "Mägdeturm",
+    "name:et": "Neitsitorn",
+    "name:ru": "Девичья башня",
+    "roof:colour": "#b16b3b",
+    "roof:height": "10",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q2089915",
+    "wikipedia": "et:Neitsitorn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.740852,
+     59.4351715
+    ]
+   },
+   "id": "relation/3502086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502547",
+    "building:part": "yes",
+    "height": "28",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Landskrone torn",
+    "name:be": "Вежа Лэндскронэ",
+    "name:de": "Landskrone",
+    "name:et": "Landskrone torn",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12368278",
+    "wikipedia": "et:Landskrone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.737906,
+     59.436353
+    ]
+   },
+   "id": "relation/3502547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502550",
+    "building:part": "yes",
+    "ele": "95",
+    "height": "45.6",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Pikk Hermann",
+    "name:be": "Доўгі Герман",
+    "name:de": "Langer Hermann",
+    "name:et": "Pikk Hermann",
+    "name:ru": "Длинный Герман",
+    "name:sv": "Långe Hermann",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q1420569",
+    "wikipedia": "et:Pikk Hermann"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7369245,
+     59.435154
+    ]
+   },
+   "id": "relation/3502550"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3502551",
+    "building:part": "yes",
+    "height": "32",
+    "historic": "yes",
+    "man_made": "tower",
+    "min_height": "24",
+    "name": "Pilstickeri torn",
+    "name:be": "Вежа Пілсцікеры",
+    "name:de": "Pilsticker",
+    "name:et": "Pilstickeri torn",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12372477",
+    "wikipedia": "et:Pilsticker"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7369715,
+     59.436347
+    ]
+   },
+   "id": "relation/3502551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3518935",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "2",
+    "addr:postcode": "10130",
+    "addr:street": "Komandandi tee",
+    "building": "yes",
+    "building:levels": "4",
+    "building:material": "stone",
+    "check_date": "2026-08-21",
+    "check_date:opening_hours": "2026-08-21",
+    "email": "kok@linnamuuseum.ee",
+    "height": "38",
+    "historic": "yes",
+    "maaamet:ETAK": "578822",
+    "man_made": "tower",
+    "name": "Kiek in de Kök",
+    "name:en": "Kiek in de Kök",
+    "name:et": "Kiek in de Kök",
+    "name:fi": "Kurkkaa keittiöön -museo",
+    "name:ru": "Кик-ин-де-Кёк",
+    "opening_hours": "May-Sep Mo-Su 11:00-18:00; Oct-Apr Tu-Su 11:00-18:00; PH off",
+    "phone": "+372 644 66 86",
+    "roof:levels": "1",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2012",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "website": "https://linnamuuseum.ee/kiek-de-kok/",
+    "wikidata": "Q914562",
+    "wikipedia": "et:Kiek in de Kök"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7412665,
+     59.434701
+    ]
+   },
+   "id": "relation/3518935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519017",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "1",
+    "addr:postcode": "10133",
+    "addr:street": "Väike-Kloostri",
+    "building": "yes",
+    "height": "24.5",
+    "historic": "yes",
+    "maaamet:ETAK": "454966",
+    "man_made": "tower",
+    "name": "Nunnatorn",
+    "name:be": "Вежа Нуна (Манашская)",
+    "name:de": "Süsternturm",
+    "name:et": "Nunnatorn",
+    "name:ru": "башня Нунна",
+    "roof:colour": "#d07d38",
+    "roof:height": "7",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q15435059"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74227,
+     59.439238
+    ]
+   },
+   "id": "relation/3519017"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519027",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "1a",
+    "addr:postcode": "10133",
+    "addr:street": "Gümnaasiumi",
+    "building": "yes",
+    "height": "22.5",
+    "historic": "yes",
+    "maaamet:ETAK": "479535",
+    "man_made": "tower",
+    "name": "Kuldjala torn",
+    "name:be": "Вежа Кулдзяла (Залатой нагі)",
+    "name:de": "Goldener Fuß",
+    "name:et": "Kuldjala torn",
+    "name:ru": "башня Кулдъяла",
+    "name:zh": "下城墙",
+    "opening_hours": "We-Mo 11:00-17:00",
+    "roof:colour": "#d07d38",
+    "roof:height": "7",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q1589028",
+    "wikipedia": "et:Kuldjala torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7424695,
+     59.439961
+    ]
+   },
+   "id": "relation/3519027"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519043",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "29",
+    "addr:postcode": "10133",
+    "addr:street": "Laboratooriumi",
+    "building": "yes",
+    "historic": "yes",
+    "maaamet:ETAK": "585157",
+    "man_made": "tower",
+    "name": "Plate torn",
+    "name:be": "Башня Платэ",
+    "name:de": "Plate-Turm",
+    "name:et": "Plate torn",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12372588",
+    "wikipedia": "et:Plate torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745432,
+     59.441201
+    ]
+   },
+   "id": "relation/3519043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519049",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "33",
+    "addr:postcode": "10133",
+    "addr:street": "Laboratooriumi",
+    "building": "yes",
+    "height": "26",
+    "historic": "yes",
+    "maaamet:ETAK": "585159",
+    "man_made": "tower",
+    "name": "Grusbeke-tagune torn",
+    "name:be": "Вежа Грусбэке-тагун",
+    "name:de": "Turm hinter Grusbeke",
+    "name:et": "Grusbeke-tagune torn",
+    "roof:colour": "#d07d38",
+    "roof:height": "11",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q111737987"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7467175,
+     59.4419245
+    ]
+   },
+   "id": "relation/3519049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519050",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "49",
+    "addr:street": "Lai",
+    "building": "yes",
+    "historic": "citywalls",
+    "maaamet:ETAK": "583450",
+    "source:addr": "Maa-amet 2013",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.747064,
+     59.4420965
+    ]
+   },
+   "id": "relation/3519050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519056",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Wulfardi-tagune torn",
+    "name:de": "Turm hinter Wulfard",
+    "name:et": "Wulfardi-tagune torn",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.748305,
+     59.442243
+    ]
+   },
+   "id": "relation/3519056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519059",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "68",
+    "addr:street": "Pikk",
+    "building": "yes",
+    "height": "24",
+    "historic": "yes",
+    "maaamet:ETAK": "597533",
+    "man_made": "tower",
+    "name": "Stoltingi torn",
+    "name:be": "Вежа Сталцінгі",
+    "name:de": "Stolting-Turm",
+    "name:et": "Stoltingi torn",
+    "name:fi": "Stoltingin torni",
+    "roof:colour": "#d07d38",
+    "roof:height": "6",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2012",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12375370",
+    "wikipedia": "et:Stoltingi torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7495,
+     59.442102
+    ]
+   },
+   "id": "relation/3519059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519070",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "62",
+    "addr:postcode": "10133",
+    "addr:street": "Pikk",
+    "building": "yes",
+    "height": "18",
+    "historic": "yes",
+    "maaamet:ETAK": "589036",
+    "man_made": "tower",
+    "name": "Hattorpe-tagune torn",
+    "name:be": "Башня за Хаторпэ",
+    "name:de": "Turm achter Hattorpe",
+    "name:et": "Hattorpe-tagune torn",
+    "roof:colour": "#d07d38",
+    "roof:height": "4",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12363524",
+    "wikipedia": "et:Hattorpe-tagune torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7492005,
+     59.441481
+    ]
+   },
+   "id": "relation/3519070"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519081",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "28",
+    "addr:street": "Vene",
+    "building": "yes",
+    "height": "21.6",
+    "historic": "yes",
+    "maaamet:ETAK": "453436",
+    "man_made": "tower",
+    "name": "Bremeni torn",
+    "name:be": "Вежа Брэменская",
+    "name:de": "Bremerturm",
+    "name:et": "Bremeni torn",
+    "name:ru": "Бременская башня",
+    "source:addr": "Maa-amet 2012",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q2089922",
+    "wikipedia": "et:Bremeni torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7490585,
+     59.439351
+    ]
+   },
+   "id": "relation/3519081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519086",
+    "building": "yes",
+    "height": "31",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Munkadetagune torn",
+    "name:be": "Вежа Мункадэтагунэ (Вежа па-за манастыром)",
+    "name:de": "Turm hinter dem Mönchskloster",
+    "name:en": "Tower behind Monks",
+    "roof:colour": "#d07d38",
+    "roof:height": "10",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12370551",
+    "wikipedia": "et:Munkadetagune torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749592,
+     59.438416
+    ]
+   },
+   "id": "relation/3519086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519093",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "48",
+    "addr:postcode": "10140",
+    "addr:street": "Müürivahe",
+    "building": "yes",
+    "contact:facebook": "hellemanntower",
+    "contact:instagram": "hellemann_tower",
+    "email": "old@tower.ee",
+    "height": "31",
+    "historic": "yes",
+    "maaamet:ETAK": "461894",
+    "man_made": "tower",
+    "name": "Hellemanni torn",
+    "name:be": "Вежа Хелеман",
+    "name:de": "Hellemann-Turm",
+    "name:en": "Helleman Tower",
+    "name:fi": "Hellemannin torni",
+    "opening_hours": "Th-Mo 11:00-17:00",
+    "phone": "+37258425842",
+    "roof:colour": "#d07d38",
+    "roof:height": "9",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2023",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "website": "http://www.tower.ee/",
+    "wikidata": "Q15434302",
+    "wikipedia": "et:Hellemani torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749813,
+     59.437472
+    ]
+   },
+   "id": "relation/3519093"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519118",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "12",
+    "addr:street": "Müürivahe",
+    "building": "yes",
+    "height": "24",
+    "historic": "yes",
+    "maaamet:ETAK": "580844",
+    "man_made": "tower",
+    "name": "Assauwe torn",
+    "name:be": "Вежа Асаўвэ",
+    "name:de": "Assauwenturm",
+    "name:et": "Assauwe torn",
+    "roof:colour": "#c27b56",
+    "roof:height": "6",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa-amet 2012",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12359825",
+    "wikipedia": "et:Assauwe torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745264,
+     59.434862
+    ]
+   },
+   "id": "relation/3519118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/3519144",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "1",
+    "addr:postcode": "10133",
+    "addr:street": "Gümnaasiumi",
+    "building": "yes",
+    "height": "17",
+    "historic": "yes",
+    "maaamet:ETAK": "476703",
+    "man_made": "tower",
+    "name": "Saunatorn",
+    "name:be": "Саунаторн (Лазня-вежа)",
+    "name:de": "Badstubenturm",
+    "name:et": "Saunatorn",
+    "roof:colour": "#d07d38",
+    "roof:height": "3",
+    "roof:orientation": "along",
+    "roof:shape": "pyramidal",
+    "source": "Maa-amet 2019",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q12374745",
+    "wikipedia": "et:Saunatorn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742267,
+     59.4395625
+    ]
+   },
+   "id": "relation/3519144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5434278",
+    "building:colour": "white",
+    "building:levels": "15",
+    "building:part": "yes",
+    "man_made": "tower",
+    "name": "Hermanni torn",
+    "name:de": "Hermannsturm",
+    "name:en": "Hermann Tower",
+    "name:pl": "Wieża Hermanna",
+    "name:ru": "Башня Германа",
+    "name:sv": "Långe Hermann",
+    "roof:material": "roof_tiles",
+    "roof:shape": "hipped-and-gabled",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2013415,
+     59.3757425
+    ]
+   },
+   "id": "relation/5434278"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6522415",
+    "historic": "city_gate",
+    "maaamet:ETAK": "587543",
+    "name": "Viru värav",
+    "name:be": "Віруская брама",
+    "name:ca": "Porta de Viru",
+    "name:de": "Lehmpforte",
+    "name:en": "Viru Gate",
+    "name:et": "Viru värav",
+    "name:fr": "Porte de Viru",
+    "name:ru": "Вируские ворота",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q12378759"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7502735,
+     59.4365395
+    ]
+   },
+   "id": "relation/6522415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/106803932",
+    "barrier": "city_wall",
+    "name": "Haapsalu piiskopilinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5371365,
+     58.947268
+    ]
+   },
+   "id": "way/106803932"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111316841",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "0.4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.602221,
+     58.362716
+    ]
+   },
+   "id": "way/111316841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111368234",
+    "barrier": "city_wall",
+    "building": "yes",
+    "height": "5",
+    "historic": "ruins",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596697,
+     58.360221
+    ]
+   },
+   "id": "way/111368234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619618",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.537861,
+     59.196157
+    ]
+   },
+   "id": "way/116619618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619623",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5352105,
+     59.1996875
+    ]
+   },
+   "id": "way/116619623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619631",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.535578,
+     59.1973975
+    ]
+   },
+   "id": "way/116619631"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619638",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5381255,
+     59.1967015
+    ]
+   },
+   "id": "way/116619638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619641",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5337705,
+     59.1990105
+    ]
+   },
+   "id": "way/116619641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619642",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5378625,
+     59.197414
+    ]
+   },
+   "id": "way/116619642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619654",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.534152,
+     59.199646
+    ]
+   },
+   "id": "way/116619654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/116619655",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.536688,
+     59.199212
+    ]
+   },
+   "id": "way/116619655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1181391120",
+    "area": "yes",
+    "building:part": "yes",
+    "historic": "citywalls",
+    "man_made": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7367735,
+     59.4359745
+    ]
+   },
+   "id": "way/1181391120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1182569147",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "10",
+    "addr:postcode": "10130",
+    "addr:street": "Lühike jalg",
+    "building": "yes",
+    "height": "29.5",
+    "historic": "yes",
+    "maaamet:ETAK": "596076",
+    "man_made": "tower",
+    "name": "Lühikese jala värav",
+    "name:be": "Надбрамная вежа Люхіке-Ялг (Кароткая нага)",
+    "name:en": "Short leg Gate",
+    "name:et": "Lühikese jala värav",
+    "name:it": "Porta della Gamba corta",
+    "name:ru": "Надвратная башня Люхике-Ялг",
+    "roof:colour": "#c27b56",
+    "roof:height": "11",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "wikidata": "Q15435217",
+    "wikipedia": "et:Lühikese jala värav"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7410315,
+     59.436043
+    ]
+   },
+   "id": "way/1182569147"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1189865532",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "9a",
+    "addr:postcode": "10130",
+    "addr:street": "Lühike jalg",
+    "building": "yes",
+    "height": "20",
+    "maaamet:ETAK": "589408",
+    "man_made": "tower",
+    "name": "Tallitorn",
+    "name:de": "Marstallturm",
+    "name:ru": "башня Талли",
+    "roof:colour": "#de9760",
+    "roof:height": "6",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "wikidata": "Q12376267"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.740704,
+     59.43563
+    ]
+   },
+   "id": "way/1189865532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213771831",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "1",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.599346,
+     58.3610875
+    ]
+   },
+   "id": "way/1213771831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213774046",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.5",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.602718,
+     58.3631165
+    ]
+   },
+   "id": "way/1213774046"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1223297687",
+    "height": "0.3",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5980455,
+     58.3644835
+    ]
+   },
+   "id": "way/1223297687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1223297688",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "0.2",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5983475,
+     58.364505
+    ]
+   },
+   "id": "way/1223297688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852430",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.479401,
+     58.2457855
+    ]
+   },
+   "id": "way/1246852430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852431",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.477491,
+     58.2464835
+    ]
+   },
+   "id": "way/1246852431"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852432",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4773285,
+     58.2469295
+    ]
+   },
+   "id": "way/1246852432"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852433",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.477491,
+     58.2463925
+    ]
+   },
+   "id": "way/1246852433"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852434",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4794635,
+     58.245801
+    ]
+   },
+   "id": "way/1246852434"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852435",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.480366,
+     58.2459115
+    ]
+   },
+   "id": "way/1246852435"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852436",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4804615,
+     58.2459095
+    ]
+   },
+   "id": "way/1246852436"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852437",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.481526,
+     58.2468905
+    ]
+   },
+   "id": "way/1246852437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852438",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.478251,
+     58.247832
+    ]
+   },
+   "id": "way/1246852438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1246852444",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4774555,
+     58.246996
+    ]
+   },
+   "id": "way/1246852444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1339194079",
+    "area": "yes",
+    "barrier": "city_wall",
+    "height": "1.5",
+    "historic": "citywalls",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596567,
+     58.3632585
+    ]
+   },
+   "id": "way/1339194079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134801471",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745772,
+     59.441369
+    ]
+   },
+   "id": "way/134801471"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134801483",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7491665,
+     59.4425375
+    ]
+   },
+   "id": "way/134801483"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134801492",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749282,
+     59.442544
+    ]
+   },
+   "id": "way/134801492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418996446",
+    "historic": "citywalls",
+    "wikidata": "Q18626169",
+    "wikipedia": "et:Tartu linnamüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.7225675,
+     58.3831875
+    ]
+   },
+   "id": "way/1418996446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418996447",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "wikidata": "Q18626169",
+    "wikipedia": "et:Tartu linnamüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.722296,
+     58.3836175
+    ]
+   },
+   "id": "way/1418996447"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1419108920",
+    "historic": "citywalls",
+    "wikidata": "Q18626169",
+    "wikipedia": "et:Tartu linnamüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.7202495,
+     58.384503
+    ]
+   },
+   "id": "way/1419108920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148059418",
+    "addr:city": "Haapsalu",
+    "addr:country": "EE",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.539809,
+     58.947833
+    ]
+   },
+   "id": "way/148059418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148227921",
+    "barrier": "city_wall",
+    "name": "Haapsalu piiskopilinnus"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5390745,
+     58.94706
+    ]
+   },
+   "id": "way/148227921"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148227922",
+    "addr:city": "Haapsalu",
+    "addr:country": "EE",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5409185,
+     58.9472825
+    ]
+   },
+   "id": "way/148227922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148228814",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.5391075,
+     58.9473945
+    ]
+   },
+   "id": "way/148228814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523837208",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.087339,
+     57.6361255
+    ]
+   },
+   "id": "way/1523837208"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1551709346",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "name": "Viljandi tikuvabriku veetorn",
+    "naturism": "attraction",
+    "wikipedia": "https://et.wikipedia.org/wiki/Estonian_Match"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5772795,
+     58.35913
+    ]
+   },
+   "id": "way/1551709346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552216645",
+    "building:part": "tower",
+    "height": "38",
+    "name": "Pikk Hermann",
+    "name:sv": "Långe Hermann",
+    "note": "Height is only approximated. There is a source for the height of the northern tower and the rest of the building height is eye-ball approximated from that. Please enter correct values later if found.",
+    "roof:shape": "pyramidal",
+    "source": "Source of the name is wikipedia. There is a tower in Tallinn with the same name, but these towers are not to be confused.",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4797215,
+     58.2469435
+    ]
+   },
+   "id": "way/1552216645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552216646",
+    "building:part": "tower",
+    "height": "37",
+    "roof:shape": "pyramidal",
+    "source": "Height source is wikipedia which says the northern tower of the castle is 37 meters.",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.479231,
+     58.2470745
+    ]
+   },
+   "id": "way/1552216646"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633053",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.737034,
+     59.4366305
+    ]
+   },
+   "id": "way/1567633053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633054",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.736958,
+     59.436462
+    ]
+   },
+   "id": "way/1567633054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633056",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7373985,
+     59.4369595
+    ]
+   },
+   "id": "way/1567633056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633057",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "stone",
+    "start_date": "1455"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7413655,
+     59.4366235
+    ]
+   },
+   "id": "way/1567633057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633060",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.744612,
+     59.434773
+    ]
+   },
+   "id": "way/1567633060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633065",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7422785,
+     59.4393475
+    ]
+   },
+   "id": "way/1567633065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633067",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74225,
+     59.439475
+    ]
+   },
+   "id": "way/1567633067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633071",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742708,
+     59.440239
+    ]
+   },
+   "id": "way/1567633071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633072",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742743,
+     59.4403405
+    ]
+   },
+   "id": "way/1567633072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633073",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.743035,
+     59.4404885
+    ]
+   },
+   "id": "way/1567633073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633074",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.74341,
+     59.440577
+    ]
+   },
+   "id": "way/1567633074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633079",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7447305,
+     59.4408205
+    ]
+   },
+   "id": "way/1567633079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633081",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745092,
+     59.4409995
+    ]
+   },
+   "id": "way/1567633081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633082",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7470565,
+     59.442104
+    ]
+   },
+   "id": "way/1567633082"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633084",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746653,
+     59.4419105
+    ]
+   },
+   "id": "way/1567633084"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633095",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749629,
+     59.4422745
+    ]
+   },
+   "id": "way/1567633095"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633102",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.748956,
+     59.4397885
+    ]
+   },
+   "id": "way/1567633102"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633103",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7489755,
+     59.4395175
+    ]
+   },
+   "id": "way/1567633103"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633106",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749097,
+     59.439228
+    ]
+   },
+   "id": "way/1567633106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633107",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749463,
+     59.438618
+    ]
+   },
+   "id": "way/1567633107"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633108",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7497145,
+     59.4370875
+    ]
+   },
+   "id": "way/1567633108"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633109",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742069,
+     59.434599
+    ]
+   },
+   "id": "way/1567633109"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633110",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741941,
+     59.434592
+    ]
+   },
+   "id": "way/1567633110"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567633111",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741658,
+     59.434637
+    ]
+   },
+   "id": "way/1567633111"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171214925",
+    "addr:city": "Kiiu alevik",
+    "addr:country": "EE",
+    "addr:housenumber": "1",
+    "addr:postcode": "74604",
+    "addr:street": "Torni",
+    "building": "yes",
+    "height": "20",
+    "historic": "yes",
+    "maaamet:ETAK": "446",
+    "man_made": "tower",
+    "name": "Kiiu torn",
+    "source": "Maa- ja Ruumiamet 2025",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "wikidata": "Q12166034"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3863665,
+     59.447762
+    ]
+   },
+   "id": "way/171214925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/189412643",
+    "height": "1",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596841,
+     58.3638895
+    ]
+   },
+   "id": "way/189412643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/189575289",
+    "fortification_type": "hill_fort",
+    "height": "0.4",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.602234,
+     58.362713
+    ]
+   },
+   "id": "way/189575289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200690719",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749661,
+     59.438413
+    ]
+   },
+   "id": "way/200690719"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200852881",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "21a",
+    "addr:postcode": "10148",
+    "addr:street": "Viru",
+    "barrier": "city_wall",
+    "building": "yes",
+    "historic": "citywalls",
+    "maaamet:ETAK": "451841",
+    "man_made": "tower",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7503045,
+     59.436662
+    ]
+   },
+   "id": "way/200852881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200921824",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742422,
+     59.4399945
+    ]
+   },
+   "id": "way/200921824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200921834",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7423615,
+     59.4397505
+    ]
+   },
+   "id": "way/200921834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200921866",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7422445,
+     59.4392605
+    ]
+   },
+   "id": "way/200921866"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/200944393",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7408475,
+     59.435877
+    ]
+   },
+   "id": "way/200944393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201040728",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "2",
+    "addr:postcode": "10130",
+    "addr:street": "Pikk jalg",
+    "building": "yes",
+    "height": "26.5",
+    "historic": "yes",
+    "maaamet:ETAK": "483893",
+    "man_made": "tower",
+    "name": "Pika jala torn",
+    "name:be": "Брамная вежа Піка Яла (Доўгая нага)",
+    "name:en": "Long leg Gate",
+    "name:it": "Porta della Gamba lunga",
+    "old_addr:street": "Rataskaevu",
+    "roof:colour": "#c27b56",
+    "roof:height": "9",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "wikidata": "Q4311839"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7427075,
+     59.4376845
+    ]
+   },
+   "id": "way/201040728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201095320",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.743208,
+     59.440552
+    ]
+   },
+   "id": "way/201095320"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201095321",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7496055,
+     59.4384435
+    ]
+   },
+   "id": "way/201095321"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/223502981",
+    "addr:city": "Vao küla",
+    "addr:country": "EE",
+    "addr:housename": "Tornlinnuse",
+    "addr:postcode": "46230",
+    "building": "yes",
+    "historic": "castle",
+    "maaamet:ETAK": "492815",
+    "man_made": "tower",
+    "name": "Vao tornlinnus",
+    "old_addr:street": "Oru",
+    "phone": "+372 326 1625",
+    "source": "Maa-amet 2023",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "wikidata": "Q3744122"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.193308,
+     59.100757
+    ]
+   },
+   "id": "way/223502981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244538453",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "2.5",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.600109,
+     58.36152
+    ]
+   },
+   "id": "way/244538453"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244545536",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "2.5",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.600037,
+     58.3612715
+    ]
+   },
+   "id": "way/244545536"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244577951",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "1",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596692,
+     58.362955
+    ]
+   },
+   "id": "way/244577951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244597209",
+    "height": "0.4",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.597826,
+     58.360698
+    ]
+   },
+   "id": "way/244597209"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260867822",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746409,
+     59.4417235
+    ]
+   },
+   "id": "way/260867822"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260867823",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7460005,
+     59.4415855
+    ]
+   },
+   "id": "way/260867823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260867824",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746082,
+     59.4415825
+    ]
+   },
+   "id": "way/260867824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260867825",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745999,
+     59.4415435
+    ]
+   },
+   "id": "way/260867825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260867984",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749558,
+     59.442559
+    ]
+   },
+   "id": "way/260867984"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260868107",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7408305,
+     59.435223
+    ]
+   },
+   "id": "way/260868107"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260868108",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7412585,
+     59.4348995
+    ]
+   },
+   "id": "way/260868108"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260868111",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.740735,
+     59.4354125
+    ]
+   },
+   "id": "way/260868111"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260869528",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741419,
+     59.4384955
+    ]
+   },
+   "id": "way/260869528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260902003",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7367675,
+     59.435976
+    ]
+   },
+   "id": "way/260902003"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260902035",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7367765,
+     59.435493
+    ]
+   },
+   "id": "way/260902035"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260902051",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7367995,
+     59.4352915
+    ]
+   },
+   "id": "way/260902051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/260902052",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.736859,
+     59.435145
+    ]
+   },
+   "id": "way/260902052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262082489",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741267,
+     59.4348375
+    ]
+   },
+   "id": "way/262082489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262082491",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7411915,
+     59.4347395
+    ]
+   },
+   "id": "way/262082491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262094462",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742246,
+     59.4392225
+    ]
+   },
+   "id": "way/262094462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262095071",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7424185,
+     59.4399405
+    ]
+   },
+   "id": "way/262095071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262095814",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.745458,
+     59.4412405
+    ]
+   },
+   "id": "way/262095814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262096204",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746716,
+     59.4419565
+    ]
+   },
+   "id": "way/262096204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097323",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7492245,
+     59.4415195
+    ]
+   },
+   "id": "way/262097323"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097324",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7492425,
+     59.4414755
+    ]
+   },
+   "id": "way/262097324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097715",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7490825,
+     59.439312
+    ]
+   },
+   "id": "way/262097715"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097718",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749067,
+     59.4393895
+    ]
+   },
+   "id": "way/262097718"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097818",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7496275,
+     59.438387
+    ]
+   },
+   "id": "way/262097818"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262097820",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749534,
+     59.4384135
+    ]
+   },
+   "id": "way/262097820"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262098197",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7496895,
+     59.437948
+    ]
+   },
+   "id": "way/262098197"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262098198",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749812,
+     59.4375165
+    ]
+   },
+   "id": "way/262098198"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262098199",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749809,
+     59.437429
+    ]
+   },
+   "id": "way/262098199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262098839",
+    "building": "yes",
+    "building:material": "stone",
+    "height": "17.5",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Hinke torn",
+    "name:be": "Вежа Хінке",
+    "name:de": "Hinkenturm",
+    "name:et": "Hinke torn",
+    "roof:height": "0.3",
+    "roof:material": "metal",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7493715,
+     59.435962
+    ]
+   },
+   "id": "way/262098839"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/262100996",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7422425,
+     59.4395625
+    ]
+   },
+   "id": "way/262100996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26875779",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "source": "http://www.muuseum.ee/et/muuseumid"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741265,
+     59.4346595
+    ]
+   },
+   "id": "way/26875779"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26888880",
+    "addr:city": "Tallinn",
+    "addr:country": "EE",
+    "addr:housenumber": "26a",
+    "addr:postcode": "10140",
+    "addr:street": "Viru",
+    "barrier": "city_wall",
+    "building": "yes",
+    "historic": "citywalls",
+    "maaamet:ETAK": "475541",
+    "man_made": "tower",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.750247,
+     59.43646
+    ]
+   },
+   "id": "way/26888880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26903583",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7498695,
+     59.4374735
+    ]
+   },
+   "id": "way/26903583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28193087",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.749127,
+     59.4393505
+    ]
+   },
+   "id": "way/28193087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28383512",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.740948,
+     59.4351495
+    ]
+   },
+   "id": "way/28383512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294816661",
+    "height": "0.2",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5959055,
+     58.361695
+    ]
+   },
+   "id": "way/294816661"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294816663",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.595781,
+     58.361232
+    ]
+   },
+   "id": "way/294816663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294816665",
+    "height": "0.4",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5964385,
+     58.3611455
+    ]
+   },
+   "id": "way/294816665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740897",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5978355,
+     58.3607025
+    ]
+   },
+   "id": "way/307740897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740898",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "1",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.596859,
+     58.363888
+    ]
+   },
+   "id": "way/307740898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740899",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.595868,
+     58.3613275
+    ]
+   },
+   "id": "way/307740899"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740900",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "0.2",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5980445,
+     58.364475
+    ]
+   },
+   "id": "way/307740900"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740901",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.59579,
+     58.3612405
+    ]
+   },
+   "id": "way/307740901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/307740902",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.2",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5959265,
+     58.361694
+    ]
+   },
+   "id": "way/307740902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362467100",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "3",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.601055,
+     58.3617785
+    ]
+   },
+   "id": "way/362467100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365508476",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1977225,
+     59.3753595
+    ]
+   },
+   "id": "way/365508476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365508477",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.197804,
+     59.375001
+    ]
+   },
+   "id": "way/365508477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365508479",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.201437,
+     59.374971
+    ]
+   },
+   "id": "way/365508479"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365508481",
+    "historic": "citywalls",
+    "name": "Fortuna bastion",
+    "name:en": "Fortuna Bastion",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198139,
+     59.374489
+    ]
+   },
+   "id": "way/365508481"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365521793",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2035185,
+     59.379925
+    ]
+   },
+   "id": "way/365521793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365521795",
+    "historic": "citywalls",
+    "name": "Victoria bastion",
+    "name:en": "Victoria Bastion",
+    "ruins": "yes",
+    "wikidata": "Q2614543"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.204135,
+     59.381239
+    ]
+   },
+   "id": "way/365521795"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/365656343",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1992495,
+     59.374658
+    ]
+   },
+   "id": "way/365656343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701249",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.59515,
+     58.359983
+    ]
+   },
+   "id": "way/388701249"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701251",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "0.5",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5972925,
+     58.359849
+    ]
+   },
+   "id": "way/388701251"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701252",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "5",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5967075,
+     58.3602285
+    ]
+   },
+   "id": "way/388701252"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701333",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5950615,
+     58.358548
+    ]
+   },
+   "id": "way/388701333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701334",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5964925,
+     58.359454
+    ]
+   },
+   "id": "way/388701334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388701335",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5953435,
+     58.3585995
+    ]
+   },
+   "id": "way/388701335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/408844882",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "0.4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5964385,
+     58.3611535
+    ]
+   },
+   "id": "way/408844882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/408845749",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "2.5",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5971845,
+     58.3644475
+    ]
+   },
+   "id": "way/408845749"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/408845752",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "height": "2",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5967785,
+     58.363168
+    ]
+   },
+   "id": "way/408845752"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/412920869",
+    "height": "2.5",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.597176,
+     58.364455
+    ]
+   },
+   "id": "way/412920869"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/42216628",
+    "historic": "citywalls",
+    "name": "Gloria bastion",
+    "name:en": "Gloria Bastion",
+    "ruins": "yes",
+    "wikidata": "Q25517725"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.196621,
+     59.382679
+    ]
+   },
+   "id": "way/42216628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/42945285",
+    "historic": "citywalls",
+    "name": "Honori bastion",
+    "name:en": "Honor Bastion",
+    "ruins": "yes",
+    "wikidata": "Q25517855"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2014635,
+     59.3830535
+    ]
+   },
+   "id": "way/42945285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/43874746",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "stone",
+    "start_date": "1455"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742078,
+     59.437234
+    ]
+   },
+   "id": "way/43874746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/43905246",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7391475,
+     59.437953
+    ]
+   },
+   "id": "way/43905246"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/43905252",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.737327,
+     59.434143
+    ]
+   },
+   "id": "way/43905252"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/458768863",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.742229,
+     59.434581
+    ]
+   },
+   "id": "way/458768863"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463455476",
+    "building": "gatehouse",
+    "height": "0",
+    "historic": "ruins",
+    "layer": "1",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.595333,
+     58.3597805
+    ]
+   },
+   "id": "way/463455476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/466072104",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "historic": "citywalls",
+    "name": "vana ordulinnusemüür"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.597059,
+     58.359494
+    ]
+   },
+   "id": "way/466072104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47009578",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7447995,
+     59.440884
+    ]
+   },
+   "id": "way/47009578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47009581",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7453725,
+     59.4412065
+    ]
+   },
+   "id": "way/47009581"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48422986",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7345245,
+     59.436094
+    ]
+   },
+   "id": "way/48422986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48422994",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7358945,
+     59.435249
+    ]
+   },
+   "id": "way/48422994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48683589",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2018905,
+     59.375158
+    ]
+   },
+   "id": "way/48683589"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/487023823",
+    "addr:city": "Porkuni küla",
+    "addr:country": "EE",
+    "addr:housenumber": "1/2",
+    "addr:postcode": "46001",
+    "addr:street": "Mäe",
+    "building": "yes",
+    "maaamet:ETAK": "6678755",
+    "man_made": "tower",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive",
+    "wikidata": "Q112263398"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.195686,
+     59.187584
+    ]
+   },
+   "id": "way/487023823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48719924",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741476,
+     59.4338765
+    ]
+   },
+   "id": "way/48719924"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493140345",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.740621,
+     59.4353115
+    ]
+   },
+   "id": "way/493140345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50034042",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741061,
+     59.4387275
+    ]
+   },
+   "id": "way/50034042"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50776052",
+    "addr:city": "Kuressaare",
+    "addr:country": "EE",
+    "addr:housenumber": "1/4",
+    "addr:place": "Lossihoov",
+    "addr:postcode": "93810",
+    "building": "yes",
+    "height": "24",
+    "maaamet:ETAK": "169833",
+    "man_made": "tower",
+    "name": "Suurtükitorn",
+    "old_addr:street": "Lossihoov",
+    "roof:shape": "cone",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4786705,
+     58.247985
+    ]
+   },
+   "id": "way/50776052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53752146",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7407155,
+     59.435702
+    ]
+   },
+   "id": "way/53752146"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/545372662",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.746487,
+     59.442979
+    ]
+   },
+   "id": "way/545372662"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/545372680",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.751276,
+     59.440763
+    ]
+   },
+   "id": "way/545372680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/596093616",
+    "addr:city": "Paide",
+    "addr:country": "EE",
+    "addr:housenumber": "11/1",
+    "addr:postcode": "72713",
+    "addr:street": "Veski",
+    "building": "yes",
+    "height": "41",
+    "historic": "yes",
+    "maaamet:ETAK": "740159",
+    "man_made": "tower",
+    "name": "Pikk Hermann",
+    "source": "ETAK 2018",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.5721565,
+     58.889391
+    ]
+   },
+   "id": "way/596093616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/62132535",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.744105,
+     59.440705
+    ]
+   },
+   "id": "way/62132535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/62132548",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7424185,
+     59.437697
+    ]
+   },
+   "id": "way/62132548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/624211177",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "1",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6001115,
+     58.361519
+    ]
+   },
+   "id": "way/624211177"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/624211178",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "3",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.601062,
+     58.361774
+    ]
+   },
+   "id": "way/624211178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/624211179",
+    "barrier": "city_wall",
+    "city_wall:colour": "gray",
+    "fortification_type": "hill_fort",
+    "height": "2",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.60004,
+     58.3612685
+    ]
+   },
+   "id": "way/624211179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/64320353",
+    "historic": "citywalls",
+    "name": "Triumphi bastion",
+    "name:en": "Triumph Bastion",
+    "ruins": "yes",
+    "wikidata": "Q25517807"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1957705,
+     59.3769805
+    ]
+   },
+   "id": "way/64320353"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/64320371",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2028715,
+     59.3777695
+    ]
+   },
+   "id": "way/64320371"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/65123735",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.479409,
+     58.2468865
+    ]
+   },
+   "id": "way/65123735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/681914822",
+    "addr:city": "Viljandi",
+    "addr:country": "EE",
+    "addr:housenumber": "5c",
+    "addr:postcode": "71020",
+    "addr:street": "Johan Laidoneri plats",
+    "building": "yes",
+    "height": "0",
+    "historic": "tower",
+    "maaamet:ETAK": "8172141",
+    "man_made": "water_tower",
+    "name": "Viljandi vana veetorn",
+    "name:de": "Alter Wasserturm von Viljandi",
+    "name:en": "Viljandi Old Water Tower",
+    "name:fi": "Viljandin vanha vesitorni",
+    "name:lv": "Viljandi vecais ūdenstornis",
+    "name:ru": "Старая водонапорная башня Вильянди",
+    "name:sv": "Gamla vattentornet I Viljsndi",
+    "phone": "+372 433 3992",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tourism": "attraction",
+    "website": "https://www.sakalakeskus.ee/asukoht/viljandi-vana-veetorn/",
+    "wikipedia": "et:Viljandi vana veetorn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6007925,
+     58.362768
+    ]
+   },
+   "id": "way/681914822"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454057",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4785625,
+     58.246191
+    ]
+   },
+   "id": "way/68454057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454058",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.4772665,
+     58.2469565
+    ]
+   },
+   "id": "way/68454058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454059",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.479629,
+     58.246953
+    ]
+   },
+   "id": "way/68454059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454060",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.480245,
+     58.246877
+    ]
+   },
+   "id": "way/68454060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454061",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.478571,
+     58.247702
+    ]
+   },
+   "id": "way/68454061"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454062",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.47793,
+     58.246804
+    ]
+   },
+   "id": "way/68454062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454063",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.481555,
+     58.2468605
+    ]
+   },
+   "id": "way/68454063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/68454064",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.481371,
+     58.2473345
+    ]
+   },
+   "id": "way/68454064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71508257",
+    "addr:city": "Pärnu",
+    "addr:country": "EE",
+    "addr:housenumber": "11",
+    "addr:postcode": "80011",
+    "addr:street": "Hommiku",
+    "building": "yes",
+    "height": "14",
+    "historic": "yes",
+    "maaamet:ETAK": "92340",
+    "man_made": "tower",
+    "name": "Punane torn",
+    "name:ru": "Красная башня",
+    "source": "Maa-amet WMS 2010",
+    "source:addr": "Maa- ja Ruumiamet 2025",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "wikidata": "Q42381978",
+    "wikipedia": "et:Punane torn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.50279,
+     58.3850425
+    ]
+   },
+   "id": "way/71508257"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733542088",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.197801,
+     59.3753825
+    ]
+   },
+   "id": "way/733542088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559579",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1982275,
+     59.3755855
+    ]
+   },
+   "id": "way/733559579"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559580",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198314,
+     59.375556
+    ]
+   },
+   "id": "way/733559580"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559581",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1983445,
+     59.3755005
+    ]
+   },
+   "id": "way/733559581"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559582",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198284,
+     59.3754565
+    ]
+   },
+   "id": "way/733559582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559583",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1981855,
+     59.3754445
+    ]
+   },
+   "id": "way/733559583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559584",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1980925,
+     59.375472
+    ]
+   },
+   "id": "way/733559584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559585",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198066,
+     59.3755265
+    ]
+   },
+   "id": "way/733559585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559587",
+    "barrier": "city_wall",
+    "height": "0.5",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198121,
+     59.3755715
+    ]
+   },
+   "id": "way/733559587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559596",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1986755,
+     59.3745305
+    ]
+   },
+   "id": "way/733559596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733559597",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1986805,
+     59.3745625
+    ]
+   },
+   "id": "way/733559597"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/74031686",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741089,
+     59.43502
+    ]
+   },
+   "id": "way/74031686"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/769719690",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.2010885,
+     59.375073
+    ]
+   },
+   "id": "way/769719690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/769719691",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.1989675,
+     59.3745745
+    ]
+   },
+   "id": "way/769719691"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/769719692",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.198602,
+     59.3744665
+    ]
+   },
+   "id": "way/769719692"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859384",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.037254,
+     58.576235
+    ]
+   },
+   "id": "way/788859384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859385",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0370075,
+     58.576097
+    ]
+   },
+   "id": "way/788859385"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859386",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0365045,
+     58.575887
+    ]
+   },
+   "id": "way/788859386"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859387",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0367005,
+     58.575489
+    ]
+   },
+   "id": "way/788859387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859388",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0375595,
+     58.5754745
+    ]
+   },
+   "id": "way/788859388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/788859389",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.0376645,
+     58.575878
+    ]
+   },
+   "id": "way/788859389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/8101077",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.741903,
+     59.4376075
+    ]
+   },
+   "id": "way/8101077"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836439021",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.748913,
+     59.4426485
+    ]
+   },
+   "id": "way/836439021"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836836176",
+    "alt_name": "Rahu bastion",
+    "historic": "citywalls",
+    "name": "Pax bastion",
+    "name:en": "Pax Bastion",
+    "ruins": "yes",
+    "wikidata": "Q25517863"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.203779,
+     59.3789135
+    ]
+   },
+   "id": "way/836836176"
+  }
+ ]
+}

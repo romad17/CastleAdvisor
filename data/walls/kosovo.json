@@ -1,0 +1,8 @@
+[
+{"id":"way/1431582176","lat":42.2005,"lon":20.76341,"type":"wall","cat":"unknown"},
+{"id":"way/399752387","lat":42.54434,"lon":20.27398,"type":"wall","cat":"unknown"},
+{"id":"node/7993568685","lat":42.37106,"lon":20.71628,"name":"Kulla e Fshatit","others":["The castle of the village"],"type":"tower","cat":"unknown"},
+{"id":"way/451368635","lat":42.66109,"lon":20.26935,"type":"gate","cat":"unknown"},
+{"id":"way/728863986","lat":42.61418,"lon":21.41687,"type":"tower","cat":"unknown"},
+{"id":"way/905044153","lat":42.21046,"lon":20.73545,"type":"tower","cat":"unknown"}
+]

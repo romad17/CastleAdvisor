@@ -1,0 +1,6548 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:10:56Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11026544037",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.379552,
+     51.908586
+    ]
+   },
+   "id": "node/11026544037"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11726953347",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.374513,
+     51.543619
+    ]
+   },
+   "id": "node/11726953347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11741671771",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.277848,
+     53.373596
+    ]
+   },
+   "id": "node/11741671771"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11741671773",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.270943,
+     53.371392
+    ]
+   },
+   "id": "node/11741671773"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12031619919",
+    "barrier": "entrance",
+    "entrance": "archway",
+    "historic": "city_gate",
+    "name": "Arch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.055303,
+     52.990156
+    ]
+   },
+   "id": "node/12031619919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12070499850",
+    "historic": "city_gate",
+    "name": "East Gate",
+    "name:ga": "An Geata Thoir"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.584901,
+     51.888598
+    ]
+   },
+   "id": "node/12070499850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12792031501",
+    "historic": "city_gate",
+    "name": "Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.396646,
+     51.881662
+    ]
+   },
+   "id": "node/12792031501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12996039792",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.286615,
+     53.534506
+    ]
+   },
+   "id": "node/12996039792"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12996039793",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.286618,
+     53.534137
+    ]
+   },
+   "id": "node/12996039793"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12996092002",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.286619,
+     53.533839
+    ]
+   },
+   "id": "node/12996092002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12996092010",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.286614,
+     53.534009
+    ]
+   },
+   "id": "node/12996092010"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12996092013",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.286614,
+     53.534557
+    ]
+   },
+   "id": "node/12996092013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1316523123",
+    "man_made": "tower",
+    "name": "Oliver's Folly",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.484254,
+     52.331373
+    ]
+   },
+   "id": "node/1316523123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13966646006",
+    "alt_name": "Spiddle Gate",
+    "historic": "city_gate",
+    "name": "Spitle Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.747484,
+     53.294681
+    ]
+   },
+   "id": "node/13966646006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13966646135",
+    "alt_name": "Swan Gate",
+    "historic": "city_gate",
+    "name": "Loro Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.752059,
+     53.295817
+    ]
+   },
+   "id": "node/13966646135"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13966646196",
+    "alt_name": "The Arch",
+    "historic": "city_gate",
+    "name": "North Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.746114,
+     53.30027
+    ]
+   },
+   "id": "node/13966646196"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14089654360",
+    "historic": "city_gate",
+    "name": "North Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.940756,
+     53.4251
+    ]
+   },
+   "id": "node/14089654360"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14127028179",
+    "historic": "city_gate",
+    "name": "Bridge Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.538082,
+     53.8537
+    ]
+   },
+   "id": "node/14127028179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14127188461",
+    "historic": "city_gate",
+    "name": "Carlow Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.840391,
+     52.910886
+    ]
+   },
+   "id": "node/14127188461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1889049894",
+    "alt_name": "Laragh Gate",
+    "historic": "city_gate",
+    "name": "Britten Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.743482,
+     53.298614
+    ]
+   },
+   "id": "node/1889049894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2617930555",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Harristown Round Tower",
+    "note": "according to HEV, it doesn't survive and might have been a chimney stack",
+    "tower:construction": "freestanding",
+    "tower:type": "round_tower",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.749132,
+     52.252418
+    ]
+   },
+   "id": "node/2617930555"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3136024294",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.998215,
+     53.543686
+    ]
+   },
+   "id": "node/3136024294"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3559946600",
+    "alt_name:en": "Gunners Tower",
+    "alt_name:en_1": "Wardrobe Tower",
+    "alt_name:en_2": "Black Tower",
+    "alt_name:ga": "Túr na nGunnadóirí",
+    "alt_name:ga_1": "Túr Vardrúis",
+    "alt_name:ga_2": "Túr Dubh",
+    "building:material": "stone",
+    "man_made": "tower",
+    "name": "The Record Tower",
+    "name:en": "The Record Tower",
+    "name:ga": "Túr na dTaifead",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "year_built": "1226"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.266605,
+     53.343051
+    ]
+   },
+   "id": "node/3559946600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3559946606",
+    "man_made": "tower",
+    "name": "Bermingham Tower",
+    "name:en": "Bermingham Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "year_built": "1777"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.268042,
+     53.342689
+    ]
+   },
+   "id": "node/3559946606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3559946607",
+    "alt_name:en": "Middle Tower",
+    "alt_name:ga": "Túr Láir",
+    "man_made": "tower",
+    "name": "The Octagonal Tower",
+    "name:en": "Octagonal Tower",
+    "name:ga": "An Túr Ochtagánach",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "year_built": "1753"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.267228,
+     53.342797
+    ]
+   },
+   "id": "node/3559946607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4242593689",
+    "historic": "city_gate",
+    "name": "Nicholas Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.74863,
+     53.299527
+    ]
+   },
+   "id": "node/4242593689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/451706670",
+    "bicycle": "yes",
+    "foot": "yes",
+    "historic": "city_gate",
+    "horse": "no",
+    "motorcar": "no",
+    "motorcycle": "no",
+    "name": "White Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.594979,
+     53.379625
+    ]
+   },
+   "id": "node/451706670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5351547451",
+    "castle_type": "tower",
+    "historic": "tower",
+    "historic:civilization": "medieval",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:material": "stone",
+    "tower:type": "watchtower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.103377,
+     51.871369
+    ]
+   },
+   "id": "node/5351547451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5536977461",
+    "historic": "city_gate",
+    "name": "Maudlin Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.939779,
+     52.39742
+    ]
+   },
+   "id": "node/5536977461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6040474125",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.51472,
+     51.982695
+    ]
+   },
+   "id": "node/6040474125"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/635060745",
+    "barrier": "gate",
+    "bicycle": "yes",
+    "building:year_built": "c. 1240",
+    "entrance": "gate",
+    "foot": "yes",
+    "historic": "city_gate",
+    "name": "Saint Audoen's Gate",
+    "name:it": "Porta di Sant'Audoeno",
+    "tourism": "attraction",
+    "wikidata": "Q91453292",
+    "wikimedia_commons": "Category:St Audoen's Gate",
+    "wikipedia": "ga:Geata San Audoen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.274023,
+     53.343954
+    ]
+   },
+   "id": "node/635060745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8315554798",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.277826,
+     53.37357
+    ]
+   },
+   "id": "node/8315554798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8540972758",
+    "historic": "city_gate",
+    "name": "Dublin Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.937001,
+     53.423259
+    ]
+   },
+   "id": "node/8540972758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8688938196",
+    "archaeological_site": "building",
+    "historic": "tower",
+    "name": "Round Tower (site of)",
+    "ref:IE:smr": "LA032-020003-",
+    "source": "British war office map",
+    "tower:type": "round_tower",
+    "wikidata": "Q141453661"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.001612,
+     52.847247
+    ]
+   },
+   "id": "node/8688938196"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9578120539",
+    "barrier": "gate",
+    "historic": "city_gate",
+    "maxheight": "3.1",
+    "name": "North Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.69648,
+     52.467078
+    ]
+   },
+   "id": "node/9578120539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9787113568",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.430368,
+     52.843354
+    ]
+   },
+   "id": "node/9787113568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16056418",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.3740285,
+     51.9093435
+    ]
+   },
+   "id": "relation/16056418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/6703662",
+    "building": "castle",
+    "heritage": "yes",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Ballyloughan Castle",
+    "ref:IE:nm": "351",
+    "ref:IE:smr": "CW019-018",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "type": "multipolygon",
+    "wikidata": "Q15107343",
+    "wikipedia": "en:Ballyloughan Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.898253,
+     52.672934
+    ]
+   },
+   "id": "relation/6703662"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1004202144",
+    "alt_name": "Turmartin Round Tower;Turmartin",
+    "building": "ruins",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Martin's Tower",
+    "ref:IE:nm": "43.11",
+    "tourism": "attraction",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.6389405,
+     53.091487
+    ]
+   },
+   "id": "way/1004202144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/100710924",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Killinaboy Round Tower",
+    "note": "Round tower stump.",
+    "ref:IE:smr": "CL017-020003-",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "round_tower",
+    "wheelchair": "no",
+    "wikidata": "Q141881102"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.085541,
+     52.970462
+    ]
+   },
+   "id": "way/100710924"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1007304677",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5776655,
+     52.400508
+    ]
+   },
+   "id": "way/1007304677"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1014184878",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "dry_stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.465536,
+     52.3407845
+    ]
+   },
+   "id": "way/1014184878"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1014184879",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.464398,
+     52.3398265
+    ]
+   },
+   "id": "way/1014184879"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1014944050",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.463907,
+     52.3390595
+    ]
+   },
+   "id": "way/1014944050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015137387",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.465337,
+     52.340644
+    ]
+   },
+   "id": "way/1015137387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015141754",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4652655,
+     52.340577
+    ]
+   },
+   "id": "way/1015141754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015141755",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.466208,
+     52.3415225
+    ]
+   },
+   "id": "way/1015141755"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015838555",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6569505,
+     52.4392015
+    ]
+   },
+   "id": "way/1015838555"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015958697",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.466353,
+     52.3415445
+    ]
+   },
+   "id": "way/1015958697"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015958702",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.465883,
+     52.341046
+    ]
+   },
+   "id": "way/1015958702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015958705",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.46381,
+     52.3389455
+    ]
+   },
+   "id": "way/1015958705"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015958708",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Eoin's Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4638925,
+     52.339064
+    ]
+   },
+   "id": "way/1015958708"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1016654954",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.660277,
+     52.492472
+    ]
+   },
+   "id": "way/1016654954"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1016654956",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.660472,
+     52.493084
+    ]
+   },
+   "id": "way/1016654956"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1016654957",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6616295,
+     52.4930985
+    ]
+   },
+   "id": "way/1016654957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1017988175",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5841965,
+     52.6550575
+    ]
+   },
+   "id": "way/1017988175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1017988176",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5846505,
+     52.6548005
+    ]
+   },
+   "id": "way/1017988176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1024505080",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.622621,
+     52.384591
+    ]
+   },
+   "id": "way/1024505080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1030991239",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.812952,
+     53.032186
+    ]
+   },
+   "id": "way/1030991239"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032545479",
+    "building": "ruins",
+    "castle_type": "towerhouse",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:nm",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Drishane Castle",
+    "ref:IE:nm": "296",
+    "ref:IE:smr": "CO039-078001",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q30042121",
+    "wikimedia_commons": "Category:Drishane Castle",
+    "wikipedia": "en:Drishane Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.047528,
+     52.077052
+    ]
+   },
+   "id": "way/1032545479"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1036677438",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9258545,
+     52.3283655
+    ]
+   },
+   "id": "way/1036677438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1040250129",
+    "building": "ruins",
+    "historic": "tower",
+    "tower:type": "watchtower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.696435,
+     52.4671155
+    ]
+   },
+   "id": "way/1040250129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/104682315",
+    "building": "yes",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "museum": "technology",
+    "name": "Howth Martello Tower",
+    "ref:IE:niah": "11359033",
+    "ref:IE:smr": "DU016-002002-",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q19868383",
+    "wikimedia_commons": "Category:Martello tower, Howth",
+    "wikipedia": "en:Ye Olde Hurdy Gurdy Museum of Vintage Radio"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.0637625,
+     53.3876065
+    ]
+   },
+   "id": "way/104682315"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/104924502",
+    "building": "tower",
+    "ele": "206",
+    "height": "20",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Aylmer’s Folly",
+    "note": "Built by Alymer family during the Famine to provide labour. Names of the workers are carved into the steps of the tower.",
+    "tower:construction": "freestanding",
+    "tower:material": "stone",
+    "tower:type": "folly",
+    "year_built": "1859"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.864129,
+     53.2293715
+    ]
+   },
+   "id": "way/104924502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1059673963",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7713535,
+     52.954447
+    ]
+   },
+   "id": "way/1059673963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1066945609",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.976917,
+     52.6985885
+    ]
+   },
+   "id": "way/1066945609"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1126080968",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.46319,
+     52.3382975
+    ]
+   },
+   "id": "way/1126080968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1137872825",
+    "building": "ruins",
+    "historic": "tower",
+    "man_made": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.300514,
+     53.598317
+    ]
+   },
+   "id": "way/1137872825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1138458131",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.744005,
+     53.299914
+    ]
+   },
+   "id": "way/1138458131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1138458135",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.744128,
+     53.2997875
+    ]
+   },
+   "id": "way/1138458135"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1138464807",
+    "building": "ruins",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:type": "watchtower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.2752675,
+     53.418474
+    ]
+   },
+   "id": "way/1138464807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1139728308",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1374765,
+     52.52514
+    ]
+   },
+   "id": "way/1139728308"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1139728310",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1371185,
+     52.5254275
+    ]
+   },
+   "id": "way/1139728310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1145363606",
+    "alt_name": "Black Friars' Gate",
+    "drawbar_slot": "blocked",
+    "height": "6",
+    "heritage": "2",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "min_height": "2.5",
+    "name": "Freren Gate",
+    "old_ref:IE:nm:po": "1/1997",
+    "old_ref:IE:smr": "KK019-026002",
+    "ref:IE:nm": "unknown",
+    "wikidata": "Q116780325",
+    "wikimedia_commons": "Category:Freren Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.256214,
+     52.6545025
+    ]
+   },
+   "id": "way/1145363606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1145363607",
+    "barrier": "city_wall",
+    "height": "6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.256199,
+     52.6544855
+    ]
+   },
+   "id": "way/1145363607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1148657322",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.161186,
+     52.280464
+    ]
+   },
+   "id": "way/1148657322"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1148657323",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1601735,
+     52.280728
+    ]
+   },
+   "id": "way/1148657323"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1151975547",
+    "building": "ruins",
+    "man_made": "tower",
+    "name": "Ballyhire Castle",
+    "source": "https://excavations.ie/report/1997/Wexford/0003152/",
+    "tower:construction": "concrete",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3301165,
+     52.235253
+    ]
+   },
+   "id": "way/1151975547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1161105728",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.2846285,
+     53.533812
+    ]
+   },
+   "id": "way/1161105728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1161129977",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4638925,
+     52.339064
+    ]
+   },
+   "id": "way/1161129977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1167328450",
+    "building": "yes",
+    "building:levels": "3",
+    "building:material": "stone",
+    "height": "12",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4899605,
+     51.894031
+    ]
+   },
+   "id": "way/1167328450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1180194084",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7745365,
+     53.9142405
+    ]
+   },
+   "id": "way/1180194084"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1180194085",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7747865,
+     53.914114
+    ]
+   },
+   "id": "way/1180194085"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1183523871",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7234775,
+     53.474508
+    ]
+   },
+   "id": "way/1183523871"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193570028",
+    "description": "City wall location indicated by flat metal pieces between the paving stones",
+    "height": "0",
+    "historic": "citywalls",
+    "was:barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2559195,
+     52.6528555
+    ]
+   },
+   "id": "way/1193570028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193570639",
+    "description": "City wall location indicated by different paving like on Ormonde Road.",
+    "height": "0.02",
+    "historic": "citywalls",
+    "was:barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2560015,
+     52.6530085
+    ]
+   },
+   "id": "way/1193570639"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193570640",
+    "description": "City wall location indicated by different paving like on Ormonde Road.",
+    "height": "0.02",
+    "historic": "citywalls",
+    "was:barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.255836,
+     52.6526985
+    ]
+   },
+   "id": "way/1193570640"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203064481",
+    "historic": "tower",
+    "name": "Barrington's Folly",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4256315,
+     51.8985545
+    ]
+   },
+   "id": "way/1203064481"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203912437",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7885255,
+     53.5539705
+    ]
+   },
+   "id": "way/1203912437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1205091201",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5846145,
+     51.8885995
+    ]
+   },
+   "id": "way/1205091201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208771455",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6565965,
+     52.4393005
+    ]
+   },
+   "id": "way/1208771455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1211386937",
+    "building:colour": "grey",
+    "building:material": "pebbledash",
+    "building:part": "tower",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "ref:IE:smr": "DU012-035----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello Tower, Malahide",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1356335,
+     53.447722
+    ]
+   },
+   "id": "way/1211386937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1211949114",
+    "building": "ruins",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "man_made": "tower",
+    "ref:IE:smr": "ME036-017----",
+    "ruins": "yes",
+    "source": "British War office map",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.820977,
+     53.5523435
+    ]
+   },
+   "id": "way/1211949114"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1212088963",
+    "building": "ruins",
+    "historic": "tower",
+    "man_made": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.979533,
+     53.4902895
+    ]
+   },
+   "id": "way/1212088963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1214389096",
+    "barrier": "city_wall",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2524665,
+     52.6481085
+    ]
+   },
+   "id": "way/1214389096"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1214389098",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2527745,
+     52.648065
+    ]
+   },
+   "id": "way/1214389098"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220522094",
+    "building": "ruins",
+    "historic": "city_gate",
+    "mapillary": "1016139056078983",
+    "name": "Myles Tower",
+    "name:en": "Myles Tower",
+    "name:ga": "Túr Myles",
+    "note": "approximate geometry, because it is obscured by trees on satellite",
+    "wikidata": "Q137755480"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2535695,
+     52.649157
+    ]
+   },
+   "id": "way/1220522094"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1223053085",
+    "area": "yes",
+    "barrier": "city_wall",
+    "material": "soil"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5501125,
+     52.926948
+    ]
+   },
+   "id": "way/1223053085"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1232221731",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Bob's Castle",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1146935,
+     53.4952145
+    ]
+   },
+   "id": "way/1232221731"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/123322854",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "ref:IE:niah": "11359042",
+    "ref:IE:smr": "DU015-016----",
+    "start_date": "c.1805",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q55049742",
+    "wikimedia_commons": "Category:Martello tower, Ireland's Eye"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.0695945,
+     53.408246
+    ]
+   },
+   "id": "way/123322854"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1283707907",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5851315,
+     51.88852
+    ]
+   },
+   "id": "way/1283707907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1283707908",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5849055,
+     51.8886105
+    ]
+   },
+   "id": "way/1283707908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1306801194",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1407765,
+     52.525066
+    ]
+   },
+   "id": "way/1306801194"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1309908370",
+    "barrier": "city_wall",
+    "source": "unpublished report by Shanarc Archaeology Kilkenny;Heritage Week 2024"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.250058,
+     52.649178
+    ]
+   },
+   "id": "way/1309908370"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1376893366",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0651435,
+     52.4874985
+    ]
+   },
+   "id": "way/1376893366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1377077713",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.0655515,
+     52.4893625
+    ]
+   },
+   "id": "way/1377077713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1409815617",
+    "building:part": "tower",
+    "height": "15",
+    "man_made": "tower",
+    "name": "Bermingham Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "year_built": "1777"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2680395,
+     53.3427005
+    ]
+   },
+   "id": "way/1409815617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413393274",
+    "barrier": "city_wall",
+    "note": "I believe these to be tagged correctly but if not they should be tagged as barrier=wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4780195,
+     51.8945395
+    ]
+   },
+   "id": "way/1413393274"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1417650468",
+    "building": "tower",
+    "man_made": "tower",
+    "ruins": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7181605,
+     51.865072
+    ]
+   },
+   "id": "way/1417650468"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1420754660",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3562055,
+     53.717149
+    ]
+   },
+   "id": "way/1420754660"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1420754661",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.347099,
+     53.7156225
+    ]
+   },
+   "id": "way/1420754661"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1420754662",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3470015,
+     53.7154055
+    ]
+   },
+   "id": "way/1420754662"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1420754663",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.347563,
+     53.710042
+    ]
+   },
+   "id": "way/1420754663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1430305357",
+    "building": "yes",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.599547,
+     51.879028
+    ]
+   },
+   "id": "way/1430305357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433467988",
+    "abandoned": "no",
+    "addr:city": "Cork",
+    "addr:street": "Red Abbey Square",
+    "building": "yes",
+    "building:levels": "3",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Red Abbey Tower",
+    "ruins": "yes",
+    "tower:type": "bell_tower",
+    "wikidata": "Q2135883",
+    "wikimedia_commons": "Category:Red Abbey (Cork)",
+    "wikipedia": "en:Red Abbey, Cork"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.472358,
+     51.8940665
+    ]
+   },
+   "id": "way/1433467988"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1450783171",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4753795,
+     51.8973715
+    ]
+   },
+   "id": "way/1450783171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148284045",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8906985,
+     52.5202055
+    ]
+   },
+   "id": "way/148284045"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148473642",
+    "barrier": "city_wall",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8529005,
+     51.9547075
+    ]
+   },
+   "id": "way/148473642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1486917833",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3516845,
+     53.7121035
+    ]
+   },
+   "id": "way/1486917833"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/149068488",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Richmond Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q7331015",
+    "wikimedia_commons": "Category:Richmond Tower, Kilmainham",
+    "wikipedia": "en:Richmond Tower (Kilmainham)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3076345,
+     53.342061
+    ]
+   },
+   "id": "way/149068488"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501400472",
+    "historic": "citywalls",
+    "name": "Historic City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.621974,
+     52.6695675
+    ]
+   },
+   "id": "way/1501400472"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1501402731",
+    "historic": "citywalls",
+    "name": "City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6173835,
+     52.6630375
+    ]
+   },
+   "id": "way/1501402731"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/150786753",
+    "barrier": "city_wall",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.852843,
+     51.954631
+    ]
+   },
+   "id": "way/150786753"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285260",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone",
+    "name": "North Bastion"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0516785,
+     53.274777
+    ]
+   },
+   "id": "way/1532285260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285284",
+    "barrier": "city_wall",
+    "height": "8.5",
+    "historic": "citywalls",
+    "material": "limestone",
+    "name": "Middle Bastion",
+    "start_date": "1646"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.050495,
+     53.2740675
+    ]
+   },
+   "id": "way/1532285284"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285285",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0551075,
+     53.2730405
+    ]
+   },
+   "id": "way/1532285285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285286",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.054106,
+     53.2737385
+    ]
+   },
+   "id": "way/1532285286"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285287",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0536945,
+     53.2699695
+    ]
+   },
+   "id": "way/1532285287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285288",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.05392,
+     53.2697965
+    ]
+   },
+   "id": "way/1532285288"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285289",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0527385,
+     53.2707355
+    ]
+   },
+   "id": "way/1532285289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285290",
+    "building": "yes",
+    "building:material": "limestone",
+    "historic": "tower",
+    "name": "Penrice's Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0505535,
+     53.2735105
+    ]
+   },
+   "id": "way/1532285290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285291",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0502685,
+     53.2732405
+    ]
+   },
+   "id": "way/1532285291"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532285292",
+    "building": "yes",
+    "building:material": "limestone",
+    "historic": "tower",
+    "name": "New Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0499815,
+     53.2730245
+    ]
+   },
+   "id": "way/1532285292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532304776",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.746115,
+     53.30027
+    ]
+   },
+   "id": "way/1532304776"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532304779",
+    "alt_name": "The Arch",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "North Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.746115,
+     53.30027
+    ]
+   },
+   "id": "way/1532304779"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498605",
+    "building": "yes",
+    "historic": "tower",
+    "name": "North-West Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.749802,
+     53.298815
+    ]
+   },
+   "id": "way/1532498605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498606",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7501255,
+     53.29844
+    ]
+   },
+   "id": "way/1532498606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498607",
+    "building": "yes",
+    "historic": "tower",
+    "name": "West Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7506125,
+     53.298037
+    ]
+   },
+   "id": "way/1532498607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498613",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.752518,
+     53.296249
+    ]
+   },
+   "id": "way/1532498613"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498614",
+    "building": "yes",
+    "historic": "tower",
+    "name": "South-West Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.752723,
+     53.2962665
+    ]
+   },
+   "id": "way/1532498614"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498616",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7503435,
+     53.2953255
+    ]
+   },
+   "id": "way/1532498616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498618",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7468975,
+     53.29478
+    ]
+   },
+   "id": "way/1532498618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498619",
+    "building": "yes",
+    "historic": "tower",
+    "name": "South Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.749806,
+     53.295157
+    ]
+   },
+   "id": "way/1532498619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498620",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.74478,
+     53.296729
+    ]
+   },
+   "id": "way/1532498620"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498621",
+    "building": "yes",
+    "historic": "tower",
+    "name": "South-East Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.743315,
+     53.2958605
+    ]
+   },
+   "id": "way/1532498621"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532498622",
+    "building": "yes",
+    "historic": "tower",
+    "name": "North-West Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.747948,
+     53.3003145
+    ]
+   },
+   "id": "way/1532498622"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1545048393",
+    "building": "yes",
+    "building:levels": "2",
+    "man_made": "tower",
+    "material": "concrete",
+    "roof:colour": "grey",
+    "roof:shape": "flat",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "year_of_construction": "C20"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.315652,
+     53.3488265
+    ]
+   },
+   "id": "way/1545048393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548995603",
+    "man_made": "tower",
+    "name": "SE Turret",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9422415,
+     53.423077
+    ]
+   },
+   "id": "way/1548995603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548995604",
+    "man_made": "tower",
+    "name": "NE Turret",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9424995,
+     53.423371
+    ]
+   },
+   "id": "way/1548995604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548995605",
+    "man_made": "tower",
+    "name": "NW Turret",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.943047,
+     53.4233105
+    ]
+   },
+   "id": "way/1548995605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077533",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9396825,
+     53.4253255
+    ]
+   },
+   "id": "way/1549077533"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077534",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9388725,
+     53.4251855
+    ]
+   },
+   "id": "way/1549077534"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077536",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.93798,
+     53.424716
+    ]
+   },
+   "id": "way/1549077536"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077540",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9372525,
+     53.4239625
+    ]
+   },
+   "id": "way/1549077540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077541",
+    "barrier": "city_wall",
+    "historic": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.937471,
+     53.423601
+    ]
+   },
+   "id": "way/1549077541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1549077544",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.937117,
+     53.4234105
+    ]
+   },
+   "id": "way/1549077544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552693343",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.541744,
+     53.857606
+    ]
+   },
+   "id": "way/1552693343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697332",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.840025,
+     52.9105025
+    ]
+   },
+   "id": "way/1552697332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697333",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.837394,
+     52.908869
+    ]
+   },
+   "id": "way/1552697333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697334",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.835746,
+     52.90931
+    ]
+   },
+   "id": "way/1552697334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697335",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.835791,
+     52.912283
+    ]
+   },
+   "id": "way/1552697335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697336",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8377505,
+     52.913683
+    ]
+   },
+   "id": "way/1552697336"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697337",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8385835,
+     52.913321
+    ]
+   },
+   "id": "way/1552697337"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697338",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8388585,
+     52.912865
+    ]
+   },
+   "id": "way/1552697338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697339",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.839813,
+     52.9118475
+    ]
+   },
+   "id": "way/1552697339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697342",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8346455,
+     52.9106465
+    ]
+   },
+   "id": "way/1552697342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1552697346",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8374555,
+     52.91127
+    ]
+   },
+   "id": "way/1552697346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1553226524",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.272897,
+     53.3686715
+    ]
+   },
+   "id": "way/1553226524"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1553226527",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2740375,
+     53.368413
+    ]
+   },
+   "id": "way/1553226527"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1553226528",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.279705,
+     53.3706825
+    ]
+   },
+   "id": "way/1553226528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1553252448",
+    "building": "tower",
+    "building:colour": "grey",
+    "building:levels": "2",
+    "man_made": "tower",
+    "ref:IE:niah": "20910005",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.252083,
+     51.79347
+    ]
+   },
+   "id": "way/1553252448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1558331833",
+    "building": "tower",
+    "building:colour": "grey",
+    "building:material": "stone",
+    "man_made": "tower",
+    "mapillary": "860919621437029",
+    "ref:IE:niah": "no",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.565811,
+     53.197247
+    ]
+   },
+   "id": "way/1558331833"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1567578416",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Round Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2218545,
+     53.800711
+    ]
+   },
+   "id": "way/1567578416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1568008292",
+    "building": "ruins",
+    "historic": "ruins",
+    "historic:civilization": "middle-ages",
+    "name": "Dundanion Castle",
+    "ruins": "tower",
+    "start_date": "~1560",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4202015,
+     51.8975235
+    ]
+   },
+   "id": "way/1568008292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1574802873",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.6973045,
+     52.5839645
+    ]
+   },
+   "id": "way/1574802873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/158890663",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.06521,
+     52.4893445
+    ]
+   },
+   "id": "way/158890663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1596020906",
+    "building": "ruins",
+    "man_made": "tower",
+    "name": "Walter de Lacy’s Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.88138,
+     53.727003
+    ]
+   },
+   "id": "way/1596020906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172815212",
+    "building": "yes",
+    "historic": "tower",
+    "name": "Talbot's Tower",
+    "name:etymology": "Major Talbot",
+    "name:ga": "Túr na Talbóidigh",
+    "source": "Bing",
+    "tower:type": "watchtower",
+    "wikidata": "Q124537812"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.25268,
+     52.648007
+    ]
+   },
+   "id": "way/172815212"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177052243",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6340485,
+     54.338099
+    ]
+   },
+   "id": "way/177052243"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177629159",
+    "building": "tower",
+    "building:colour": "grey",
+    "heritage": "2",
+    "heritage:operator": "IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Garinish Island Martello Tower",
+    "ref:IE:niah": "20910421",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "website": "https://castles.nl/garinish-island-martello",
+    "wikidata": "Q55045835",
+    "wikimedia_commons": "Category:Martello Tower, Garnish Island"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.5420575,
+     51.7361715
+    ]
+   },
+   "id": "way/177629159"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/185015833",
+    "building": "yes",
+    "man_made": "tower",
+    "roof:shape": "cone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.334493,
+     54.2644675
+    ]
+   },
+   "id": "way/185015833"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194176814",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.744278,
+     53.300166
+    ]
+   },
+   "id": "way/194176814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/203415493",
+    "building": "yes",
+    "building:levels": "3",
+    "historic": "yes",
+    "image": "https://commons.wikimedia.org/wiki/File%3ABlarney_Castle_Grounds_-_Adjacent_tower_-_geograph.org.uk_-_1605563.jpg",
+    "man_made": "tower",
+    "name": "Guard Tower",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.570217,
+     51.9293085
+    ]
+   },
+   "id": "way/203415493"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/211915717",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8910985,
+     52.519638
+    ]
+   },
+   "id": "way/211915717"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220184982",
+    "building": "gatehouse",
+    "historic": "city_gate",
+    "name": "Town Gate",
+    "tourism": "attraction",
+    "wikidata": "Q55028986"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1855305,
+     54.0398935
+    ]
+   },
+   "id": "way/220184982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/225091713",
+    "alt_name": "Cloonaghlin West Martello Tower",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower No. 3",
+    "ref:IE:smr": "CO128-016----",
+    "ruins": "yes",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122852125",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.832451,
+     51.622975
+    ]
+   },
+   "id": "way/225091713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229876316",
+    "alt_name": "Balbriggan Martello Tower",
+    "building": "tower",
+    "building:colour": "tan",
+    "heritage": "yes",
+    "historic": "martello_tower",
+    "historic:era": "Napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Tankardstown Martello Tower",
+    "note": "Information for the name of this martello tower is taken from the Wiki Loves Monuments Ireland website. They are seeking photos of this monument. http://www.wikilovesmonuments.ie/dublin/#lmm_61e03b3a",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q33123081",
+    "wikimedia_commons": "Category:Martello tower, Balbriggan",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1833295,
+     53.615935
+    ]
+   },
+   "id": "way/229876316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/231026531",
+    "addr:city": "Greencastle",
+    "addr:street": "Battery Brae",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "residential",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "File:Greencastle, Martello tower - geograph.org.uk - 5835543.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9738225,
+     55.205734
+    ]
+   },
+   "id": "way/231026531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/234243463",
+    "building:colour": "grey",
+    "building:part": "tower",
+    "height": "21",
+    "heritage": "2",
+    "historic": "tower",
+    "name": "Saint MacCulin's Tower",
+    "ref:IE:nm": "157",
+    "related:wikipedia": "en:Lusk, Dublin",
+    "tower:type": "bell_tower",
+    "wikidata": "Q116505427"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1672685,
+     53.526112
+    ]
+   },
+   "id": "way/234243463"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/237745779",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Finavarra Tower",
+    "ref:IE:niah": "20400205",
+    "ref:IE:smr": "IE-CE-0049",
+    "ruins": "no",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q5449773",
+    "wikimedia_commons": "Category:Finavarra Tower",
+    "wikipedia": "en:Finavarra Tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.135566,
+     53.1498
+    ]
+   },
+   "id": "way/237745779"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/243063761",
+    "barrier": "city_wall",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.6876625,
+     53.10448
+    ]
+   },
+   "id": "way/243063761"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/248600639",
+    "access": "private",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Duncannon Martello Tower (South)",
+    "ref:IE:niah": "15618025",
+    "source:name": "NIAH",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122844223",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9289655,
+     52.223937
+    ]
+   },
+   "id": "way/248600639"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/248600642",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Duncannon Martello Tower (North)",
+    "ref:IE:niah": "15704413",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122844064",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9296805,
+     52.2289235
+    ]
+   },
+   "id": "way/248600642"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26529553",
+    "building": "tower",
+    "historic": "tower",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.251562,
+     53.722619
+    ]
+   },
+   "id": "way/26529553"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/281988717",
+    "addr:city": "Dublin",
+    "addr:street": "Cook Street",
+    "barrier": "city_wall",
+    "building": "yes",
+    "building:year_built": "c. 1240",
+    "historic": "citywalls",
+    "layer": "1",
+    "name": "Medieval City Wall and St. Audeon's Arch",
+    "tourism": "attraction",
+    "website": "https://www.dublincity.ie/image/libraries/ditd036-city-wall-and-gate",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2742685,
+     53.3438645
+    ]
+   },
+   "id": "way/281988717"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/299254958",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "martello_tower",
+    "historic:era": "Napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Red Island Martello Tower",
+    "ref:IE:niah": "11311005",
+    "ref:IE:smr": "DU005-018----",
+    "ruins": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q33123094",
+    "wikimedia_commons": "Category:Martello Tower, Red Island",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1024995,
+     53.584605
+    ]
+   },
+   "id": "way/299254958"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/301096104",
+    "barrier": "wall",
+    "heritage": "2",
+    "historic": "city_gate",
+    "name": "Fore town gates",
+    "ref:IE:nm": "220",
+    "related:wikipedia": "en:Fore town gates",
+    "wikidata": "Q116541354"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.225662,
+     53.6791375
+    ]
+   },
+   "id": "way/301096104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/304965648",
+    "historic": "citywalls",
+    "name": "City walls",
+    "wikidata": "Q30161028",
+    "wikimedia_commons": "Category:Cork City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.475541,
+     51.897339
+    ]
+   },
+   "id": "way/304965648"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305790347",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8642045,
+     55.135065
+    ]
+   },
+   "id": "way/305790347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308311521",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.996086,
+     53.544636
+    ]
+   },
+   "id": "way/308311521"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308311523",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.997116,
+     53.544187
+    ]
+   },
+   "id": "way/308311523"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308311528",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.999423,
+     53.5431995
+    ]
+   },
+   "id": "way/308311528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308311532",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.998018,
+     53.543816
+    ]
+   },
+   "id": "way/308311532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/327675834",
+    "building": "yes",
+    "historic": "tower",
+    "name": "Killiane Round Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "round_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4479195,
+     52.2919055
+    ]
+   },
+   "id": "way/327675834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/347271128",
+    "alt_name": "Old Sheep Gate",
+    "building": "yes",
+    "heritage": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "norman",
+    "logainm:ref": "106119",
+    "logainm:url": "https://www.logainm.ie/106119.aspx",
+    "name": "Sheep Gate",
+    "name:ga": "Geata na gCaorach",
+    "ref:IE:nm": "469",
+    "wikidata": "Q28232187",
+    "wikipedia": "en:Sheep Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.787891,
+     53.555276
+    ]
+   },
+   "id": "way/347271128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348433783",
+    "building": "yes",
+    "description": "Napoleonic-era Signal Tower",
+    "historic:civilization": "modern",
+    "man_made": "tower",
+    "name": "Gortacrossig Signal Tower",
+    "ruins": "yes",
+    "tourism": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.2205705,
+     51.489367
+    ]
+   },
+   "id": "way/348433783"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/358676744",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Belvelly Martello Tower",
+    "ref:IE:niah": "20907579",
+    "ref:IE:smr": "CO075-029----",
+    "roof:colour": "lightgrey",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122842463",
+    "wikimedia_commons": "Category:Belvelly Martello tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.3046405,
+     51.888092
+    ]
+   },
+   "id": "way/358676744"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360157607",
+    "access": "private",
+    "building:colour": "tan",
+    "building:levels": "2",
+    "building:levels:underground": "1",
+    "building:material": "plaster",
+    "building:part": "yes",
+    "building:use": "residential",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Portmarnock Martello Tower",
+    "related:wikipedia": "Martello towers in the Greater Dublin Area",
+    "roof:colour": "darkgrey",
+    "roof:shape": "flat",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello tower, Portmarnock‎",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.122334,
+     53.435913
+    ]
+   },
+   "id": "way/360157607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362608467",
+    "historic": "citywalls",
+    "name": "Historic City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.621712,
+     52.669254
+    ]
+   },
+   "id": "way/362608467"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/36783334",
+    "alt_name:ga": "An Póirse Spáinneach",
+    "building": "yes",
+    "contact:yelp": "spanish-arch-an-poirse-caoch-galway",
+    "fee": "no",
+    "historic": "city_gate",
+    "logainm:ref": "1410981",
+    "logainm:url": "https://www.logainm.ie/1410981.aspx",
+    "material": "stone",
+    "name": "Spanish Arch",
+    "name:ca": "Arc Espanyol de Galway",
+    "name:en": "Spanish Arch",
+    "name:es": "Arco Español de Galway",
+    "name:eu": "Espainiar Arkua",
+    "name:ga": "An Póirse Caoch",
+    "name:ja": "スパニッシュ・アーチ",
+    "tourism": "attraction",
+    "wheelchair": "yes",
+    "wikidata": "Q25567",
+    "wikimedia_commons": "Category:Spanish Arch, Galway",
+    "wikipedia": "en:Spanish Arch"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.0539565,
+     53.269799
+    ]
+   },
+   "id": "way/36783334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/368631239",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1896175,
+     53.586268
+    ]
+   },
+   "id": "way/368631239"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/376747920",
+    "building": "ruins",
+    "building:colour": "#b8b894",
+    "building:material": "stone",
+    "height": "4",
+    "historic": "tower",
+    "man_made": "tower",
+    "roof": "no",
+    "tower:construction": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2468165,
+     52.6532515
+    ]
+   },
+   "id": "way/376747920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/392610582",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1128205,
+     52.256738
+    ]
+   },
+   "id": "way/392610582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/392945437",
+    "access": "private",
+    "addr:city": "Dalkey",
+    "addr:street": "Bartra Rock",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "description": "Martello Tower No 10, Dublin Bay South",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.103681,
+     53.2832895
+    ]
+   },
+   "id": "way/392945437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/398919520",
+    "area": "yes",
+    "historic": "citywalls",
+    "name": "Historic City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6229195,
+     52.669099
+    ]
+   },
+   "id": "way/398919520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399694686",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6964605,
+     52.4668665
+    ]
+   },
+   "id": "way/399694686"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399694688",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6964735,
+     52.4655165
+    ]
+   },
+   "id": "way/399694688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399940050",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.692909,
+     52.4662535
+    ]
+   },
+   "id": "way/399940050"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399940051",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6931995,
+     52.465463
+    ]
+   },
+   "id": "way/399940051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400468687",
+    "historic": "citywalls",
+    "name": "City Walls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.617054,
+     52.6648515
+    ]
+   },
+   "id": "way/400468687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/401205383",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6955725,
+     52.465264
+    ]
+   },
+   "id": "way/401205383"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/402269554",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.698984,
+     52.4663135
+    ]
+   },
+   "id": "way/402269554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/402394515",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.6940875,
+     52.467101
+    ]
+   },
+   "id": "way/402394515"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403653482",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Madam's Castle",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.698837,
+     52.465806
+    ]
+   },
+   "id": "way/403653482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403674319",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Southwest mural tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.695742,
+     52.4651765
+    ]
+   },
+   "id": "way/403674319"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/415103955",
+    "building": "yes",
+    "historic": "yes",
+    "name": "Barbican Gate",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.789149,
+     53.553783
+    ]
+   },
+   "id": "way/415103955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/424836972",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.747444,
+     53.300011
+    ]
+   },
+   "id": "way/424836972"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/424913745",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7515985,
+     53.2971735
+    ]
+   },
+   "id": "way/424913745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/424913771",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.7481275,
+     53.2947935
+    ]
+   },
+   "id": "way/424913771"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/443934410",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "Napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Shenick's Island Martello Tower",
+    "ref:IE:niah": "11311040",
+    "ruins": "yes",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q55049525",
+    "wikimedia_commons": "Category:Martello Tower, Shenick's Island",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.085764,
+     53.5737335
+    ]
+   },
+   "id": "way/443934410"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/444740985",
+    "building": "yes",
+    "building:levels": "4",
+    "historic": "yes",
+    "image": "https://commons.wikimedia.org/wiki/File%3ABlarney_Castle_(Cork).jpg",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5705775,
+     51.929166
+    ]
+   },
+   "id": "way/444740985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/459127841",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.6210145,
+     52.66529
+    ]
+   },
+   "id": "way/459127841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/466894933",
+    "building": "ruins",
+    "historic": "city_gate",
+    "name": "Entrance Arch Belleek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.14645,
+     54.1193345
+    ]
+   },
+   "id": "way/466894933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/467091787",
+    "alt_name": "Esker Martello Tower",
+    "building": "tower",
+    "building:colour": "grey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Banagher Martello Tower",
+    "note": "Not sure about the name, but it's in the townland of Esker, not Banagher.",
+    "ref:IE:niah": "30410906",
+    "ref:IE:smr": "GA109-010----",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122845727",
+    "wikimedia_commons": "File:BanagherMartelloTower.jpg",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9939205,
+     53.194754
+    ]
+   },
+   "id": "way/467091787"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/470413194",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Haulbowline Martello tower",
+    "ref:IE:niah": "20908769",
+    "ref:IE:smr": "CO087-059002-",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122843219",
+    "wikimedia_commons": "Category:Haulbowline Martello tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.3073665,
+     51.8416625
+    ]
+   },
+   "id": "way/470413194"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/475718214",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.111655,
+     52.2565195
+    ]
+   },
+   "id": "way/475718214"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/484308593",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2329895,
+     53.9893665
+    ]
+   },
+   "id": "way/484308593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/484308602",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2328625,
+     53.989667
+    ]
+   },
+   "id": "way/484308602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/485421541",
+    "building": "yes",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.4020565,
+     53.3490435
+    ]
+   },
+   "id": "way/485421541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/496426440",
+    "alt_name:ga": "An Battery",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:levels": "2",
+    "fortification_type": "defensive",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Túr Martello",
+    "name:en": "Rossaveel Martello Tower",
+    "name:ga": "Túr Martello",
+    "ref:IE:niah": "30409010",
+    "ref:IE:smr": "GA090-018----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122844804"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.562135,
+     53.255038
+    ]
+   },
+   "id": "way/496426440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/49998778",
+    "barrier": "city_wall",
+    "heritage": "4",
+    "name": "Dublin City Walls",
+    "wikidata": "Q115237279"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.275056,
+     53.3430735
+    ]
+   },
+   "id": "way/49998778"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/506757617",
+    "historic": "citywalls",
+    "name": "Mural tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.939268,
+     52.392545
+    ]
+   },
+   "id": "way/506757617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/513183397",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.83867,
+     53.520046
+    ]
+   },
+   "id": "way/513183397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/513183648",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.825625,
+     53.5187685
+    ]
+   },
+   "id": "way/513183648"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/528947965",
+    "building": "tower",
+    "historic": "tower",
+    "tower:type": "clock_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.5231155,
+     53.7983675
+    ]
+   },
+   "id": "way/528947965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53085944",
+    "alt_name": "Sandymount Martello Tower",
+    "building": "tower",
+    "heritage": "4",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower No.16 Sandymount",
+    "not:name": "Sandycove Martello Tower",
+    "related:wikidata": "Q6601404",
+    "related:wikipedia": "en:List of Ulysses characters",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q95881696",
+    "wikimedia_commons": "Category:Martello Tower, Sandymount",
+    "wikipedia": "en:Martello towers in the Greater Dublin Area"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.2069145,
+     53.3251705
+    ]
+   },
+   "id": "way/53085944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/560426576",
+    "barrier": "city_wall",
+    "note": "Irishtown"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.621382,
+     52.6652175
+    ]
+   },
+   "id": "way/560426576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/566225169",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "residential",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Aughinish Tower",
+    "ref:IE:niah": "20400351",
+    "ref:IE:smr": "CL003A001----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q4820364",
+    "wikipedia": "en:Aughinish Tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.066759,
+     53.168516
+    ]
+   },
+   "id": "way/566225169"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/569320010",
+    "access": "private",
+    "building:colour": "grey",
+    "building:levels": "3",
+    "building:part": "tower",
+    "building:use": "residential",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "plaster",
+    "roof:colour": "lightgrey",
+    "roof:shape": "flat",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello Tower, Portrane",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.0971925,
+     53.489852
+    ]
+   },
+   "id": "way/569320010"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/577616695",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9482175,
+     52.3919505
+    ]
+   },
+   "id": "way/577616695"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/57781909",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "Napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Balcarrick Martello Tower",
+    "ref:IE:niah": "11337001",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q55049628",
+    "wikimedia_commons": "Category:Martello tower, Balcarrick",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1153765,
+     53.4783245
+    ]
+   },
+   "id": "way/57781909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/578262270",
+    "building": "ruins",
+    "heritage": "2",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Tully's Castle",
+    "ref:IE:nm": "285",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q24898682",
+    "wikipedia": "en:Tully's Castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3899475,
+     53.320834
+    ]
+   },
+   "id": "way/578262270"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/620878676",
+    "building": "tower",
+    "building:colour": "grey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "plaster",
+    "name": "Rush Martello Tower",
+    "ref:IE:niah": "11324023",
+    "ref:IE:smr": "DU008-012----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q55049572",
+    "wikimedia_commons": "Category:Martello Tower, Rush",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.076372,
+     53.521028
+    ]
+   },
+   "id": "way/620878676"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/621484502",
+    "building": "tower",
+    "building:colour": "#808080",
+    "description": "located on the riverbank, starts below the level of the pedestrian area but not underground.",
+    "height": "6",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q30246938",
+    "wikimedia_commons": "Category:Kilkenny Castle Gate Lodge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2503,
+     52.6515235
+    ]
+   },
+   "id": "way/621484502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/627630393",
+    "addr:city": "Kilkenny",
+    "building": "ruins",
+    "building:colour": "#d6d6c2",
+    "height": "6",
+    "historic": "tower",
+    "mapillary": "986381106215431",
+    "name": "Evan's Turret",
+    "related:wikidata": "Q124537450",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.253269,
+     52.656642
+    ]
+   },
+   "id": "way/627630393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/638748344",
+    "building": "historic",
+    "building:colour": "#d9cb99",
+    "building:levels": "5",
+    "building:material": "granit",
+    "building:min_level": "3",
+    "man_made": "tower",
+    "name": "West Gate",
+    "roof:colour": "#d9cb99",
+    "tower:construction": "freestanding",
+    "tower:material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7058905,
+     52.3523155
+    ]
+   },
+   "id": "way/638748344"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/663246119",
+    "building": "tower",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.297443,
+     52.5762
+    ]
+   },
+   "id": "way/663246119"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/665160141",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower",
+    "ref:IE:niah": "20907582",
+    "ref:IE:smr": "CO075-041----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122842438",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.27651,
+     51.8836415
+    ]
+   },
+   "id": "way/665160141"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/665299520",
+    "access": "private",
+    "alt_name": "Bray Martello Tower",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "residential",
+    "description": "No 2 Martello Tower, now used as private residence with a glass gazebo on the roof.",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello No 2 Bray Beach",
+    "ref:IE:niah": "16301084",
+    "ref:IE:smr": "WI004-002----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello tower, Bray Harbour"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1017,
+     53.206828
+    ]
+   },
+   "id": "way/665299520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/666737986",
+    "bell_tower": "round_tower",
+    "building": "round_tower",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Drumlane Round Tower",
+    "ref:IE:nm": "4",
+    "ref:IE:smr": "CV014-028002",
+    "related:wikipedia": "en:Drumlane",
+    "source": "survey",
+    "source:geometry": "Bing",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "bell_tower",
+    "wheelchair": "no",
+    "wikidata": "Q116689734"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.478922,
+     54.0582575
+    ]
+   },
+   "id": "way/666737986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/675001740",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.112044,
+     52.2565045
+    ]
+   },
+   "id": "way/675001740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688125832",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.853467,
+     51.9541695
+    ]
+   },
+   "id": "way/688125832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/692993131",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.9169755,
+     52.7788535
+    ]
+   },
+   "id": "way/692993131"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/694048578",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.83899,
+     52.7491445
+    ]
+   },
+   "id": "way/694048578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/700772066",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.776705,
+     52.76891
+    ]
+   },
+   "id": "way/700772066"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/702930802",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "ref:IE:niah": "20912818",
+    "ref:IE:smr": "CO128-014----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122851990",
+    "year_of_construction": "~1805"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.8475325,
+     51.634018
+    ]
+   },
+   "id": "way/702930802"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/704230849",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7877805,
+     53.5554595
+    ]
+   },
+   "id": "way/704230849"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/704230850",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.7874195,
+     53.556278
+    ]
+   },
+   "id": "way/704230850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/707266391",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.470197,
+     52.3227305
+    ]
+   },
+   "id": "way/707266391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/70783649",
+    "building": "tower",
+    "building:colour": "grey",
+    "historic": "martello_tower",
+    "historic:civilization": "modern",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower",
+    "ref:IE:niah": "11318004",
+    "ref:IE:smr": "DU008-006003-",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q55049533",
+    "wikimedia_commons": "Category:Drumanagh Martello Tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.078063,
+     53.540591
+    ]
+   },
+   "id": "way/70783649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/710286835",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.084672,
+     53.3917
+    ]
+   },
+   "id": "way/710286835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71437259",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:civilization": "modern",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Ringaskiddy Martello Tower",
+    "ref:IE:niah": "20987047",
+    "ref:IE:smr": "CO087-053----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122843674",
+    "year_of_construction": "1804"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.309797,
+     51.8284005
+    ]
+   },
+   "id": "way/71437259"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71996235",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "tower",
+    "name": "O'Rourke's Tower",
+    "ref:IE:smr": "OF005-020",
+    "ruins": "yes",
+    "source": "survey",
+    "tower:type": "bell_tower",
+    "wikidata": "Q116603697",
+    "wikimedia_commons": "Category:Clonmacnoise round tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.9866375,
+     53.3264675
+    ]
+   },
+   "id": "way/71996235"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/751041267",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.160599,
+     52.2805975
+    ]
+   },
+   "id": "way/751041267"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/75780894",
+    "building": "castle",
+    "building:colour": "lightgrey",
+    "castle_type": "defensive",
+    "fee": "no",
+    "height": "16.5",
+    "heritage": "yes",
+    "historic": "castle",
+    "man_made": "tower",
+    "name": "Reginald's Tower",
+    "name:ga": "Túr Raghnaill",
+    "name:it": "Torre dello Scorticatore",
+    "ref:IE:nm": "661",
+    "roof:colour": "grey",
+    "roof:shape": "cone",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "wheelchair": "limited",
+    "wikidata": "Q13157925",
+    "wikimedia_commons": "Category:Reginald's Tower",
+    "wikipedia": "en:Reginald's Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1054035,
+     52.260472
+    ]
+   },
+   "id": "way/75780894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/758084506",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2563805,
+     52.6546805
+    ]
+   },
+   "id": "way/758084506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/758084508",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2562315,
+     52.654464
+    ]
+   },
+   "id": "way/758084508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/758084509",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2565605,
+     52.6541635
+    ]
+   },
+   "id": "way/758084509"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/758415047",
+    "building": "ruins",
+    "building:levels": "4",
+    "castle_type": "towerhouse",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "King John's Castle",
+    "ref:IE:nm": "173",
+    "tower:type": "defensive",
+    "wikidata": "Q30246642",
+    "wikimedia_commons": "Category:King John's Castle, Kilmallock",
+    "wikipedia": "en:King John's Castle (Kilmallock)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5766795,
+     52.401374
+    ]
+   },
+   "id": "way/758415047"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/758415048",
+    "building": "yes",
+    "building:levels": "3",
+    "level": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5750585,
+     52.398984
+    ]
+   },
+   "id": "way/758415048"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/761733232",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Ross Castle",
+    "tower:construction": "freestanding",
+    "tower:material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.29261,
+     53.7961355
+    ]
+   },
+   "id": "way/761733232"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/761733233",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2926775,
+     53.796141
+    ]
+   },
+   "id": "way/761733233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/761750639",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.114557,
+     52.259616
+    ]
+   },
+   "id": "way/761750639"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/761758766",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1138015,
+     52.2610655
+    ]
+   },
+   "id": "way/761758766"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/764599678",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.2328135,
+     53.989383
+    ]
+   },
+   "id": "way/764599678"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/764599679",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.232718,
+     53.9895945
+    ]
+   },
+   "id": "way/764599679"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765995013",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.469201,
+     51.9039725
+    ]
+   },
+   "id": "way/765995013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/76776258",
+    "alt_name": "Blackrock Martello Tower",
+    "building": "yes",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower No.15 Booterstown (Williamstown)",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello Tower, Blackrock‎"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1885555,
+     53.3065525
+    ]
+   },
+   "id": "way/76776258"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/768851087",
+    "building": "ruins",
+    "heritage": "2",
+    "historic": "tower",
+    "name": "St John's Tower",
+    "ref:IE:nm": "503",
+    "wikidata": "Q22084241",
+    "wikipedia": "en:Saint John's Tower (Castledermot)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.8378035,
+     52.9139915
+    ]
+   },
+   "id": "way/768851087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/772102478",
+    "building": "tower",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.616829,
+     52.089236
+    ]
+   },
+   "id": "way/772102478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/772401725",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5665365,
+     51.923221
+    ]
+   },
+   "id": "way/772401725"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/77526645",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Manning Tower",
+    "ref:IE:niah": "20907592",
+    "ref:IE:smr": "CO075-026----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122842500",
+    "wikimedia_commons": "Category:Manning Tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.3200865,
+     51.8874095
+    ]
+   },
+   "id": "way/77526645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/775671957",
+    "access": "private",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:levels": "3",
+    "building:use": "residential",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Pilkington Martello Tower",
+    "ref:IE:niah": "40902801",
+    "seamark:fortified_structure:category": "martello_tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122846117",
+    "wikimedia_commons": "Category:Macamish Point Martello Tower‎"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5224165,
+     55.138329
+    ]
+   },
+   "id": "way/775671957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/775975316",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.638184,
+     52.1497435
+    ]
+   },
+   "id": "way/775975316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/783357526",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.886478,
+     52.8178935
+    ]
+   },
+   "id": "way/783357526"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789158952",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8738365,
+     52.0647045
+    ]
+   },
+   "id": "way/789158952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/796316232",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3574555,
+     53.715411
+    ]
+   },
+   "id": "way/796316232"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/797215807",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "designation": "Martello Tower",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Baginbun Martello Tower",
+    "ref:IE:niah": "15705009",
+    "ref:IE:smr": "WX050-027----",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122845113",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.828156,
+     52.1739895
+    ]
+   },
+   "id": "way/797215807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804846880",
+    "alt_name": "Saint Laurence's Gate",
+    "building": "yes",
+    "defensive_works": "barbican",
+    "historic": "city_gate",
+    "name": "Laurence's Gate",
+    "ref:IE:smr": "LH024-041014-",
+    "start_date": "13C",
+    "wikidata": "Q6500431",
+    "wikipedia": "en:Saint Laurence Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3470505,
+     53.7158885
+    ]
+   },
+   "id": "way/804846880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/807249496",
+    "building": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1127285,
+     52.256736
+    ]
+   },
+   "id": "way/807249496"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829772220",
+    "building": "historic",
+    "building:colour": "#d9cb99",
+    "height": "15",
+    "historic": "tower",
+    "roof:colour": "#d9cb99"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.707023,
+     52.354159
+    ]
+   },
+   "id": "way/829772220"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829772221",
+    "barrier": "city_wall",
+    "colour": "#d9cb99",
+    "height": "2.5",
+    "historic": "citywalls",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7069495,
+     52.354094
+    ]
+   },
+   "id": "way/829772221"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829772222",
+    "barrier": "city_wall",
+    "colour": "#d9cb99",
+    "height": "2.5",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7067325,
+     52.3538155
+    ]
+   },
+   "id": "way/829772222"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829772223",
+    "building": "historic",
+    "building:colour": "#d9cb99",
+    "historic": "tower",
+    "roof": "no",
+    "roof:colour": "#d9cb99"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7065815,
+     52.353623
+    ]
+   },
+   "id": "way/829772223"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829772225",
+    "barrier": "city_wall",
+    "height": "2.5",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.706473,
+     52.353451
+    ]
+   },
+   "id": "way/829772225"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829776415",
+    "barrier": "city_wall",
+    "colour": "#d9cb99",
+    "height": "2.5",
+    "historic": "citywalls",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7059095,
+     52.3545685
+    ]
+   },
+   "id": "way/829776415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829776416",
+    "building": "historic",
+    "building:colour": "#d9cb99",
+    "height": "10",
+    "historic": "tower",
+    "roof:colour": "#d9cb99"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.7062915,
+     52.3544515
+    ]
+   },
+   "id": "way/829776416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/829776417",
+    "barrier": "city_wall",
+    "colour": "#d9cb99",
+    "height": "2.5",
+    "historic": "citywalls",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.706654,
+     52.354313
+    ]
+   },
+   "id": "way/829776417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/842714871",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.932427,
+     52.1394865
+    ]
+   },
+   "id": "way/842714871"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845138788",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.939789,
+     52.3974035
+    ]
+   },
+   "id": "way/845138788"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845152629",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9394565,
+     52.392479
+    ]
+   },
+   "id": "way/845152629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/850644801",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.9087365,
+     53.156558
+    ]
+   },
+   "id": "way/850644801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/851589751",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.928458,
+     52.37923
+    ]
+   },
+   "id": "way/851589751"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/853997121",
+    "barrier": "city_wall",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.8483875,
+     51.9519995
+    ]
+   },
+   "id": "way/853997121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/854055185",
+    "barrier": "city_wall",
+    "name": "Town Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.849766,
+     51.9524575
+    ]
+   },
+   "id": "way/854055185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/855018063",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.592943,
+     52.3597185
+    ]
+   },
+   "id": "way/855018063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/855018079",
+    "building": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5936545,
+     52.36061
+    ]
+   },
+   "id": "way/855018079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/855018080",
+    "building": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.5935825,
+     52.3608255
+    ]
+   },
+   "id": "way/855018080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/868248671",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Fantstown Castle",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.5158895,
+     52.4021895
+    ]
+   },
+   "id": "way/868248671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/871660627",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.402501,
+     51.89496
+    ]
+   },
+   "id": "way/871660627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/876271937",
+    "barrier": "city_wall",
+    "historic": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1131105,
+     53.2626865
+    ]
+   },
+   "id": "way/876271937"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/877305412",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Butter Gate",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3516545,
+     53.7120155
+    ]
+   },
+   "id": "way/877305412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/877305413",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3506465,
+     53.7113955
+    ]
+   },
+   "id": "way/877305413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/878699380",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.2555725,
+     52.652324
+    ]
+   },
+   "id": "way/878699380"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/880423006",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.256834,
+     52.653893
+    ]
+   },
+   "id": "way/880423006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/897221525",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.3328245,
+     53.324831
+    ]
+   },
+   "id": "way/897221525"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/903949868",
+    "building": "tower",
+    "description": "At the north west corner of the restored Walled Garden the Shell Tower is a three storey, battlemented tower with single arched Gothic windows. The lower rooms are decorated with shells laid in geometric patterns – presumably by the hand of a gifted lady",
+    "historic": "tower",
+    "name": "The Shell Tower",
+    "ref:IE:niah": "14404908",
+    "wikidata": "Q33105469"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.658254,
+     53.4403555
+    ]
+   },
+   "id": "way/903949868"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/915091409",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1395785,
+     52.5241595
+    ]
+   },
+   "id": "way/915091409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/924788376",
+    "archaeological_site": "fortification",
+    "barrier": "city_wall",
+    "fortification_type": "ringfort",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "archaeological_site",
+    "material": "stone",
+    "name": "Doon Fort",
+    "ref:IE:smr": "DG064-011",
+    "wikidata": "Q994130"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.4641195,
+     54.829006
+    ]
+   },
+   "id": "way/924788376"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/93079292",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "stone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.463972,
+     52.339151
+    ]
+   },
+   "id": "way/93079292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/933595644",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.256184,
+     52.6549875
+    ]
+   },
+   "id": "way/933595644"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94869693",
+    "building": "ruins",
+    "description": "Martello No.9, Dublin South Bay. Equipped formerly with 2 guns. Roof collapsed",
+    "historic": "martello_tower",
+    "historic:civilization": "napoleonic",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "name": "Dalkey Island Martello Tower",
+    "ruins": "fort",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello tower, Dalkey Island"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.0851855,
+     53.271577
+    ]
+   },
+   "id": "way/94869693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94870360",
+    "access": "customers",
+    "addr:street": "Killiney Hill Road",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "residential",
+    "contact:tripadvisor": "https://www.tripadvisor.ie/Attraction_Review-g212297-d20805748-Reviews-Martello_Tower-Killiney_County_Dublin.html",
+    "heritage": "2",
+    "heritage:operator": "IE:smr",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Killiney Martello Tower",
+    "ref:IE:smr": "DU026-011----",
+    "roof:colour": "grey",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q122847223",
+    "wikimedia_commons": "Category:Martello Tower, Killiney",
+    "year_of_construction": "~1800",
+    "year_of_construction:rebuilt": "~2000"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.1182435,
+     53.256396
+    ]
+   },
+   "id": "way/94870360"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94871118",
+    "addr:street": "Sandycove Point",
+    "alt_name": "Martello Tower",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "commercial",
+    "description": "James Joyce Museum located in Martello Tower 11 - Sandycove.",
+    "fee": "no",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "James Joyce Tower and Museum",
+    "opening_hours": "Mo-Su 10:00-18:00",
+    "phone": "+353 1 280 9265",
+    "tourism": "museum",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "website": "http://jamesjoycetower.com/",
+    "wheelchair": "no",
+    "wikidata": "Q2062702",
+    "wikimedia_commons": "Category:James Joyce Tower and Museum",
+    "wikipedia": "en:James Joyce Tower and Museum"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.113609,
+     53.2886685
+    ]
+   },
+   "id": "way/94871118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94871541",
+    "alt_name": "Seapoint Martello Tower",
+    "building": "yes",
+    "description": "HQ of Genealogy Society of Ireland\nerected 1804",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower No.14 - Seapoint",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikimedia_commons": "Category:Martello Tower, Seapoint"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.159849,
+     53.2978555
+    ]
+   },
+   "id": "way/94871541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94873844",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "IE:smr;IE:niah",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "name": "Sutton South Martello Tower",
+    "ref:IE:niah": "11366017",
+    "ref:IE:smr": "DU019-005----",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "wikidata": "Q122847649",
+    "wikimedia_commons": "Category:Martello Tower, Sutton"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.0960505,
+     53.3693215
+    ]
+   },
+   "id": "way/94873844"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/94874697",
+    "addr:street": "Strand Road",
+    "building": "tower",
+    "building:colour": "lightgrey",
+    "building:use": "residential",
+    "description": "Martello No 7 in Dublin Bay South. Now part of residence building.",
+    "historic": "martello_tower",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Martello Tower No.7 Killiney - Killiney Hill",
+    "roof:colour": "darkgrey",
+    "roof:material": "tar_paper",
+    "roof:shape": "flat",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -6.11285,
+     53.2498695
+    ]
+   },
+   "id": "way/94874697"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/961336533",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.1142175,
+     52.257716
+    ]
+   },
+   "id": "way/961336533"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/963752986",
+    "building": "ruins",
+    "heritage": "2",
+    "historic": "tower",
+    "name": "Drumcliff Round Tower",
+    "ref:IE:nm": "204",
+    "related:wikipedia": "en:Drumcliff, County Clare",
+    "tower:construction": "freestanding",
+    "tower:type": "round_tower",
+    "wikidata": "Q141765239",
+    "wikimedia_commons": "Category:Drumcliff Round Tower, County Clare"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.997664,
+     52.868075
+    ]
+   },
+   "id": "way/963752986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/970303817",
+    "building": "ruins",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.57949,
+     53.1515165
+    ]
+   },
+   "id": "way/970303817"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978249609",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.2748475,
+     53.4186005
+    ]
+   },
+   "id": "way/978249609"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/979862798",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -9.873099,
+     52.298397
+    ]
+   },
+   "id": "way/979862798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/985593748",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -7.846038,
+     51.952786
+    ]
+   },
+   "id": "way/985593748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/993500681",
+    "building": "tower",
+    "building:colour": "grey",
+    "historic": "martello_tower",
+    "historic:era": "napoleonic",
+    "man_made": "tower",
+    "material": "stone",
+    "name": "Meelick Martello Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q6807543",
+    "wikipedia": "en:Meelick Martello Tower",
+    "year_of_construction": "~1800"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.08052,
+     53.1716225
+    ]
+   },
+   "id": "way/993500681"
+  }
+ ]
+}

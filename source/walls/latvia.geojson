@@ -1,0 +1,4290 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:55Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4220818289",
+    "historic": "city_gate",
+    "name": "Zviedru vārti",
+    "name:be": "Шведская брама",
+    "name:de": "Schwedentor",
+    "name:en": "Swedish Gate",
+    "name:et": "Rootsi väravad",
+    "name:fr": "Porte suédoise",
+    "name:lt": "Švedų vartai",
+    "name:lv": "Zviedru vārti",
+    "name:ru": "Шведские ворота",
+    "start_date": "1689",
+    "wheelchair": "yes",
+    "wikidata": "Q2660396",
+    "wikimedia_commons": "File:Svenskporten Riga.jpg",
+    "wikipedia": "lv:Zviedru vārti Vecrīgā"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.106378,
+     56.951445
+    ]
+   },
+   "id": "node/4220818289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6521906162",
+    "man_made": "tower",
+    "name": "Pils torņa drupas",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.760778,
+     57.161875
+    ]
+   },
+   "id": "node/6521906162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7384903389",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.053318,
+     57.428383
+    ]
+   },
+   "id": "node/7384903389"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7612819313",
+    "man_made": "tower",
+    "tower:construction": "Rietumu_tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.269843,
+     57.313331
+    ]
+   },
+   "id": "node/7612819313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9177224077",
+    "historic": "city_gate",
+    "name": "Pils vārti"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.26467,
+     55.976548
+    ]
+   },
+   "id": "node/9177224077"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9177224078",
+    "historic": "city_gate",
+    "name": "Pils vārti"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.264732,
+     55.974642
+    ]
+   },
+   "id": "node/9177224078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9458925628",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052935,
+     57.428258
+    ]
+   },
+   "id": "node/9458925628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9458925629",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052045,
+     57.42846
+    ]
+   },
+   "id": "node/9458925629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9507878059",
+    "man_made": "tower",
+    "tower:construction": "trikātas_pils_tornis_(drupas)",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.709555,
+     57.541205
+    ]
+   },
+   "id": "node/9507878059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9955172283",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.306963,
+     56.922701
+    ]
+   },
+   "id": "node/9955172283"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13472445",
+    "barrier": "city_wall",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8493955,
+     57.183261
+    ]
+   },
+   "id": "relation/13472445"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/21405922",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Ziemeļu iekšējo vārtu tornis",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8500365,
+     57.182571
+    ]
+   },
+   "id": "relation/21405922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1005601075",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.849755,
+     57.183302
+    ]
+   },
+   "id": "way/1005601075"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1005601076",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8498895,
+     57.182695
+    ]
+   },
+   "id": "way/1005601076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1005646826",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8385405,
+     56.7117985
+    ]
+   },
+   "id": "way/1005646826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1005646828",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8387745,
+     56.7113355
+    ]
+   },
+   "id": "way/1005646828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1016208124",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4976715,
+     55.88805
+    ]
+   },
+   "id": "way/1016208124"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022240754",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.499469,
+     55.882669
+    ]
+   },
+   "id": "way/1022240754"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022240755",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.499465,
+     55.882738
+    ]
+   },
+   "id": "way/1022240755"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022240756",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4995845,
+     55.882694
+    ]
+   },
+   "id": "way/1022240756"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022985532",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.021698,
+     56.414138
+    ]
+   },
+   "id": "way/1022985532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022985537",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.020978,
+     56.413369
+    ]
+   },
+   "id": "way/1022985537"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1022985538",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.0209275,
+     56.413313
+    ]
+   },
+   "id": "way/1022985538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1031656364",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7086885,
+     57.540813
+    ]
+   },
+   "id": "way/1031656364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1031656365",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7087935,
+     57.5409525
+    ]
+   },
+   "id": "way/1031656365"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1031656366",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.709555,
+     57.5410485
+    ]
+   },
+   "id": "way/1031656366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1052122401",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.138314,
+     56.9698045
+    ]
+   },
+   "id": "way/1052122401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1052122409",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.1373335,
+     56.9634485
+    ]
+   },
+   "id": "way/1052122409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1067650123",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.83022,
+     57.167711
+    ]
+   },
+   "id": "way/1067650123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071722199",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.261495,
+     56.9946295
+    ]
+   },
+   "id": "way/1071722199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071722200",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2615175,
+     56.994853
+    ]
+   },
+   "id": "way/1071722200"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076539139",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.226654,
+     56.9757445
+    ]
+   },
+   "id": "way/1076539139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076539155",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.2259215,
+     56.9752905
+    ]
+   },
+   "id": "way/1076539155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076539158",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.227678,
+     56.975251
+    ]
+   },
+   "id": "way/1076539158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076539159",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.2271695,
+     56.9746415
+    ]
+   },
+   "id": "way/1076539159"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1076542861",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.2260415,
+     56.9751155
+    ]
+   },
+   "id": "way/1076542861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101303440",
+    "building:part": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.3129885,
+     56.9695365
+    ]
+   },
+   "id": "way/1101303440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101303441",
+    "building:part": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.312413,
+     56.969419
+    ]
+   },
+   "id": "way/1101303441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101303442",
+    "building:part": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.312863,
+     56.969377
+    ]
+   },
+   "id": "way/1101303442"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101303443",
+    "building:part": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.312378,
+     56.9695485
+    ]
+   },
+   "id": "way/1101303443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1102392886",
+    "man_made": "tower",
+    "name": "Aleksandra tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.696624,
+     57.0179685
+    ]
+   },
+   "id": "way/1102392886"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1102392887",
+    "man_made": "tower",
+    "name": "Apaļais tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6966175,
+     57.017566
+    ]
+   },
+   "id": "way/1102392887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1104143397",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.383911,
+     56.4882205
+    ]
+   },
+   "id": "way/1104143397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1104143398",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3839935,
+     56.4882295
+    ]
+   },
+   "id": "way/1104143398"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1107569889",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.640094,
+     56.587433
+    ]
+   },
+   "id": "way/1107569889"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1107569890",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6404235,
+     56.5872695
+    ]
+   },
+   "id": "way/1107569890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1107569891",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.640858,
+     56.5876975
+    ]
+   },
+   "id": "way/1107569891"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115290366",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.37891,
+     57.8723105
+    ]
+   },
+   "id": "way/1115290366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1123326543",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.820727,
+     57.0550125
+    ]
+   },
+   "id": "way/1123326543"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1130905508",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.031233,
+     56.808383
+    ]
+   },
+   "id": "way/1130905508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1130905509",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.031281,
+     56.80806
+    ]
+   },
+   "id": "way/1130905509"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1130905510",
+    "building": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.031794,
+     56.808049
+    ]
+   },
+   "id": "way/1130905510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1138068119",
+    "addr:city": "Remte",
+    "addr:country": "LV",
+    "addr:district": "Saldus novads",
+    "addr:housename": "Medību tornis",
+    "addr:postcode": "LV-3871",
+    "addr:subdistrict": "Remtes pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Medību tornis",
+    "ref:LV:addr": "106612865",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.6991785,
+     56.736191
+    ]
+   },
+   "id": "way/1138068119"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/113901758",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8497175,
+     57.166163
+    ]
+   },
+   "id": "way/113901758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1151031006",
+    "addr:country": "LV",
+    "addr:district": "Kuldīgas novads",
+    "addr:housename": "Vormsāti",
+    "addr:postcode": "LV-3320",
+    "addr:subdistrict": "Nīkrāces pagasts",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "ref:LV:addr": "102962090",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.944718,
+     56.5435905
+    ]
+   },
+   "id": "way/1151031006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1156717926",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3858085,
+     56.735107
+    ]
+   },
+   "id": "way/1156717926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1156760694",
+    "addr:city": "Apriķi",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housename": "Apriķu skola",
+    "addr:postcode": "LV-3455",
+    "addr:subdistrict": "Lažas pagasts",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "ref:LV:addr": "103426095",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.507071,
+     56.803076
+    ]
+   },
+   "id": "way/1156760694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1163577043",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7506075,
+     56.662201
+    ]
+   },
+   "id": "way/1163577043"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1163577044",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7509,
+     56.66238
+    ]
+   },
+   "id": "way/1163577044"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203112325",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.475615,
+     57.289449
+    ]
+   },
+   "id": "way/1203112325"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203112326",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.475449,
+     57.289731
+    ]
+   },
+   "id": "way/1203112326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208617596",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.417932,
+     56.638058
+    ]
+   },
+   "id": "way/1208617596"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727881",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4180905,
+     56.637983
+    ]
+   },
+   "id": "way/1208727881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727882",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4174415,
+     56.6378925
+    ]
+   },
+   "id": "way/1208727882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727883",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4172895,
+     56.6378795
+    ]
+   },
+   "id": "way/1208727883"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727884",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.417156,
+     56.637849
+    ]
+   },
+   "id": "way/1208727884"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727885",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4174425,
+     56.6381645
+    ]
+   },
+   "id": "way/1208727885"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208727886",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.417498,
+     56.638184
+    ]
+   },
+   "id": "way/1208727886"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732180",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.153314,
+     56.614483
+    ]
+   },
+   "id": "way/1208732180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732181",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.153438,
+     56.6145025
+    ]
+   },
+   "id": "way/1208732181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732182",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.153064,
+     56.614345
+    ]
+   },
+   "id": "way/1208732182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732183",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.153208,
+     56.614299
+    ]
+   },
+   "id": "way/1208732183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732184",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.153774,
+     56.6142635
+    ]
+   },
+   "id": "way/1208732184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732185",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.1536345,
+     56.614202
+    ]
+   },
+   "id": "way/1208732185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1208732186",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.1537205,
+     56.614065
+    ]
+   },
+   "id": "way/1208732186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1210599604",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.801464,
+     56.3362035
+    ]
+   },
+   "id": "way/1210599604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1210599605",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.801121,
+     56.336865
+    ]
+   },
+   "id": "way/1210599605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1212265042",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.361197,
+     56.4046715
+    ]
+   },
+   "id": "way/1212265042"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227188676",
+    "addr:city": "Cīrava",
+    "addr:country": "LV",
+    "addr:district": "Dienvidkurzemes novads",
+    "addr:housename": "Cīravas pils",
+    "addr:postcode": "LV-3453",
+    "addr:subdistrict": "Cīravas pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "104151775",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3850285,
+     56.73528
+    ]
+   },
+   "id": "way/1227188676"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1231701345",
+    "addr:city": "Ventspils",
+    "addr:country": "LV",
+    "addr:housenumber": "17",
+    "addr:postcode": "LV-3601",
+    "addr:street": "Jāņa iela",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "102367868",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5589565,
+     57.396094
+    ]
+   },
+   "id": "way/1231701345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255760206",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.905555,
+     56.002711
+    ]
+   },
+   "id": "way/1255760206"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255760207",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.905515,
+     56.0029245
+    ]
+   },
+   "id": "way/1255760207"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255760208",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.905685,
+     56.002988
+    ]
+   },
+   "id": "way/1255760208"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255760217",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.906022,
+     56.0028285
+    ]
+   },
+   "id": "way/1255760217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255760218",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.905915,
+     56.002712
+    ]
+   },
+   "id": "way/1255760218"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1265880405",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.415145,
+     56.707911
+    ]
+   },
+   "id": "way/1265880405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1267412980",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6922175,
+     56.7333665
+    ]
+   },
+   "id": "way/1267412980"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1267539736",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.396441,
+     57.5155925
+    ]
+   },
+   "id": "way/1267539736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1288370134",
+    "addr:city": "Lizums",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Pils",
+    "addr:postcode": "LV-4425",
+    "addr:subdistrict": "Lizuma pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "104610782",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.371814,
+     57.1926455
+    ]
+   },
+   "id": "way/1288370134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1296107575",
+    "addr:city": "Jaunpils",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housename": "Jaunpils pils",
+    "addr:postcode": "LV-3145",
+    "addr:subdistrict": "Jaunpils pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Kapara tornis",
+    "ref:LV:addr": "105688746",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.021199,
+     56.730177
+    ]
+   },
+   "id": "way/1296107575"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1296107576",
+    "addr:city": "Jaunpils",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housename": "Jaunpils pils",
+    "addr:postcode": "LV-3145",
+    "addr:subdistrict": "Jaunpils pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "105688746",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.021757,
+     56.730585
+    ]
+   },
+   "id": "way/1296107576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1296107583",
+    "addr:city": "Jaunpils",
+    "addr:country": "LV",
+    "addr:district": "Tukuma novads",
+    "addr:housename": "Jaunpils pils",
+    "addr:postcode": "LV-3145",
+    "addr:subdistrict": "Jaunpils pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "105688746",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.020987,
+     56.730317
+    ]
+   },
+   "id": "way/1296107583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300078325",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278104,
+     57.30875
+    ]
+   },
+   "id": "way/1300078325"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300078326",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278358,
+     57.3086105
+    ]
+   },
+   "id": "way/1300078326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300078332",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2816075,
+     57.3095975
+    ]
+   },
+   "id": "way/1300078332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300078333",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2818875,
+     57.309518
+    ]
+   },
+   "id": "way/1300078333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301058566",
+    "alt_name": "Tetelmindes tornis",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Teteles tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8392715,
+     56.6370565
+    ]
+   },
+   "id": "way/1301058566"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301331590",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.883212,
+     56.547257
+    ]
+   },
+   "id": "way/1301331590"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301707181",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.640946,
+     56.5878175
+    ]
+   },
+   "id": "way/1301707181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301707183",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6400465,
+     56.5875135
+    ]
+   },
+   "id": "way/1301707183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301707184",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6402055,
+     56.58753
+    ]
+   },
+   "id": "way/1301707184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1301707185",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.639779,
+     56.5869085
+    ]
+   },
+   "id": "way/1301707185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1302259476",
+    "addr:city": "Vecauce",
+    "addr:country": "LV",
+    "addr:district": "Dobeles novads",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-3708",
+    "addr:street": "Akadēmijas iela",
+    "addr:subdistrict": "Vecauces pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "105766898",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.8873315,
+     56.468396
+    ]
+   },
+   "id": "way/1302259476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303290595",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.87871,
+     56.7468365
+    ]
+   },
+   "id": "way/1303290595"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303290601",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8792615,
+     56.747101
+    ]
+   },
+   "id": "way/1303290601"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303290602",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.8786165,
+     56.7469715
+    ]
+   },
+   "id": "way/1303290602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1315192164",
+    "addr:city": "Bēne",
+    "addr:country": "LV",
+    "addr:district": "Dobeles novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-3711",
+    "addr:street": "Centrālais laukums",
+    "addr:subdistrict": "Bēnes pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "101566200",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.063806,
+     56.4858205
+    ]
+   },
+   "id": "way/1315192164"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/135346985",
+    "barrier": "city_wall",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1001135,
+     56.950837
+    ]
+   },
+   "id": "way/135346985"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1383997744",
+    "addr:country": "LV",
+    "addr:district": "Madonas novads",
+    "addr:housename": "Ezerkrasti 1",
+    "addr:postcode": "LV-4863",
+    "addr:subdistrict": "Ļaudonas pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "old_addr:housename": "Ezerkrasti",
+    "ref:LV:addr": "104044770",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.1009265,
+     56.668969
+    ]
+   },
+   "id": "way/1383997744"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026020",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3685145,
+     57.8821055
+    ]
+   },
+   "id": "way/1413026020"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026024",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3695695,
+     57.882151
+    ]
+   },
+   "id": "way/1413026024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026027",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.370066,
+     57.881702
+    ]
+   },
+   "id": "way/1413026027"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026029",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3700965,
+     57.8816205
+    ]
+   },
+   "id": "way/1413026029"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026030",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3684005,
+     57.8818835
+    ]
+   },
+   "id": "way/1413026030"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1413026032",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.369415,
+     57.882176
+    ]
+   },
+   "id": "way/1413026032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1425347339",
+    "addr:city": "Gulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-4401",
+    "addr:street": "Pils iela",
+    "building": "yes",
+    "man_made": "tower",
+    "old_addr:housenumber": "10",
+    "old_addr:street": "Brīvības iela",
+    "ref:LV:addr": "103756830",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.7614925,
+     57.160758
+    ]
+   },
+   "id": "way/1425347339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1425347340",
+    "addr:city": "Gulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housenumber": "3",
+    "addr:postcode": "LV-4401",
+    "addr:street": "Pils iela",
+    "building": "yes",
+    "man_made": "tower",
+    "old_addr:housenumber": "10",
+    "old_addr:street": "Brīvības iela",
+    "ref:LV:addr": "103756830",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.760976,
+     57.160984
+    ]
+   },
+   "id": "way/1425347340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1425818782",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9477295,
+     57.347551
+    ]
+   },
+   "id": "way/1425818782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1491952636",
+    "addr:city": "Vecstāmeriena",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Stāmerienas pils",
+    "addr:postcode": "LV-4406",
+    "addr:subdistrict": "Stāmerienas pagasts",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "103909113",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.8999215,
+     57.2165045
+    ]
+   },
+   "id": "way/1491952636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1491952637",
+    "addr:city": "Vecstāmeriena",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Stāmerienas pils",
+    "addr:postcode": "LV-4406",
+    "addr:subdistrict": "Stāmerienas pagasts",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "103909113",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.8998605,
+     57.2163805
+    ]
+   },
+   "id": "way/1491952637"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1492020359",
+    "addr:city": "Bīriņi",
+    "addr:country": "LV",
+    "addr:district": "Limbažu novads",
+    "addr:housename": "Bīriņu pils",
+    "addr:postcode": "LV-4013",
+    "addr:subdistrict": "Vidrižu pagasts",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "102754501",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.659552,
+     57.243649
+    ]
+   },
+   "id": "way/1492020359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1512293475",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8506725,
+     57.1818985
+    ]
+   },
+   "id": "way/1512293475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1512293478",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8501875,
+     57.182182
+    ]
+   },
+   "id": "way/1512293478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1512302813",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Ziemeļu tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.831105,
+     57.8129855
+    ]
+   },
+   "id": "way/1512302813"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523594661",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4897405,
+     55.8886345
+    ]
+   },
+   "id": "way/1523594661"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523594662",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4898255,
+     55.888656
+    ]
+   },
+   "id": "way/1523594662"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523610011",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.489806,
+     55.8887575
+    ]
+   },
+   "id": "way/1523610011"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618446",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4908765,
+     55.8881725
+    ]
+   },
+   "id": "way/1523618446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618447",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4906715,
+     55.8880635
+    ]
+   },
+   "id": "way/1523618447"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618448",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.495297,
+     55.8887825
+    ]
+   },
+   "id": "way/1523618448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618450",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4932145,
+     55.8888605
+    ]
+   },
+   "id": "way/1523618450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618451",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4913045,
+     55.8884125
+    ]
+   },
+   "id": "way/1523618451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618455",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.491089,
+     55.888584
+    ]
+   },
+   "id": "way/1523618455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523618456",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4953895,
+     55.8889865
+    ]
+   },
+   "id": "way/1523618456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1524393930",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.423832,
+     57.539514
+    ]
+   },
+   "id": "way/1524393930"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1524393931",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4249545,
+     57.539482
+    ]
+   },
+   "id": "way/1524393931"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1524393932",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.422366,
+     57.5394425
+    ]
+   },
+   "id": "way/1524393932"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529694547",
+    "addr:city": "Gārsene",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housename": "Labieši",
+    "addr:postcode": "LV-5218",
+    "addr:subdistrict": "Gārsenes pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "105649657",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8097315,
+     56.099636
+    ]
+   },
+   "id": "way/1529694547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529694548",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8102505,
+     56.099393
+    ]
+   },
+   "id": "way/1529694548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529694549",
+    "addr:city": "Gārsene",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housename": "Labieši",
+    "addr:postcode": "LV-5218",
+    "addr:subdistrict": "Gārsenes pagasts",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "105649657",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8100275,
+     56.099533
+    ]
+   },
+   "id": "way/1529694549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529694550",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.810017,
+     56.0993325
+    ]
+   },
+   "id": "way/1529694550"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1551304351",
+    "addr:city": "Baltmuiža",
+    "addr:country": "LV",
+    "addr:district": "Augšdaugavas novads",
+    "addr:housename": "Baltmuižas pils",
+    "addr:postcode": "LV-5471",
+    "addr:subdistrict": "Prodes pagasts",
+    "building": "yes",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "106574917",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.91557,
+     56.055767
+    ]
+   },
+   "id": "way/1551304351"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/161566629",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.848014,
+     57.166923
+    ]
+   },
+   "id": "way/161566629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/168955837",
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "13",
+    "addr:postcode": "LV-1050",
+    "addr:street": "Torņa iela",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Rāmera tornis",
+    "name:lv": "Rāmera tornis",
+    "name:ru": "башня Рамера",
+    "ref:LV:addr": "102008317",
+    "roof:orientation": "across",
+    "roof:shape": "gabled",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "start_date": "1987",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1072425,
+     56.9513945
+    ]
+   },
+   "id": "way/168955837"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169689418",
+    "building:colour": "white",
+    "building:levels": "5",
+    "building:part": "yes",
+    "height": "32",
+    "man_made": "tower",
+    "name": "Svina tornis",
+    "name:en": "Lead Tower",
+    "name:lv": "Svina tornis",
+    "roof:colour": "#908080",
+    "roof:height": "4.5",
+    "roof:levels": "1",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1015015,
+     56.950711
+    ]
+   },
+   "id": "way/169689418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169689419",
+    "building:colour": "white",
+    "building:levels": "3",
+    "building:part": "yes",
+    "height": "17",
+    "man_made": "tower",
+    "name": "Svētā Gara tornis",
+    "name:en": "Tower of the Holy Spirit",
+    "name:lv": "Svētā Gara tornis",
+    "roof:levels": "0",
+    "roof:material": "concrete",
+    "roof:shape": "flat",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "source:height": "extrapolation",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.100131,
+     56.95089
+    ]
+   },
+   "id": "way/169689419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169689473",
+    "barrier": "city_wall",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1003805,
+     56.951421
+    ]
+   },
+   "id": "way/169689473"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169689478",
+    "barrier": "city_wall",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.099896,
+     56.9510325
+    ]
+   },
+   "id": "way/169689478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/201455713",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1085495,
+     56.945269
+    ]
+   },
+   "id": "way/201455713"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205958095",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.272201,
+     56.6218945
+    ]
+   },
+   "id": "way/205958095"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205958096",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.272533,
+     56.622629
+    ]
+   },
+   "id": "way/205958096"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45018613",
+    "building": "yes",
+    "building:colour": "#e36f5b",
+    "building:facade:material": "brick",
+    "height": "37",
+    "man_made": "tower",
+    "name": "Pulvertornis",
+    "name:be": "Парахавая вежа",
+    "name:de": "Pulverturm",
+    "name:en": "Powder Tower",
+    "name:fr": "Tour poudrière",
+    "name:lv": "Pulvertornis",
+    "name:ru": "Пороховая башня",
+    "roof:colour": "#507365",
+    "roof:height": "11.33",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "start_date": "1650",
+    "tower:construction": "brick",
+    "tower:type": "defensive",
+    "wikidata": "Q186097"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1086775,
+     56.95122
+    ]
+   },
+   "id": "way/45018613"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/451684980",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6889035,
+     57.194008
+    ]
+   },
+   "id": "way/451684980"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45548913",
+    "addr:city": "Rīga",
+    "addr:country": "LV",
+    "addr:housenumber": "4",
+    "addr:postcode": "LV-1050",
+    "addr:street": "Jāņa sēta",
+    "barrier": "city_wall",
+    "building": "yes",
+    "ref:LV:addr": "101899943"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1108335,
+     56.9480735
+    ]
+   },
+   "id": "way/45548913"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45558653",
+    "barrier": "city_wall",
+    "source": "Rīgas ĢeoMetrs, 29.02.2012",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1001445,
+     56.95165
+    ]
+   },
+   "id": "way/45558653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45690812",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Galvenais tornis 'Bergfrīds'",
+    "opening_hours": "09:00-20:00",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8503335,
+     57.1825455
+    ]
+   },
+   "id": "way/45690812"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493424263",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052845,
+     57.428225
+    ]
+   },
+   "id": "way/493424263"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/496662264",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.491041,
+     57.4748985
+    ]
+   },
+   "id": "way/496662264"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/619241564",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.2262865,
+     56.974808
+    ]
+   },
+   "id": "way/619241564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/627397455",
+    "barrier": "city_wall",
+    "height": "0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4171535,
+     56.6378675
+    ]
+   },
+   "id": "way/627397455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/629097201",
+    "building": "yes",
+    "castle_type": "tower",
+    "historic:civilization": "Livs",
+    "man_made": "tower",
+    "name": "Ziemeļu vārtu tornis",
+    "name:en": "Northern gate tower",
+    "name:lv": "Ziemeļu vārtu tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.849603,
+     57.183349
+    ]
+   },
+   "id": "way/629097201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/633625480",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "material": "stone",
+    "memorial": "building",
+    "name": "Brāļu Kapu Vārti"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1471875,
+     56.985619
+    ]
+   },
+   "id": "way/633625480"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/646376287",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.427519,
+     57.539069
+    ]
+   },
+   "id": "way/646376287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220975",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2833245,
+     57.2505715
+    ]
+   },
+   "id": "way/648220975"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220976",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.283242,
+     57.2506085
+    ]
+   },
+   "id": "way/648220976"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220977",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.283243,
+     57.250507
+    ]
+   },
+   "id": "way/648220977"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220978",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.283435,
+     57.250101
+    ]
+   },
+   "id": "way/648220978"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220979",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.283234,
+     57.250071
+    ]
+   },
+   "id": "way/648220979"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220980",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2830185,
+     57.2503105
+    ]
+   },
+   "id": "way/648220980"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220981",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2844365,
+     57.25068
+    ]
+   },
+   "id": "way/648220981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648220982",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2844055,
+     57.250071
+    ]
+   },
+   "id": "way/648220982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586612",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.612116,
+     57.3300855
+    ]
+   },
+   "id": "way/648586612"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586613",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.611633,
+     57.330184
+    ]
+   },
+   "id": "way/648586613"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586614",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6119195,
+     57.330388
+    ]
+   },
+   "id": "way/648586614"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586615",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6126735,
+     57.3307845
+    ]
+   },
+   "id": "way/648586615"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586616",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6117535,
+     57.3311745
+    ]
+   },
+   "id": "way/648586616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586617",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6123725,
+     57.331281
+    ]
+   },
+   "id": "way/648586617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648586618",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6107005,
+     57.332333
+    ]
+   },
+   "id": "way/648586618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/67192536",
+    "addr:city": "Cēsis",
+    "addr:country": "LV",
+    "addr:district": "Cēsu novads",
+    "addr:housenumber": "11",
+    "addr:postcode": "LV-4101",
+    "addr:street": "Pils laukums",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Priekšpils rietumu tornis",
+    "old_addr:street": "Pils iela",
+    "ref:LV:addr": "105681581",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.269075,
+     57.3130395
+    ]
+   },
+   "id": "way/67192536"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/692623641",
+    "addr:country": "LV",
+    "addr:district": "Valmieras novads",
+    "addr:housename": "Baltais tornis",
+    "addr:postcode": "LV-4220",
+    "addr:subdistrict": "Kocēnu pagasts",
+    "building": "yes",
+    "historic:civilization": "medieval",
+    "man_made": "tower",
+    "name": "Baltais tornis",
+    "old_addr:housename": "Mujānu pilskalns",
+    "ref:LV:addr": "106243813",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278442,
+     57.5233875
+    ]
+   },
+   "id": "way/692623641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/70523364",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052132,
+     57.4285615
+    ]
+   },
+   "id": "way/70523364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/70656285",
+    "barrier": "city_wall",
+    "name": "Pils siena",
+    "source": "Ortofoto 1:10000, 2007.-2008. gads, © Latvijas Ģeotelpiskās informācijas aģentūra"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.4279395,
+     57.5388065
+    ]
+   },
+   "id": "way/70656285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/710685099",
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "3A",
+    "addr:postcode": "LV-5401",
+    "addr:street": "Nikolaja iela",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "106469282",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.495827,
+     55.8834945
+    ]
+   },
+   "id": "way/710685099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/710685100",
+    "addr:city": "Daugavpils",
+    "addr:country": "LV",
+    "addr:housenumber": "3A",
+    "addr:postcode": "LV-5401",
+    "addr:street": "Nikolaja iela",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "106469282",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4959665,
+     55.8836085
+    ]
+   },
+   "id": "way/710685100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/710687745",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4991715,
+     55.883284
+    ]
+   },
+   "id": "way/710687745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/710687746",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Mihaila vārti",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4990645,
+     55.8834645
+    ]
+   },
+   "id": "way/710687746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/721280439",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.7132945,
+     57.516046
+    ]
+   },
+   "id": "way/721280439"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/722721080",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.335566,
+     56.5029405
+    ]
+   },
+   "id": "way/722721080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/722754952",
+    "barrier": "city_wall",
+    "material": "wood",
+    "note": "Tērvetes koka pils"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.376097,
+     56.4814265
+    ]
+   },
+   "id": "way/722754952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733209162",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Konstantīna vārti",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.490559,
+     55.8881685
+    ]
+   },
+   "id": "way/733209162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/733209163",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Konstantīna vārti",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.490688,
+     55.888235
+    ]
+   },
+   "id": "way/733209163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/750226560",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.978459,
+     57.418729
+    ]
+   },
+   "id": "way/750226560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765186825",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5003185,
+     55.8868115
+    ]
+   },
+   "id": "way/765186825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765186826",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5002925,
+     55.886732
+    ]
+   },
+   "id": "way/765186826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765186827",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5001805,
+     55.886848
+    ]
+   },
+   "id": "way/765186827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765186831",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Aleksandra vārti",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5006125,
+     55.886896
+    ]
+   },
+   "id": "way/765186831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/765186832",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5007375,
+     55.8867965
+    ]
+   },
+   "id": "way/765186832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855585",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0515675,
+     57.4288275
+    ]
+   },
+   "id": "way/789855585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855586",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0514955,
+     57.428978
+    ]
+   },
+   "id": "way/789855586"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855587",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0513495,
+     57.4293705
+    ]
+   },
+   "id": "way/789855587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855590",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0522365,
+     57.4295275
+    ]
+   },
+   "id": "way/789855590"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855591",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.052387,
+     57.4290745
+    ]
+   },
+   "id": "way/789855591"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855593",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.0531085,
+     57.4283275
+    ]
+   },
+   "id": "way/789855593"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/789855594",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.053268,
+     57.4285495
+    ]
+   },
+   "id": "way/789855594"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794488366",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.502181,
+     55.887142
+    ]
+   },
+   "id": "way/794488366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794858962",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8305275,
+     57.812872
+    ]
+   },
+   "id": "way/794858962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794858963",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.83075,
+     57.812474
+    ]
+   },
+   "id": "way/794858963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794858964",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8301905,
+     57.8127175
+    ]
+   },
+   "id": "way/794858964"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369829",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.639986,
+     56.597875
+    ]
+   },
+   "id": "way/795369829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369830",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6382615,
+     56.5990335
+    ]
+   },
+   "id": "way/795369830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369834",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6390225,
+     56.5991585
+    ]
+   },
+   "id": "way/795369834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369835",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.639317,
+     56.5993025
+    ]
+   },
+   "id": "way/795369835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369836",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6398655,
+     56.5996785
+    ]
+   },
+   "id": "way/795369836"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369842",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6422465,
+     56.599456
+    ]
+   },
+   "id": "way/795369842"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369843",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.641938,
+     56.599434
+    ]
+   },
+   "id": "way/795369843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369846",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6403985,
+     56.598849
+    ]
+   },
+   "id": "way/795369846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369847",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.639925,
+     56.5985735
+    ]
+   },
+   "id": "way/795369847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369848",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6401705,
+     56.598424
+    ]
+   },
+   "id": "way/795369848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369849",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.64033,
+     56.5983455
+    ]
+   },
+   "id": "way/795369849"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795369850",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6407275,
+     56.59868
+    ]
+   },
+   "id": "way/795369850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/815000654",
+    "building:part": "tower",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Garais Hermanis",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2704955,
+     57.313135
+    ]
+   },
+   "id": "way/815000654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/815004422",
+    "building:part": "tower",
+    "man_made": "tower",
+    "name": "Ziemeļu tornis",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2701495,
+     57.3138305
+    ]
+   },
+   "id": "way/815004422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/815004423",
+    "building:part": "tower",
+    "man_made": "tower",
+    "name": "Jaunās pils tornis",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2717635,
+     57.31321
+    ]
+   },
+   "id": "way/815004423"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/87493944",
+    "barrier": "city_wall",
+    "building": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.1073955,
+     56.951363
+    ]
+   },
+   "id": "way/87493944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907063597",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.641519,
+     56.894827
+    ]
+   },
+   "id": "way/907063597"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907063600",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.641307,
+     56.89512
+    ]
+   },
+   "id": "way/907063600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/910083906",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.370281,
+     57.881679
+    ]
+   },
+   "id": "way/910083906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912472411",
+    "addr:city": "Jaungulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Pils",
+    "addr:postcode": "LV-4420",
+    "addr:subdistrict": "Jaungulbenes pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "104121285",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.597321,
+     57.0598565
+    ]
+   },
+   "id": "way/912472411"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912472412",
+    "addr:city": "Jaungulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Pils",
+    "addr:postcode": "LV-4420",
+    "addr:subdistrict": "Jaungulbenes pagasts",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "104121285",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5967425,
+     57.0598805
+    ]
+   },
+   "id": "way/912472412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912472426",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5983155,
+     57.0596355
+    ]
+   },
+   "id": "way/912472426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912478171",
+    "addr:city": "Jaungulbene",
+    "addr:country": "LV",
+    "addr:district": "Gulbenes novads",
+    "addr:housename": "Saimniecības ēku grupa",
+    "addr:postcode": "LV-4420",
+    "addr:subdistrict": "Jaungulbenes pagasts",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "ref:LV:addr": "106705207",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.5958605,
+     57.061864
+    ]
+   },
+   "id": "way/912478171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/920873946",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.97907,
+     57.4185105
+    ]
+   },
+   "id": "way/920873946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/920875305",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9778615,
+     57.4187215
+    ]
+   },
+   "id": "way/920875305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/921082920",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.978485,
+     57.4184525
+    ]
+   },
+   "id": "way/921082920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/921082921",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.979272,
+     57.4183495
+    ]
+   },
+   "id": "way/921082921"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/921780502",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2789465,
+     57.5236815
+    ]
+   },
+   "id": "way/921780502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/921780503",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278659,
+     57.5235605
+    ]
+   },
+   "id": "way/921780503"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/921780504",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.278731,
+     57.5235325
+    ]
+   },
+   "id": "way/921780504"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/922174976",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Centrālais tornis",
+    "tower:construction": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.174256,
+     56.403553
+    ]
+   },
+   "id": "way/922174976"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/971393397",
+    "barrier": "city_wall",
+    "material": "stone",
+    "name": "Raunas vārti",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.274434,
+     57.3127395
+    ]
+   },
+   "id": "way/971393397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/971393398",
+    "barrier": "city_wall",
+    "material": "stone",
+    "name": "Raunas vārti",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2744945,
+     57.3126875
+    ]
+   },
+   "id": "way/971393398"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/971396748",
+    "barrier": "city_wall",
+    "historic": "archaeological_site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2739565,
+     57.313088
+    ]
+   },
+   "id": "way/971396748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478743",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6883235,
+     57.1938695
+    ]
+   },
+   "id": "way/978478743"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478744",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.688905,
+     57.1938205
+    ]
+   },
+   "id": "way/978478744"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478745",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.688618,
+     57.1938285
+    ]
+   },
+   "id": "way/978478745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478746",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6884505,
+     57.19387
+    ]
+   },
+   "id": "way/978478746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478747",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.6886165,
+     57.194127
+    ]
+   },
+   "id": "way/978478747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/978478748",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.688458,
+     57.1940065
+    ]
+   },
+   "id": "way/978478748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/997691252",
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "216B",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Rīgas iela",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "102601983",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8585155,
+     56.511254
+    ]
+   },
+   "id": "way/997691252"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/997691257",
+    "addr:city": "Jēkabpils",
+    "addr:country": "LV",
+    "addr:district": "Jēkabpils novads",
+    "addr:housenumber": "216B",
+    "addr:postcode": "LV-5202",
+    "addr:street": "Rīgas iela",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:LV:addr": "102601983",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.859256,
+     56.5110165
+    ]
+   },
+   "id": "way/997691257"
+  }
+ ]
+}

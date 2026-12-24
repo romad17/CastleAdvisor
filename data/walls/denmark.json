@@ -1,0 +1,15 @@
+[
+{"id":"way/236838129","lat":54.90651,"lon":9.75407,"type":"wall","cat":"unknown"},
+{"id":"way/960811180","lat":55.47409,"lon":8.43133,"type":"wall","cat":"unknown"},
+{"id":"node/14238350366","lat":55.56411,"lon":9.74844,"name":"Dronningens Port","type":"gate","cat":"unknown"},
+{"id":"node/3013003728","lat":55.66611,"lon":12.5326,"name":"Stjerneporten","others":["The Star Gate"],"type":"gate","cat":"unknown","year":"1883"},
+{"id":"way/1358201499","lat":55.94937,"lon":10.44373,"type":"gate","cat":"unknown"},
+{"id":"way/167249073","lat":55.93421,"lon":12.30034,"name":"Fangetårnet","others":["Porttårnet"],"type":"tower","cat":"unknown","year":"1618..1623"},
+{"id":"way/282454087","lat":55.93391,"lon":12.30027,"type":"tower","cat":"unknown","year":"1562"},
+{"id":"way/282454088","lat":55.93425,"lon":12.29954,"type":"tower","cat":"unknown","year":"1562"},
+{"id":"way/33525878","lat":55.32065,"lon":15.18694,"name":"Christiansø Museum","others":["Store Tårn"],"type":"tower","cat":"unknown","wikidata":"Q61650445","file":"Christiansø - Store Tårn med Christiansø Fyr ovenpå.jpg","tourism":"museum","fee":"yes"},
+{"id":"way/462767933","lat":55.05195,"lon":10.59157,"type":"gate","cat":"unknown"},
+{"id":"way/609414199","lat":55.09665,"lon":10.24027,"name":"Vesterport","type":"gate","cat":"unknown","wiki":"da:Vesterport (Faaborg)","wikidata":"Q31193566","heritage":"2"},
+{"id":"way/81660799","lat":57.48547,"lon":10.6246,"name":"Hirsholm Fyr","type":"tower","cat":"unknown","wiki":"da:Hirsholm Fyr","wikidata":"Q28375553","image":"https://www.danskefyr.dk/wp-content/uploads/2019/05/Hirsholm-fyr-4-A.jpg","web":"https://www.danskefyr.dk/hirsholm-fyr/","tourism":"attraction","wheelchair":"no"},
+{"id":"way/967501175","lat":55.02399,"lon":14.93353,"type":"tower","cat":"unknown"}
+]

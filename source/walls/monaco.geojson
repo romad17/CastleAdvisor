@@ -1,0 +1,44 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:59Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167014907",
+    "addr:country": "MC",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.420979,
+     43.731539
+    ]
+   },
+   "id": "way/167014907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167014908",
+    "addr:country": "MC",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.421265,
+     43.7317195
+    ]
+   },
+   "id": "way/167014908"
+  }
+ ]
+}

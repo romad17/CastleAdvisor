@@ -1,0 +1,5600 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:58Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13207221936",
+    "man_made": "tower",
+    "name": "Torri ta' San Ġwann",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.522942,
+     35.88635
+    ]
+   },
+   "id": "node/13207221936"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/258627656",
+    "historic": "tower",
+    "name": "Ta' Kenuna",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.283947,
+     36.03564
+    ]
+   },
+   "id": "node/258627656"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/7893491",
+    "barrier": "city_wall",
+    "description": "Crusader castle dating from 1533",
+    "historic": "fort",
+    "name": "Forti Sant'Iermu",
+    "name:ar": "حصن سانت إلمو",
+    "name:en": "Fort Saint Elmo",
+    "name:es": "Fuerte San Telmo",
+    "name:it": "Forte Sant'Elmo",
+    "toilets:wheelchair": "yes",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wheelchair": "yes",
+    "wikidata": "Q1438745",
+    "wikipedia": "en:Fort Saint Elmo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518627,
+     35.901978
+    ]
+   },
+   "id": "relation/7893491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/9613911",
+    "alt_name": "Valperga Lines",
+    "description": "Map of the Santa Margherita and Cottonera Lines, Malta, before the western part of the lines was demolished in the 19th century to make way for extensions to the dockyard.",
+    "historic": "citywalls",
+    "name": "Cottonera Lines",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524085,
+     35.881548
+    ]
+   },
+   "id": "relation/9613911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032005",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.506487,
+     35.8976795
+    ]
+   },
+   "id": "way/1120032005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032006",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.507929,
+     35.8963715
+    ]
+   },
+   "id": "way/1120032006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032007",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5075285,
+     35.8973615
+    ]
+   },
+   "id": "way/1120032007"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032008",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5079975,
+     35.896319
+    ]
+   },
+   "id": "way/1120032008"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032013",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509253,
+     35.8948895
+    ]
+   },
+   "id": "way/1120032013"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120032014",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5090175,
+     35.894993
+    ]
+   },
+   "id": "way/1120032014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1120036724",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.515877,
+     35.8966625
+    ]
+   },
+   "id": "way/1120036724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1196015142",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.52387,
+     35.8917775
+    ]
+   },
+   "id": "way/1196015142"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1200761616",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.494571,
+     35.9264065
+    ]
+   },
+   "id": "way/1200761616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344345",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5093995,
+     35.895495
+    ]
+   },
+   "id": "way/1227344345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344346",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "image": "https://photos.app.goo.gl/LqsMXrK5zfVypVv16"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5086285,
+     35.896391
+    ]
+   },
+   "id": "way/1227344346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344347",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.507919,
+     35.8991065
+    ]
+   },
+   "id": "way/1227344347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344348",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "image": "https://photos.app.goo.gl/amAXuNsqgCsCSh5s5"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5074745,
+     35.8982425
+    ]
+   },
+   "id": "way/1227344348"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344349",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.510111,
+     35.894912
+    ]
+   },
+   "id": "way/1227344349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344350",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "image": "https://photos.app.goo.gl/hdwz4Tve14in2PQB6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.510659,
+     35.8950295
+    ]
+   },
+   "id": "way/1227344350"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227344354",
+    "building": "yes",
+    "image": "https://photos.app.goo.gl/BNwF2ph9jKeymBSF8",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5115455,
+     35.8938735
+    ]
+   },
+   "id": "way/1227344354"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227403241",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/gZpB17sBfyXxTX1U8"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.22915,
+     36.048715
+    ]
+   },
+   "id": "way/1227403241"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1227428352",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "image": "https://photos.app.goo.gl/Ff8p5kPirP8iM4j37"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5198935,
+     35.885127
+    ]
+   },
+   "id": "way/1227428352"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1243800331",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.560077,
+     35.8595935
+    ]
+   },
+   "id": "way/1243800331"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1247825746",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5130365,
+     35.895117
+    ]
+   },
+   "id": "way/1247825746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1284431863",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.521978,
+     35.885362
+    ]
+   },
+   "id": "way/1284431863"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1284431864",
+    "barrier": "city_wall",
+    "date": "1722",
+    "defensive_works": "counterguard",
+    "loc_name:en": "Advanced Gate / Gate of Aragon",
+    "name": "L-Ewwel Mina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5223705,
+     35.885441
+    ]
+   },
+   "id": "way/1284431864"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1284431866",
+    "barrier": "city_wall",
+    "date": "1722",
+    "defensive_works": "counterguard",
+    "loc_name:en": "Advanced Gate / Gate of Aragon",
+    "name": "L-Ewwel Mina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.522424,
+     35.885426
+    ]
+   },
+   "id": "way/1284431866"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/132905782",
+    "barrier": "city_wall",
+    "building": "yes",
+    "height": "8",
+    "source:height": "estimated",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5237495,
+     35.8808715
+    ]
+   },
+   "id": "way/132905782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/132913255",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524911,
+     35.888304
+    ]
+   },
+   "id": "way/132913255"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1335583458",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.508406,
+     35.896221
+    ]
+   },
+   "id": "way/1335583458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1335583461",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.508879,
+     35.8963865
+    ]
+   },
+   "id": "way/1335583461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/133605357",
+    "building": "yes",
+    "description": "De Redin Tower",
+    "man_made": "tower",
+    "name": "Torri tal-Għallis",
+    "name:mt": "Torri tal-Għallis",
+    "operator": "Din l-Art Ħelwa",
+    "start_date": "1658",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q1562388",
+    "wikimedia_commons": "Category:Għallis Tower",
+    "wikipedia": "en:Għallis Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4344445,
+     35.9532665
+    ]
+   },
+   "id": "way/133605357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1336410338",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5073395,
+     35.899513
+    ]
+   },
+   "id": "way/1336410338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1336819249",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.506567,
+     35.898444
+    ]
+   },
+   "id": "way/1336819249"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1339811087",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5091485,
+     35.896147
+    ]
+   },
+   "id": "way/1339811087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1354633053",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5076465,
+     35.896659
+    ]
+   },
+   "id": "way/1354633053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1354633056",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5081025,
+     35.896379
+    ]
+   },
+   "id": "way/1354633056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1365391598",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.519305,
+     35.8789155
+    ]
+   },
+   "id": "way/1365391598"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136709420",
+    "barrier": "wall",
+    "building": "yes",
+    "description": "The third of six fortified Wignacourt watch towers built. The largest watch tower in Malta.",
+    "historic": "fort",
+    "museum": "Pirates and Corsairs Museum",
+    "name": "Torri ta' San Tumas",
+    "opening_hours": "Mo-Su 10:00-16:30",
+    "start_date": "1614",
+    "tower:type": "defensive",
+    "website": "https://www.wirtartna.org/st-thomas-tower",
+    "wikidata": "Q1344474"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.572534,
+     35.861195
+    ]
+   },
+   "id": "way/136709420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136730144",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.525013,
+     35.888319
+    ]
+   },
+   "id": "way/136730144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136730147",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527823,
+     35.8959835
+    ]
+   },
+   "id": "way/136730147"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136903305",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.500491,
+     35.8917475
+    ]
+   },
+   "id": "way/136903305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137309855",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5046595,
+     35.8905195
+    ]
+   },
+   "id": "way/137309855"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137309856",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5044905,
+     35.889423
+    ]
+   },
+   "id": "way/137309856"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137309858",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5067025,
+     35.8902875
+    ]
+   },
+   "id": "way/137309858"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137310585",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5101755,
+     35.8931375
+    ]
+   },
+   "id": "way/137310585"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1377154910",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.514577,
+     35.889179
+    ]
+   },
+   "id": "way/1377154910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137851697",
+    "barrier": "city_wall",
+    "height": "10",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5263285,
+     35.8968625
+    ]
+   },
+   "id": "way/137851697"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/138344533",
+    "alt_name": "Porte des Bombes",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Il-Bieb tal-Bombi",
+    "wikipedia": "en:Portes des Bombes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502113,
+     35.8904525
+    ]
+   },
+   "id": "way/138344533"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/138441497",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.514538,
+     35.8900845
+    ]
+   },
+   "id": "way/138441497"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/139164434",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.519577,
+     35.878975
+    ]
+   },
+   "id": "way/139164434"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/141054680",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5181855,
+     35.8978065
+    ]
+   },
+   "id": "way/141054680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1411923693",
+    "area": "yes",
+    "barrier": "sally_port;gate",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "image": "https://photos.app.goo.gl/UymRKADQJLSUpaU86",
+    "name": "Mdina Gate",
+    "tourism": "attraction",
+    "wheelchair": "yes",
+    "wikidata": "Q63247680",
+    "wikipedia": "en:Mdina Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4035185,
+     35.884809
+    ]
+   },
+   "id": "way/1411923693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1431104345",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4039535,
+     35.884253
+    ]
+   },
+   "id": "way/1431104345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/143685559",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3629295,
+     35.9034535
+    ]
+   },
+   "id": "way/143685559"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1446232413",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.521529,
+     35.8767945
+    ]
+   },
+   "id": "way/1446232413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1454879181",
+    "area": "yes",
+    "barrier": "city_wall",
+    "name": "Birzebbuga Entrenchments"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5298125,
+     35.8205975
+    ]
+   },
+   "id": "way/1454879181"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1485907349",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5149725,
+     35.9008745
+    ]
+   },
+   "id": "way/1485907349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/148709248",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526807,
+     35.8796915
+    ]
+   },
+   "id": "way/148709248"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/153030277",
+    "defensive_works": "ravelin",
+    "historic": "citywalls",
+    "surface": "paved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504244,
+     35.9034555
+    ]
+   },
+   "id": "way/153030277"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/153838535",
+    "building": "yes",
+    "description": "Lascaris Tower, currently used as a police station",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Torri ta' Xutu",
+    "start_date": "1640",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q11952258",
+    "wikimedia_commons": "Category:Torri ta' Xutu",
+    "wikipedia": "en:Sciuta Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.453621,
+     35.8193435
+    ]
+   },
+   "id": "way/153838535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154154764",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524535,
+     35.883599
+    ]
+   },
+   "id": "way/154154764"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154154767",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.51849,
+     35.879361
+    ]
+   },
+   "id": "way/154154767"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154154770",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.530103,
+     35.880481
+    ]
+   },
+   "id": "way/154154770"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154154776",
+    "barrier": "city_wall",
+    "loc_name": "Il-Linji ta' Kordin",
+    "loc_name:en": "Corradino Lines",
+    "loc_name:mt": "Il-Linji ta' Kordin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.508737,
+     35.879789
+    ]
+   },
+   "id": "way/154154776"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/154154777",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524953,
+     35.87879
+    ]
+   },
+   "id": "way/154154777"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/15800676",
+    "barrier": "city_wall",
+    "name": "Forti Chambray",
+    "name:en": "Fort Chambray"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2909905,
+     36.021774
+    ]
+   },
+   "id": "way/15800676"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/15801416",
+    "alt_name:ar": "مدينة",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "landuse": "residential",
+    "name": "Mdina",
+    "name:ar": "المدينة",
+    "name:es": ":Ciudadela de Medina",
+    "name:it": "Cittadella di Medina",
+    "name:ru": "Мдина",
+    "place": "suburb",
+    "ref:nicpmi": "01444",
+    "tourism": "attraction",
+    "wikipedia": "es:Medina (Malta)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4028645,
+     35.885856
+    ]
+   },
+   "id": "way/15801416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1583594741",
+    "barrier": "city_wall",
+    "date": "1722",
+    "defensive_works": "counterguard",
+    "loc_name:en": "Advanced Gate / Gate of Aragon",
+    "name": "L-Ewwel Mina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.522569,
+     35.8853625
+    ]
+   },
+   "id": "way/1583594741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1583594742",
+    "barrier": "city_wall",
+    "date": "1722",
+    "defensive_works": "counterguard",
+    "loc_name:en": "Advanced Gate / Gate of Aragon",
+    "name": "L-Ewwel Mina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.522307,
+     35.885415
+    ]
+   },
+   "id": "way/1583594742"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/171895544",
+    "building": "yes",
+    "historic": "yes",
+    "int_name": "Wardija Tower",
+    "man_made": "tower",
+    "name": "Torri tal-Wardija",
+    "name:it": "Torre della Guardia di Giorno",
+    "note": "One of a set of 13 coastal guard towers built by GM Martino De Redin, of the Knights Hospitallier Order of St. John in 1659.",
+    "start_date": "1659",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q1331021",
+    "wikimedia_commons": "Category:Wardija Tower",
+    "wikipedia": "en:Wardija Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.473096,
+     35.819304
+    ]
+   },
+   "id": "way/171895544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173417326",
+    "man_made": "tower",
+    "name": "Torri ta' Għajn Żnuber",
+    "name:de": "Għajn Żnuber Turm",
+    "name:en": "Għajn Żnuber Tower",
+    "name:pl": "Wieża Għajn Żnuber",
+    "tower:type": "defensive",
+    "wikidata": "Q21584757",
+    "wikimedia_commons": "Category:Għajn Żnuber Tower",
+    "wikipedia": "en:Għajn Żnuber Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.343364,
+     35.9500445
+    ]
+   },
+   "id": "way/173417326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/173418817",
+    "building": "yes",
+    "description": "Lascaris Tower",
+    "heritage": "2",
+    "int_name": "Lippija Tower",
+    "man_made": "tower",
+    "name": "Torri ta' Lippija",
+    "ref:nicpmi": "00058",
+    "start_date": "1637",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q19931405",
+    "wikimedia_commons": "Category:Ta' Lippija Tower",
+    "wikipedia": "en:Lippija Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3460595,
+     35.9223185
+    ]
+   },
+   "id": "way/173418817"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/191444573",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Torri ta' Triq il-Wiesgħa / Torri Mwieġen",
+    "name:mt": "Torri ta' Triq il-Wiesgħa / Torri Mwieġen",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.564199,
+     35.8779735
+    ]
+   },
+   "id": "way/191444573"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/222724489",
+    "addr:city": "Il-Munxar",
+    "addr:country": "MT",
+    "building": "yes",
+    "building:levels": "1",
+    "description": "Lascaris Tower",
+    "heritage": "2",
+    "man_made": "tower",
+    "name": "Torri tax-Xlendi",
+    "name:mt": "Torri tax-Xlendi",
+    "ref:nicpmi": "00036",
+    "start_date": "1640",
+    "tourism": "attraction",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q8044844",
+    "wikimedia_commons": "Category:Xlendi Tower",
+    "wikipedia": "en:Xlendi Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2131255,
+     36.0276165
+    ]
+   },
+   "id": "way/222724489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23589859",
+    "building": "yes",
+    "description": "Wignacourt Tower",
+    "heritage": "2",
+    "image": "https://photos.app.goo.gl/53si7LqRssw6k2QaA",
+    "man_made": "tower",
+    "name": "Torri ta’ Santa Marija",
+    "name:en": "Saint Mary Tower",
+    "name:mt": "Torri ta’ Santa Marija",
+    "operator": "Din l-Art Ħelwa",
+    "operator:type": "ngo",
+    "ref:nicpmi": "00031",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.32977,
+     36.006874
+    ]
+   },
+   "id": "way/23589859"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23900214",
+    "building": "yes",
+    "description": "De Redin Tower",
+    "man_made": "tower",
+    "name": "Torri tal-Ħamrija",
+    "start_date": "1659",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q1330999",
+    "wikimedia_commons": "Category:Torri Ħamrija",
+    "wikipedia": "en:Ħamrija Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4399155,
+     35.824499
+    ]
+   },
+   "id": "way/23900214"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/239928350",
+    "defensive_works": "cavalier",
+    "man_made": "tower",
+    "name": "Saint James Cavalier",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5241365,
+     35.8871765
+    ]
+   },
+   "id": "way/239928350"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/240393331",
+    "building": "yes",
+    "description": "De Redin Tower",
+    "man_made": "tower",
+    "name": "Torri ta' San Ġiljan",
+    "name:mt": "Torri ta' San Giljan",
+    "owner": "Government of Malta",
+    "tower": "square",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q20017592",
+    "wikimedia_commons": "File:Malta - Sliema - Triq it-Torri - St. Julian's Tower 03 ies.jpg",
+    "wikipedia": "en:Saint Julian's Tower",
+    "year_of_construction": "1658"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4991895,
+     35.9178
+    ]
+   },
+   "id": "way/240393331"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/261733279",
+    "building": "yes",
+    "description": "Lascaris tower",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Torri tan-Nadur",
+    "start_date": "1640",
+    "tower": "square",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q6957997",
+    "wikimedia_commons": "Category:Nadur Tower",
+    "wikipedia": "en:Nadur Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.371174,
+     35.900585
+    ]
+   },
+   "id": "way/261733279"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275930944",
+    "building": "yes",
+    "defensive_works": "cavalier",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5189535,
+     35.891606
+    ]
+   },
+   "id": "way/275930944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275930945",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5183595,
+     35.891774
+    ]
+   },
+   "id": "way/275930945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275930947",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.517706,
+     35.892535
+    ]
+   },
+   "id": "way/275930947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275930949",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5172735,
+     35.892394
+    ]
+   },
+   "id": "way/275930949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/292664065",
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "stone",
+    "historic": "tower",
+    "image": "https://photos.app.goo.gl/mLjx2ErmznD7DenA8",
+    "man_made": "tower",
+    "name": "It-Torri ta' Wignacourt",
+    "name:en": "Wignacourt Tower",
+    "name:mt": "It-Torri ta' Wignacourt",
+    "roof:levels": "1",
+    "roof:shape": "flat",
+    "source": "local knowledge;survey",
+    "start_date": "1609",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikipedia": "mt:Torri ta' Wignacourt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.402973,
+     35.949633
+    ]
+   },
+   "id": "way/292664065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/29565140",
+    "barrier": "city_wall",
+    "designation": "Citadella",
+    "heritage": "2",
+    "historic": "citywalls",
+    "name:ar": "القلعة",
+    "name:en": "Citadel",
+    "name:mt": "Ċittadella",
+    "ref:nicpmi": "00003",
+    "tourism": "attraction",
+    "wall_type": "dry_stone",
+    "wikidata": "Q867647"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2396485,
+     36.0463275
+    ]
+   },
+   "id": "way/29565140"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/309937329",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Għar Lapsi Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4224385,
+     35.8298255
+    ]
+   },
+   "id": "way/309937329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/322931568",
+    "barrier": "city_wall",
+    "wall": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3621195,
+     35.9034015
+    ]
+   },
+   "id": "way/322931568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/328914410",
+    "building": "yes",
+    "description": "Lascaris Tower",
+    "historic": "fort",
+    "image": "https://photos.app.goo.gl/hNQZgkKRFk5DaDxS7",
+    "man_made": "tower",
+    "name": "It-Torri ta' Għajn Tuffieħa",
+    "start_date": "1640",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.343339,
+     35.9308645
+    ]
+   },
+   "id": "way/328914410"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/329831645",
+    "alt_name": "Notre Dame Gate",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "knights_st_john",
+    "name": "Bieb is-Sultan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.529262,
+     35.8803835
+    ]
+   },
+   "id": "way/329831645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/329831668",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5256875,
+     35.8838855
+    ]
+   },
+   "id": "way/329831668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/334469451",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502638,
+     35.8897085
+    ]
+   },
+   "id": "way/334469451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33511236",
+    "addr:street": "Triq Il-Fortizza ta' Campbell",
+    "building": "yes",
+    "image": "https://photos.app.goo.gl/B3Pr192qJq9JYPZV8",
+    "man_made": "tower",
+    "name": "Il-Palazz ta' Selmun",
+    "tower:type": "defensive",
+    "wikidata": "Q19915151",
+    "wikimedia_commons": "Category:Selmun Palace",
+    "wikipedia": "en:Selmun Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.381381,
+     35.959207
+    ]
+   },
+   "id": "way/33511236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33704268",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.400626,
+     35.8858165
+    ]
+   },
+   "id": "way/33704268"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33704269",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.402018,
+     35.884907
+    ]
+   },
+   "id": "way/33704269"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33808118",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "level": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5098545,
+     35.8952995
+    ]
+   },
+   "id": "way/33808118"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33808123",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509588,
+     35.894684
+    ]
+   },
+   "id": "way/33808123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33808124",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.507438,
+     35.8968005
+    ]
+   },
+   "id": "way/33808124"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339457378",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509673,
+     35.909018
+    ]
+   },
+   "id": "way/339457378"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339458184",
+    "barrier": "city_wall",
+    "designation": "Battery",
+    "level": "0",
+    "name": "Garden Battery",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5112615,
+     35.9080245
+    ]
+   },
+   "id": "way/339458184"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339459510",
+    "access": "no",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "construction": "yes",
+    "heritage": "2",
+    "historic": "castle",
+    "name": "Fort Tigné",
+    "name:ar": "حصن تيني",
+    "name:mt": "Forti Tigné",
+    "ref:nicpmi": "01345",
+    "tourism": "attraction",
+    "wall": "castle_wall",
+    "wikimedia_commons": "Category:Fort Tigné",
+    "wikipedia": "en:Fort Tigné"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5133015,
+     35.9066305
+    ]
+   },
+   "id": "way/339459510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339468021",
+    "barrier": "retaining_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.511685,
+     35.894801
+    ]
+   },
+   "id": "way/339468021"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/340742890",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5070615,
+     35.8992915
+    ]
+   },
+   "id": "way/340742890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/345872568",
+    "man_made": "tower",
+    "name": "Torri ta' Santa Cilja",
+    "tower:type": "defensive",
+    "wikidata": "Q24878029",
+    "wikimedia_commons": "Category:Santa Cecilia Tower",
+    "wikipedia": "en:Santa Cecilia Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.274065,
+     36.029105
+    ]
+   },
+   "id": "way/345872568"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348240652",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5192525,
+     35.8774045
+    ]
+   },
+   "id": "way/348240652"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348240673",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5238625,
+     35.876612
+    ]
+   },
+   "id": "way/348240673"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348844645",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.499931,
+     35.892518
+    ]
+   },
+   "id": "way/348844645"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/352178898",
+    "building": "yes",
+    "historic": "yes",
+    "tower": "round",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5133165,
+     35.9061415
+    ]
+   },
+   "id": "way/352178898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/352504000",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5206385,
+     35.879293
+    ]
+   },
+   "id": "way/352504000"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361558788",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5061695,
+     35.888772
+    ]
+   },
+   "id": "way/361558788"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/372938376",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5038655,
+     35.8886765
+    ]
+   },
+   "id": "way/372938376"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/372943052",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503936,
+     35.8969295
+    ]
+   },
+   "id": "way/372943052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/378426915",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526396,
+     35.8774955
+    ]
+   },
+   "id": "way/378426915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379506190",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.292873,
+     36.022886
+    ]
+   },
+   "id": "way/379506190"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379509426",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2911485,
+     36.023215
+    ]
+   },
+   "id": "way/379509426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379509430",
+    "barrier": "city_wall",
+    "name": "Forti Chambray",
+    "name:en": "Fort Chambray"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2913805,
+     36.0215865
+    ]
+   },
+   "id": "way/379509430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/379509438",
+    "barrier": "city_wall",
+    "name": "Forti Chambray",
+    "name:en": "Fort Chambray"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.2928855,
+     36.022415
+    ]
+   },
+   "id": "way/379509438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/380528556",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527836,
+     35.8861345
+    ]
+   },
+   "id": "way/380528556"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/386844094",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5061725,
+     35.8986795
+    ]
+   },
+   "id": "way/386844094"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/394843049",
+    "archaeological_site": "fortification",
+    "barrier": "city_wall",
+    "fortification_type": "battery",
+    "historic": "archaeological_site",
+    "material": "cement_block",
+    "name": "Batterija Ta' Wolseley",
+    "name:en": "Wolseley Battery",
+    "name:mt": "Batterija Ta' Wolseley",
+    "wall": "castle_wall",
+    "wikidata": "Q20949768"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5578085,
+     35.8356535
+    ]
+   },
+   "id": "way/394843049"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/395236926",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Torri San Luċjan",
+    "name:mt": "Torri San Lucjan",
+    "start_date": "1610",
+    "tower": "square",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5432495,
+     35.830495
+    ]
+   },
+   "id": "way/395236926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/396848801",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5729805,
+     35.8611715
+    ]
+   },
+   "id": "way/396848801"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397297318",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5079715,
+     35.8975155
+    ]
+   },
+   "id": "way/397297318"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397603377",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.402719,
+     35.885085
+    ]
+   },
+   "id": "way/397603377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397742451",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5244845,
+     35.887742
+    ]
+   },
+   "id": "way/397742451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397742452",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.523163,
+     35.887961
+    ]
+   },
+   "id": "way/397742452"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397742454",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5251765,
+     35.8811355
+    ]
+   },
+   "id": "way/397742454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397742455",
+    "barrier": "city_wall",
+    "name": "Il-Bieb ta' Verdala"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5243825,
+     35.8804115
+    ]
+   },
+   "id": "way/397742455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397742459",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527666,
+     35.878267
+    ]
+   },
+   "id": "way/397742459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/397967718",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.52372,
+     35.8884335
+    ]
+   },
+   "id": "way/397967718"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118172",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5071905,
+     35.898686
+    ]
+   },
+   "id": "way/400118172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118190",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.512939,
+     35.901966
+    ]
+   },
+   "id": "way/400118190"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118202",
+    "barrier": "gate",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/569HvF1dSnVRYbvV6",
+    "name": "Victoria Gate",
+    "name:ar": "بوابة فيكتوريا",
+    "tourism": "attraction",
+    "wikidata": "Q21986844",
+    "wikimedia_commons": "Category:Victoria Gate (Valletta)",
+    "wikipedia": "en:Victoria Gate (Valletta)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5136445,
+     35.8959825
+    ]
+   },
+   "id": "way/400118202"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118205",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.513035,
+     35.8947465
+    ]
+   },
+   "id": "way/400118205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118211",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5096105,
+     35.8944525
+    ]
+   },
+   "id": "way/400118211"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400118222",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.507367,
+     35.8967985
+    ]
+   },
+   "id": "way/400118222"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/401255167",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518984,
+     35.884831
+    ]
+   },
+   "id": "way/401255167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/401255169",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.514193,
+     35.890092
+    ]
+   },
+   "id": "way/401255169"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/401532912",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.402658,
+     35.88489
+    ]
+   },
+   "id": "way/401532912"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/401532913",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.404395,
+     35.8842875
+    ]
+   },
+   "id": "way/401532913"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/402745517",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5177665,
+     35.8779995
+    ]
+   },
+   "id": "way/402745517"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/402745518",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5167555,
+     35.8782285
+    ]
+   },
+   "id": "way/402745518"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020939",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5203575,
+     35.876198
+    ]
+   },
+   "id": "way/403020939"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020943",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5261235,
+     35.8773445
+    ]
+   },
+   "id": "way/403020943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020944",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526048,
+     35.878184
+    ]
+   },
+   "id": "way/403020944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020946",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528863,
+     35.8791135
+    ]
+   },
+   "id": "way/403020946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020947",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5287595,
+     35.8791385
+    ]
+   },
+   "id": "way/403020947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020949",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5302915,
+     35.8815945
+    ]
+   },
+   "id": "way/403020949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403020951",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.525237,
+     35.8834045
+    ]
+   },
+   "id": "way/403020951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/403237061",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5199465,
+     35.8854665
+    ]
+   },
+   "id": "way/403237061"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/404198175",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.404586,
+     35.8864955
+    ]
+   },
+   "id": "way/404198175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405065217",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.525022,
+     35.8827305
+    ]
+   },
+   "id": "way/405065217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405065218",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.525289,
+     35.88325
+    ]
+   },
+   "id": "way/405065218"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405065219",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524635,
+     35.883625
+    ]
+   },
+   "id": "way/405065219"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405065223",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5234865,
+     35.8866625
+    ]
+   },
+   "id": "way/405065223"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405257723",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5242305,
+     35.887189
+    ]
+   },
+   "id": "way/405257723"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/405257726",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518129,
+     35.892908
+    ]
+   },
+   "id": "way/405257726"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406036897",
+    "alt_name": "Is-Sur tal-Aħrax",
+    "barrier": "city_wall",
+    "name": "Is-Sur tal-Armier",
+    "name:en": "Louvier Entrenchment",
+    "name:mt": "Is-Sur tal-Armier"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3626345,
+     35.9909725
+    ]
+   },
+   "id": "way/406036897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406047327",
+    "barrier": "city_wall",
+    "name": "Il-Batterija ta' Taħt il-Ponta",
+    "name:en": "Lower Spur Battery"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5144265,
+     35.890739
+    ]
+   },
+   "id": "way/406047327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406553233",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.505002,
+     35.8886885
+    ]
+   },
+   "id": "way/406553233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406553234",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503033,
+     35.889962
+    ]
+   },
+   "id": "way/406553234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406553236",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502698,
+     35.889985
+    ]
+   },
+   "id": "way/406553236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406553240",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5026775,
+     35.8897245
+    ]
+   },
+   "id": "way/406553240"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/406554738",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503878,
+     35.888705
+    ]
+   },
+   "id": "way/406554738"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/409770020",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5271645,
+     35.8797425
+    ]
+   },
+   "id": "way/409770020"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/409770024",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5295185,
+     35.8846425
+    ]
+   },
+   "id": "way/409770024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/409770026",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528645,
+     35.8861285
+    ]
+   },
+   "id": "way/409770026"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/409770028",
+    "barrier": "city_wall",
+    "historic": "fort",
+    "loc_name": "Is-Sur tas-Salvatur",
+    "name": "Forti San Salvatore",
+    "name:ar": "حصن سان سالفاتوري",
+    "name:en": "Fort San Salvatore",
+    "name:mt": "Forti San Salvatore",
+    "wikidata": "Q20667115",
+    "wikimedia_commons": "Category:Fort San Salvatore",
+    "wikipedia": "en:Fort San Salvatore"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527805,
+     35.886132
+    ]
+   },
+   "id": "way/409770028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/438997625",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5015105,
+     35.888383
+    ]
+   },
+   "id": "way/438997625"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/438997626",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502775,
+     35.8917835
+    ]
+   },
+   "id": "way/438997626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/438997628",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5008895,
+     35.8937305
+    ]
+   },
+   "id": "way/438997628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/438997630",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5005145,
+     35.8945815
+    ]
+   },
+   "id": "way/438997630"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/438997632",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504514,
+     35.895578
+    ]
+   },
+   "id": "way/438997632"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/442527653",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "level": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5046575,
+     35.903242
+    ]
+   },
+   "id": "way/442527653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037074",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "name": "Hornwork"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.501743,
+     35.8884905
+    ]
+   },
+   "id": "way/446037074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037076",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.501809,
+     35.888513
+    ]
+   },
+   "id": "way/446037076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037078",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4995005,
+     35.888067
+    ]
+   },
+   "id": "way/446037078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037079",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4995175,
+     35.888072
+    ]
+   },
+   "id": "way/446037079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037081",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5045325,
+     35.8895405
+    ]
+   },
+   "id": "way/446037081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446037082",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5086015,
+     35.8915755
+    ]
+   },
+   "id": "way/446037082"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446041142",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5103065,
+     35.893168
+    ]
+   },
+   "id": "way/446041142"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446944150",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5190545,
+     35.8924155
+    ]
+   },
+   "id": "way/446944150"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446944152",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5177805,
+     35.892573
+    ]
+   },
+   "id": "way/446944152"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446944153",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5174995,
+     35.8925235
+    ]
+   },
+   "id": "way/446944153"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/446944154",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5171765,
+     35.892224
+    ]
+   },
+   "id": "way/446944154"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/451604683",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5003905,
+     35.8938265
+    ]
+   },
+   "id": "way/451604683"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/454645848",
+    "barrier": "city_wall",
+    "defensive_works": "ravelin",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5279315,
+     35.8950235
+    ]
+   },
+   "id": "way/454645848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462968377",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.499917,
+     35.893936
+    ]
+   },
+   "id": "way/462968377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/465255351",
+    "building": "yes",
+    "description": "Small coastal watchtower constructed by Grand Master Martin de Redin",
+    "man_made": "tower",
+    "name": "It-Torri l-Abjad",
+    "name:it": "Torre Bianca",
+    "name:mt": "It-Torri l-Abjad",
+    "ruins": "yes",
+    "start_date": "1658",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q11687911",
+    "wikimedia_commons": "Category:Armier Tower",
+    "wikipedia": "en:Aħrax Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.364492,
+     35.995489
+    ]
+   },
+   "id": "way/465255351"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/465366203",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502133,
+     35.891419
+    ]
+   },
+   "id": "way/465366203"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/46929465",
+    "building": "yes",
+    "description": "Lascaris Tower",
+    "man_made": "tower",
+    "name": "It-Torri tad-Dwejra",
+    "name:en": "Dwejra Tower",
+    "start_date": "1640",
+    "tower:type": "defensive",
+    "wikidata": "Q19401632",
+    "wikimedia_commons": "Category:Dwejra Tower",
+    "wikipedia": "en:Dwejra Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.1920095,
+     36.0494845
+    ]
+   },
+   "id": "way/46929465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47325132",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5278,
+     35.896373
+    ]
+   },
+   "id": "way/47325132"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47325220",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5242895,
+     35.893094
+    ]
+   },
+   "id": "way/47325220"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47325460",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5207365,
+     35.8789925
+    ]
+   },
+   "id": "way/47325460"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47325522",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524023,
+     35.8802245
+    ]
+   },
+   "id": "way/47325522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47325862",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.50336,
+     35.896416
+    ]
+   },
+   "id": "way/47325862"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478813716",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.494844,
+     35.9261295
+    ]
+   },
+   "id": "way/478813716"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478813721",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.494007,
+     35.9202
+    ]
+   },
+   "id": "way/478813721"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/478813722",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4936065,
+     35.922252
+    ]
+   },
+   "id": "way/478813722"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/479712080",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5167045,
+     35.878186
+    ]
+   },
+   "id": "way/479712080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/479712086",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524083,
+     35.8803195
+    ]
+   },
+   "id": "way/479712086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47973340",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5241365,
+     35.8871765
+    ]
+   },
+   "id": "way/47973340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/48179710",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "name": "Crownwork"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.501517,
+     35.8878275
+    ]
+   },
+   "id": "way/48179710"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/484654958",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.519599,
+     35.876806
+    ]
+   },
+   "id": "way/484654958"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/484654959",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.517585,
+     35.8777005
+    ]
+   },
+   "id": "way/484654959"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/489512098",
+    "barrier": "city_wall",
+    "name": "San Ġwann Kavallier"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5229115,
+     35.8862695
+    ]
+   },
+   "id": "way/489512098"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/489512099",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.523038,
+     35.8864295
+    ]
+   },
+   "id": "way/489512099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/489512100",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5257555,
+     35.8868975
+    ]
+   },
+   "id": "way/489512100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/498494563",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5011075,
+     35.894701
+    ]
+   },
+   "id": "way/498494563"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/498494565",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.501689,
+     35.895153
+    ]
+   },
+   "id": "way/498494565"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/537155945",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5229455,
+     35.8859075
+    ]
+   },
+   "id": "way/537155945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/537155950",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.521684,
+     35.8852565
+    ]
+   },
+   "id": "way/537155950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539427617",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.505276,
+     35.8888885
+    ]
+   },
+   "id": "way/539427617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/546010327",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5292605,
+     35.8796085
+    ]
+   },
+   "id": "way/546010327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/547452183",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526566,
+     35.897745
+    ]
+   },
+   "id": "way/547452183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/548739128",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528625,
+     35.8974705
+    ]
+   },
+   "id": "way/548739128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/548751311",
+    "barrier": "city_wall",
+    "height": "10"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5265635,
+     35.8980515
+    ]
+   },
+   "id": "way/548751311"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/54896162",
+    "access": "customers",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Forti Sant'Anġlu",
+    "name:ar": "حصن سانت أنجلو",
+    "name:en": "Fort Saint Angelo",
+    "name:it": "Forte Sant' Angelo",
+    "name:mt": "Forti Sant' Anġlu",
+    "name:pl": "Fort św. Anioła",
+    "name:ru": "Форт Сант-Анджело",
+    "operator": "Heritage Malta",
+    "operator:type": "government",
+    "operator:wikidata": "Q3785211",
+    "tourism": "museum",
+    "website": "https://heritagemalta.mt/explore/fort-st-angelo/",
+    "wikidata": "Q2207146",
+    "wikipedia": "en:Fort St. Angelo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5182065,
+     35.89182
+    ]
+   },
+   "id": "way/54896162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/549184076",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526992,
+     35.877236
+    ]
+   },
+   "id": "way/549184076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550315829",
+    "barrier": "city_wall",
+    "defensive_works": "ravelin",
+    "historic": "citywalls",
+    "name": "Left Ravelin"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5294405,
+     35.89642
+    ]
+   },
+   "id": "way/550315829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550315831",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524852,
+     35.88144
+    ]
+   },
+   "id": "way/550315831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550456708",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518854,
+     35.8926385
+    ]
+   },
+   "id": "way/550456708"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550898796",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526741,
+     35.897939
+    ]
+   },
+   "id": "way/550898796"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550898798",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5252725,
+     35.8985145
+    ]
+   },
+   "id": "way/550898798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550898799",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528513,
+     35.897809
+    ]
+   },
+   "id": "way/550898799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/550905848",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.512866,
+     35.894984
+    ]
+   },
+   "id": "way/550905848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551157003",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.517974,
+     35.8976155
+    ]
+   },
+   "id": "way/551157003"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551157005",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.512685,
+     35.8949335
+    ]
+   },
+   "id": "way/551157005"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551701982",
+    "access": "no",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "fort",
+    "name": "Fort Manoel",
+    "name:ar": "حصن مانويل",
+    "name:mt": "Forti Manoel",
+    "name:pl": "Fort Manuel",
+    "ref:nicpmi": "01315",
+    "tourism": "attraction",
+    "wall": "dry_stone",
+    "wall:material": "sandstone",
+    "wikidata": "Q1366489"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5051625,
+     35.9029265
+    ]
+   },
+   "id": "way/551701982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551965355",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.51731,
+     35.9030845
+    ]
+   },
+   "id": "way/551965355"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551965356",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5185095,
+     35.903189
+    ]
+   },
+   "id": "way/551965356"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551965357",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5199605,
+     35.902784
+    ]
+   },
+   "id": "way/551965357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/551965358",
+    "building": "yes",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.519968,
+     35.9026495
+    ]
+   },
+   "id": "way/551965358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/552448487",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "concrete",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5188545,
+     35.900598
+    ]
+   },
+   "id": "way/552448487"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/552452014",
+    "barrier": "city_wall",
+    "wall:material": "sandstone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518627,
+     35.9021675
+    ]
+   },
+   "id": "way/552452014"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/552452016",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518785,
+     35.9012995
+    ]
+   },
+   "id": "way/552452016"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/552452017",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518931,
+     35.9009785
+    ]
+   },
+   "id": "way/552452017"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/553845210",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5189795,
+     35.9009955
+    ]
+   },
+   "id": "way/553845210"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/554099365",
+    "barrier": "city_wall",
+    "wall_type": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.363059,
+     35.903203
+    ]
+   },
+   "id": "way/554099365"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/554516290",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.361971,
+     35.9037865
+    ]
+   },
+   "id": "way/554516290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/554516291",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.362678,
+     35.903897
+    ]
+   },
+   "id": "way/554516291"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/554557855",
+    "barrier": "city_wall",
+    "defensive_works": "glacis",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5035895,
+     35.903742
+    ]
+   },
+   "id": "way/554557855"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/554557865",
+    "barrier": "city_wall",
+    "defensive_works": "glacis",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5048265,
+     35.9043575
+    ]
+   },
+   "id": "way/554557865"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/690035448",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.506235,
+     35.8976145
+    ]
+   },
+   "id": "way/690035448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/690035449",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5071975,
+     35.897788
+    ]
+   },
+   "id": "way/690035449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/690035460",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.506589,
+     35.8983515
+    ]
+   },
+   "id": "way/690035460"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/690035461",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.506653,
+     35.8985555
+    ]
+   },
+   "id": "way/690035461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/690035462",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "wall:material": "sandstone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5064015,
+     35.898496
+    ]
+   },
+   "id": "way/690035462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540407",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.523109,
+     35.886341
+    ]
+   },
+   "id": "way/691540407"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540408",
+    "barrier": "city_wall",
+    "defensive_works": "cavalier",
+    "name": "San Ġwann Kavallier"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.523003,
+     35.886113
+    ]
+   },
+   "id": "way/691540408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540412",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518888,
+     35.8845675
+    ]
+   },
+   "id": "way/691540412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540415",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.52352,
+     35.8796995
+    ]
+   },
+   "id": "way/691540415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540422",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524673,
+     35.8794065
+    ]
+   },
+   "id": "way/691540422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540424",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524766,
+     35.8881865
+    ]
+   },
+   "id": "way/691540424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540426",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.524085,
+     35.881548
+    ]
+   },
+   "id": "way/691540426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540427",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5251515,
+     35.8871795
+    ]
+   },
+   "id": "way/691540427"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691540441",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528356,
+     35.886156
+    ]
+   },
+   "id": "way/691540441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541544",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5288865,
+     35.8969025
+    ]
+   },
+   "id": "way/691541544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541545",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5290065,
+     35.897152
+    ]
+   },
+   "id": "way/691541545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541546",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527874,
+     35.89546
+    ]
+   },
+   "id": "way/691541546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541547",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.527771,
+     35.8954215
+    ]
+   },
+   "id": "way/691541547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541548",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528879,
+     35.8965
+    ]
+   },
+   "id": "way/691541548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541549",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.528867,
+     35.89643
+    ]
+   },
+   "id": "way/691541549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541551",
+    "barrier": "city_wall",
+    "defensive_works": "counterguard",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5298975,
+     35.897217
+    ]
+   },
+   "id": "way/691541551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691541552",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5295075,
+     35.8973025
+    ]
+   },
+   "id": "way/691541552"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691692943",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504314,
+     35.8887635
+    ]
+   },
+   "id": "way/691692943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691695502",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "name": "Pietà Lunette"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4987215,
+     35.892909
+    ]
+   },
+   "id": "way/691695502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691695503",
+    "barrier": "city_wall",
+    "defensive_works": "lunette",
+    "historic": "citywalls",
+    "name": "Lunette"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5006675,
+     35.8913455
+    ]
+   },
+   "id": "way/691695503"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691695795",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "name": "Musketry Spur of Marsa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5012255,
+     35.8862155
+    ]
+   },
+   "id": "way/691695795"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691696484",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503325,
+     35.88965
+    ]
+   },
+   "id": "way/691696484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691696485",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5034335,
+     35.8896555
+    ]
+   },
+   "id": "way/691696485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691696486",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5035875,
+     35.889704
+    ]
+   },
+   "id": "way/691696486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691698166",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5018305,
+     35.892854
+    ]
+   },
+   "id": "way/691698166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691698167",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5013635,
+     35.8932955
+    ]
+   },
+   "id": "way/691698167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691698170",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.501238,
+     35.893729
+    ]
+   },
+   "id": "way/691698170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691698171",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5001865,
+     35.8940855
+    ]
+   },
+   "id": "way/691698171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707060",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5054215,
+     35.898336
+    ]
+   },
+   "id": "way/691707060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707063",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504163,
+     35.897224
+    ]
+   },
+   "id": "way/691707063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707065",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5047045,
+     35.8972105
+    ]
+   },
+   "id": "way/691707065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707069",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.502245,
+     35.8961295
+    ]
+   },
+   "id": "way/691707069"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707072",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5022035,
+     35.896138
+    ]
+   },
+   "id": "way/691707072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707079",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.507577,
+     35.896468
+    ]
+   },
+   "id": "way/691707079"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691707081",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5073085,
+     35.8969675
+    ]
+   },
+   "id": "way/691707081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691710513",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.511805,
+     35.894023
+    ]
+   },
+   "id": "way/691710513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691710514",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5115595,
+     35.8943665
+    ]
+   },
+   "id": "way/691710514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691710515",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.511541,
+     35.8943525
+    ]
+   },
+   "id": "way/691710515"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691713332",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5089755,
+     35.899952
+    ]
+   },
+   "id": "way/691713332"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691714195",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.518113,
+     35.897333
+    ]
+   },
+   "id": "way/691714195"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691714196",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5182,
+     35.8975255
+    ]
+   },
+   "id": "way/691714196"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691716128",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5091825,
+     35.899731
+    ]
+   },
+   "id": "way/691716128"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691716129",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5089595,
+     35.899751
+    ]
+   },
+   "id": "way/691716129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691716130",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.508368,
+     35.899181
+    ]
+   },
+   "id": "way/691716130"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730677",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5226595,
+     35.8860405
+    ]
+   },
+   "id": "way/691730677"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730679",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5225575,
+     35.88586
+    ]
+   },
+   "id": "way/691730679"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730680",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5239085,
+     35.8870105
+    ]
+   },
+   "id": "way/691730680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730682",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5248165,
+     35.887459
+    ]
+   },
+   "id": "way/691730682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730683",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.525364,
+     35.888056
+    ]
+   },
+   "id": "way/691730683"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730688",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5235245,
+     35.885135
+    ]
+   },
+   "id": "way/691730688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730689",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5236565,
+     35.8851895
+    ]
+   },
+   "id": "way/691730689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691730690",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5234015,
+     35.8854935
+    ]
+   },
+   "id": "way/691730690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/691746823",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5164225,
+     35.8866665
+    ]
+   },
+   "id": "way/691746823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/692305318",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.292861,
+     36.0237065
+    ]
+   },
+   "id": "way/692305318"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/699723933",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509526,
+     35.8944355
+    ]
+   },
+   "id": "way/699723933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/699723934",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509694,
+     35.894504
+    ]
+   },
+   "id": "way/699723934"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/699723935",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.509128,
+     35.894796
+    ]
+   },
+   "id": "way/699723935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/713318155",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5247975,
+     35.887737
+    ]
+   },
+   "id": "way/713318155"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/74887334",
+    "alt_name": "Torri ta' San Mark",
+    "building": "yes",
+    "description": "De Redin Tower",
+    "man_made": "tower",
+    "name": "It-Torri ta' Qalet Marku",
+    "name:en": "Qalet Marku Tower",
+    "name:mt": "-Torri ta' Qalet Marku",
+    "start_date": "1658",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q14567131",
+    "wikimedia_commons": "Category:St. Mark's Tower (Naxxar)",
+    "wikipedia": "en:Saint Mark's Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4532845,
+     35.946496
+    ]
+   },
+   "id": "way/74887334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/793975292",
+    "barrier": "city_wall",
+    "defensive_works": "glacis",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503202,
+     35.9026585
+    ]
+   },
+   "id": "way/793975292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/793975293",
+    "barrier": "city_wall",
+    "defensive_works": "glacis",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5043205,
+     35.902044
+    ]
+   },
+   "id": "way/793975293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/793975327",
+    "barrier": "city_wall",
+    "wall:material": "sandstone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.504495,
+     35.903345
+    ]
+   },
+   "id": "way/793975327"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794028182",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.291922,
+     36.0237295
+    ]
+   },
+   "id": "way/794028182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794154539",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.491674,
+     35.924609
+    ]
+   },
+   "id": "way/794154539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794154540",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4911175,
+     35.925513
+    ]
+   },
+   "id": "way/794154540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794154541",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.492238,
+     35.9238065
+    ]
+   },
+   "id": "way/794154541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/794161857",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.513084,
+     35.87813
+    ]
+   },
+   "id": "way/794161857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/82097144",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5029035,
+     35.8920635
+    ]
+   },
+   "id": "way/82097144"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/86251544",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.500442,
+     35.8925715
+    ]
+   },
+   "id": "way/86251544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/86402329",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.503146,
+     35.8947915
+    ]
+   },
+   "id": "way/86402329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/904266948",
+    "building": "yes",
+    "building:levels": "2",
+    "description": "This building was used as a tower at the edge of the old village of Ħal Biżbud and was built by engineer Phillippe Vendome Knight and Grand Prior of France. It's massive and robust appearance closely mimics a fortified building.",
+    "man_made": "tower",
+    "name": "It-Torri Vendôme",
+    "name:en": "Vendôme Tower",
+    "start_date": "1600",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.531231,
+     35.8532225
+    ]
+   },
+   "id": "way/904266948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907344138",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Il-Bieb tas-Salvatur",
+    "start_date": "1722"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5265365,
+     35.8860675
+    ]
+   },
+   "id": "way/907344138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907344139",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.526899,
+     35.8860745
+    ]
+   },
+   "id": "way/907344139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/907344140",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.52612,
+     35.8861865
+    ]
+   },
+   "id": "way/907344140"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/908309141",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5257655,
+     35.886654
+    ]
+   },
+   "id": "way/908309141"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/910044428",
+    "building": "yes",
+    "description": "Lascaris Tower",
+    "man_made": "tower",
+    "name": "Torri tal-Qawra",
+    "name:en": "Qawra Tower",
+    "name:mt": "Torri tal-Qawra",
+    "start_date": "1640",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.42474,
+     35.959236
+    ]
+   },
+   "id": "way/910044428"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/910086815",
+    "building": "yes",
+    "description": "Lascaris Tower",
+    "man_made": "tower",
+    "name": "Torri ta' San Ġorġ",
+    "name:en": "Saint George's Tower",
+    "name:mt": "Torri ta' San Ġorġ",
+    "start_date": "1640",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.490836,
+     35.9289915
+    ]
+   },
+   "id": "way/910086815"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/910086826",
+    "building": "yes",
+    "description": "Built during the reign of Grandmaster La Vallette",
+    "man_made": "tower",
+    "name": "Torri tal-Kaptan",
+    "start_date": "1566",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q20949155",
+    "wikimedia_commons": "Category:Captain's Tower",
+    "wikipedia": "en:Captain's Tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.4424475,
+     35.920678
+    ]
+   },
+   "id": "way/910086826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912075728",
+    "building": "yes",
+    "description": "One of several examples of vernacular fortifications around Malta. It was built around 1700 and was used by farmers to keep a look out for thieves.",
+    "man_made": "tower",
+    "name": "It-Torri",
+    "start_date": "1700",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikimedia_commons": "File:18th_century_fortified_tower_with_a_WW2_pill_box_in_the_background.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.52693,
+     35.8357255
+    ]
+   },
+   "id": "way/912075728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/936261962",
+    "barrier": "city_wall",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5031785,
+     35.887596
+    ]
+   },
+   "id": "way/936261962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/936261964",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "name": "Crownwork"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.500689,
+     35.888527
+    ]
+   },
+   "id": "way/936261964"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/966369522",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.5255345,
+     35.893047
+    ]
+   },
+   "id": "way/966369522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/980693535",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.50641,
+     35.882688
+    ]
+   },
+   "id": "way/980693535"
+  }
+ ]
+}

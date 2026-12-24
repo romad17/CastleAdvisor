@@ -1,0 +1,318 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:09:12Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14238350366",
+    "historic": "city_gate",
+    "name": "Dronningens Port"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.748444,
+     55.56411
+    ]
+   },
+   "id": "node/14238350366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3013003728",
+    "historic": "city_gate",
+    "inscription": "Gamle Carlsberg",
+    "name": "Stjerneporten",
+    "name:en": "The Star Gate",
+    "start_date": "1883"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.532595,
+     55.666114
+    ]
+   },
+   "id": "node/3013003728"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1011492033",
+    "access": "yes",
+    "building": "tower",
+    "building:colour": "#e4c0a9",
+    "building:material": "brick",
+    "fee": "yes",
+    "height": "34.8",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Rundetårn",
+    "name:de": "Runder Turm",
+    "name:en": "Round Tower",
+    "name:es": "Torre Redonda",
+    "name:fr": "Tour Ronde",
+    "name:hu": "Kerek torony",
+    "name:ko": "룬데토른",
+    "name:ru": "Круглая Башня",
+    "name:zh": "圓塔",
+    "old_name": "Rundetaarn",
+    "opening_hours": "May 01-Sep 30; Mo-Su 10:00-20:00; Oct 01-Apr 30; Mo,Th-Su 10:00-18:00; Tu,We 10:00-21:00",
+    "phone": "+45 33730373",
+    "roof:colour": "#74847f",
+    "start_date": "1642",
+    "step_count": "0",
+    "tourism": "attraction",
+    "tower:construction": "brick",
+    "tower:type": "observation",
+    "website": "https://www.rundetaarn.dk/",
+    "wheelchair": "limited",
+    "wikidata": "Q1140534",
+    "wikipedia": "da:Rundetårn"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.5757945,
+     55.681362
+    ]
+   },
+   "id": "way/1011492033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1358201499",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.4437275,
+     55.9493705
+    ]
+   },
+   "id": "way/1358201499"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/167249073",
+    "alt_name": "Porttårnet",
+    "building": "tower",
+    "building:colour": "#c3793b",
+    "building:material": "brick",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Fangetårnet",
+    "roof:colour": "#b4dec8",
+    "roof:material": "copper",
+    "start_date": "1618..1623",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.300337,
+     55.9342065
+    ]
+   },
+   "id": "way/167249073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/236838129",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     9.7540735,
+     54.906508
+    ]
+   },
+   "id": "way/236838129"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282454087",
+    "building:levels": "2",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "15",
+    "man_made": "tower",
+    "roof:colour": "#5f5046",
+    "roof:height": "4.2",
+    "roof:material": "metal",
+    "roof:shape": "pyramidal",
+    "start_date": "1562",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.3002745,
+     55.933912
+    ]
+   },
+   "id": "way/282454087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282454088",
+    "building:levels": "2",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "15",
+    "man_made": "tower",
+    "roof:colour": "#5f5046",
+    "roof:height": "4.2",
+    "roof:material": "metal",
+    "roof:shape": "pyramidal",
+    "start_date": "1562",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.2995395,
+     55.934246
+    ]
+   },
+   "id": "way/282454088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33525878",
+    "alt_name": "Store Tårn",
+    "building": "yes",
+    "fee": "yes",
+    "man_made": "tower",
+    "name": "Christiansø Museum",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "wikidata": "Q61650445",
+    "wikimedia_commons": "File:Christiansø - Store Tårn med Christiansø Fyr ovenpå.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.1869385,
+     55.320646
+    ]
+   },
+   "id": "way/33525878"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462767933",
+    "barrier": "gate",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.5915745,
+     55.0519525
+    ]
+   },
+   "id": "way/462767933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/609414199",
+    "building": "yes",
+    "description": "Byport fra 1400-tallet",
+    "heritage": "2",
+    "historic": "city_gate",
+    "name": "Vesterport",
+    "wikidata": "Q31193566",
+    "wikipedia": "da:Vesterport (Faaborg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.240265,
+     55.0966475
+    ]
+   },
+   "id": "way/609414199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/81660799",
+    "building": "lighthouse",
+    "building:material": "stone",
+    "building:use": "service",
+    "changing_table": "no",
+    "height": "27",
+    "historic": "tower",
+    "image": "https://www.danskefyr.dk/wp-content/uploads/2019/05/Hirsholm-fyr-4-A.jpg",
+    "information": "Fl.(3) W 30s",
+    "man_made": "lighthouse",
+    "name": "Hirsholm Fyr",
+    "roof:material": "glass",
+    "roof:orientation": "across",
+    "roof:shape": "flat",
+    "ruins": "no",
+    "tourism": "attraction",
+    "website": "https://www.danskefyr.dk/hirsholm-fyr/",
+    "wheelchair": "no",
+    "wikidata": "Q28375553",
+    "wikipedia": "da:Hirsholm Fyr"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.6245985,
+     57.4854715
+    ]
+   },
+   "id": "way/81660799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/960811180",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.431328,
+     55.4740915
+    ]
+   },
+   "id": "way/960811180"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/967501175",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.9335275,
+     55.0239885
+    ]
+   },
+   "id": "way/967501175"
+  }
+ ]
+}

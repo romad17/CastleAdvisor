@@ -1,0 +1,1817 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:17:09Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10245101078",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.917004,
+     32.279394
+    ]
+   },
+   "id": "node/10245101078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11293121819",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.470347,
+     31.451418
+    ]
+   },
+   "id": "node/11293121819"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11293121820",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.469078,
+     31.450882
+    ]
+   },
+   "id": "node/11293121820"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11293121830",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.469097,
+     31.451425
+    ]
+   },
+   "id": "node/11293121830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11293121831",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.470312,
+     31.450876
+    ]
+   },
+   "id": "node/11293121831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11298696725",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.534383,
+     31.566085
+    ]
+   },
+   "id": "node/11298696725"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12087570175",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "name": "מגדל המים נוה גן"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.818216,
+     32.124819
+    ]
+   },
+   "id": "node/12087570175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12530478074",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.669012,
+     31.782558
+    ]
+   },
+   "id": "node/12530478074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12638550485",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.967409,
+     32.032077
+    ]
+   },
+   "id": "node/12638550485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14137429840",
+    "historic": "city_gate",
+    "name": "שער דרומי"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.957568,
+     31.695565
+    ]
+   },
+   "id": "node/14137429840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14137429841",
+    "historic": "city_gate",
+    "name": "שער מערבי"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.956756,
+     31.696582
+    ]
+   },
+   "id": "node/14137429841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2710817408",
+    "addr:city": "القدس",
+    "addr:street": "طريق الآلام",
+    "historic": "city_gate",
+    "name": "قوس إيك هومو",
+    "name:ar": "قوس إيك هومو",
+    "name:br": "Bolz \"Setu an Den\"",
+    "name:de": "Ecce-Homo-Bogen",
+    "name:en": "Ecce Homo Arch",
+    "name:hu": "Ecce Homo-boltív",
+    "name:it": "Ecce Homo",
+    "name:ru": "Арка «Се человек»",
+    "wikidata": "Q1280187",
+    "wikipedia": "en:Ecce Homo (church)",
+    "wikipedia:en": "Ecce Homo (church)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.233346,
+     31.780256
+    ]
+   },
+   "id": "node/2710817408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2915690864",
+    "historic": "city_gate",
+    "name": "שער החפירות",
+    "name:he": "שער החפירות",
+    "source": "https://www.jerusalem-love.co.il/?page_id=12516",
+    "tourism": "viewpoint"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235675,
+     31.775433
+    ]
+   },
+   "id": "node/2915690864"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/330148703",
+    "historic": "tower",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.225752,
+     33.045
+    ]
+   },
+   "id": "node/330148703"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/347051543",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.534436,
+     31.564894
+    ]
+   },
+   "id": "node/347051543"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4809602200",
+    "historic": "citywalls",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.976633,
+     32.790436
+    ]
+   },
+   "id": "node/4809602200"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4905269170",
+    "historic": "citywalls",
+    "name": "הכותל העתיק - הרחבה הדרומית",
+    "name:ar": "البراق الجنوبي",
+    "name:br": "Moger Su",
+    "name:cs": "Jižní zeď",
+    "name:en": "Southern Wall",
+    "name:es": "Muro Sur",
+    "name:he": "הכותל העתיק - הרחבה הדרומית",
+    "name:hr": "Južni zid",
+    "name:ur": "جنوبی دیوار",
+    "religion": "jewish",
+    "wikidata": "Q2912191"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.234368,
+     31.776043
+    ]
+   },
+   "id": "node/4905269170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/561085431",
+    "addr:city": "Jerusalem",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "השער החדש",
+    "name:ar": "باب الجديد",
+    "name:br": "Porzh Nevez",
+    "name:cs": "Nová brána",
+    "name:de": "Neues Tor",
+    "name:en": "New Gate",
+    "name:fi": "Uusiportti",
+    "name:fr": "Nouvelle Porte",
+    "name:he": "השער החדש",
+    "name:hr": "Nova vrata",
+    "name:hu": "Új-kapu",
+    "name:it": "Porta Nuova",
+    "name:ja": "新門",
+    "name:pl": "Brama Nowa",
+    "name:ro": "Poarta Nouă",
+    "name:ru": "Новые ворота",
+    "tourism": "attraction",
+    "wikidata": "Q1256221",
+    "wikipedia": "he:השער החדש",
+    "wikipedia:he": "השער החדש"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.226189,
+     31.779305
+    ]
+   },
+   "id": "node/561085431"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/561157424",
+    "addr:city": "Jerusalem",
+    "alt_name:ar": "Bab Al-Khalil",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "name": "שער יפו",
+    "name:ar": "باب الخليل",
+    "name:br": "Porzh Jaffa",
+    "name:cs": "Jaffská brána",
+    "name:de": "Jaffator",
+    "name:en": "Jaffa Gate",
+    "name:fi": "Jaffaportti",
+    "name:fr": "Porte de Jaffa",
+    "name:he": "שער יפו",
+    "name:hr": "Jaffanska vrata",
+    "name:hu": "Jaffai kapu",
+    "name:it": "Porta di Giaffa",
+    "name:ja": "ヤッフォ門",
+    "name:pl": "Brama Jafska",
+    "name:ro": "Poarta Jaffa",
+    "name:ru": "Яффские ворота",
+    "wikidata": "Q312812",
+    "wikipedia": "he:שער יפו",
+    "wikipedia:he": "שער יפו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.227544,
+     31.776628
+    ]
+   },
+   "id": "node/561157424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7021684763",
+    "alt_name:en": "Rahma Gate",
+    "historic": "city_gate",
+    "historic:civilization": "modern",
+    "name": "Rahme gate",
+    "name:en": "Rahme gate",
+    "name:he": "שער רחמה",
+    "note": "a closed gate between Israel and Jordan"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.081252,
+     29.881445
+    ]
+   },
+   "id": "node/7021684763"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5862586",
+    "admin_level": "9",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "is_in:city": "ירושלים",
+    "is_in:city:ar": "القدس",
+    "is_in:city:en": "Jerusalem",
+    "is_in:city:he": "ירושלים",
+    "is_in:country": "Israel",
+    "is_in:state": "Jerusalem District",
+    "name": "העיר העתיקה",
+    "name:br": "Kêr Gozh Jeruzalem",
+    "name:cs": "Staré Město",
+    "name:de": "Altstadt",
+    "name:en": "Old City",
+    "name:es": "Ciudad Vieja",
+    "name:fi": "Vanha Kaupunki",
+    "name:fr": "Vieille ville de Jérusalem",
+    "name:he": "העיר העתיקה",
+    "name:hi": "पुराना यरुशलम शहर",
+    "name:hr": "Stari grad",
+    "name:hu": "Óváros",
+    "name:it": "Città Vecchia",
+    "name:ro": "Cetatea Ierusalimului",
+    "name:ru": "Старый город",
+    "name:sk": "Staré mesto",
+    "name:uk": "Старий город",
+    "two_sided": "yes",
+    "type": "boundary",
+    "wikidata": "Q213274",
+    "wikipedia": "en:Old City (Jerusalem)",
+    "wikipedia:en": "Old City (Jerusalem)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.231623,
+     31.778287
+    ]
+   },
+   "id": "relation/5862586"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1080613975",
+    "barrier": "city_wall",
+    "description": "The Southern Wall (Hebrew: הכותל הדרומי HaKotel HaDromi) is the retaining wall of the Temple Mount at the southern end. It was built during King Herod's expansion of the Temple Mount platform southward on to the Ophel.",
+    "description:en": "The Southern Wall (Hebrew: הכותל הדרומי HaKotel HaDromi) is the retaining wall of the Temple Mount at the southern end. It was built during King Herod's expansion of the Temple Mount platform southward on to the Ophel.",
+    "historic": "citywalls",
+    "name": "البراق الجنوبي",
+    "name:ar": "البراق الجنوبي",
+    "name:en": "Southern Wall",
+    "name:he": "הכותל הדרומי",
+    "two_sided": "yes",
+    "wikidata": "Q2912191",
+    "wikipedia": "en:Southern Wall",
+    "wikipedia:en": "Southern Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.236091,
+     31.775868
+    ]
+   },
+   "id": "way/1080613975"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1080613976",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2366765,
+     31.7759625
+    ]
+   },
+   "id": "way/1080613976"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1151952293",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.9782335,
+     29.5587545
+    ]
+   },
+   "id": "way/1151952293"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1151952294",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.015891,
+     29.70146
+    ]
+   },
+   "id": "way/1151952294"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1160817357",
+    "building": "yes",
+    "historic": "tower",
+    "name": "מגדל שמירה (נוקטה)",
+    "name:he": "מגדל שמירה (נוקטה)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.6223915,
+     33.178827
+    ]
+   },
+   "id": "way/1160817357"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1185588677",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.7532,
+     32.0518745
+    ]
+   },
+   "id": "way/1185588677"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1185588678",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.753097,
+     32.0517265
+    ]
+   },
+   "id": "way/1185588678"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1186869369",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.810035,
+     31.9218075
+    ]
+   },
+   "id": "way/1186869369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/123456367",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.549628,
+     31.6670175
+    ]
+   },
+   "id": "way/123456367"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1295422611",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.073013,
+     32.9217465
+    ]
+   },
+   "id": "way/1295422611"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131865880",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.542402,
+     31.6611675
+    ]
+   },
+   "id": "way/131865880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137726904",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.233703,
+     31.782024
+    ]
+   },
+   "id": "way/137726904"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/137726908",
+    "barrier": "city_wall",
+    "boundary": "administrative",
+    "colour": "#c6beb2",
+    "historic": "citywalls",
+    "two_sided": "yes",
+    "wall:material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2350515,
+     31.776445
+    ]
+   },
+   "id": "way/137726908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1545285986",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2341725,
+     31.774831
+    ]
+   },
+   "id": "way/1545285986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1573729313",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "name": "מגדל המים",
+    "name:en": "The Water Tower",
+    "name:he": "מגדל המים",
+    "wikidata": "Q6701672",
+    "wikipedia": "he:מגדל המים (באר שבע)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.7879235,
+     31.2446365
+    ]
+   },
+   "id": "way/1573729313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184019792",
+    "description": "שער הכניסה למדרחוב המייסדים במושבה זכרון יעקב. הוקדש ב-2014 לישי שיבובסקי שהיה ראש המועצה המקומית במשך 28 שנה. הביא לפיתוח המושבה שהפכה לאחד הישובים המבוקשים בישראל.",
+    "description:he": "שער הכניסה למדרחוב המייסדים במושבה זכרון יעקב. הוקדש ב-2014 לישי שיבובסקי שהיה ראש המועצה המקומית במשך 28 שנה. הביא לפיתוח המושבה שהפכה לאחד הישובים המבוקשים בישראל.",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/PikiWiki_Israel_45273_Yishais_gate_in_Zikhron_Yaakov.JPG",
+    "name": "שער ישי",
+    "name:en": "Yishay gate",
+    "name:he": "שער ישי",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.954051,
+     32.5701995
+    ]
+   },
+   "id": "way/184019792"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195215630",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.071765,
+     32.9212185
+    ]
+   },
+   "id": "way/195215630"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195942679",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0730795,
+     32.9248855
+    ]
+   },
+   "id": "way/195942679"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195942681",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0736585,
+     32.924857
+    ]
+   },
+   "id": "way/195942681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/196006237",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0705555,
+     32.9234435
+    ]
+   },
+   "id": "way/196006237"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/196011402",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.072366,
+     32.9240685
+    ]
+   },
+   "id": "way/196011402"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199324051",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.812937,
+     31.8882575
+    ]
+   },
+   "id": "way/199324051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/26554724",
+    "admin_level": "10",
+    "barrier": "city_wall",
+    "boundary": "administrative"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235377,
+     31.778759
+    ]
+   },
+   "id": "way/26554724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288395731",
+    "alt_name:br": "Porzh Sant-Stefan",
+    "alt_name:fr": "Porte des Lions",
+    "alt_name:it": "Porta Santo Stefano",
+    "alt_name:ro": "Poarta „Leilor”",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "باب الأسباط",
+    "name:ar": "باب الأسباط",
+    "name:br": "Porzh al Leoned",
+    "name:cs": "Lví brána",
+    "name:de": "Löwentor",
+    "name:en": "Lions' Gate",
+    "name:es": "Puerta de los Leones",
+    "name:fi": "Leijonaportti",
+    "name:fr": "Porte des Lions",
+    "name:he": "שער האריות",
+    "name:hi": "सिंह द्वार",
+    "name:hr": "Lavlja vrata",
+    "name:hu": "Oroszlán-kapu",
+    "name:it": "Porta dei Leoni",
+    "name:ja": "ライオン門",
+    "name:pl": "Brama Świętego Szczepana",
+    "name:ro": "Poarta „Sfântului Ștefan”",
+    "name:ru": "Львиные Ворота",
+    "old_name:ro": "Poarta „Oilor”",
+    "wikidata": "Q129278",
+    "wikipedia": "he:שער האריות",
+    "wikipedia:ar": "شق.باب الأسباط",
+    "wikipedia:en": "Lions' Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2369235,
+     31.7808445
+    ]
+   },
+   "id": "way/288395731"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/290671706",
+    "building": "yes",
+    "historic": "city_gate",
+    "mapillary": "918729425579843"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.22969,
+     31.772898
+    ]
+   },
+   "id": "way/290671706"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291746174",
+    "addr:city": "القدس",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "باب الساهرة",
+    "name:ar": "باب الساهرة",
+    "name:br": "Porzh Herodez",
+    "name:de": "Herodestor",
+    "name:en": "Herod's Gate",
+    "name:fi": "Herodeksen portti",
+    "name:fr": "Porte d'Hérode",
+    "name:he": "שער הפרחים",
+    "name:hr": "Herodova vrata",
+    "name:hu": "Heródes-kapu",
+    "name:it": "Porta di Erode",
+    "name:ja": "ヘロデ門",
+    "name:ml": "ഹെരോദാവിന്റെ കവാടം",
+    "name:pl": "Brama Heroda",
+    "name:ru": "Ворота Ирода",
+    "tourism": "attraction",
+    "wikidata": "Q1484405",
+    "wikipedia": "ar:باب الساهرة",
+    "wikipedia:ar": "باب الساهرة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.233682,
+     31.7829635
+    ]
+   },
+   "id": "way/291746174"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836677",
+    "access": "muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب القطانين",
+    "name:ar": "باب القطانين",
+    "name:br": "Porzh ar Marc'hadour Koton",
+    "name:cs": "brána Obchodníků bavlnou",
+    "name:de": "Tor der Baumwollhändler",
+    "name:en": "Cotton Merchant's Gate",
+    "name:fi": "Puuvillan myyjien portti",
+    "name:he": "שער סוחרי הכותנה",
+    "name:ru": "Ворота Торговцев хлопком",
+    "sorting_name:cs": "Obchodníků bavlnou"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2342025,
+     31.777991
+    ]
+   },
+   "id": "way/291836677"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836685",
+    "access": "muslims",
+    "alt_name:br": "Porzh ar Remision",
+    "alt_name:ml": "ബാബ് അൽ-ഹൂത്ത",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب الحوطة",
+    "name:ar": "باب الحوطة",
+    "name:br": "Porzh ar Pardon",
+    "name:cs": "brána Odpuštění",
+    "name:de": "Remissions-Tor",
+    "name:en": "Gate of Remission",
+    "name:fa": "دروازه‌ی رهایی",
+    "name:fr": "Porte de la Rémission",
+    "name:he": "שער הסליחה",
+    "name:ml": "മോചനത്തിൻ്റെ കവാടം",
+    "name:ru": "Ворота Отпущения",
+    "sorting_name:cs": "Odpuštění"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235639,
+     31.7801385
+    ]
+   },
+   "id": "way/291836685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836686",
+    "barrier": "sally_port",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب المطهرة",
+    "name:ar": "باب المطهرة",
+    "name:br": "Porzh ar Walc'hidigezh",
+    "name:cs": "brána Dešťů",
+    "name:de": "Waschungs-Tor",
+    "name:en": "Ablution Gate",
+    "name:he": "שער הטהרה",
+    "name:ru": "Ворота Омовения",
+    "sorting_name:cs": "Dešťů"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.234237,
+     31.7778295
+    ]
+   },
+   "id": "way/291836686"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836687",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب السلسلة",
+    "name:ar": "باب السلسلة",
+    "name:br": "Porzh ar Chadenn",
+    "name:cs": "Řetězová brána",
+    "name:de": "Ketten-Tor",
+    "name:en": "Gate of the Chain",
+    "name:fi": "Daavidin portti",
+    "name:he": "שער השלשלת",
+    "name:hu": "Lánc-kapu",
+    "name:ml": "ചങ്ങലയുടെ കവാടം",
+    "name:ru": "Ворота Цепи"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2343395,
+     31.7772935
+    ]
+   },
+   "id": "way/291836687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836688",
+    "access": "muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب الاسباط",
+    "name:ar": "باب الاسباط",
+    "name:br": "Dor ar Meuriadoù",
+    "name:cs": "brána Kmenů",
+    "name:de": "Stammes-Tor",
+    "name:en": "Gate of the Tribes",
+    "name:fa": "دروازه قبایل",
+    "name:he": "שער השבטים",
+    "name:hu": "Törzsek kapuja",
+    "name:ml": "ഗോത്രങ്ങളുടെ കവാടം",
+    "name:ru": "Ворота Колен",
+    "sorting_name:cs": "Kmenů"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.236945,
+     31.7802505
+    ]
+   },
+   "id": "way/291836688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836689",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب المجلس",
+    "name:ar": "باب المجلس",
+    "name:cs": "brána Dohlížitelů",
+    "name:en": "Gate of the Watchman",
+    "name:he": "שער המשגיח",
+    "name:ru": "Ворота Совета",
+    "sorting_name:cs": "Dohlížitelů",
+    "wikidata": "Q16765255",
+    "wikipedia": "en:Inspector's Gate",
+    "wikipedia:en": "Inspector's Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2339545,
+     31.7791305
+    ]
+   },
+   "id": "way/291836689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836690",
+    "access": "muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب الحديد",
+    "name:ar": "باب الحديد",
+    "name:br": "Dor Houarn",
+    "name:cs": "Železná brána",
+    "name:de": "Eisen-Tor",
+    "name:en": "Iron Gate",
+    "name:fi": "Rautaportti",
+    "name:he": "שער הברזל",
+    "name:ru": "Железные ворота"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2341125,
+     31.7784055
+    ]
+   },
+   "id": "way/291836690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836692",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "alt_name:cs": "brána Maurů",
+    "alt_name:en": "Gate of the Moors",
+    "alt_name:es": "Puerta de los Moros",
+    "alt_name:ml": "ബാബൽ-മഗാറിബ",
+    "building": "yes",
+    "building:levels": "5",
+    "foot:conditional": "yes @ muslims",
+    "height": "20",
+    "historic": "city_gate",
+    "name": "باب المغاربة",
+    "name:ar": "باب المغاربة",
+    "name:cs": "Maghrebská brána",
+    "name:de": "Maghrebiner-Tor",
+    "name:en": "Mughrabi Gate",
+    "name:es": "Puerta de los Marroquíes",
+    "name:fa": "دروازه مغربی",
+    "name:fr": "Porte des Maghrébins",
+    "name:he": "שער הלל / המוגרבים",
+    "name:ml": "മുഗ്രാബി കവാടം",
+    "name:ru": "Ворота Муграби"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2345145,
+     31.77638
+    ]
+   },
+   "id": "way/291836692"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836693",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "addr:city": "Jerusalem",
+    "alt_name:it": "Porta della Misericordia",
+    "alt_name:ml": "ബാബ് അർ-റഹ്മ",
+    "building": "yes",
+    "description:ro": "http://www.doxologia.ro/imagine/poarta-de-aur-poarta-prin-care-intrat-domnul-hristos-ierusalim",
+    "disused": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "שער הרחמים",
+    "name:ar": "باب الرحمة",
+    "name:br": "Dor Alaouret",
+    "name:cs": "Zlatá brána",
+    "name:de": "Goldenes Tor",
+    "name:en": "Golden Gate",
+    "name:es": "Puerta Dorada",
+    "name:fa": "باب رحمت",
+    "name:fi": "Kultainen portti",
+    "name:fr": "Porte dorée",
+    "name:he": "שער הרחמים",
+    "name:hr": "Zlatna vrata",
+    "name:hu": "Arany kapu",
+    "name:it": "Porta d'Oro",
+    "name:ja": "黄金門",
+    "name:ka": "ოქროს კარიბჭე",
+    "name:mk": "Златна порта",
+    "name:ml": "സ്വർണ്ണ കവാടം",
+    "name:no": "Den gylne porten",
+    "name:pl": "Brama Złota",
+    "name:ro": "Poarta „de Aur”",
+    "name:ru": "Золотые Врата",
+    "name:sv": "Gyllene porten",
+    "name:ta": "தங்க வாயில்",
+    "name:zh": "金门",
+    "wikidata": "Q1367167",
+    "wikipedia": "he:שער הרחמים",
+    "wikipedia:en": "Golden Gate (Jerusalem)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.23709,
+     31.7789575
+    ]
+   },
+   "id": "way/291836693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836695",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "alt_name:ml": "ബാബ് അൽ-അയ്താം",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "باب الأيتام",
+    "name:ar": "باب الأيتام",
+    "name:br": "Dor an Deñvalijenn",
+    "name:cs": "Temná brána",
+    "name:de": "Dunkelheits-Tor",
+    "name:en": "Gate of Darkness",
+    "name:fa": "دروازه یتیمان",
+    "name:he": "שער החשוך",
+    "name:hu": "Sötétség kapu",
+    "name:ml": "ഇരുട്ടിൻ്റെ കവാടം",
+    "name:ru": "Ворота Тьмы"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.235154,
+     31.780094
+    ]
+   },
+   "id": "way/291836695"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291836716",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "باب الغوانمة",
+    "name:ar": "باب الغوانمة",
+    "name:cs": "brána Ghawánovců",
+    "name:en": "Gate of Bani Ghanem",
+    "name:he": "שער בני גאנם",
+    "name:ru": "Ворота Бани Ганима",
+    "sorting_name:cs": "Ghawánovců",
+    "wikidata": "Q25450229"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2337375,
+     31.779992
+    ]
+   },
+   "id": "way/291836716"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/291970363",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2340345,
+     31.7785795
+    ]
+   },
+   "id": "way/291970363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/326224829",
+    "building": "yes",
+    "height": "15",
+    "man_made": "tower",
+    "name": "מגדל מים",
+    "name:en": "water tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.1263535,
+     32.71315
+    ]
+   },
+   "id": "way/326224829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/391433907",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.237306,
+     31.778189
+    ]
+   },
+   "id": "way/391433907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/391433911",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.233275,
+     31.774385
+    ]
+   },
+   "id": "way/391433911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/391433915",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2275735,
+     31.7765925
+    ]
+   },
+   "id": "way/391433915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/391433919",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "image": "https://photos.app.goo.gl/Gz3aMeBn6grDkaHw5",
+    "mapillary": "922785898294776",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.22802,
+     31.7791595
+    ]
+   },
+   "id": "way/391433919"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/472872221",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.068409,
+     32.919117
+    ]
+   },
+   "id": "way/472872221"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/472876861",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.073554,
+     32.921834
+    ]
+   },
+   "id": "way/472876861"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/472876862",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.073291,
+     32.921844
+    ]
+   },
+   "id": "way/472876862"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/508175929",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "שער המזרח • بوابة الشرق",
+    "name:ar": "بوابة الشرق",
+    "name:br": "Dor ar Reter",
+    "name:cs": "brána Východu",
+    "name:en": "Gate of the East",
+    "name:fa": "دروازه شرق",
+    "name:he": "שער המזרח",
+    "name:hu": "Keleti kapu",
+    "name:ml": "കിഴക്കിന്റെ കവാടം",
+    "name:ru": "Восточные ворота",
+    "sorting_name:cs": "Východu"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.237271,
+     31.7782015
+    ]
+   },
+   "id": "way/508175929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/511655205",
+    "barrier": "wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2276665,
+     31.7759465
+    ]
+   },
+   "id": "way/511655205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/511655207",
+    "barrier": "city_wall",
+    "barrier:colour": "#c6beb2",
+    "barrier:material": "stone",
+    "boundary": "administrative",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2291625,
+     31.774665
+    ]
+   },
+   "id": "way/511655207"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/616186088",
+    "addr:city": "القدس",
+    "alt_name:ar": "باب دمشق;باب نابلس;باب النصر;شاعار شخيم",
+    "alt_name:ml": "ബാബ് അൽ-ആമൂദ്",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "is_in:city": "Jerusalem",
+    "layer": "1",
+    "name": "باب العامود",
+    "name:ar": "باب العامود",
+    "name:cs": "Damašská brána",
+    "name:de": "Damaskustor",
+    "name:en": "Damascus Gate",
+    "name:es": "Puerta de Damasco",
+    "name:fi": "Damaskosportti",
+    "name:fr": "Porte de Damas",
+    "name:he": "שער שכם",
+    "name:hi": "दमिश्क गेट",
+    "name:hr": "Damaščanska vrata",
+    "name:hu": "Damaszkuszi kapu",
+    "name:it": "Porta di Damasco",
+    "name:ja": "ダマスクス門(バーブルアームード)",
+    "name:ml": "ദമാസ്കസ് കവാടം",
+    "name:pl": "Brama Damasceńska",
+    "name:ro": "Poarta Damasc",
+    "name:ru": "Дамасские ворота",
+    "tourism": "attraction",
+    "wikidata": "Q947597",
+    "wikipedia": "he:שער שכם",
+    "wikipedia:ar": "باب العامود"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.2303455,
+     31.781678
+    ]
+   },
+   "id": "way/616186088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/620130982",
+    "access": "no",
+    "access:conditional": "yes @ muslims",
+    "building": "yes",
+    "height": "15",
+    "historic": "city_gate",
+    "name": "بوابة الأغنام",
+    "name:ar": "بوابة الأغنام",
+    "name:br": "Dor ar C'huzul",
+    "name:en": "Council Gate",
+    "name:he": "שער הצאן",
+    "name:ml": "കൗൺസിൽ ഗേറ്റ്"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.233809,
+     31.7797755
+    ]
+   },
+   "id": "way/620130982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/659568253",
+    "barrier": "city_wall",
+    "mapillary": "461819971561844"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.892533,
+     32.5033005
+    ]
+   },
+   "id": "way/659568253"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/732026199",
+    "barrier": "wall",
+    "historic": "city_gate",
+    "wall": "stone_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.8476925,
+     31.564391
+    ]
+   },
+   "id": "way/732026199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/734139872",
+    "access": "customers",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "name:en": "The Fortress",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.279214,
+     32.753333
+    ]
+   },
+   "id": "way/734139872"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/74461663",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0668995,
+     32.921627
+    ]
+   },
+   "id": "way/74461663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816116501",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0711455,
+     32.924537
+    ]
+   },
+   "id": "way/816116501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816116506",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0728835,
+     32.923182
+    ]
+   },
+   "id": "way/816116506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816116630",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0725555,
+     32.92398
+    ]
+   },
+   "id": "way/816116630"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816116631",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.0725855,
+     32.9230875
+    ]
+   },
+   "id": "way/816116631"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816183671",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.069901,
+     32.9241505
+    ]
+   },
+   "id": "way/816183671"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816183672",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.072943,
+     32.921826
+    ]
+   },
+   "id": "way/816183672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816183675",
+    "barrier": "city_wall",
+    "name": "העיר העתיקה עכו",
+    "name:en": "Acre Old City",
+    "name:he": "העיר העתיקה עכו"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.070123,
+     32.9239185
+    ]
+   },
+   "id": "way/816183675"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/96067009",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     34.892108,
+     32.5010205
+    ]
+   },
+   "id": "way/96067009"
+  }
+ ]
+}

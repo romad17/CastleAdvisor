@@ -1,0 +1,199 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:54Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7993568685",
+    "man_made": "tower",
+    "name": "Kulla e Fshatit",
+    "name:en": "The castle of the village",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.716277,
+     42.371057
+    ]
+   },
+   "id": "node/7993568685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/136001313",
+    "alt_name:mk": "Призренско кале",
+    "alt_name:sr": "Калаја",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "image": "https://photos.app.goo.gl/2874zZutHzdRogjb9",
+    "landuse": "grass",
+    "name": "Kalaja e Prizrenit",
+    "name:de": "Festung von Prizren",
+    "name:el": "Καλιάγια",
+    "name:en": "Fortress of Prizren",
+    "name:mk": "Призренска тврдина",
+    "name:sq": "Kalaja e Prizrenit",
+    "name:sr": "Душанов град (Каљаја)",
+    "name:tr": "Prizren Kalesi",
+    "tourism": "attraction",
+    "wikidata": "Q3078443",
+    "wikipedia": "sq:Kalaja e Prizrenit"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.74556,
+     42.209495
+    ]
+   },
+   "id": "way/136001313"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1431582176",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7634145,
+     42.200503
+    ]
+   },
+   "id": "way/1431582176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904446",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2556175,
+     42.2282065
+    ]
+   },
+   "id": "way/1514904446"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904447",
+    "area": "yes",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.255937,
+     42.228373
+    ]
+   },
+   "id": "way/1514904447"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1514904448",
+    "barrier": "wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "name": "Kalaja e Kaçanikut",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.2561745,
+     42.228184
+    ]
+   },
+   "id": "way/1514904448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399752387",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.273977,
+     42.5443405
+    ]
+   },
+   "id": "way/399752387"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/451368635",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.269348,
+     42.6610905
+    ]
+   },
+   "id": "way/451368635"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/728863986",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.416865,
+     42.614178
+    ]
+   },
+   "id": "way/728863986"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/905044153",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7354465,
+     42.2104565
+    ]
+   },
+   "id": "way/905044153"
+  }
+ ]
+}

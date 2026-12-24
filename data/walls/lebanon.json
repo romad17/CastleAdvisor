@@ -1,0 +1,6 @@
+[
+{"id":"way/244881422","lat":34.00601,"lon":36.20488,"type":"wall","cat":"unknown"},
+{"id":"way/485644749","lat":34.25424,"lon":35.65564,"type":"wall","cat":"unknown"},
+{"id":"node/9213700295","lat":33.89889,"lon":35.47866,"type":"gate","cat":"unknown"},
+{"id":"way/740766484","lat":34.09952,"lon":35.64967,"name":"Fidar Tower","others":["برج الفيدار"],"type":"tower","cat":"unknown"}
+]

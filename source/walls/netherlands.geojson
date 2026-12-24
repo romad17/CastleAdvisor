@@ -1,0 +1,9081 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:14:01Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10128467993",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "wikimedia_commons": "File:Tor Schwesternfriedhof Schloss Bloemendal (2).jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.015014,
+     50.770558
+    ]
+   },
+   "id": "node/10128467993"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10215155338",
+    "ele": "26",
+    "man_made": "tower",
+    "name": "Schietpaal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.449964,
+     52.233476
+    ]
+   },
+   "id": "node/10215155338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10288178575",
+    "alt_name": "Bollewerckpoort",
+    "historic": "city_gate",
+    "name": "Keldermanspoort",
+    "tourism": "yes",
+    "wikidata": "Q2099652",
+    "wikipedia": "nl:Keldermanspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.049565,
+     51.28312
+    ]
+   },
+   "id": "node/10288178575"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1079388433",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/a/a9/Hellevoetsluis_-_rijksmonument_21433_-_Brielse_Poort_20120331.jpg",
+    "name": "Brielse poort",
+    "ref:rce": "21433"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.130901,
+     51.828877
+    ]
+   },
+   "id": "node/1079388433"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10955595453",
+    "height": "16.5",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Luchtwachttoren 8C1",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.21835,
+     51.360024
+    ]
+   },
+   "id": "node/10955595453"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11204395032",
+    "description": "Wachttoren nucleaire basis Darp",
+    "historic": "tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.192113,
+     52.776906
+    ]
+   },
+   "id": "node/11204395032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1180826216",
+    "historic": "city_gate",
+    "name": "Grendelpoort",
+    "wikidata": "Q2920251",
+    "wikimedia_commons": "Category:Grendelpoort (Valkenburg)",
+    "wikipedia": "nl:Grendelpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.830267,
+     50.863041
+    ]
+   },
+   "id": "node/1180826216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12840675746",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Poort Doelenstraat",
+    "ref:rce": "20151",
+    "wikidata": "Q134471027",
+    "wikimedia_commons": "Category:Poort Doelenstraat (IJsselstein)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.044953,
+     52.018474
+    ]
+   },
+   "id": "node/12840675746"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12943756534",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.684933,
+     52.505131
+    ]
+   },
+   "id": "node/12943756534"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12943756535",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.685032,
+     52.505015
+    ]
+   },
+   "id": "node/12943756535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13078098062",
+    "historic": "city_gate",
+    "name": "Poort van Blankert",
+    "note": "Niet echt een city-gate maar historischer dan een 'gewone' gate als barrier"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.787777,
+     51.93212
+    ]
+   },
+   "id": "node/13078098062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13344987662",
+    "historic": "city_gate",
+    "name": "Weerdpoort",
+    "ruins": "yes",
+    "wikipedia": "nl:Weerdpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.116277,
+     52.096437
+    ]
+   },
+   "id": "node/13344987662"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13345001609",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Het Paard",
+    "opening_hours": "24/7",
+    "ruins": "yes",
+    "start_date": "1540",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.111647,
+     52.09597
+    ]
+   },
+   "id": "node/13345001609"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13912308469",
+    "alt_name": "Gevangenpoort",
+    "historic": "city_gate",
+    "name": "Waterpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.003896,
+     51.818265
+    ]
+   },
+   "id": "node/13912308469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14004409401",
+    "fixme": "Is hier meer informatie over? Staat erg raar ingetekend",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.170867,
+     52.087884
+    ]
+   },
+   "id": "node/14004409401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14303440957",
+    "description": "Monnik",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.159116,
+     51.899689
+    ]
+   },
+   "id": "node/14303440957"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14303440958",
+    "description": "Monnik",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.158976,
+     51.899586
+    ]
+   },
+   "id": "node/14303440958"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1684012439",
+    "access": "yes",
+    "access:conditional": "no @ flooding",
+    "barrier": "coupure",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Grote Waterpoort",
+    "ref:rce": "12311",
+    "wikidata": "Q2323382",
+    "wikipedia": "nl:Grote Waterpoort (Delfzijl)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.929284,
+     53.331204
+    ]
+   },
+   "id": "node/1684012439"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1870996333",
+    "alt_name": "Graauwsche Poort",
+    "description": "Gewelfd gemetselde enkelvoudige doorgang van baksteen, tunnelsgewijs in de aarden vestingwal aangebracht. Aan weerskanten boven de poortboog ter hoogte van de kroon van de wal een stenen borstwering met rechte lijst.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Overzicht_Bagijnepoort_of_Grauwe_Poort_-_Hulst_-_20378135_-_RCE.jpg",
+    "name": "Bagijnepoort",
+    "ref:rce": "22734",
+    "start_date": "1705"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.057262,
+     51.281902
+    ]
+   },
+   "id": "node/1870996333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2002425577",
+    "barrier": "sally_port",
+    "bicycle": "yes",
+    "foot": "yes",
+    "historic": "city_gate",
+    "mofa": "yes",
+    "moped": "yes",
+    "name": "Gardepoort",
+    "wikidata": "Q19119004"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.569327,
+     53.220792
+    ]
+   },
+   "id": "node/2002425577"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2125160237",
+    "description": "Monnik",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.172084,
+     51.904072
+    ]
+   },
+   "id": "node/2125160237"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2271151534",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/8/87/Brielle_006.jpg",
+    "name": "Noordpoort",
+    "ref:rce": "11005",
+    "ruins": "city_gate",
+    "source": "survey",
+    "wikidata": "Q3245370",
+    "wikipedia": "nl:Noordpoort (Brielle)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.16583,
+     51.90812
+    ]
+   },
+   "id": "node/2271151534"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2388543361",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.685125,
+     52.504936
+    ]
+   },
+   "id": "node/2388543361"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2388543363",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.685257,
+     52.505274
+    ]
+   },
+   "id": "node/2388543363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2388543556",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Hamtoren",
+    "old_name": "kasteel Den Ham",
+    "tower:type": "defensive",
+    "wikidata": "Q2472799",
+    "wikipedia": "nl:Hamtoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.995474,
+     52.105861
+    ]
+   },
+   "id": "node/2388543556"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2388543702",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.882302,
+     50.807885
+    ]
+   },
+   "id": "node/2388543702"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2388546088",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "man_made": "tower",
+    "ref:rce": "31201",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.819438,
+     51.808815
+    ]
+   },
+   "id": "node/2388546088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2399851720",
+    "barrier": "bollard",
+    "bicycle": "yes",
+    "foot": "yes",
+    "historic": "city_gate",
+    "name": "Kasteelsepoort",
+    "surface": "paving_stones"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.650632,
+     51.797449
+    ]
+   },
+   "id": "node/2399851720"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2599091094",
+    "description:nl": "Klokkenstoel",
+    "historic": "tower",
+    "tourism": "attraction",
+    "tower:type": "bell",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.697392,
+     52.939527
+    ]
+   },
+   "id": "node/2599091094"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2744852857",
+    "historic": "city_gate",
+    "name": "Koepoort of Landpoort",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.002719,
+     51.815822
+    ]
+   },
+   "id": "node/2744852857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2744854916",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "name": "Loevesteinsepoort",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.005759,
+     51.816596
+    ]
+   },
+   "id": "node/2744854916"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3059875765",
+    "description": "Dubbele POORT. Gewelfd gemetselde enkelvoudige doorgang van baksteen, tunnelsgewijs in de aarden vestingwal aangebracht. Aan weerskanten boven de poortboog ter hoogte van de kroon van de wal een stenen borstwering met rechte lijst",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hulst_-_Dubbele_Poort_1.jpg",
+    "name": "Dubbele Poort",
+    "ref:rce": "22735",
+    "start_date": "1771"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.051216,
+     51.283299
+    ]
+   },
+   "id": "node/3059875765"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/31425173",
+    "historic": "city_gate",
+    "name": "Nieuwenhofpoortje",
+    "name:en": "Nieuwenhof Gate",
+    "wikidata": "Q19630871",
+    "wikimedia_commons": "Category:Nieuwenhofpoortje",
+    "wikipedia": "nl:Nieuwenhofpoortje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.689079,
+     50.844029
+    ]
+   },
+   "id": "node/31425173"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3199043970",
+    "description": "Toren van de Baakse kapel. Ruine van een bakstenen gotische toren (XV a?),bestaande uit de onderste twee vlakke geledingen en een gedeelte van de klokkenverdieping met twee nissen in ieder gevelvlak.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Baakse_kapel.jpg",
+    "name": "Toren van de Baakse kapel",
+    "ref:rce": "34527",
+    "ruins": "yes",
+    "source": "Rijksdienst voor het Cultureel Erfgoed"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.218347,
+     52.071907
+    ]
+   },
+   "id": "node/3199043970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3382545622",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/e/e9/Toren_Kerkplein_1%2C_Oostvoorne.jpg",
+    "name": "Toren van de Nederlands Hervormde Kerk",
+    "ref:rce": "38890",
+    "wikidata": "Q17447906"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.102181,
+     51.915103
+    ]
+   },
+   "id": "node/3382545622"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3441404324",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/6/67/HervormdeKerkToren.jpg",
+    "ref:rce": "31921"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.411362,
+     51.824493
+    ]
+   },
+   "id": "node/3441404324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3447142811",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/5/5a/Voorgevel_-_Ooltgensplaat_-_20173662_-_RCE.jpg",
+    "ref:rce": "31698"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.34974,
+     51.683578
+    ]
+   },
+   "id": "node/3447142811"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3454420913",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "http://upload.wikimedia.org/wikipedia/commons/6/6d/Tower_Ned._Herv._Kerk_Abbenbroek.jpg",
+    "ref:rce": "9357",
+    "wikidata": "Q17615541"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.240885,
+     51.8485
+    ]
+   },
+   "id": "node/3454420913"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3468239952",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Serooskerke%2C_kerk_foto6_2011-07-03_16.23.JPG",
+    "ref:rce": "38842"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.81491,
+     51.701999
+    ]
+   },
+   "id": "node/3468239952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3471719214",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Burghsering_33%2C_Burgh_-_toren.JPG",
+    "man_made": "tower",
+    "ref:rce": "38778",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.732871,
+     51.690981
+    ]
+   },
+   "id": "node/3471719214"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3471927108",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Kerktoren_Dreischor.jpg",
+    "man_made": "tower",
+    "ref:rce": "11163",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.983031,
+     51.689323
+    ]
+   },
+   "id": "node/3471927108"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3475394799",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Driekoningenkerk_Noordgouwe.jpg",
+    "ref:rce": "11187"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.938518,
+     51.693788
+    ]
+   },
+   "id": "node/3475394799"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3487177761",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.917487,
+     51.646433
+    ]
+   },
+   "id": "node/3487177761"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3528981774",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "ref:rce": "32939",
+    "wikimedia_commons": "File:Rotterdam_ring1_kerk.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.39336,
+     51.887708
+    ]
+   },
+   "id": "node/3528981774"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3609214628",
+    "description": "Monnik",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.164231,
+     51.898681
+    ]
+   },
+   "id": "node/3609214628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3609214687",
+    "description": "Monnik op beer",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.165919,
+     51.908972
+    ]
+   },
+   "id": "node/3609214687"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4342513202",
+    "access": "no",
+    "description": "bat shelter / vleermuisverblijf",
+    "direction": "E",
+    "historic": "city_gate",
+    "name": "Sikkenspoortje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.55555,
+     53.221747
+    ]
+   },
+   "id": "node/4342513202"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4405971157",
+    "access": "no",
+    "height": "16.5",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Luchtwachttoren 7T1",
+    "tower:type": "observation",
+    "wikidata": "Q17189413",
+    "wikipedia": "nl:Luchtwachttoren 7T1 - Winschoten"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.010288,
+     53.146925
+    ]
+   },
+   "id": "node/4405971157"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/45217848",
+    "description": "De zeventiende-eeuwse tolpoort van de Scheveningseweg. Ooit naar deze plek verplaatst.",
+    "historic": "city_gate",
+    "name": "Oude tolpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.299405,
+     52.093911
+    ]
+   },
+   "id": "node/45217848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4610664070",
+    "historic": "city_gate",
+    "name": "Burgpoort",
+    "wikidata": "Q17339853",
+    "wikimedia_commons": "Category:Burgpoort_bij_abdij"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.61397,
+     51.500464
+    ]
+   },
+   "id": "node/4610664070"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/47040341",
+    "alt_name": "Schermerpoort",
+    "historic": "city_gate",
+    "name": "Schermerhek",
+    "wikidata": "Q14318434",
+    "wikipedia": "nl:Schermerpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.758882,
+     52.628375
+    ]
+   },
+   "id": "node/47040341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4852418193",
+    "historic": "city_gate",
+    "name": "Diezerpoort",
+    "ruins": "yes",
+    "wikidata": "Q2164900",
+    "wikipedia": "nl:Diezerpoort (stadspoort)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.098858,
+     52.51376
+    ]
+   },
+   "id": "node/4852418193"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4852418209",
+    "historic": "city_gate",
+    "name": "Steenpoort",
+    "ruins": "yes",
+    "wikidata": "Q1822967",
+    "wikipedia": "nl:Steenpoort (Zwolle)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.09209,
+     52.514085
+    ]
+   },
+   "id": "node/4852418209"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4930988995",
+    "alt_name": "De Drie Duiven",
+    "man_made": "tower",
+    "name": "De Vijf Koppen",
+    "name:li": "De Vief Köp",
+    "name:nl": "De Vijf Koppen",
+    "tower:type": "defensive",
+    "wikidata": "Q22926054",
+    "wikimedia_commons": "Category:De Vijf Koppen (roundel)",
+    "wikipedia": "nl:De Vijf Koppen (rondeel)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.694986,
+     50.844828
+    ]
+   },
+   "id": "node/4930988995"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4932487114",
+    "man_made": "tower",
+    "name": "Haet ende Nijt",
+    "tower:type": "defensive",
+    "wikidata": "Q17427780",
+    "wikimedia_commons": "Category:Haet ende Nijt (roundel)",
+    "wikipedia": "nl:Haet ende Nijt"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.693659,
+     50.844282
+    ]
+   },
+   "id": "node/4932487114"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5286052560",
+    "description": "De Woudsenderwaterpoort in Sloten",
+    "historic": "city_gate",
+    "historic_1": "yes",
+    "source": "local knowledge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.645102,
+     52.895739
+    ]
+   },
+   "id": "node/5286052560"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5286056186",
+    "description": "De Lemsterwaterpoort in Sloten.",
+    "historic": "city_gate",
+    "historic_1": "yes",
+    "source": "local knowledge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.646112,
+     52.893529
+    ]
+   },
+   "id": "node/5286056186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5286061212",
+    "description": "Overblijfsel van de oude stadsmuur rondom Sloten.",
+    "historic": "citywalls",
+    "historic_1": "ruins",
+    "source": "local knowledge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.646753,
+     52.895194
+    ]
+   },
+   "id": "node/5286061212"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5480744498",
+    "description": "30 Meter piece of citywall built 14th century. Houses used to be in and on top of this. The houses were severely damaged in WWII and torn down.",
+    "historic": "citywalls",
+    "name": "Luif"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.167484,
+     51.370945
+    ]
+   },
+   "id": "node/5480744498"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/565578161",
+    "historic": "city_gate",
+    "name": "De Reek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.686276,
+     50.844265
+    ]
+   },
+   "id": "node/565578161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5678089817",
+    "historic": "city_gate",
+    "name": "Spanjaardsgat",
+    "start_date": "1509",
+    "tourism": "viewpoint",
+    "wikidata": "Q3353274",
+    "wikipedia": "nl:Spanjaardsgat"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.773363,
+     51.590835
+    ]
+   },
+   "id": "node/5678089817"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5704478429",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Poort Waerachtig",
+    "wikidata": "Q2490440",
+    "wikimedia_commons": "Category:Poort Waerachtig",
+    "wikipedia": "nl:Poort Waerachtig"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.694303,
+     50.844536
+    ]
+   },
+   "id": "node/5704478429"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/610333740",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Pater Vinktoren",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "url": "http://www.fotosmaastricht.nl/geschiedenis/vink.htm",
+    "wikidata": "Q17327504",
+    "wikimedia_commons": "Category:Pater Vincktoren",
+    "wikipedia": "nl:Pater Vincktoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.693632,
+     50.845393
+    ]
+   },
+   "id": "node/610333740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6116923558",
+    "man_made": "tower",
+    "name": "Maaspunttoren",
+    "tower:type": "defensive",
+    "wikidata": "Q17427813",
+    "wikimedia_commons": "Category:Maaspunttoren",
+    "wikipedia": "nl:Maaspunttoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.698659,
+     50.845904
+    ]
+   },
+   "id": "node/6116923558"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6126664212",
+    "historic": "city_gate",
+    "name": "Huizerpoort",
+    "wikipedia": "nl:Huizerpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.333194,
+     51.9115
+    ]
+   },
+   "id": "node/6126664212"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6126731172",
+    "historic": "city_gate",
+    "name": "Maaspoort",
+    "wikidata": "Q2205431",
+    "wikipedia": "nl:Maaspoort (Grave)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.741583,
+     51.760699
+    ]
+   },
+   "id": "node/6126731172"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6127808028",
+    "historic": "city_gate",
+    "name": "Waterpoort",
+    "wikidata": "Q17449385",
+    "wikipedia": "nl:Waterpoort (Zaltbommel)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.246966,
+     51.814642
+    ]
+   },
+   "id": "node/6127808028"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6128377213",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "mapillary": "290265589466735",
+    "name": "Hofpoort",
+    "ref:rce": "37393",
+    "wikidata": "Q17445811",
+    "wikimedia_commons": "Category:Hofpoort (Vianen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.087951,
+     51.994841
+    ]
+   },
+   "id": "node/6128377213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6128411436",
+    "historic": "city_gate",
+    "name": "Waterpoort",
+    "wikidata": "Q14517908",
+    "wikipedia": "nl:Waterpoort (Tiel)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.439933,
+     51.886497
+    ]
+   },
+   "id": "node/6128411436"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6134415850",
+    "historic": "city_gate",
+    "name": "Maaspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.652719,
+     51.797606
+    ]
+   },
+   "id": "node/6134415850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6172748057",
+    "man_made": "tower",
+    "name": "Jekertoren",
+    "tower:type": "defensive",
+    "wikidata": "Q17427679",
+    "wikimedia_commons": "Category:Jekertoren",
+    "wikipedia": "nl:Jekertoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.694757,
+     50.845543
+    ]
+   },
+   "id": "node/6172748057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7861781358",
+    "historic": "city_gate",
+    "name": "Gistpoort",
+    "wikidata": "Q17434387",
+    "wikimedia_commons": "Category:Gistpoort_(Middelburg)",
+    "wikipedia": "nl:Gistpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.616027,
+     51.500095
+    ]
+   },
+   "id": "node/7861781358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8724254603",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "tower",
+    "ref:rce": "30148",
+    "source": "RCE",
+    "start_date": "1462",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.492718,
+     51.797974
+    ]
+   },
+   "id": "node/8724254603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9655921781",
+    "access": "private",
+    "barrier": "gate",
+    "description": "Voormalige ingang van het gevangeniscomplex.",
+    "entrance": "home",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Poortgebouw",
+    "ref:rce": "477031",
+    "wikimedia_commons": "File:Scheveningse gevangenis 001.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.302693,
+     52.108832
+    ]
+   },
+   "id": "node/9655921781"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9795914781",
+    "historic": "citywalls",
+    "name": "Stadsmuurrestant",
+    "note": "Mogelijk is de locatie van deze node niet helemaal correct, omdat dit park recent is vernieuwd en deze vernieuwingen nog niet op luchtfoto's te zien zijn. Daarnaast is mij verteld dat dit een onderdeel van de stadsmuur was, maar dat weet ik overgens niet",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.287719,
+     51.963775
+    ]
+   },
+   "id": "node/9795914781"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9795914782",
+    "historic": "citywalls",
+    "name": "Stadsmuurrestant",
+    "note": "Mogelijk is de locatie van deze node niet helemaal correct, omdat dit park recent is vernieuwd en deze vernieuwingen nog niet op luchtfoto's te zien zijn. Daarnaast is mij verteld dat dit een onderdeel van de stadsmuur was, maar dat weet ik overgens niet",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.287545,
+     51.963897
+    ]
+   },
+   "id": "node/9795914782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9808958915",
+    "barrier": "entrance",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6147,
+     52.34986
+    ]
+   },
+   "id": "node/9808958915"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9909559840",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.159132,
+     52.298811
+    ]
+   },
+   "id": "node/9909559840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9909559841",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.159409,
+     52.298577
+    ]
+   },
+   "id": "node/9909559841"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/15416192",
+    "historic": "city_gate",
+    "name": "Berkelpoort",
+    "type": "multipolygon",
+    "wikidata": "Q1914823",
+    "wikimedia_commons": "Category:Berkelpoort (Valkenburg)",
+    "wikipedia": "nl:Berkelpoort (Valkenburg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.832114,
+     50.8619215
+    ]
+   },
+   "id": "relation/15416192"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19684111",
+    "barrier": "city_wall",
+    "height": "0.4",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.71239,
+     52.0069645
+    ]
+   },
+   "id": "relation/19684111"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5436407",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/25/Overzicht_Gentse_Poort_-_Hulst_-_20378131_-_RCE.jpg",
+    "maxheight": "3.5",
+    "name": "Gentse Poort",
+    "ref:rce": "22736",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.051418,
+     51.278391
+    ]
+   },
+   "id": "relation/5436407"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/8705187",
+    "building:colour": "gray",
+    "height": "97",
+    "historic": "tower",
+    "man_made": "surveillance",
+    "name": "Martinitoren",
+    "ref:bag": "0014100010924795",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1482",
+    "surveillance": "indoor",
+    "surveillance:type": "camera",
+    "tourism": "attraction",
+    "type": "building",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.568211,
+     53.21938
+    ]
+   },
+   "id": "relation/8705187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1006428680",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3155665,
+     51.6862525
+    ]
+   },
+   "id": "way/1006428680"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1010542798",
+    "barrier": "city_wall",
+    "landuse": "forest",
+    "leaf_type": "broadleaved"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.125149,
+     52.0968745
+    ]
+   },
+   "id": "way/1010542798"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015264554",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9153825,
+     51.7294115
+    ]
+   },
+   "id": "way/1015264554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015264555",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.917884,
+     51.728088
+    ]
+   },
+   "id": "way/1015264555"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1015428959",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6644665,
+     51.549536
+    ]
+   },
+   "id": "way/1015428959"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/103147887",
+    "building": "yes",
+    "direction": "SSE",
+    "historic": "city_gate",
+    "name": "Munsterse Poort",
+    "old_name": "Munsterce Poort",
+    "source": "survey"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.192397,
+     53.0060385
+    ]
+   },
+   "id": "way/103147887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032597643",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0946325,
+     51.8903565
+    ]
+   },
+   "id": "way/1032597643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032597834",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.094054,
+     51.890204
+    ]
+   },
+   "id": "way/1032597834"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032598064",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.095228,
+     51.890506
+    ]
+   },
+   "id": "way/1032598064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032598139",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0959625,
+     51.8906395
+    ]
+   },
+   "id": "way/1032598139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032598572",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0928605,
+     51.8898905
+    ]
+   },
+   "id": "way/1032598572"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032598573",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.093448,
+     51.890045
+    ]
+   },
+   "id": "way/1032598573"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1032599247",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0920815,
+     51.889895
+    ]
+   },
+   "id": "way/1032599247"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1033595953",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "12851"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1637625,
+     52.2519215
+    ]
+   },
+   "id": "way/1033595953"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/103823551",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Spanjaardspoort",
+    "wikidata": "Q17451824",
+    "wikipedia": "nl:Spanjaardspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1992445,
+     52.1452915
+    ]
+   },
+   "id": "way/103823551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1051236623",
+    "barrier": "wall",
+    "historic": "citywalls",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6663395,
+     51.96503
+    ]
+   },
+   "id": "way/1051236623"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1052814408",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.165887,
+     52.29511
+    ]
+   },
+   "id": "way/1052814408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/106435234",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5689795,
+     53.221614
+    ]
+   },
+   "id": "way/106435234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1079465658",
+    "architect": "Jacob Otten Husly",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "heritage:website": "https://www.monumenten.nl/monument/422422",
+    "historic": "city_gate",
+    "name": "Frankendael",
+    "ref:rce": "422422",
+    "start_date": "1783"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.933337,
+     52.351711
+    ]
+   },
+   "id": "way/1079465658"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1080062946",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3491835,
+     51.971145
+    ]
+   },
+   "id": "way/1080062946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1081700284",
+    "architect": "Adriaan Willem Weissman",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Toegangspoort tot de Nieuwe Oosterbegraafplaats",
+    "ref:rce": "526963",
+    "start_date": "1894"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9385575,
+     52.346525
+    ]
+   },
+   "id": "way/1081700284"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082901932",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3480935,
+     51.9700525
+    ]
+   },
+   "id": "way/1082901932"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082901947",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3464995,
+     51.9699345
+    ]
+   },
+   "id": "way/1082901947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082901948",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3462305,
+     51.969945
+    ]
+   },
+   "id": "way/1082901948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082901949",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.346027,
+     51.9699845
+    ]
+   },
+   "id": "way/1082901949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082930721",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3436735,
+     51.969386
+    ]
+   },
+   "id": "way/1082930721"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1085452992",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6703045,
+     51.5491945
+    ]
+   },
+   "id": "way/1085452992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1085454858",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6694375,
+     51.5501775
+    ]
+   },
+   "id": "way/1085454858"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1100701244",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "batardeau"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.169431,
+     52.2966345
+    ]
+   },
+   "id": "way/1100701244"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1100942482",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "batardeau"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1592945,
+     52.2986795
+    ]
+   },
+   "id": "way/1100942482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101709892",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.167114,
+     52.294487
+    ]
+   },
+   "id": "way/1101709892"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101778391",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1573505,
+     52.293432
+    ]
+   },
+   "id": "way/1101778391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101781996",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1573235,
+     52.296872
+    ]
+   },
+   "id": "way/1101781996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1101782830",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1628085,
+     52.292161
+    ]
+   },
+   "id": "way/1101782830"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1103404888",
+    "barrier": "city_wall",
+    "material": "brick",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0964565,
+     51.890751
+    ]
+   },
+   "id": "way/1103404888"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1103406505",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.095594,
+     51.8907065
+    ]
+   },
+   "id": "way/1103406505"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1103406506",
+    "barrier": "city_wall",
+    "material": "brick",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0956155,
+     51.8907895
+    ]
+   },
+   "id": "way/1103406506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1119582540",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0763245,
+     51.8724705
+    ]
+   },
+   "id": "way/1119582540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1119582541",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0803905,
+     51.8738755
+    ]
+   },
+   "id": "way/1119582541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1161331688",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.613601,
+     52.3481155
+    ]
+   },
+   "id": "way/1161331688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1181160437",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0904625,
+     51.8780975
+    ]
+   },
+   "id": "way/1181160437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1181160438",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0906925,
+     51.878224
+    ]
+   },
+   "id": "way/1181160438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1181160439",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.090632,
+     51.878226
+    ]
+   },
+   "id": "way/1181160439"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1182216054",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9670565,
+     51.701124
+    ]
+   },
+   "id": "way/1182216054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1182216055",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.966416,
+     51.702241
+    ]
+   },
+   "id": "way/1182216055"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1187780582",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.927694,
+     52.31068
+    ]
+   },
+   "id": "way/1187780582"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1187780583",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9276345,
+     52.3105945
+    ]
+   },
+   "id": "way/1187780583"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1187780584",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9277715,
+     52.3105825
+    ]
+   },
+   "id": "way/1187780584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1190859334",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "IJsselpoort",
+    "ref:rce": "20151",
+    "url": "https://www.visitutrechtregion.com/nl/locaties/3029117292/ijsselpoort",
+    "wikidata": "Q19268863",
+    "wikimedia_commons": "Category:IJsselpoort (IJsselstein)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.047009,
+     52.0206815
+    ]
+   },
+   "id": "way/1190859334"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1190859335",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Benschopperpoort",
+    "ref:rce": "20151",
+    "url": "https://www.visitutrechtregion.com/nl/locaties/1395950699/benschopperpoort",
+    "wikidata": "Q134471025",
+    "wikimedia_commons": "Category:Benschopperpoort (IJsselstein)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0412035,
+     52.018209
+    ]
+   },
+   "id": "way/1190859335"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192733871",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.4382205,
+     51.885079
+    ]
+   },
+   "id": "way/1192733871"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192733873",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.438332,
+     51.885355
+    ]
+   },
+   "id": "way/1192733873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193008595",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.438185,
+     51.884928
+    ]
+   },
+   "id": "way/1193008595"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193010729",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.440271,
+     51.886375
+    ]
+   },
+   "id": "way/1193010729"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193010730",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.440408,
+     51.886737
+    ]
+   },
+   "id": "way/1193010730"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1200779878",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/sMpDuGmHhUnm88rz5",
+    "layer": "1",
+    "ref:rce": "29345",
+    "start_date": "1860",
+    "wikidata": "Q17434256",
+    "wikimedia_commons": "Category:Poort Nieuwpoortstraat, Middelburg",
+    "wikipedia": "nl:Nieuwe Poort (Middelburg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.618601,
+     51.498147
+    ]
+   },
+   "id": "way/1200779878"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1201873809",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0606265,
+     52.6433805
+    ]
+   },
+   "id": "way/1201873809"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203431599",
+    "barrier": "city_wall",
+    "height": "4"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.613983,
+     52.3486455
+    ]
+   },
+   "id": "way/1203431599"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203431600",
+    "barrier": "city_wall",
+    "height": "4"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6141525,
+     52.3484695
+    ]
+   },
+   "id": "way/1203431600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1203507073",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.61449,
+     52.349686
+    ]
+   },
+   "id": "way/1203507073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1211233603",
+    "description": "Remains of the Noordpoort",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.610179,
+     51.5037165
+    ]
+   },
+   "id": "way/1211233603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1211233604",
+    "description": "Remains of the Noordpoort",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.610257,
+     51.5036745
+    ]
+   },
+   "id": "way/1211233604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1230106036",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1609035,
+     52.2505925
+    ]
+   },
+   "id": "way/1230106036"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1247122812",
+    "barrier": "city_wall",
+    "height": "5"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.021101,
+     51.8170735
+    ]
+   },
+   "id": "way/1247122812"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1248266462",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Catharijnepoort",
+    "start_date": "1652",
+    "wikidata": "Q2245008",
+    "wikipedia": "nl:Catharijnepoort (Dordrecht)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.6599865,
+     51.815683
+    ]
+   },
+   "id": "way/1248266462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1279328477",
+    "barrier": "city_wall",
+    "height": "3.6",
+    "material": "rock",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.7093605,
+     51.2532025
+    ]
+   },
+   "id": "way/1279328477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280200076",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.126653,
+     52.0920685
+    ]
+   },
+   "id": "way/1280200076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1295017246",
+    "building:part": "tower",
+    "defensive": "donjon",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Haldertoren",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.830931,
+     50.8646965
+    ]
+   },
+   "id": "way/1295017246"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1298777646",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Kaaipoort",
+    "ref:rce": "26968",
+    "wikidata": "Q126984399"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.169499,
+     51.902786
+    ]
+   },
+   "id": "way/1298777646"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1300728051",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.998287,
+     53.3283435
+    ]
+   },
+   "id": "way/1300728051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/130410494",
+    "building": "yes",
+    "building:colour": "#AA8877",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Oostpoort",
+    "name:en": "Eastern Gate",
+    "ref:bag": "0503100000032633",
+    "ref:rce": "11968",
+    "source": "BAG",
+    "source:date": "2013-11-26",
+    "start_date": "1359",
+    "wikidata": "Q1675862",
+    "wikimedia_commons": "Category:Oostpoort, Delft",
+    "wikipedia": "nl:Oostpoort (Delft)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3685075,
+     52.01086
+    ]
+   },
+   "id": "way/130410494"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1304344451",
+    "area": "yes",
+    "barrier": "city_wall",
+    "name": "De Aalterpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.616069,
+     51.943425
+    ]
+   },
+   "id": "way/1304344451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131324459",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1171305,
+     51.882742
+    ]
+   },
+   "id": "way/131324459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131327216",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1174235,
+     51.8805725
+    ]
+   },
+   "id": "way/131327216"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131327535",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.117464,
+     51.879226
+    ]
+   },
+   "id": "way/131327535"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/131330554",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1171855,
+     51.8784005
+    ]
+   },
+   "id": "way/131330554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1330676780",
+    "area": "yes",
+    "barrier": "city_wall",
+    "material": "rock"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.2877175,
+     51.963774
+    ]
+   },
+   "id": "way/1330676780"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1330676781",
+    "area": "yes",
+    "barrier": "city_wall",
+    "material": "rock"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.287546,
+     51.963896
+    ]
+   },
+   "id": "way/1330676781"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/133349587",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "man_made": "city_wall",
+    "name": "Monnikendam",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1400",
+    "wikidata": "Q2222932",
+    "wikipedia": "nl:Monnikendam (waterpoort)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3924965,
+     52.1537
+    ]
+   },
+   "id": "way/133349587"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1353973837",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1589595,
+     51.506393
+    ]
+   },
+   "id": "way/1353973837"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1365214698",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "ref:rce": "16153"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.979105,
+     51.817086
+    ]
+   },
+   "id": "way/1365214698"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1394009709",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.335515,
+     51.910599
+    ]
+   },
+   "id": "way/1394009709"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1395098773",
+    "description": "Zuidelijke stadswal",
+    "historic": "citywalls",
+    "start_date": "1346"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.563349,
+     51.9570085
+    ]
+   },
+   "id": "way/1395098773"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/140254386",
+    "building:part": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Hofpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3134995,
+     52.079213
+    ]
+   },
+   "id": "way/140254386"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1424237860",
+    "barrier": "city_gate",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Berkelpoort",
+    "wikidata": "Q2448575",
+    "wikipedia": "nl:Berkelpoort (Zutphen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.199342,
+     52.1428455
+    ]
+   },
+   "id": "way/1424237860"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1427937499",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1225855,
+     51.859357
+    ]
+   },
+   "id": "way/1427937499"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1435916845",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9813105,
+     51.817671
+    ]
+   },
+   "id": "way/1435916845"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1435916846",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.981322,
+     51.817691
+    ]
+   },
+   "id": "way/1435916846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1455206932",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "start_date": "1350"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1267525,
+     52.0922165
+    ]
+   },
+   "id": "way/1455206932"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1458753024",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "brick",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.088233,
+     52.590511
+    ]
+   },
+   "id": "way/1458753024"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1458753025",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "brick",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0881585,
+     52.590584
+    ]
+   },
+   "id": "way/1458753025"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1470371220",
+    "alt_name": "Witte toren",
+    "building:part": "yes",
+    "man_made": "tower",
+    "name": "Munttoren",
+    "start_date": "1450",
+    "tower:type": "defensive",
+    "wikidata": "Q17339860",
+    "wikimedia_commons": "Category:Munttoren_(Middelburg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.614636,
+     51.5000925
+    ]
+   },
+   "id": "way/1470371220"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1489292060",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1953655,
+     52.139051
+    ]
+   },
+   "id": "way/1489292060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1489292061",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1965335,
+     52.139103
+    ]
+   },
+   "id": "way/1489292061"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1489292062",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1971635,
+     52.139129
+    ]
+   },
+   "id": "way/1489292062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1489295532",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.199154,
+     52.1419175
+    ]
+   },
+   "id": "way/1489295532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1489295541",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.199057,
+     52.141543
+    ]
+   },
+   "id": "way/1489295541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1523960822",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.081094,
+     51.874366
+    ]
+   },
+   "id": "way/1523960822"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529339966",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0698045,
+     52.475723
+    ]
+   },
+   "id": "way/1529339966"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529339967",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.069875,
+     52.4732785
+    ]
+   },
+   "id": "way/1529339967"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529339968",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.068577,
+     52.473683
+    ]
+   },
+   "id": "way/1529339968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529339969",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.06661,
+     52.475426
+    ]
+   },
+   "id": "way/1529339969"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529339970",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.070917,
+     52.4735815
+    ]
+   },
+   "id": "way/1529339970"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529345806",
+    "barrier": "city_wall",
+    "historic": "yes",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.07055,
+     52.4732825
+    ]
+   },
+   "id": "way/1529345806"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532188704",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6201425,
+     52.3485345
+    ]
+   },
+   "id": "way/1532188704"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1532188705",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6167025,
+     52.34721
+    ]
+   },
+   "id": "way/1532188705"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1535971120",
+    "barrier": "city_wall",
+    "description": "ZEEVERSTERKINGEN, gelegen langs de oever van de Westerschelde tegen de Boulevard de Ruyter, tussen de Westbeer en het Keizersbolwerk",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/RondeelinganghavenVlissingenAnitaEijlers.jpg",
+    "material": "brick",
+    "ref:rce": "37836",
+    "wall": "seawall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5686785,
+     51.4429905
+    ]
+   },
+   "id": "way/1535971120"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1535978814",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.574527,
+     51.439963
+    ]
+   },
+   "id": "way/1535978814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1540136182",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2130535,
+     52.330024
+    ]
+   },
+   "id": "way/1540136182"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/155274777",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9254995,
+     53.329142
+    ]
+   },
+   "id": "way/155274777"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/155274784",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.929606,
+     53.332322
+    ]
+   },
+   "id": "way/155274784"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/155274785",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9275245,
+     53.3303385
+    ]
+   },
+   "id": "way/155274785"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561280948",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9480565,
+     52.0432045
+    ]
+   },
+   "id": "way/1561280948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561280949",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9470275,
+     52.0428735
+    ]
+   },
+   "id": "way/1561280949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561280950",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "30063",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.946614,
+     52.0428855
+    ]
+   },
+   "id": "way/1561280950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561283580",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "30064",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9482285,
+     52.0435425
+    ]
+   },
+   "id": "way/1561283580"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561283581",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "30065",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9479645,
+     52.043816
+    ]
+   },
+   "id": "way/1561283581"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1561986935",
+    "area": "yes",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "30066",
+    "start_date": "~1375"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.950307,
+     52.0435675
+    ]
+   },
+   "id": "way/1561986935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563054175",
+    "building": "gatehouse",
+    "historic": "city_gate",
+    "name": "IJsselpoort",
+    "wikidata": "Q134471026",
+    "wikimedia_commons": "Category:IJsselpoort",
+    "wikipedia": "nl:Oude stadhuis (Montfoort)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9484645,
+     52.0459025
+    ]
+   },
+   "id": "way/1563054175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1564861522",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "2",
+    "name": "Gentse Poort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.0514125,
+     51.2783785
+    ]
+   },
+   "id": "way/1564861522"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1570119358",
+    "barrier": "city_wall",
+    "source": "bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1660755,
+     51.908534
+    ]
+   },
+   "id": "way/1570119358"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1575134337",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.168642,
+     51.9069565
+    ]
+   },
+   "id": "way/1575134337"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1587081627",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2595685,
+     51.493561
+    ]
+   },
+   "id": "way/1587081627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1587081629",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2607175,
+     51.4937985
+    ]
+   },
+   "id": "way/1587081629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1587081633",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2617845,
+     51.494111
+    ]
+   },
+   "id": "way/1587081633"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1587081638",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.262168,
+     51.494045
+    ]
+   },
+   "id": "way/1587081638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1594058414",
+    "access": "unknown",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.045711,
+     51.65325
+    ]
+   },
+   "id": "way/1594058414"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177138066",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1626375,
+     52.2934205
+    ]
+   },
+   "id": "way/177138066"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177161497",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1573075,
+     52.295149
+    ]
+   },
+   "id": "way/177161497"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177161499",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1639805,
+     52.297108
+    ]
+   },
+   "id": "way/177161499"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177530616",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.167799,
+     52.294764
+    ]
+   },
+   "id": "way/177530616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195118895",
+    "alt_name": "Winschoter toren",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "heritage:website": "https://monumentenregister.cultureelerfgoed.nl/monumenten/39012",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "d'Olle Witte",
+    "ref:bag": "1895100000006739",
+    "ref:rce": "39012",
+    "source": "BAG",
+    "source:date": "2014-06-15",
+    "start_date": "1450",
+    "tower:construction": "stone",
+    "tower:type": "bell_tower",
+    "wikidata": "Q17153827",
+    "wikimedia_commons": "Category:Nederlands Hervormde Kerk, Winschoten"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.039063,
+     53.1426135
+    ]
+   },
+   "id": "way/195118895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/195634998",
+    "barrier": "city_wall",
+    "building": "yes",
+    "building:material": "brick",
+    "height": "5",
+    "name": "Stadsmuur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.199473,
+     52.143221
+    ]
+   },
+   "id": "way/195634998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199878853",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "0301100000000993",
+    "source": "BAG",
+    "source:date": "2014-01-22",
+    "start_date": "1850",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1992015,
+     52.1420075
+    ]
+   },
+   "id": "way/199878853"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/202937692",
+    "barrier": "city_wall",
+    "height": "5"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.02121,
+     51.8171655
+    ]
+   },
+   "id": "way/202937692"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/207893842",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "31196"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8716545,
+     51.8462085
+    ]
+   },
+   "id": "way/207893842"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/208077817",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8676295,
+     51.9337685
+    ]
+   },
+   "id": "way/208077817"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/208077857",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.870937,
+     51.93417
+    ]
+   },
+   "id": "way/208077857"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/208078178",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.869882,
+     51.936255
+    ]
+   },
+   "id": "way/208078178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220749223",
+    "barrier": "city_wall",
+    "note": "ok, striclty speaking not a CITY wall."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9996815,
+     51.894367
+    ]
+   },
+   "id": "way/220749223"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/220749225",
+    "barrier": "city_wall",
+    "note": "ok, striclty speaking not a CITY wall."
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.999298,
+     51.894023
+    ]
+   },
+   "id": "way/220749225"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/233214093",
+    "barrier": "city_wall",
+    "building": "yes",
+    "description": "Antitankmuur bij Widerstandsnest 302a van Stützpunktgruppe Scheveningen, onderdeel van de Atlantikwall uit de Tweede Wereldoorlog.",
+    "height": "2.5",
+    "military": "abandoned",
+    "name": "Atlantikwall antitankmuur",
+    "start_date": "1942",
+    "website": "https://www.atlantikwallmuseum.nl/atlantikwall/complexen/widerstandsnest-302a/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.321121,
+     52.1142555
+    ]
+   },
+   "id": "way/233214093"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241549794",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.348239,
+     51.9703295
+    ]
+   },
+   "id": "way/241549794"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/241550435",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.343762,
+     51.970503
+    ]
+   },
+   "id": "way/241550435"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/242719486",
+    "building": "yes",
+    "direction": "NNE",
+    "historic": "city_gate",
+    "material": "masonry",
+    "name": "Friesche Poort",
+    "old_name": "Vriesche Poort",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.1925125,
+     53.0074025
+    ]
+   },
+   "id": "way/242719486"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/254136602",
+    "building": "yes",
+    "building:levels": "2.5",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Sint-Huybrechtstoren",
+    "ref:bag": "0503100000027454",
+    "ref:rce": "11967",
+    "source": "BAG;survey",
+    "source:date": "2013-11-26",
+    "start_date": "1511",
+    "tower:type": "defensive",
+    "wikidata": "Q3916090"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.360536,
+     52.0168115
+    ]
+   },
+   "id": "way/254136602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/254136758",
+    "alt_name": "Sint-Joristoren",
+    "building": "house",
+    "building:colour": "#6f6355",
+    "building:levels": "2",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "man_made": "tower",
+    "name": "Rietveldse Toren",
+    "ref:bag": "0503100000013659",
+    "ref:rce": "11966",
+    "roof:shape": "pyramidal",
+    "source": "BAG;survey",
+    "source:date": "2013-11-26",
+    "start_date": "1525",
+    "tower:type": "defensive",
+    "wikidata": "Q2090366"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3631465,
+     52.0149625
+    ]
+   },
+   "id": "way/254136758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/257482998",
+    "barrier": "city_wall",
+    "building": "yes",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.199278,
+     52.1423705
+    ]
+   },
+   "id": "way/257482998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/258679898",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "material": "brick",
+    "wikimedia_commons": "File:Vestingwerken.IJsselstein.jpg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0469545,
+     52.0198305
+    ]
+   },
+   "id": "way/258679898"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/261680008",
+    "building:part": "yes",
+    "historic": "city_gate",
+    "man_made": "city_wall",
+    "name": "Kamperbinnenpoort",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1600",
+    "wheelchair": "no",
+    "wikidata": "Q2047398",
+    "wikipedia": "nl:Kamperbinnenpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.392934,
+     52.1571565
+    ]
+   },
+   "id": "way/261680008"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/261680077",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Koppelpoort",
+    "ref:rce": "7928",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1380..1425",
+    "wikidata": "Q303196",
+    "wikimedia_commons": "File:Koppelpoort_Amersfoort_Cropped.jpg",
+    "wikipedia": "nl:Koppelpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.385309,
+     52.158984
+    ]
+   },
+   "id": "way/261680077"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/267782723",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "0758100000024027",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1536",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.7766105,
+     51.5912885
+    ]
+   },
+   "id": "way/267782723"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/267858672",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Koornmarktspoort",
+    "ref:bag": "0166100000017128",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1350",
+    "wikidata": "Q2176929",
+    "wikipedia": "nl:Koornmarktspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.921579,
+     52.555427
+    ]
+   },
+   "id": "way/267858672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/267860302",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Cellebroederspoort",
+    "ref:bag": "0166100000014109",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1465",
+    "wikidata": "Q1975458",
+    "wikipedia": "nl:Cellebroederspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9154465,
+     52.554273
+    ]
+   },
+   "id": "way/267860302"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/267862738",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Broederpoort",
+    "ref:bag": "0166100000012159",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1465",
+    "wikidata": "Q2431171",
+    "wikipedia": "nl:Broederpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.911631,
+     52.5573925
+    ]
+   },
+   "id": "way/267862738"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271001831",
+    "building": "yes",
+    "historic": "tower",
+    "name": "Wijndragerstoren",
+    "ref:bag": "0193100000018885",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1983",
+    "wikidata": "Q2133679",
+    "wikipedia": "nl:Wijndragerstoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0945255,
+     52.514272
+    ]
+   },
+   "id": "way/271001831"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271001928",
+    "building": "yes",
+    "historic": "tower",
+    "name": "Pelsertoren",
+    "ref:bag": "0193100000041099",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1983",
+    "wikidata": "Q14072057",
+    "wikipedia": "nl:Pelsertoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0975515,
+     52.514156
+    ]
+   },
+   "id": "way/271001928"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271002459",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Sassenpoort",
+    "ref:bag": "0193100000041732",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1725",
+    "wikidata": "Q2221010",
+    "wikipedia": "nl:Sassenpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0955475,
+     52.5099755
+    ]
+   },
+   "id": "way/271002459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271271033",
+    "alt_name": "Westpoort",
+    "building": "yes",
+    "description": "Poortgebouw. Een gewelfd gemetselde doorgang, aan weerszijden geflankeerd door kleinere eveneens gewelfd gemetselde voorgangen. Aan de stadszijde, verhoogd met een opbouw, waarvan het tentdak bekroond wordt door een zeszijdige koepel",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Aardenburg_Westpoort_R02.jpg",
+    "layer": "1",
+    "name": "Kaaipoort",
+    "ref:bag": "1714100000733515",
+    "ref:rce": "6903",
+    "source": "BAG",
+    "source:date": "2020-08-21",
+    "start_date": "1950"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.441919,
+     51.273823
+    ]
+   },
+   "id": "way/271271033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271811196",
+    "access": "yes",
+    "backrest": "yes",
+    "barrier": "city_wall",
+    "bench": "yes",
+    "building": "yes",
+    "covered": "yes",
+    "fee": "no",
+    "man_made": "tower",
+    "name": "Verkentoren",
+    "shelter": "yes",
+    "tower:type": "observation",
+    "wheelchair": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.071147,
+     52.473335
+    ]
+   },
+   "id": "way/271811196"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/271811409",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Dijkpoort",
+    "ref:bag": "0244100000006333",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1400",
+    "wikidata": "Q2753057",
+    "wikipedia": "nl:Dijkpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.069871,
+     52.4756275
+    ]
+   },
+   "id": "way/271811409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/272492827",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Muurtoren Oostenrijk",
+    "ref:bag": "0546100000041458",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1475",
+    "tower:type": "defensive",
+    "wikidata": "Q2270752",
+    "wikimedia_commons": "Category:Muurtoren Oostenrijk (Leiden)",
+    "wikipedia": "nl:Muurtoren Oostenrijk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.492788,
+     52.153609
+    ]
+   },
+   "id": "way/272492827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/273759341",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "ref:bag": "0304100000004093",
+    "ref:rce": "511817",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1800",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3905895,
+     51.848248
+    ]
+   },
+   "id": "way/273759341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/273759384",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "ref:bag": "0304100000004092",
+    "ref:rce": "511817",
+    "source": "BAG",
+    "source:date": "2017-06-14",
+    "start_date": "1800",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3903035,
+     51.8481475
+    ]
+   },
+   "id": "way/273759384"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274168476",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Dalempoort",
+    "ref:bag": "0512100000048869",
+    "ref:rce": "16694",
+    "source": "BAG",
+    "source:date": "2023-09-24",
+    "start_date": "1600",
+    "wikidata": "Q2234056",
+    "wikipedia": "nl:Dalempoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.979891,
+     51.8281935
+    ]
+   },
+   "id": "way/274168476"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/274347820",
+    "building": "house",
+    "historic": "city_gate",
+    "name": "Oosterpoort",
+    "ref:bag": "0405100000538568",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1578",
+    "wikidata": "Q2657800",
+    "wikipedia": "nl:Oosterpoort (Hoorn)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0686915,
+     52.6410265
+    ]
+   },
+   "id": "way/274347820"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275950508",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "ref:bag": "0216100000013020",
+    "ref:rce": "11554",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1350",
+    "wikidata": "Q4629461",
+    "wikipedia": "nl:Lanxmeerpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2260635,
+     51.956313
+    ]
+   },
+   "id": "way/275950508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/275983563",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/PlompeToren.jpg",
+    "man_made": "tower",
+    "name": "Plompetoren",
+    "ref:bag": "1676100000456995",
+    "ref:rce": "38807",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:name": "Plompetoren",
+    "seamark:type": "landmark",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "2005",
+    "tower:type": "bell_tower",
+    "wikidata": "Q1138403",
+    "wikimedia_commons": "Category:Plompe Toren",
+    "wikipedia": "nl:Plompe Toren (Koudekerke)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.775212,
+     51.6834005
+    ]
+   },
+   "id": "way/275983563"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276047242",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zuidport_Zierikzee_1.jpg",
+    "name": "Zuidhavenpoort",
+    "ref:bag": "1676100000438606",
+    "ref:rce": "41012",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1700",
+    "wikidata": "Q2756270",
+    "wikipedia": "nl:Zuidhavenpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.925775,
+     51.647549
+    ]
+   },
+   "id": "way/276047242"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276057219",
+    "building": "yes",
+    "description": "https://photos.app.goo.gl/eSyQZGbe4vM5Audv8",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Zierikzee_Nobelpoort.jpg",
+    "name": "Nobelpoort",
+    "ref:bag": "1676100000439558",
+    "ref:rce": "40671",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1400",
+    "wikidata": "Q2204808",
+    "wikimedia_commons": "Category:Nobelpoort",
+    "wikipedia": "nl:Nobelpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9198235,
+     51.6539445
+    ]
+   },
+   "id": "way/276057219"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276057227",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Zierikzee_-_Noordhavenpoort_%2819-2014%29_2014-03-08_15.56.20B.jpg",
+    "name": "Noordhavenpoort",
+    "ref:bag": "1676100000446656",
+    "ref:rce": "40849",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1550",
+    "wikidata": "Q1907388",
+    "wikipedia": "nl:Noordhavenpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9264015,
+     51.6479445
+    ]
+   },
+   "id": "way/276057227"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276188106",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/7tUtqo7LQxfexhLQ6",
+    "mapillary": "927260374718888",
+    "name": "Groothoofdspoort",
+    "ref:bag": "0505100000017857",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1975",
+    "tourism": "attraction",
+    "url": "https://www.youtube.com/watch?v=EFd7obX6SNo",
+    "wikidata": "Q2219171",
+    "wikimedia_commons": "Category:Groothoofdspoort",
+    "wikipedia": "nl:Groothoofdspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.670284,
+     51.8195985
+    ]
+   },
+   "id": "way/276188106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276265474",
+    "alt_name": "Dromedaris",
+    "building": "yes",
+    "height": "33",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Drommedaris",
+    "ref:bag": "0388100000207371",
+    "source": "BAG",
+    "source:date": "2022-03-06",
+    "start_date": "1540",
+    "wikipedia": "nl:Drommedaris (Enkhuizen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.293017,
+     52.7007455
+    ]
+   },
+   "id": "way/276265474"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276265491",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Koepoort",
+    "ref:bag": "0388100000229621",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1671",
+    "wikidata": "Q2392970",
+    "wikipedia": "nl:Koepoort (Enkhuizen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2769495,
+     52.7016045
+    ]
+   },
+   "id": "way/276265491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276270326",
+    "building": "yes",
+    "height": "35",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Toren_kerk_Nieuwerkerk.JPG",
+    "man_made": "tower",
+    "name": "Johannes Evangelist",
+    "ref:bag": "1676100000462578",
+    "ref:rce": "14165",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1475",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.000326,
+     51.6494675
+    ]
+   },
+   "id": "way/276270326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276284349",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Oude Gouwsboom",
+    "ref:bag": "0388100000229999",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1593",
+    "wikidata": "Q2193636",
+    "wikipedia": "nl:Boerenboom en Oude Gouwsboom"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2830855,
+     52.7074855
+    ]
+   },
+   "id": "way/276284349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276286990",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Boerenboom",
+    "ref:bag": "0388100000230002",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1593",
+    "wikidata": "Q2193636",
+    "wikipedia": "nl:Boerenboom en Oude Gouwsboom"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2774765,
+     52.7034935
+    ]
+   },
+   "id": "way/276286990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276967874",
+    "alt_name": "Bomvrije",
+    "building": "house",
+    "description": "Ronde, aan de zeekant opgetrokken poorttoren, daterend uit omstreeks 1491 en oorspronkelijk één van de torens van de in 1811 door de Fransen gesloopte Westpoort.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Vlissingen04.JPG",
+    "name": "De Gevangentoren",
+    "ref:bag": "0718100000000540",
+    "ref:rce": "37637",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1491",
+    "url": "https://photos.app.goo.gl/e12aWk1gykMRLqbX8",
+    "wikidata": "Q2202092",
+    "wikipedia": "nl:Gevangentoren (Vlissingen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5693545,
+     51.442072
+    ]
+   },
+   "id": "way/276967874"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/276968097",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "-1",
+    "location": "underground",
+    "name": "Waterpoort",
+    "ref:bag": "0718100000029706",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1811"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.575187,
+     51.4395245
+    ]
+   },
+   "id": "way/276968097"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/277218936",
+    "building": "yes",
+    "building:material": "stone",
+    "description": "https://photos.app.goo.gl/tSbTpqNGuL9X5knj7",
+    "historic": "city_gate",
+    "image": "https://images.mapillary.com/EsdCIeTCqeGsVOvaOU954s/thumb-2048.jpg",
+    "mapillary": "247769463658913",
+    "name": "Helpoort",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "wikidata": "Q2250186",
+    "wikimedia_commons": "Category:Helpoort",
+    "wikipedia": "nl:Helpoort (Maastricht)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6944225,
+     50.8455475
+    ]
+   },
+   "id": "way/277218936"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/277708206",
+    "building": "yes",
+    "building:material": "brick",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Lekpoort",
+    "ref:bag": "0620100000008767",
+    "ref:rce": "37392",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1500",
+    "wikidata": "Q17445810",
+    "wikimedia_commons": "Category:Lekpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0917285,
+     51.9959965
+    ]
+   },
+   "id": "way/277708206"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/277974379",
+    "barrier": "city_wall",
+    "source": "3dShapes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.693395,
+     50.8442615
+    ]
+   },
+   "id": "way/277974379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/279331554",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "tower",
+    "ref:bag": "0109100000011992",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1650",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7158645,
+     52.7580325
+    ]
+   },
+   "id": "way/279331554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/280327892",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Schelmentoren",
+    "ref:bag": "0917100000047172",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "start_date": "1200",
+    "tower:type": "defensive",
+    "wikidata": "Q2662082",
+    "wikimedia_commons": "Category:Schelmentoren (Heerlen)",
+    "wikipedia": "nl:Schelmentoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9804475,
+     50.8879605
+    ]
+   },
+   "id": "way/280327892"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28042693",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3974065,
+     52.1582725
+    ]
+   },
+   "id": "way/28042693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/28042851",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3951285,
+     52.1594575
+    ]
+   },
+   "id": "way/28042851"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/281117669",
+    "building": "retail",
+    "historic": "city_gate",
+    "name": "Veerpoort",
+    "ref:bag": "0608100001226238",
+    "source": "BAG",
+    "source:date": "2022-12-21",
+    "start_date": "1600",
+    "wikipedia": "nl:Veerpoort (Schoonhoven)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.852897,
+     51.943111
+    ]
+   },
+   "id": "way/281117669"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/281504170",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Vischpoort",
+    "ref:bag": "0243100001321013",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "start_date": "1800",
+    "wikidata": "Q15697454",
+    "wikipedia": "nl:Vischpoort (Harderwijk)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.618663,
+     52.351655
+    ]
+   },
+   "id": "way/281504170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282489694",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Vischpoort",
+    "ref:bag": "0230100000001491",
+    "source": "BAG",
+    "source:date": "2019-10-07",
+    "start_date": "1396",
+    "wikidata": "Q2797912",
+    "wikipedia": "nl:Vischpoort (Elburg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.831764,
+     52.4493465
+    ]
+   },
+   "id": "way/282489694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282709408",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Utrechtse Poort",
+    "ref:bag": "0425100000011763",
+    "ref:rce": "338773",
+    "source": "BAG",
+    "source:date": "2026-05-31",
+    "start_date": "1877",
+    "wikidata": "Q17440938",
+    "wikimedia_commons": "Category:Utrechtse Poort (Naarden)",
+    "wikipedia": "nl:Utrechtse Poort (Naarden)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.165751,
+     52.2953435
+    ]
+   },
+   "id": "way/282709408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/282793158",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Langepoort",
+    "ref:rce": "26968",
+    "wikidata": "Q2872307",
+    "wikipedia": "nl:Langepoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1607545,
+     51.90599
+    ]
+   },
+   "id": "way/282793158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/285341778",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Schanstoren",
+    "ref:bag": "0983100000057052",
+    "ruins": "yes",
+    "source": "BAG",
+    "source:date": "2014-05-30",
+    "start_date": "1450",
+    "tower:type": "defensive",
+    "wikidata": "Q1952975",
+    "wikipedia": "nl:Schanstoren van Arcen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.179488,
+     51.4726835
+    ]
+   },
+   "id": "way/285341778"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/285538647",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Hampoort",
+    "ref:bag": "0786100000006322",
+    "source": "BAG",
+    "source:date": "2014-05-31",
+    "start_date": "1688",
+    "wikidata": "Q3977549",
+    "wikimedia_commons": "Category:Hampoort (Grave)",
+    "wikipedia": "nl:Hampoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.738684,
+     51.7573275
+    ]
+   },
+   "id": "way/285538647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/285830113",
+    "building": "yes",
+    "building:levels": "2",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Waterpoort",
+    "ref:bag": "0091100000004105",
+    "source": "BAG",
+    "source:date": "2017-10-14",
+    "start_date": "1868",
+    "wikipedia": "nl:Waterpoort (Sneek)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6591035,
+     53.029309
+    ]
+   },
+   "id": "way/285830113"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286109572",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Veerpoort",
+    "ref:bag": "0797100000000418",
+    "source": "BAG",
+    "source:date": "2014-06-02",
+    "start_date": "1973",
+    "wikidata": "Q22283594",
+    "wikipedia": "nl:Veerpoort (Heusden)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.140481,
+     51.736166
+    ]
+   },
+   "id": "way/286109572"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/286110156",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Wijksche Poort",
+    "ref:bag": "0797100000029818",
+    "source": "BAG",
+    "source:date": "2017-12-16",
+    "start_date": "1902"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.1349205,
+     51.734225
+    ]
+   },
+   "id": "way/286110156"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/287747846",
+    "building": "gatehouse",
+    "building:colour": "brown",
+    "building:material": "brick",
+    "height": "4",
+    "historic": "city_gate",
+    "name": "Morspoort",
+    "ref:bag": "0546100000043844",
+    "roof:colour": "grey",
+    "roof:shape": "flat",
+    "source": "BAG",
+    "source:date": "2014-06-12",
+    "start_date": "1669",
+    "wikidata": "Q2688448",
+    "wikimedia_commons": "Category:Morschpoort, Leiden",
+    "wikipedia": "nl:Morspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.48214,
+     52.162042
+    ]
+   },
+   "id": "way/287747846"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288572412",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "man_made": "tower",
+    "name": "Kasteeltoren",
+    "ref:bag": "0353100000015193",
+    "ref:rce": "20133",
+    "source": "BAG",
+    "source:date": "2025-03-10",
+    "start_date": "1500",
+    "tower:type": "defensive",
+    "wikidata": "Q2414081"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.042312,
+     52.020859
+    ]
+   },
+   "id": "way/288572412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288709711",
+    "addr:city": "Middelburg",
+    "addr:street": "Koepoort",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Koepoort",
+    "ref:bag": "0687100000022169",
+    "source": "BAG",
+    "source:date": "2014-06-18",
+    "start_date": "1739",
+    "wikidata": "Q1994402",
+    "wikipedia": "nl:Koepoort (Middelburg)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6172355,
+     51.5046905
+    ]
+   },
+   "id": "way/288709711"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289744400",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "ref:bag": "0957100000202020",
+    "ref:rce": "21577",
+    "ruins": "yes",
+    "source": "BAG",
+    "source:date": "2014-06-25",
+    "start_date": "1850",
+    "wikidata": "Q17402220",
+    "wikimedia_commons": "Category:Kasteel Oudenborg",
+    "wikipedia": "nl:Kasteel Oudenborg"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.956509,
+     51.174194
+    ]
+   },
+   "id": "way/289744400"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289815369",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Rattentoren",
+    "ref:bag": "0957100000221129",
+    "ref:rce": "32600",
+    "source": "BAG",
+    "source:date": "2014-06-25",
+    "start_date": "1396",
+    "tower:type": "defensive/fortification",
+    "wikidata": "Q17439534",
+    "wikimedia_commons": "Category:Rattentoren",
+    "wikipedia": "nl:Rattentoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9842995,
+     51.1969955
+    ]
+   },
+   "id": "way/289815369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/289817166",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Cattentoren",
+    "ref:bag": "0957100000221987",
+    "ref:rce": "526241",
+    "source": "BAG",
+    "source:date": "2014-06-25",
+    "start_date": "1396",
+    "tower:type": "defensive",
+    "wikidata": "Q17604756",
+    "wikipedia": "nl:Cattentoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9916825,
+     51.1984465
+    ]
+   },
+   "id": "way/289817166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293778886",
+    "building": "tower",
+    "building:levels": "4",
+    "building:material": "brick",
+    "height": "15",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "De Oude Toren",
+    "ref:bag": "0225100000006705",
+    "roof:colour": "grey",
+    "roof:height": "3",
+    "roof:levels": "1",
+    "roof:shape": "pyramidal",
+    "source": "BAG",
+    "source:date": "2014-07-21",
+    "start_date": "1350",
+    "tower:construction": "freestanding",
+    "tower:type": "bell_tower",
+    "window": "no"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6305255,
+     51.8785
+    ]
+   },
+   "id": "way/293778886"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/293927715",
+    "building": "tower",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "De Oude Toren",
+    "ref:bag": "0225100000006899",
+    "source": "BAG",
+    "source:date": "2014-07-21",
+    "start_date": "1176",
+    "tower:construction": "freestanding",
+    "tower:type": "bell_tower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.5907735,
+     51.877639
+    ]
+   },
+   "id": "way/293927715"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/30714513",
+    "alt_name": "Burcht van Leiden",
+    "barrier": "city_wall",
+    "castle_type": "defensive",
+    "description": "De burcht Leiden",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "heritage:website": "https://monumentenregister.cultureelerfgoed.nl/monumenten/532258",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "material": "stone",
+    "name": "De Burcht",
+    "name:en": "Leiden Castle",
+    "name:nl": "De Burcht",
+    "ref:rce": "532258",
+    "tourism": "viewpoint",
+    "wheelchair": "no",
+    "wikidata": "Q2345558",
+    "wikipedia": "nl:Burcht van Leiden"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.492426,
+     52.1589855
+    ]
+   },
+   "id": "way/30714513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/319327253",
+    "building": "tower",
+    "height": "41",
+    "historic": "tower",
+    "name": "Bourgondische toren",
+    "source:height": "https://kasteelcultureel.weebly.com/kasteel-duurstede.html",
+    "tower:type": "defensive",
+    "wikidata": "Q2478123"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3432205,
+     51.9695755
+    ]
+   },
+   "id": "way/319327253"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/326126690",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.390021,
+     52.1603205
+    ]
+   },
+   "id": "way/326126690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33202039",
+    "alt_name": "Willemspoort",
+    "building": "yes",
+    "height": "14.9",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Haarlemmerpoort",
+    "note": "Volgens diverse bronnen heet deze poort de Willemspoort.",
+    "ref:bag": "0363100012176980",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "source:height": "3DBAG",
+    "source:height:date": "2025-09-03",
+    "start_date": "1840",
+    "tourism": "yes",
+    "tourism_1": "attraction",
+    "wikidata": "Q2343931",
+    "wikimedia_commons": "Category:Haarlemmerpoort, Amsterdam",
+    "wikipedia": "nl:Haarlemmerpoort (Amsterdam)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.88308,
+     52.384967
+    ]
+   },
+   "id": "way/33202039"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/333661397",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.1308985,
+     51.8288805
+    ]
+   },
+   "id": "way/333661397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/334282779",
+    "barrier": "city_wall",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.395512,
+     52.155736
+    ]
+   },
+   "id": "way/334282779"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/334282782",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.397513,
+     52.1579715
+    ]
+   },
+   "id": "way/334282782"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/334282783",
+    "building": "tower",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3975205,
+     52.1580555
+    ]
+   },
+   "id": "way/334282783"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/33487840",
+    "architect": "Anthonie Keldermans",
+    "building": "yes",
+    "height": "62",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/St_Lievens_Monstertoren_Zierikzee.jpg",
+    "man_made": "tower",
+    "name": "Sint-Lievensmonstertoren",
+    "ref:bag": "1676100000432370",
+    "ref:rce": "40635",
+    "seamark:conspicuity": "conspicuous",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:function": "church",
+    "seamark:name": "Sint-Lievensmonstertoren",
+    "seamark:type": "landmark",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1479",
+    "tourism": "attraction",
+    "tower:type": "bell_tower",
+    "wikidata": "Q952494",
+    "wikipedia": "nl:Sint-Lievensmonstertoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.9147675,
+     51.6502815
+    ]
+   },
+   "id": "way/33487840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/339808468",
+    "barrier": "city_wall",
+    "description": "Van de aarden wallen met stenen poorten (1590), in 1820 als vestingwerken opgeheven, is het beloop rondom de stad nog te volgen.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "11159",
+    "source": "https://monumentenregister.cultureelerfgoed.nl/monumenten/11159"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.909253,
+     51.7283005
+    ]
+   },
+   "id": "way/339808468"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/341561213",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/RM40482_Zierikzee_-_Nieuwe_Haven_fortificatie.jpg",
+    "ref:rce": "40482"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.917544,
+     51.646516
+    ]
+   },
+   "id": "way/341561213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/342030444",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3013825,
+     51.6837805
+    ]
+   },
+   "id": "way/342030444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/344113244",
+    "barrier": "city_wall",
+    "name": "Bastion Sint-Anthonie",
+    "wikidata": "Q5402235",
+    "wikipedia": "nl:Bastion Sint-Anthonie"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.317105,
+     51.687385
+    ]
+   },
+   "id": "way/344113244"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/347132036",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.303411,
+     51.6951145
+    ]
+   },
+   "id": "way/347132036"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/347132039",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.302749,
+     51.694645
+    ]
+   },
+   "id": "way/347132039"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348032286",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.127501,
+     51.824948
+    ]
+   },
+   "id": "way/348032286"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/363618324",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.312243,
+     51.6849895
+    ]
+   },
+   "id": "way/363618324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/366873189",
+    "building": "wall",
+    "description": "een z.g. STENEN BEER met escarp en contrescarp, die eertijds diende ter afsluiting van een vestinggracht van de Westerschelde. De Beer is in de Napoleontische tijd door de Franse Genie ontworpen en werd in 1811-1813 gebouwd.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ro_3199.jpg",
+    "name": "Oostbeer",
+    "ref:rce": "37639",
+    "source": "Bing, http://zldgwb.zeeland.nl/gw411h5/?Viewer=TopografieZeeland",
+    "start_date": "1811",
+    "wikidata": "Q1843473",
+    "wikipedia": "nl:Oostbeer (Vlissingen)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.586218,
+     51.4418395
+    ]
+   },
+   "id": "way/366873189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/388086071",
+    "barrier": "city_wall",
+    "description": "ZEEVERSTERKINGEN, gelegen langs de oever van de Westerschelde tegen de Boulevard de Ruyter, tussen de Westbeer en het Keizersbolwerk",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/RondeelinganghavenVlissingenAnitaEijlers.jpg",
+    "material": "brick",
+    "ref:rce": "37836",
+    "wall": "seawall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.572391,
+     51.440741
+    ]
+   },
+   "id": "way/388086071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/399098901",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6986755,
+     50.845937
+    ]
+   },
+   "id": "way/399098901"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/400939205",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.9458235,
+     52.215526
+    ]
+   },
+   "id": "way/400939205"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/407929547",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.312518,
+     51.6915385
+    ]
+   },
+   "id": "way/407929547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/409049000",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.306991,
+     51.6933055
+    ]
+   },
+   "id": "way/409049000"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41036295",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "name": "Nieuwenhofwal",
+    "source": "3dShapes",
+    "wikidata": "Q17427766",
+    "wikipedia": "nl:Nieuwenhofwal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6884315,
+     50.8441355
+    ]
+   },
+   "id": "way/41036295"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41225851",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.679288,
+     50.854079
+    ]
+   },
+   "id": "way/41225851"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41225852",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6776705,
+     50.8530155
+    ]
+   },
+   "id": "way/41225852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41225853",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6761125,
+     50.851559
+    ]
+   },
+   "id": "way/41225853"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41225856",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.677605,
+     50.851967
+    ]
+   },
+   "id": "way/41225856"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/41988752",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.67969,
+     50.852536
+    ]
+   },
+   "id": "way/41988752"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/42224002",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.677246,
+     50.8520755
+    ]
+   },
+   "id": "way/42224002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/42224006",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.678939,
+     50.8532675
+    ]
+   },
+   "id": "way/42224006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/42224012",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6804175,
+     50.854251
+    ]
+   },
+   "id": "way/42224012"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/447037802",
+    "building": "yes",
+    "building:levels": "2",
+    "building:material": "brick",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "man_made": "tower",
+    "name": "Bagijnetoren",
+    "ref:bag": "0503100000009562",
+    "ref:rce": "12157",
+    "source": "BAG;survey",
+    "source:date": "2016-10-11",
+    "start_date": "1500",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "website": "https://secure.delft.nl/mpc/f?p=100:3301:::NO:RP:P3301_OBJECT_ID:551",
+    "wikidata": "Q2451489",
+    "wikipedia": "nl:Bagijnetoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3519825,
+     52.0131435
+    ]
+   },
+   "id": "way/447037802"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463607",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.835728,
+     52.4490565
+    ]
+   },
+   "id": "way/449463607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463608",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.832356,
+     52.4498585
+    ]
+   },
+   "id": "way/449463608"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463610",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.831111,
+     52.4487095
+    ]
+   },
+   "id": "way/449463610"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463611",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.832515,
+     52.4477185
+    ]
+   },
+   "id": "way/449463611"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463612",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8332555,
+     52.447409
+    ]
+   },
+   "id": "way/449463612"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/449463613",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8346335,
+     52.4495255
+    ]
+   },
+   "id": "way/449463613"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/45038672",
+    "building": "yes",
+    "description:nl": "historische stadspoort",
+    "height": "28.2",
+    "historic": "city_gate",
+    "name": "Muiderpoort",
+    "ref:bag": "0363100012169095",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "source:height": "3DBAG",
+    "source:height:date": "2025-09-03",
+    "start_date": "1770",
+    "wikidata": "Q1976404",
+    "wikimedia_commons": "Category:Muiderpoort (Amsterdam)",
+    "wikipedia": "nl:Muiderpoort (Amsterdam)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.919475,
+     52.3637335
+    ]
+   },
+   "id": "way/45038672"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/459891705",
+    "barrier": "city_wall",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.4490125,
+     51.276612
+    ]
+   },
+   "id": "way/459891705"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/459891712",
+    "barrier": "city_wall",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.44404,
+     51.277403
+    ]
+   },
+   "id": "way/459891712"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/46342309",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "yes",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.396859,
+     52.156909
+    ]
+   },
+   "id": "way/46342309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/46342310",
+    "barrier": "city_wall",
+    "name": "Stadswallen",
+    "wikidata": "Q17613327"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3959525,
+     52.156041
+    ]
+   },
+   "id": "way/46342310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463465211",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.691319,
+     50.845635
+    ]
+   },
+   "id": "way/463465211"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463465212",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6895445,
+     50.850911
+    ]
+   },
+   "id": "way/463465212"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463465213",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "name": "Onze Lieve Vrouwewal",
+    "wikidata": "Q19394660",
+    "wikipedia": "nl:Onze Lieve Vrouwewal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6946685,
+     50.846159
+    ]
+   },
+   "id": "way/463465213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/463465727",
+    "barrier": "city_wall",
+    "bunker_type": "casemate",
+    "historic": "ruins",
+    "name": "Kazematten",
+    "ruins": "bunker"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.680728,
+     50.843629
+    ]
+   },
+   "id": "way/463465727"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/465126420",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2237935,
+     51.9563015
+    ]
+   },
+   "id": "way/465126420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/465126421",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.222188,
+     51.9573105
+    ]
+   },
+   "id": "way/465126421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/466183911",
+    "building:part": "yes",
+    "description": "Midden XIII poortgebouw met dubbele doorgang, overdekt door tongewelven en kruisgewelven met lage gemetselde afgeschuinde ribben.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Middelburg_Balanspoort.jpg",
+    "name": "Balanspoort",
+    "note": "maakt deel uit van het gebouw, maar staat niet in BAG",
+    "ref:rce": "28657",
+    "wikidata": "Q17339847"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.614575,
+     51.500872
+    ]
+   },
+   "id": "way/466183911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/469500391",
+    "area": "yes",
+    "barrier": "city_wall",
+    "name": "Oude stadsmuur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.619581,
+     52.040714
+    ]
+   },
+   "id": "way/469500391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/469500394",
+    "area": "yes",
+    "barrier": "city_wall",
+    "name": "Oude stadsmuur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6196615,
+     52.0407555
+    ]
+   },
+   "id": "way/469500394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/469500397",
+    "area": "yes",
+    "barrier": "city_wall",
+    "name": "Oude stadsmuur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.6197295,
+     52.0407775
+    ]
+   },
+   "id": "way/469500397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47468805",
+    "building": "yes",
+    "height": "56",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "ref:bag": "0014100010913807",
+    "ref:rce": "485188",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1912",
+    "wikidata": "Q2426399",
+    "wikipedia": "nl:Watertoren (Groningen Hofstede de Grootkade)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.549238,
+     53.218731
+    ]
+   },
+   "id": "way/47468805"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47469261",
+    "building": "yes",
+    "building:colour": "gray",
+    "building:material": "sandstone",
+    "fee": "yes",
+    "height": "20",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "image": "https://photos.app.goo.gl/vYTW4MKpckFCSdZs9",
+    "loc_name": "d' Olle Grieze",
+    "man_made": "tower",
+    "name": "Martinitoren",
+    "ref:bag": "0014100010924795",
+    "ref:rce": "18553",
+    "roof:colour": "gray",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "start_date": "1482",
+    "surveillance": "indoor",
+    "surveillance:type": "camera",
+    "tourism": "viewpoint",
+    "tower:type": "bell_tower",
+    "wheelchair": "no",
+    "wikidata": "Q1897266",
+    "wikimedia_commons": "Category:Martinitoren",
+    "wikipedia": "nl:Martinitoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.568211,
+     53.21938
+    ]
+   },
+   "id": "way/47469261"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/47469345",
+    "building": "water_tower",
+    "height": "45",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "name": "Watertoren Noord",
+    "ref:bag": "0014100022186464",
+    "ref:rce": "485963",
+    "roof:shape": "cone",
+    "source": "BAG",
+    "source:date": "2014-03-24",
+    "source:height": "rce",
+    "start_date": "1908",
+    "wikipedia": "nl:Watertoren (Groningen Noorderbinnensingel)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5602135,
+     53.2255475
+    ]
+   },
+   "id": "way/47469345"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/488500518",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Geulpoort",
+    "ref:bag": "0994100002041993",
+    "source": "BAG",
+    "source:date": "2017-04-21",
+    "start_date": "2014",
+    "wikidata": "Q1980853",
+    "wikimedia_commons": "Category:Geulpoort (Valkenburg)",
+    "wikipedia": "nl:Geulpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.83219,
+     50.864398
+    ]
+   },
+   "id": "way/488500518"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/490880443",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.29936,
+     51.692151
+    ]
+   },
+   "id": "way/490880443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/490880444",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.300779,
+     51.6945595
+    ]
+   },
+   "id": "way/490880444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317229",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.098709,
+     52.513826
+    ]
+   },
+   "id": "way/493317229"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317231",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.096747,
+     52.514207
+    ]
+   },
+   "id": "way/493317231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317233",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.093942,
+     52.5141955
+    ]
+   },
+   "id": "way/493317233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317234",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0943315,
+     52.514224
+    ]
+   },
+   "id": "way/493317234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317235",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.094976,
+     52.514279
+    ]
+   },
+   "id": "way/493317235"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317236",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.095523,
+     52.5143045
+    ]
+   },
+   "id": "way/493317236"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317239",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.091984,
+     52.514082
+    ]
+   },
+   "id": "way/493317239"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317240",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0910705,
+     52.5141335
+    ]
+   },
+   "id": "way/493317240"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/493317241",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.0979995,
+     52.5140135
+    ]
+   },
+   "id": "way/493317241"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/495457963",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2958005,
+     51.685724
+    ]
+   },
+   "id": "way/495457963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/495457964",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2978235,
+     51.6877205
+    ]
+   },
+   "id": "way/495457964"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/495457965",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.298392,
+     51.68857
+    ]
+   },
+   "id": "way/495457965"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/495457966",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.299027,
+     51.689951
+    ]
+   },
+   "id": "way/495457966"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/500477134",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.09034,
+     51.8783495
+    ]
+   },
+   "id": "way/500477134"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/501476319",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.682025,
+     50.846726
+    ]
+   },
+   "id": "way/501476319"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/501476320",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6817185,
+     50.8471805
+    ]
+   },
+   "id": "way/501476320"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502712267",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6921675,
+     50.845588
+    ]
+   },
+   "id": "way/502712267"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502865324",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.689044,
+     50.8459285
+    ]
+   },
+   "id": "way/502865324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502866581",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6876015,
+     50.84642
+    ]
+   },
+   "id": "way/502866581"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502866584",
+    "barrier": "city_wall",
+    "height": "6",
+    "name": "Boichgraeve",
+    "wikidata": "Q19845672",
+    "wikipedia": "nl:Boichgraeve"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.685918,
+     50.8478885
+    ]
+   },
+   "id": "way/502866584"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502867835",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6841145,
+     50.843268
+    ]
+   },
+   "id": "way/502867835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/502870284",
+    "barrier": "city_wall",
+    "height": "4",
+    "material": "stone",
+    "name": "Waterpoortje"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.697878,
+     50.8474035
+    ]
+   },
+   "id": "way/502870284"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50395748",
+    "building": "water_tower",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "name": "Drogenapstoren",
+    "ref:bag": "0301100000013716",
+    "source": "BAG",
+    "source:date": "2014-01-22",
+    "start_date": "1446",
+    "wikipedia": "nl:Drogenapstoren"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.197658,
+     52.1391205
+    ]
+   },
+   "id": "way/50395748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50398745",
+    "barrier": "city_wall",
+    "building": "yes",
+    "building:material": "brick",
+    "height": "5",
+    "layer": "1",
+    "name": "Berkelruïne"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1992515,
+     52.1426355
+    ]
+   },
+   "id": "way/50398745"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/513710072",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Zijlpoort",
+    "ref:bag": "0546100000057528",
+    "source": "BAG",
+    "source:date": "2017-07-08",
+    "start_date": "1667",
+    "wikidata": "Q2326072",
+    "wikimedia_commons": "Category:Zijlpoort (Leiden)",
+    "wikipedia": "nl:Zijlpoort (Leiden)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.504188,
+     52.161721
+    ]
+   },
+   "id": "way/513710072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/51941991",
+    "building": "yes",
+    "building:material": "brick",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Sabelspoort",
+    "ref:bag": "0202100000218836",
+    "ref:rce": "8351",
+    "roof:material": "slate",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1953",
+    "wikidata": "Q2852921",
+    "wikimedia_commons": "Category:Sabelspoort",
+    "wikipedia": "nl:Sabelspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.9093615,
+     51.9772425
+    ]
+   },
+   "id": "way/51941991"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/525695117",
+    "access": "private",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "1883100000062234",
+    "source": "BAG",
+    "source:date": "2017-08-08",
+    "start_date": "1400",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8739815,
+     51.0247485
+    ]
+   },
+   "id": "way/525695117"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/52913990",
+    "addr:city": "Haarlem",
+    "addr:housenumber": "3",
+    "addr:postcode": "2011BZ",
+    "addr:street": "Amsterdamse Poort",
+    "building": "yes",
+    "defensive_works": "barbican",
+    "historic": "city_gate",
+    "image": "https://i.pinimg.com/originals/1c/b8/b5/1cb8b565fe66715d6e12a47e3bda2519.jpg",
+    "layer": "1",
+    "name": "Amsterdamse Poort",
+    "ref:bag": "0392100000036575",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1355",
+    "tourism": "attraction",
+    "wikidata": "Q2689330",
+    "wikimedia_commons": "Category:Amsterdamse Poort, Haarlem",
+    "wikipedia": "nl:Amsterdamse Poort (Haarlem)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.646446,
+     52.380615
+    ]
+   },
+   "id": "way/52913990"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/53030572",
+    "building": "yes",
+    "castle:tower": "yes",
+    "description": "Nu rest er slechts een van de torens en een koetshuis uit 1648",
+    "description:en": "Only one of the towers and a coach house, dating from 1648, remain.",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Kasteel Groot Poelgeest",
+    "ruins": "yes",
+    "source": "3dShapes",
+    "tower:type": "defensive",
+    "wikidata": "Q11721992",
+    "wikimedia_commons": "File:Prent van kasteel Groot Poelgeest - Koudekerk aan den Rijn - 20127232 - RCE.jpg",
+    "wikipedia": "nl:Groot Poelgeest"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.594502,
+     52.132968
+    ]
+   },
+   "id": "way/53030572"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/548348632",
+    "historic": "citywalls",
+    "name": "Stadsmuur",
+    "source": "local knowledge"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.646489,
+     52.8934755
+    ]
+   },
+   "id": "way/548348632"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/558801273",
+    "barrier": "city_wall",
+    "building:material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6938565,
+     50.845374
+    ]
+   },
+   "id": "way/558801273"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/571795646",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.167368,
+     51.3715015
+    ]
+   },
+   "id": "way/571795646"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/572687323",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.193102,
+     52.1395345
+    ]
+   },
+   "id": "way/572687323"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/572687338",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1933105,
+     52.1393645
+    ]
+   },
+   "id": "way/572687338"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/572687339",
+    "height": "12",
+    "heritage": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Bourgonjetoren",
+    "start_date": "1457",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1931175,
+     52.13946
+    ]
+   },
+   "id": "way/572687339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/57926856",
+    "building": "tower",
+    "historic": "tower",
+    "ref:bag": "0352100000015442",
+    "source": "BAG",
+    "source:date": "2014-05-07",
+    "source:start_date": "https://kasteelcultureel.weebly.com/kasteel-duurstede.html",
+    "start_date": "1500",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.343706,
+     51.9695415
+    ]
+   },
+   "id": "way/57926856"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58004067",
+    "building": "yes",
+    "historic": "tower",
+    "source": "3dShapes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3723855,
+     52.1312245
+    ]
+   },
+   "id": "way/58004067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/580449246",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.966744,
+     51.7023875
+    ]
+   },
+   "id": "way/580449246"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/580449248",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.966279,
+     51.701865
+    ]
+   },
+   "id": "way/580449248"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58616682",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Mauritspoort",
+    "ref:bag": "0518100000288113",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1640",
+    "wikidata": "Q17341914",
+    "wikipedia": "nl:Mauritspoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3141485,
+     52.080025
+    ]
+   },
+   "id": "way/58616682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58617251",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Stadhouderspoort",
+    "ref:bag": "0518100000203597",
+    "start_date": "1620",
+    "wikipedia": "nl:Stadhouderspoort (Den Haag)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.311926,
+     52.079345
+    ]
+   },
+   "id": "way/58617251"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58617259",
+    "building": "public",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Binnenpoort",
+    "ref:bag": "0518100000211472",
+    "source": "BAG",
+    "source:date": "2014-02-11",
+    "start_date": "1290",
+    "wikidata": "Q17341917",
+    "wikipedia": "nl:Binnenpoort (Den Haag)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.313397,
+     52.079841
+    ]
+   },
+   "id": "way/58617259"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/615387667",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.618018,
+     52.347609
+    ]
+   },
+   "id": "way/615387667"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/626655741",
+    "access": "foot",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://images.mapillary.com/8gVzWvxozgpTiKKRrYjLzN/thumb-2048.jpg",
+    "layer": "1",
+    "mapillary": "302755114752193",
+    "wikidata": "Q1520230",
+    "wikimedia_commons": "Category:Gevangenpoort, The Hague",
+    "wikipedia": "nl:Gevangenpoort (Den Haag)",
+    "year_of_construction": "1370"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3103085,
+     52.079654
+    ]
+   },
+   "id": "way/626655741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/629092145",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.754878,
+     50.8834385
+    ]
+   },
+   "id": "way/629092145"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/629092147",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.7552145,
+     50.8832825
+    ]
+   },
+   "id": "way/629092147"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/635724439",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8306295,
+     50.86406
+    ]
+   },
+   "id": "way/635724439"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/635757638",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8320105,
+     50.8644425
+    ]
+   },
+   "id": "way/635757638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/635757640",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.832382,
+     50.8643775
+    ]
+   },
+   "id": "way/635757640"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/648242777",
+    "building": "yes",
+    "layer": "1",
+    "man_made": "tower",
+    "name": "Restanten Kasteeltoren Stevensweert",
+    "tower:type": "defensive",
+    "wikidata": "Q17442673",
+    "wikipedia": "nl:Kasteel Stevensweert"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.844921,
+     51.131405
+    ]
+   },
+   "id": "way/648242777"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/656755283",
+    "building": "yes",
+    "historic": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8307965,
+     50.8623365
+    ]
+   },
+   "id": "way/656755283"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/663215393",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6815455,
+     50.8548345
+    ]
+   },
+   "id": "way/663215393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/683245213",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6842765,
+     50.856735
+    ]
+   },
+   "id": "way/683245213"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/684004440",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.685018,
+     50.8577875
+    ]
+   },
+   "id": "way/684004440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/684004441",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6840195,
+     50.856647
+    ]
+   },
+   "id": "way/684004441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/684004442",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.683625,
+     50.856418
+    ]
+   },
+   "id": "way/684004442"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/684004443",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.684737,
+     50.857458
+    ]
+   },
+   "id": "way/684004443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/684476418",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.684375,
+     50.857055
+    ]
+   },
+   "id": "way/684476418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688489616",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.45181,
+     51.2745175
+    ]
+   },
+   "id": "way/688489616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688489617",
+    "barrier": "city_wall",
+    "man_made": "embankment"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.4423765,
+     51.269737
+    ]
+   },
+   "id": "way/688489617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688489618",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.4460295,
+     51.270683
+    ]
+   },
+   "id": "way/688489618"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688500001",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.664247,
+     51.55032
+    ]
+   },
+   "id": "way/688500001"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688500004",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.665102,
+     51.5441445
+    ]
+   },
+   "id": "way/688500004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688500006",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6613525,
+     51.5458805
+    ]
+   },
+   "id": "way/688500006"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688500007",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.658049,
+     51.547946
+    ]
+   },
+   "id": "way/688500007"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688500009",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6609185,
+     51.5500435
+    ]
+   },
+   "id": "way/688500009"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/70765195",
+    "architect": "Menno van Coehoorn",
+    "barrier": "city_wall",
+    "defensive_works": "ravelin",
+    "description": "Behorend tot het verdedigingsstelsel van Menno van Coehoorn uit 1698-1702. Bewaard met omgrachting, gerestaureerd in 1932.",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "landuse": "grass",
+    "name": "Ravelijn op den Zoom",
+    "ref:rce": "9251",
+    "start_date": "~1700",
+    "wikidata": "Q17615302",
+    "wikimedia_commons": "File:Bergen op Zoom Panorama 6.JPG"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.291103,
+     51.4986405
+    ]
+   },
+   "id": "way/70765195"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/711125033",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6861405,
+     50.857726
+    ]
+   },
+   "id": "way/711125033"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/711125034",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6854485,
+     50.8576585
+    ]
+   },
+   "id": "way/711125034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71144542",
+    "barrier": "city_wall",
+    "building": "yes",
+    "description": "Antitankmuur bij Widerstandsnest 302a van Stützpunktgruppe Scheveningen, onderdeel van de Atlantikwall uit de Tweede Wereldoorlog.",
+    "height": "2.5",
+    "military": "abandoned",
+    "name": "Atlantikwall antitankmuur",
+    "start_date": "1942",
+    "website": "https://www.atlantikwallmuseum.nl/atlantikwall/complexen/widerstandsnest-302a/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3233325,
+     52.1116565
+    ]
+   },
+   "id": "way/71144542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/71144544",
+    "barrier": "city_wall",
+    "building": "yes",
+    "ele": "2",
+    "name": "Atlantikwall antitankmuur",
+    "start_date": "1943"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.306575,
+     52.1236845
+    ]
+   },
+   "id": "way/71144544"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/737997185",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:bag": "0307100000366196",
+    "source": "BAG",
+    "source:date": "2019-10-23",
+    "start_date": "1400",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3924135,
+     52.153643
+    ]
+   },
+   "id": "way/737997185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/737997187",
+    "building:part": "yes",
+    "man_made": "tower",
+    "ref:bag": "0307100000539388",
+    "source": "BAG",
+    "source:date": "2019-10-23",
+    "start_date": "1400",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3926295,
+     52.1537445
+    ]
+   },
+   "id": "way/737997187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/747156341",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "material": "masonry",
+    "source": "local survey & PDOK 25 19-11-19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.043279,
+     52.0176375
+    ]
+   },
+   "id": "way/747156341"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/747156342",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "layer": "1",
+    "material": "brick",
+    "source": "local survey & PDOK 25 19-11-19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0427515,
+     52.0177285
+    ]
+   },
+   "id": "way/747156342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/747156343",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "material": "masonry",
+    "source": "local survey & PDOK 25 19-11-19"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.043391,
+     52.0177005
+    ]
+   },
+   "id": "way/747156343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735823",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.680975,
+     50.8544835
+    ]
+   },
+   "id": "way/767735823"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735824",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6809465,
+     50.8539335
+    ]
+   },
+   "id": "way/767735824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735827",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6807775,
+     50.8529755
+    ]
+   },
+   "id": "way/767735827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735828",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.676936,
+     50.85111
+    ]
+   },
+   "id": "way/767735828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735833",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6798415,
+     50.853359
+    ]
+   },
+   "id": "way/767735833"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735835",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.677771,
+     50.8516565
+    ]
+   },
+   "id": "way/767735835"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767735844",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6773985,
+     50.852001
+    ]
+   },
+   "id": "way/767735844"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767759653",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6854585,
+     50.8577105
+    ]
+   },
+   "id": "way/767759653"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/767759654",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6852315,
+     50.8579295
+    ]
+   },
+   "id": "way/767759654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/77233283",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.290924,
+     51.498455
+    ]
+   },
+   "id": "way/77233283"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778553667",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6854865,
+     50.857683
+    ]
+   },
+   "id": "way/778553667"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778553668",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.685541,
+     50.8576945
+    ]
+   },
+   "id": "way/778553668"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778553669",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6861825,
+     50.8581805
+    ]
+   },
+   "id": "way/778553669"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/778553670",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6852725,
+     50.8578905
+    ]
+   },
+   "id": "way/778553670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/803797040",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.07844,
+     51.8729075
+    ]
+   },
+   "id": "way/803797040"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/809186570",
+    "barrier": "wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "material": "masonry",
+    "ref:rce": "38235",
+    "wikidata": "Q17446623"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.665955,
+     51.9661675
+    ]
+   },
+   "id": "way/809186570"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/822572158",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.4393655,
+     51.8858615
+    ]
+   },
+   "id": "way/822572158"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/832890291",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.152648,
+     52.252081
+    ]
+   },
+   "id": "way/832890291"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/832890292",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "12852"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.15538,
+     52.250686
+    ]
+   },
+   "id": "way/832890292"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/832890294",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "12857"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1625545,
+     52.2510535
+    ]
+   },
+   "id": "way/832890294"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/835566469",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2247535,
+     51.9560545
+    ]
+   },
+   "id": "way/835566469"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/835567519",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2275095,
+     51.9579245
+    ]
+   },
+   "id": "way/835567519"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/840279763",
+    "barrier": "city_wall",
+    "description": "muur; enig bovengronds restand van kasteel",
+    "historic": "castle_wall",
+    "name": "kasteelmuur"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.2249905,
+     51.959701
+    ]
+   },
+   "id": "way/840279763"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/842274086",
+    "barrier": "wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "material": "masonry",
+    "ref:rce": "38235",
+    "wikidata": "Q17446623"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6663145,
+     51.9657565
+    ]
+   },
+   "id": "way/842274086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/842726760",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/DJeLdR9Qcuh56qtH6",
+    "name": "Abdijpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.6151915,
+     51.5002035
+    ]
+   },
+   "id": "way/842726760"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/851498248",
+    "area": "yes",
+    "barrier": "city_wall",
+    "description": "https://photos.app.goo.gl/kFY66tQA1Dbw8GjU6",
+    "historic": "yes",
+    "image": "https://images.mapillary.com/9lxwvj9a73q5U8qSCYTTAZ/thumb-2048.jpg",
+    "mapillary": "969904030429876",
+    "name": "Westbeer",
+    "wall": "seawall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5682875,
+     51.4435365
+    ]
+   },
+   "id": "way/851498248"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/854521948",
+    "barrier": "city_wall",
+    "description": "https://photos.app.goo.gl/2McK7pjyuR92s27n8",
+    "image": "https://images.mapillary.com/pg1KWMkuqPFwLMfunIalml/thumb-2048.jpg",
+    "mapillary": "2260241960777089",
+    "wall": "seawall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.575421,
+     51.4401885
+    ]
+   },
+   "id": "way/854521948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/854521952",
+    "barrier": "city_wall",
+    "wall": "seawall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     3.5784375,
+     51.440297
+    ]
+   },
+   "id": "way/854521952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/857219947",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "ruins": "yes",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.09742,
+     52.514145
+    ]
+   },
+   "id": "way/857219947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860315602",
+    "barrier": "city_wall",
+    "image": "https://images.mapillary.com/x2L82z7XCtAtL7YKygQnq4/thumb-2048.jpg",
+    "mapillary": "308082670768784",
+    "source": "3dShapes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.693706,
+     50.8442345
+    ]
+   },
+   "id": "way/860315602"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860315604",
+    "barrier": "city_wall",
+    "image": "https://images.mapillary.com/xqOji8leyUm0ZL5SyaqRcE/thumb-2048.jpg",
+    "mapillary": "792619618354178"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6944295,
+     50.8446155
+    ]
+   },
+   "id": "way/860315604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860315611",
+    "barrier": "city_wall",
+    "source": "3dShapes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.694922,
+     50.845081
+    ]
+   },
+   "id": "way/860315611"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195098",
+    "alt_name": "Stadsmuur in het Aldenhofpark",
+    "barrier": "city_wall",
+    "name": "Jezuïetenwal",
+    "source": "3dShapes",
+    "wikidata": "Q17427762",
+    "wikipedia": "nl:Jezuïetenwal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6847755,
+     50.8444225
+    ]
+   },
+   "id": "way/861195098"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195101",
+    "building": "yes",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6898025,
+     50.84412
+    ]
+   },
+   "id": "way/861195101"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195102",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6894145,
+     50.8440505
+    ]
+   },
+   "id": "way/861195102"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195103",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.687481,
+     50.8440655
+    ]
+   },
+   "id": "way/861195103"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195104",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6884875,
+     50.8439595
+    ]
+   },
+   "id": "way/861195104"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195105",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6851285,
+     50.844232
+    ]
+   },
+   "id": "way/861195105"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/861195107",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "De Reek",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6862885,
+     50.844263
+    ]
+   },
+   "id": "way/861195107"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/862497423",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.562925,
+     51.957949
+    ]
+   },
+   "id": "way/862497423"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/862497424",
+    "barrier": "city_wall",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.562739,
+     51.9579835
+    ]
+   },
+   "id": "way/862497424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/863820909",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "0014100040019445",
+    "source": "BAG",
+    "source:date": "2020-10-08",
+    "start_date": "1883",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5770335,
+     53.201988
+    ]
+   },
+   "id": "way/863820909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/863820910",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "0014100040019444",
+    "source": "BAG",
+    "source:date": "2020-10-08",
+    "start_date": "1883",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5768095,
+     53.2022125
+    ]
+   },
+   "id": "way/863820910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/864741532",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "man_made": "embankment",
+    "surface": "grass"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.866873,
+     51.9361335
+    ]
+   },
+   "id": "way/864741532"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/881459282",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3368075,
+     51.9116295
+    ]
+   },
+   "id": "way/881459282"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/884098477",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "brick",
+    "source": "survey"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.335285,
+     51.910481
+    ]
+   },
+   "id": "way/884098477"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/885054562",
+    "building": "yes",
+    "man_made": "tower",
+    "ref:bag": "0014100040019443",
+    "source": "BAG",
+    "source:date": "2020-12-08",
+    "start_date": "1883",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5765745,
+     53.2024295
+    ]
+   },
+   "id": "way/885054562"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/886814280",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://images.mapillary.com/DtGLm0pUbWhh8vRAZbkGdB/thumb-2048.jpg",
+    "mapillary": "827459341191584"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.2652055,
+     52.068737
+    ]
+   },
+   "id": "way/886814280"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/888777167",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.1679185,
+     51.3726475
+    ]
+   },
+   "id": "way/888777167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/895070647",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5192595,
+     52.231224
+    ]
+   },
+   "id": "way/895070647"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913250113",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6856635,
+     50.858108
+    ]
+   },
+   "id": "way/913250113"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/922596171",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "31193",
+    "wikidata": "Q17438167"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.870824,
+     51.847477
+    ]
+   },
+   "id": "way/922596171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/924453133",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8575095,
+     51.847638
+    ]
+   },
+   "id": "way/924453133"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/924453138",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "31190"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.857985,
+     51.8469775
+    ]
+   },
+   "id": "way/924453138"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/925367614",
+    "barrier": "wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "material": "masonry",
+    "note": "Ik heb niet goed gekeken tot hoever de stadsmuur hier doorloopt.",
+    "ref:rce": "38236",
+    "wikidata": "Q17446625"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.6643035,
+     51.963823
+    ]
+   },
+   "id": "way/925367614"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/928651736",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "31196"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8722085,
+     51.846856
+    ]
+   },
+   "id": "way/928651736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/928651741",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.872439,
+     51.847283
+    ]
+   },
+   "id": "way/928651741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/928651744",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "heritage:operator": "rce",
+    "historic": "citywalls",
+    "ref:rce": "31196"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8719175,
+     51.8463185
+    ]
+   },
+   "id": "way/928651744"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/975814847",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "material": "masonry"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0464535,
+     52.01949
+    ]
+   },
+   "id": "way/975814847"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/975814848",
+    "barrier": "retaining_wall",
+    "historic": "citywalls",
+    "material": "masonry"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.0474755,
+     52.0201815
+    ]
+   },
+   "id": "way/975814848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/991515501",
+    "alt_name": "Lieve Vrouwepoort",
+    "historic": "city_gate",
+    "name": "Lossertpoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8671015,
+     51.8490765
+    ]
+   },
+   "id": "way/991515501"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/991515502",
+    "historic": "city_gate",
+    "name": "Sint Anthonispoort"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8627715,
+     51.84983
+    ]
+   },
+   "id": "way/991515502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/996828828",
+    "building": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/WdTJfZxVMxTjsL3i9",
+    "name": "Portal Groningen",
+    "tourism": "attraction",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.5658295,
+     53.211687
+    ]
+   },
+   "id": "way/996828828"
+  }
+ ]
+}

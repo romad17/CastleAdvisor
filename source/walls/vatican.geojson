@@ -1,0 +1,459 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:16:48Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1435574747",
+    "access": "permit",
+    "barrier": "gate",
+    "historic": "city_gate",
+    "material": "metal",
+    "name": "Porta di Sant'Anna",
+    "name:de": "St.-Anna-Tor",
+    "name:en": "Saint Anna Gate",
+    "name:fr": "Porte Sainte-Anne",
+    "name:it": "Porta di Sant'Anna",
+    "source": "survey",
+    "wheelchair": "yes",
+    "wikimedia_commons": "Category:Porta Sant'Anna (Vatican City)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.457574,
+     41.903969
+    ]
+   },
+   "id": "node/1435574747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1490313730",
+    "historic": "city_gate",
+    "name": "Arcus de Campanis",
+    "name:en": "Arch of the Bells",
+    "name:es": "Arco de las Campanas",
+    "name:fr": "Arc des Cloches",
+    "name:it": "Arco delle Campane",
+    "name:la": "Arcus de Campanis",
+    "wikidata": "Q16529937",
+    "wikimedia_commons": "Category:Arco delle Campane (Vatican City)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.455024,
+     41.901761
+    ]
+   },
+   "id": "node/1490313730"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5156841892",
+    "access": "customers",
+    "barrier": "gate",
+    "description:en": "Exit of the Vatican museum",
+    "description:fr": "Sortie des Musées du Vatican",
+    "entrance": "exit",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/3LYPx5m2iJQJjHbUA",
+    "name": "Porta Musei Vaticani",
+    "name:de": "Tor der Vatikanischen Museen"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.453501,
+     41.906735
+    ]
+   },
+   "id": "node/5156841892"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6204294310",
+    "historic": "city_gate",
+    "name": "Porta Pertusa",
+    "wikidata": "Q3908760",
+    "wikimedia_commons": "Category:Porta Pertusa",
+    "wikipedia": "en:Porta Pertusa"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.447387,
+     41.901363
+    ]
+   },
+   "id": "node/6204294310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/12043626",
+    "barrier": "city_wall",
+    "building": "yes",
+    "description": "Corridoio corazzato di comunicazione fra Vaticano e Castel Sant'Angelo",
+    "description:en": "Armored corridor of communication between the Vatican and Castel Sant'Angelo",
+    "historic": "citywalls",
+    "layer": "1",
+    "material": "stone",
+    "name": "Passetto di Borgo",
+    "name:ru": "Пассетто",
+    "type": "multipolygon",
+    "wikidata": "Q1329589",
+    "wikimedia_commons": "Category:Passetto di Borgo",
+    "wikipedia": "it:Passetto di Borgo",
+    "wikipedia:en": "en:Passetto di Borgo"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4610725,
+     41.903273
+    ]
+   },
+   "id": "relation/12043626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111699140",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4515145,
+     41.90369
+    ]
+   },
+   "id": "way/111699140"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111699354",
+    "alt_name": "Porta di San Pellegrino",
+    "alt_name:it": "Porta di San Pellegrino",
+    "barrier": "gate",
+    "building": "city_gate",
+    "historic": "city_gate",
+    "name": "Porta San Pellegrino",
+    "name:de": "St.-Pellegrino-Tor",
+    "name:en": "St. Pellegrino Gate",
+    "name:it": "Porta San Pellegrino",
+    "name:ru": "Ворота Сан-Пеллегрино",
+    "old_name": "Porta Viridaria",
+    "wikidata": "Q3908808",
+    "wikipedia": "it:Porta San Pellegrino"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.457148,
+     41.903386
+    ]
+   },
+   "id": "way/111699354"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1527128600",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Valico della ferrovia",
+    "name:cs": "Brána železnice",
+    "wikimedia_commons": "Category:Vatican Railway Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4511835,
+     41.9005185
+    ]
+   },
+   "id": "way/1527128600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1527652398",
+    "historic": "city_gate",
+    "name": "Arco della Sentinella",
+    "name:cs": "Strážcův oblouk"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.454243,
+     41.9030995
+    ]
+   },
+   "id": "way/1527652398"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1527657922",
+    "area": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.455286,
+     41.9041385
+    ]
+   },
+   "id": "way/1527657922"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/176719116",
+    "alt_name": "Torre Gregoriana",
+    "alt_name:en": "Gregorian Tower",
+    "man_made": "tower",
+    "name": "Torre dei Venti",
+    "name:de": "Turm der Winde",
+    "name:en": "Tower of the Winds",
+    "name:es": "Torre de los Vientos",
+    "name:it": "Torre dei Venti",
+    "tower:type": "defensive",
+    "wikidata": "Q2460920",
+    "wikimedia_commons": "Category:Torre dei Venti, Vatican City",
+    "wikipedia": "it:Torre Gregoriana"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4541955,
+     41.905159
+    ]
+   },
+   "id": "way/176719116"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/186180211",
+    "barrier": "city_wall",
+    "height": "4",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4501845,
+     41.901086
+    ]
+   },
+   "id": "way/186180211"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/35027806",
+    "addr:postcode": "00120",
+    "building": "yes",
+    "castle_type": "fortress",
+    "man_made": "tower",
+    "name": "Torre di San Giovanni",
+    "name:de": "Johannesturm",
+    "name:en": "St John's Tower",
+    "name:es": "Torre de San Juan",
+    "name:fr": "Tour Saint-Jean",
+    "name:it": "Torre di San Giovanni",
+    "name:la": "Turris Sanctus Ioannes",
+    "name:pt": "Torre de São João",
+    "tower:type": "defensive",
+    "wheelchair": "limited",
+    "wikidata": "Q6504489",
+    "wikimedia_commons": "Category:Saint John's Tower",
+    "wikipedia": "en:Saint John's Tower (Vatican City)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4475325,
+     41.901535
+    ]
+   },
+   "id": "way/35027806"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/50981047",
+    "building": "yes",
+    "building:colour": "lightyellow",
+    "building:material": "stone",
+    "height": "20",
+    "man_made": "tower",
+    "name": "Torre di Nicolo V",
+    "name:de": "Nikolausturm",
+    "name:en": "Nicholas V's Tower",
+    "name:es": "Torre de Nicolás V",
+    "name:fr": "Tour de Nicolas V",
+    "name:it": "Torre di Nicolo V",
+    "name:ko": "니콜라오 5세 탑",
+    "name:pt": "Torre de Nicolau V",
+    "roof:material": "copper",
+    "roof:shape": "flat",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.456657,
+     41.9037705
+    ]
+   },
+   "id": "way/50981047"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/525783139",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4513345,
+     41.903794
+    ]
+   },
+   "id": "way/525783139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/629811456",
+    "building:part": "yes",
+    "man_made": "tower",
+    "name": "Torre Borgia",
+    "name:cs": "Torre Borgia",
+    "name:de": "Borgia-Turm",
+    "name:en": "Borgia Tower",
+    "name:es": "Torre Borgia",
+    "name:fr": "Tour Borgia",
+    "name:it": "Torre Borgia",
+    "name:pt": "Torre Borgia",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.454635,
+     41.9032525
+    ]
+   },
+   "id": "way/629811456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/662653404",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.448236,
+     41.9025075
+    ]
+   },
+   "id": "way/662653404"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/662659523",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Torre del Gallinaro",
+    "name:cs": "Věž Gallinaro",
+    "name:de": "Gallinaro-Turm",
+    "name:en": "Gallinaro Tower",
+    "name:it": "Torre del Gallinaro",
+    "source": "Bing",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.450808,
+     41.9056805
+    ]
+   },
+   "id": "way/662659523"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/732441637",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4501975,
+     41.9035835
+    ]
+   },
+   "id": "way/732441637"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/732441638",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4480305,
+     41.9019535
+    ]
+   },
+   "id": "way/732441638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/781938105",
+    "barrier": "city_wall",
+    "height": "3",
+    "historic": "citywalls",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     12.4566575,
+     41.904828
+    ]
+   },
+   "id": "way/781938105"
+  }
+ ]
+}

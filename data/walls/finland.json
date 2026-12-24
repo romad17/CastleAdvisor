@@ -1,0 +1,15 @@
+[
+{"id":"way/449728741","lat":61.01069,"lon":24.44886,"name":"Tekorauniot","type":"wall","cat":"unknown","ruin":true},
+{"id":"way/113835640","lat":61.02213,"lon":24.4481,"type":"wall","cat":"unknown"},
+{"id":"way/615368311","lat":60.21596,"lon":20.22255,"type":"wall","cat":"unknown"},
+{"id":"way/681642831","lat":61.00397,"lon":24.45676,"type":"wall","cat":"unknown"},
+{"id":"node/2077349684","lat":60.9048,"lon":26.62368,"type":"tower","cat":"unknown"},
+{"id":"node/2077353804","lat":60.90398,"lon":26.62029,"type":"tower","cat":"unknown"},
+{"id":"node/4241396017","lat":60.90304,"lon":26.61669,"type":"tower","cat":"unknown"},
+{"id":"node/9922583786","lat":60.40798,"lon":22.47453,"type":"tower","cat":"unknown","ruin":true},
+{"id":"relation/15440575","lat":60.53323,"lon":24.7551,"name":"Rajamäen Tykkitornit","type":"tower","cat":"unknown","year":"1940"},
+{"id":"way/1195647954","lat":60.15704,"lon":23.83722,"type":"gate","cat":"unknown"},
+{"id":"way/1254321614","lat":61.50078,"lon":23.75889,"name":"Finlaysonin portti","others":["Finlayson Gate","TR 49"],"type":"gate","cat":"unknown","wikidata":"Q98593556","year":"1922"},
+{"id":"way/1312627618","lat":61.49358,"lon":23.78846,"name":"Kalevankankaan hautausmaan pääportti","type":"gate","cat":"unknown","year":"1937"},
+{"id":"way/1427713726","lat":61.77143,"lon":23.05695,"name":"Vanhankauppalan portti","type":"gate","cat":"unknown"}
+]

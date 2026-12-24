@@ -1,0 +1,7086 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:06:42Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11079015514",
+    "historic": "city_gate",
+    "historic:civilization": "ancient_greek"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.926918,
+     43.104057
+    ]
+   },
+   "id": "node/11079015514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/11281897963",
+    "man_made": "tower",
+    "name": "Kula Gračanica",
+    "tower:type": "defensive",
+    "wikidata": "Q131918472",
+    "wikipedia": "bs:Gračanica Kula (Cazin)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.875097,
+     45.030452
+    ]
+   },
+   "id": "node/11281897963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12038278538",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Zapadna kapija",
+    "name:bs": "Zapadna kapija",
+    "name:bs-Cyrl": "Западна капија",
+    "name:en": "West gate",
+    "name:hr": "Zapadna kapija",
+    "name:sr": "Западна капија",
+    "name:sr-Latn": "Zapadna kapija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.346054,
+     42.711218
+    ]
+   },
+   "id": "node/12038278538"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/12100580414",
+    "historic": "city_gate",
+    "name": "Дубровачка капија"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.340949,
+     42.712581
+    ]
+   },
+   "id": "node/12100580414"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13342000404",
+    "man_made": "tower",
+    "name": "Kula Resulovića",
+    "name:bs": "Kula Resulovića",
+    "name:hr": "Kula Resulovića",
+    "name:sr": "Кула Ресуловића",
+    "name:sr-Latn": "Kula Resulovića",
+    "ruins": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.331877,
+     42.713524
+    ]
+   },
+   "id": "node/13342000404"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1734980237",
+    "man_made": "tower",
+    "name": "Velika Kula",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.01339,
+     43.83274
+    ]
+   },
+   "id": "node/1734980237"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2049851850",
+    "barrier": "sally_port",
+    "historic": "city_gate",
+    "name": "Južna kapija",
+    "name:bs": "Južna kapija",
+    "name:bs-Cyrl": "Јужна капија",
+    "name:en": "South gate",
+    "name:hr": "Južna kapija",
+    "name:sr": "Јужна капија",
+    "name:sr-Latn": "Južna kapija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.346774,
+     42.710152
+    ]
+   },
+   "id": "node/2049851850"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2126172902",
+    "historic": "archaeological_site",
+    "man_made": "tower",
+    "name": "Stržanjska tvrđava",
+    "name:sr": "Стржањска тврђава",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.200137,
+     43.879702
+    ]
+   },
+   "id": "node/2126172902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4738580882",
+    "addr:city": "Prozor",
+    "addr:postcode": "88440",
+    "addr:street": "Ulica kralja Tomislava",
+    "height": "20",
+    "historic": "tower",
+    "inscription": "Izgrađena oko 1700. godine. Nalazi na privremenoj listi nacionalnih spomenika Bosne i Hercegovine. Sahat-kula je zadužbina Nuhefendića kao i džamija nedaleko od nje.",
+    "man_made": "tower",
+    "memorial": "yes",
+    "name": "Sahat-kula",
+    "name:sr": "Сахат-кула"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.613068,
+     43.817993
+    ]
+   },
+   "id": "node/4738580882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4738581851",
+    "historic": "archaeological_site",
+    "man_made": "tower",
+    "name": "Kula Matije Korvina",
+    "name:sr": "Кула Матије Корвина",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.615889,
+     43.816045
+    ]
+   },
+   "id": "node/4738581851"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5599372563",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Mala kula",
+    "name:sr": "Мала кул",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.015599,
+     43.831059
+    ]
+   },
+   "id": "node/5599372563"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6441554740",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.596573,
+     43.390025
+    ]
+   },
+   "id": "node/6441554740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6441554741",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.596706,
+     43.389852
+    ]
+   },
+   "id": "node/6441554741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6441554742",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.596391,
+     43.389846
+    ]
+   },
+   "id": "node/6441554742"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7627721223",
+    "man_made": "tower",
+    "name": "Herceguša",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558042,
+     43.201223
+    ]
+   },
+   "id": "node/7627721223"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7701231925",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.776277,
+     44.164475
+    ]
+   },
+   "id": "node/7701231925"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16134580",
+    "barrier": "city_wall",
+    "historic:civilization": "medieval",
+    "material": "limestone",
+    "name": "Stari grad Blagaj city walls",
+    "type": "multipolygon",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9026415,
+     43.2598535
+    ]
+   },
+   "id": "relation/16134580"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/16449548",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "citywalls",
+    "material": "stone",
+    "ruins": "wall",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "type": "site",
+    "wikipedia": "en:Bobovac"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2381425,
+     44.1370805
+    ]
+   },
+   "id": "relation/16449548"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/19892478",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1896585,
+     44.767151
+    ]
+   },
+   "id": "relation/19892478"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1017168339",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval;ottoman"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1892045,
+     44.765997
+    ]
+   },
+   "id": "way/1017168339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1017168342",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.189616,
+     44.7658755
+    ]
+   },
+   "id": "way/1017168342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1017168343",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.191104,
+     44.766117
+    ]
+   },
+   "id": "way/1017168343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673845",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.732449,
+     43.1335315
+    ]
+   },
+   "id": "way/1025673845"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673859",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.733362,
+     43.133696
+    ]
+   },
+   "id": "way/1025673859"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673860",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731523,
+     43.133489
+    ]
+   },
+   "id": "way/1025673860"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673883",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7314725,
+     43.1353165
+    ]
+   },
+   "id": "way/1025673883"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673884",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7309695,
+     43.135243
+    ]
+   },
+   "id": "way/1025673884"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673885",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.730893,
+     43.135264
+    ]
+   },
+   "id": "way/1025673885"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673886",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7307195,
+     43.135307
+    ]
+   },
+   "id": "way/1025673886"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673887",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7308135,
+     43.1352445
+    ]
+   },
+   "id": "way/1025673887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673891",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7336195,
+     43.134624
+    ]
+   },
+   "id": "way/1025673891"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673893",
+    "building": "yes",
+    "heritage": "2",
+    "historic": "city_gate",
+    "material": "limestone",
+    "name": "Gornja kapija",
+    "name:en": "Upper City Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7336865,
+     43.1344975
+    ]
+   },
+   "id": "way/1025673893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1025673894",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.733711,
+     43.1345345
+    ]
+   },
+   "id": "way/1025673894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1042038441",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.087438,
+     44.7370145
+    ]
+   },
+   "id": "way/1042038441"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1042038444",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.087995,
+     44.7375225
+    ]
+   },
+   "id": "way/1042038444"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1042038445",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0872425,
+     44.737787
+    ]
+   },
+   "id": "way/1042038445"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1052424561",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.772158,
+     44.653906
+    ]
+   },
+   "id": "way/1052424561"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1053403619",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3452655,
+     42.7143185
+    ]
+   },
+   "id": "way/1053403619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1067243356",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.156475,
+     42.6577285
+    ]
+   },
+   "id": "way/1067243356"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542927",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6709195,
+     44.229979
+    ]
+   },
+   "id": "way/1071542927"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542929",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6705865,
+     44.23047
+    ]
+   },
+   "id": "way/1071542929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542932",
+    "building": "yes",
+    "defensive": "donjon",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670858,
+     44.229923
+    ]
+   },
+   "id": "way/1071542932"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542933",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "ottoman",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670659,
+     44.229695
+    ]
+   },
+   "id": "way/1071542933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542935",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6707925,
+     44.230202
+    ]
+   },
+   "id": "way/1071542935"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542938",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670944,
+     44.2296155
+    ]
+   },
+   "id": "way/1071542938"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542939",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.67103,
+     44.2299535
+    ]
+   },
+   "id": "way/1071542939"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542943",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6706665,
+     44.2298375
+    ]
+   },
+   "id": "way/1071542943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1071542944",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6706905,
+     44.229919
+    ]
+   },
+   "id": "way/1071542944"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1074648360",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "tower": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.785893,
+     44.537795
+    ]
+   },
+   "id": "way/1074648360"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1074648361",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "tower": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.785975,
+     44.5375745
+    ]
+   },
+   "id": "way/1074648361"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1074648362",
+    "building": "yes",
+    "castle": "fortress",
+    "historic": "city_gate",
+    "tower": "gate",
+    "wall": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.785644,
+     44.53779
+    ]
+   },
+   "id": "way/1074648362"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1074648363",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.7867085,
+     44.537252
+    ]
+   },
+   "id": "way/1074648363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1074648364",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "tower": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.787473,
+     44.537147
+    ]
+   },
+   "id": "way/1074648364"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082380448",
+    "access": "yes",
+    "building": "historic",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.531001,
+     44.7033705
+    ]
+   },
+   "id": "way/1082380448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082380453",
+    "access": "yes",
+    "building": "historic",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5312315,
+     44.7036055
+    ]
+   },
+   "id": "way/1082380453"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1082380454",
+    "access": "yes",
+    "building": "historic",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.531308,
+     44.703398
+    ]
+   },
+   "id": "way/1082380454"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1089321716",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7306945,
+     43.134555
+    ]
+   },
+   "id": "way/1089321716"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1089321718",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tourism": "viewpoint",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.732465,
+     43.1352375
+    ]
+   },
+   "id": "way/1089321718"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584282",
+    "building": "tower",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tourism": "viewpoint",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.733478,
+     43.133813
+    ]
+   },
+   "id": "way/1090584282"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584285",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7316905,
+     43.1352855
+    ]
+   },
+   "id": "way/1090584285"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584287",
+    "building": "yes",
+    "defensive": "donjon",
+    "description": "original medieval nucleus of the fort is the oldest walled section of two stages of construction: the older, inner town or fortress (a donjon tower (later named the Gavran Kapetan tower) with a small ward or bailey) from the late 14th c., with later addi",
+    "historic": "tower",
+    "historic:civilization": "medieval",
+    "material": "limestone",
+    "name": "Gavran-kapetanova kula",
+    "name:en": "Medieval donjon tower (the Gavran Kapetan tower) of the Počitelj’s fortress",
+    "source": "http://old.kons.gov.ba/html/slike/1079603763.jpg;http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=780",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731573,
+     43.135354
+    ]
+   },
+   "id": "way/1090584287"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584289",
+    "building:part": "yes",
+    "defensive": "bergfried",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7315545,
+     43.135241
+    ]
+   },
+   "id": "way/1090584289"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584290",
+    "building": "yes",
+    "building:condition": "partly_ruinous",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731765,
+     43.135234
+    ]
+   },
+   "id": "way/1090584290"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1090584298",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Donja kapija",
+    "name:en": "Lower city gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731104,
+     43.1341925
+    ]
+   },
+   "id": "way/1090584298"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1107937840",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.4224815,
+     44.3362645
+    ]
+   },
+   "id": "way/1107937840"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1107937843",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.4227545,
+     44.336185
+    ]
+   },
+   "id": "way/1107937843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/111254933",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.190794,
+     44.7665265
+    ]
+   },
+   "id": "way/111254933"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1117828644",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "sahat-kula_mehmed-paše_kukavice",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.774682,
+     43.5056795
+    ]
+   },
+   "id": "way/1117828644"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1125850204",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9883745,
+     44.614038
+    ]
+   },
+   "id": "way/1125850204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1137777606",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.336095,
+     43.9932145
+    ]
+   },
+   "id": "way/1137777606"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293391",
+    "historic": "city_gate",
+    "historic:civilization": "medieval",
+    "name": "Herceguša",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558041,
+     43.2012305
+    ]
+   },
+   "id": "way/1165293391"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293392",
+    "building": "yes",
+    "man_made": "tower",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.55777,
+     43.2013755
+    ]
+   },
+   "id": "way/1165293392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293393",
+    "castle_type": "towerhouse",
+    "historic": "fort",
+    "historic:civilization": "medieval",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5580275,
+     43.2014385
+    ]
+   },
+   "id": "way/1165293393"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293394",
+    "historic": "city_gate",
+    "historic:civilization": "medieval"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5578165,
+     43.201442
+    ]
+   },
+   "id": "way/1165293394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293395",
+    "description": "Outer baily",
+    "historic": "citywalls",
+    "man_made": "courtyard",
+    "name": "Outer baily"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5579405,
+     43.201355
+    ]
+   },
+   "id": "way/1165293395"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293396",
+    "building": "yes",
+    "historic": "tower",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558291,
+     43.2011155
+    ]
+   },
+   "id": "way/1165293396"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293397",
+    "building": "yes",
+    "man_made": "tower",
+    "tower": "square",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558363,
+     43.2010605
+    ]
+   },
+   "id": "way/1165293397"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293398",
+    "historic": "citywalls",
+    "man_made": "courtyard",
+    "name": "Inner baily",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558348,
+     43.2008625
+    ]
+   },
+   "id": "way/1165293398"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1165293399",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5584805,
+     43.2010675
+    ]
+   },
+   "id": "way/1165293399"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1172769056",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.101709,
+     44.372949
+    ]
+   },
+   "id": "way/1172769056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1174464167",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7306845,
+     43.134997
+    ]
+   },
+   "id": "way/1174464167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1174464554",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7310105,
+     43.134149
+    ]
+   },
+   "id": "way/1174464554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1181449075",
+    "building": "tower",
+    "description": "Herceg-Stjepan's Tower",
+    "man_made": "tower",
+    "name": "Kula Herceguša",
+    "tower": "round",
+    "tower:construction": "limestone",
+    "tower:material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8153605,
+     43.3371575
+    ]
+   },
+   "id": "way/1181449075"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192052821",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "ottoman"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.955112,
+     43.081376
+    ]
+   },
+   "id": "way/1192052821"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088427",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.958122,
+     43.0810095
+    ]
+   },
+   "id": "way/1192088427"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088428",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95838,
+     43.080611
+    ]
+   },
+   "id": "way/1192088428"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088430",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9582545,
+     43.079711
+    ]
+   },
+   "id": "way/1192088430"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088431",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95851,
+     43.0803235
+    ]
+   },
+   "id": "way/1192088431"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088432",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.957331,
+     43.0809215
+    ]
+   },
+   "id": "way/1192088432"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192088433",
+    "height": "0.1",
+    "historic": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9571215,
+     43.080075
+    ]
+   },
+   "id": "way/1192088433"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192339724",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "ottoman"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9557655,
+     43.080701
+    ]
+   },
+   "id": "way/1192339724"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1192707379",
+    "barrier": "sally_port",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.902871,
+     43.2600575
+    ]
+   },
+   "id": "way/1192707379"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193582903",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.92716,
+     43.104255
+    ]
+   },
+   "id": "way/1193582903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193582904",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9269195,
+     43.104097
+    ]
+   },
+   "id": "way/1193582904"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193582905",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.926924,
+     43.1040235
+    ]
+   },
+   "id": "way/1193582905"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193582906",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.926873,
+     43.104009
+    ]
+   },
+   "id": "way/1193582906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193582907",
+    "barrier": "city_wall",
+    "height": "2",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9260425,
+     43.104203
+    ]
+   },
+   "id": "way/1193582907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193844063",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6707945,
+     44.2296595
+    ]
+   },
+   "id": "way/1193844063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193844072",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670928,
+     44.2303895
+    ]
+   },
+   "id": "way/1193844072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193844075",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6706235,
+     44.2303885
+    ]
+   },
+   "id": "way/1193844075"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193844076",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.67068,
+     44.2302335
+    ]
+   },
+   "id": "way/1193844076"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193844080",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670588,
+     44.2304685
+    ]
+   },
+   "id": "way/1193844080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193862682",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670848,
+     44.229529
+    ]
+   },
+   "id": "way/1193862682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1193866228",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670657,
+     44.2298735
+    ]
+   },
+   "id": "way/1193866228"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194026487",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6706025,
+     44.229976
+    ]
+   },
+   "id": "way/1194026487"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194026488",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.670997,
+     44.229466
+    ]
+   },
+   "id": "way/1194026488"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194026489",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6713065,
+     44.2297375
+    ]
+   },
+   "id": "way/1194026489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194026490",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6712185,
+     44.2300725
+    ]
+   },
+   "id": "way/1194026490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194026491",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6711405,
+     44.230427
+    ]
+   },
+   "id": "way/1194026491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194709885",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6941515,
+     43.061496
+    ]
+   },
+   "id": "way/1194709885"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194709886",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694166,
+     43.061463
+    ]
+   },
+   "id": "way/1194709886"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194709887",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6942145,
+     43.0614435
+    ]
+   },
+   "id": "way/1194709887"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194709890",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694227,
+     43.0608245
+    ]
+   },
+   "id": "way/1194709890"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194712543",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.6941825,
+     43.060691
+    ]
+   },
+   "id": "way/1194712543"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194874663",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2703765,
+     44.3408855
+    ]
+   },
+   "id": "way/1194874663"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194874665",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2704535,
+     44.3409055
+    ]
+   },
+   "id": "way/1194874665"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1194874670",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2694115,
+     44.340637
+    ]
+   },
+   "id": "way/1194874670"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1195121421",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Velika tabija",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.270324,
+     44.3409495
+    ]
+   },
+   "id": "way/1195121421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1195121422",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Šamića bastion",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2730725,
+     44.340126
+    ]
+   },
+   "id": "way/1195121422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1195121427",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.270207,
+     44.338488
+    ]
+   },
+   "id": "way/1195121427"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1209214220",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.081202,
+     44.5577225
+    ]
+   },
+   "id": "way/1209214220"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1209214221",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0807785,
+     44.558262
+    ]
+   },
+   "id": "way/1209214221"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1210872095",
+    "barrier": "gate",
+    "historic": "city_gate",
+    "historic:civilization": "illirian",
+    "material": "limestone",
+    "name": "Daorson",
+    "source": "https://stolacx.ba/daorson/?lang=en",
+    "wikipedia": "en:Daorson"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9269145,
+     43.104065
+    ]
+   },
+   "id": "way/1210872095"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1212361649",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.344338,
+     42.7134485
+    ]
+   },
+   "id": "way/1212361649"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213659996",
+    "barrier": "gate",
+    "building": "ruins",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Sjeverna gradska vrata",
+    "name:bs": "Sjeverna gradska vrata",
+    "name:en": "North city gate",
+    "name:hr": "Sjeverna gradska vrata",
+    "ruins": "yes",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2389795,
+     44.1389005
+    ]
+   },
+   "id": "way/1213659996"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213659997",
+    "access": "yes",
+    "barrier": "wall",
+    "historic": "citywalls",
+    "historic:civilization": "medieval",
+    "name": "Wall of the Lower Palace",
+    "name:bs": "Zid Donje palače",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2380785,
+     44.1355285
+    ]
+   },
+   "id": "way/1213659997"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213659998",
+    "barrier": "city_wall",
+    "building": "ruins",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Zapadna kula",
+    "name:bs": "Zapadna Branič Kula",
+    "name:en": "Western Guard Tower",
+    "ruins": "tower",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.237606,
+     44.1379395
+    ]
+   },
+   "id": "way/1213659998"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213659999",
+    "barrier": "city_wall",
+    "building": "ruins",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Zapadna kula",
+    "name:bs": "Zapadna Branič Kula",
+    "name:en": "Western Guard Tower",
+    "ruins": "tower",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2372055,
+     44.136517
+    ]
+   },
+   "id": "way/1213659999"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213660001",
+    "alt_name": "Glavna kapija",
+    "barrier": "gate",
+    "building": "ruins",
+    "historic": "city_gate",
+    "name": "Glavna gradska vrata",
+    "name:bs": "Glavna gradska vrata",
+    "name:en": "Main city gate",
+    "ruins": "yes",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.238504,
+     44.136901
+    ]
+   },
+   "id": "way/1213660001"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213750512",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Južna kula",
+    "name:bs": "Južna Branič Kula",
+    "name:en": "South Guard Tower",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2375625,
+     44.135189
+    ]
+   },
+   "id": "way/1213750512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213750513",
+    "building": "ruins",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Glavna kula",
+    "name:en": "Main Guard Tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.238341,
+     44.136384
+    ]
+   },
+   "id": "way/1213750513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213751261",
+    "barrier": "city_wall",
+    "imagery_used": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Bobovac_city_plan_%28official_document%29.jpg",
+    "material": "limestone",
+    "name": "Zapadni gradski zid",
+    "name:bs": "Zapadni gradski zid",
+    "name:en": "Western City Wall",
+    "name:hr": "Zapadni gradski zid"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2373735,
+     44.137227
+    ]
+   },
+   "id": "way/1213751261"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213794208",
+    "access": "yes",
+    "barrier": "retaining_wall",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "http://kons.gov.ba/",
+    "historic": "citywalls",
+    "historic:civilization": "medieval",
+    "image": "https://www.spiritofbosnia.org/wp-content/uploads/Poster-bobovac-Bosnian-final-2015.jpg",
+    "imagery_used": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Bobovac_city_plan_%28official_document%29.jpg",
+    "kons:decision_number": "01-277/02",
+    "kons:inscription_date": "6 November 2002",
+    "protect_class": "22",
+    "ref:kons": "754",
+    "source:imagery": "https://commons.wikimedia.org/wiki/File:Bobovac_city_plan_(official_document).jpg",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic;http://fmks.gov.ba/download/zzs/ns8/08.pdf",
+    "source_ref:url": "https://www.spiritofbosnia.org/wp-content/uploads/Poster-bobovac-Bosnian-final-2015.jpg",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.23791,
+     44.135371
+    ]
+   },
+   "id": "way/1213794208"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1213794210",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Istočna kula",
+    "name:bs": "Istočna Branič Kula",
+    "name:en": "Eastern Guard Tower",
+    "ruins": "tower",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2387165,
+     44.137491
+    ]
+   },
+   "id": "way/1213794210"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216426514",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.102355,
+     44.5435725
+    ]
+   },
+   "id": "way/1216426514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216426515",
+    "access": "yes",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1026315,
+     44.5437685
+    ]
+   },
+   "id": "way/1216426515"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216426517",
+    "access": "no",
+    "building": "clock_tower",
+    "building:colour": "#ebebeb",
+    "building:condition": "renovated",
+    "building:material": "limestone",
+    "construction_date": "17th century",
+    "description": "Ottoman-era clock tower built in the 17th century",
+    "display": "analog",
+    "height": "15",
+    "heritage": "2",
+    "historic": "tower",
+    "historic:civilization": "ottoman",
+    "man_made": "tower",
+    "name": "Maglajska sahat kula",
+    "name:de": "Maglaj Uhrenturm",
+    "name:en": "Maglaj's Clock Tower",
+    "name:tr": "Saat Kulesi",
+    "name:zh": "钟楼",
+    "roof:colour": "#4e4e50",
+    "roof:height": "0.1",
+    "roof:shape": "mixed",
+    "support": "wall_mounted",
+    "tower:construction": "stone",
+    "tower:shape": "square",
+    "tower:type": "clock"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.102707,
+     44.5438625
+    ]
+   },
+   "id": "way/1216426517"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216507097",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.101871,
+     44.543499
+    ]
+   },
+   "id": "way/1216507097"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216507099",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1023505,
+     44.5437855
+    ]
+   },
+   "id": "way/1216507099"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216507100",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.102119,
+     44.543509
+    ]
+   },
+   "id": "way/1216507100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216507101",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.101957,
+     44.5436245
+    ]
+   },
+   "id": "way/1216507101"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216520908",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1026505,
+     44.543915
+    ]
+   },
+   "id": "way/1216520908"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624870",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4246225,
+     44.877138
+    ]
+   },
+   "id": "way/1216624870"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624873",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425557,
+     44.877115
+    ]
+   },
+   "id": "way/1216624873"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624876",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425742,
+     44.8777625
+    ]
+   },
+   "id": "way/1216624876"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624880",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425798,
+     44.877839
+    ]
+   },
+   "id": "way/1216624880"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624881",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4257985,
+     44.877886
+    ]
+   },
+   "id": "way/1216624881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1216624895",
+    "building": "yes",
+    "gate:type": "single",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.424975,
+     44.877506
+    ]
+   },
+   "id": "way/1216624895"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078455",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1894455,
+     44.7665785
+    ]
+   },
+   "id": "way/1218078455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078456",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.189789,
+     44.766808
+    ]
+   },
+   "id": "way/1218078456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078458",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.189783,
+     44.766961
+    ]
+   },
+   "id": "way/1218078458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078466",
+    "barrier": "city_wall",
+    "colour": "grey",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.191119,
+     44.766482
+    ]
+   },
+   "id": "way/1218078466"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078475",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1893835,
+     44.7665255
+    ]
+   },
+   "id": "way/1218078475"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1218078479",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.19111,
+     44.767046
+    ]
+   },
+   "id": "way/1218078479"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220650000",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.440089,
+     43.8656115
+    ]
+   },
+   "id": "way/1220650000"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220650002",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.440078,
+     43.865615
+    ]
+   },
+   "id": "way/1220650002"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220650279",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4408395,
+     43.866051
+    ]
+   },
+   "id": "way/1220650279"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220650281",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.441756,
+     43.8666235
+    ]
+   },
+   "id": "way/1220650281"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1220650516",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4368365,
+     43.8627565
+    ]
+   },
+   "id": "way/1220650516"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1221236259",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.37047,
+     44.607241
+    ]
+   },
+   "id": "way/1221236259"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1221236260",
+    "area": "yes",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3712,
+     44.606998
+    ]
+   },
+   "id": "way/1221236260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1221236262",
+    "historic": "citywalls",
+    "historic:civilization": "medieval",
+    "name": "The Dungeon",
+    "name:bs": "Tamnica",
+    "ruins": "wall",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3722165,
+     44.6072875
+    ]
+   },
+   "id": "way/1221236262"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1240094400",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Efrem kula",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0117215,
+     43.8346185
+    ]
+   },
+   "id": "way/1240094400"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1243268329",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731243,
+     43.134186
+    ]
+   },
+   "id": "way/1243268329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280097149",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.989028,
+     44.613661
+    ]
+   },
+   "id": "way/1280097149"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280523100",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0874665,
+     44.7372865
+    ]
+   },
+   "id": "way/1280523100"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280586542",
+    "access": "yes",
+    "building": "historic",
+    "historic": "tower",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5311115,
+     44.7036875
+    ]
+   },
+   "id": "way/1280586542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280586557",
+    "barrier": "city_wall",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.531113,
+     44.703495
+    ]
+   },
+   "id": "way/1280586557"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1280586565",
+    "access": "yes",
+    "building": "historic",
+    "historic": "tower",
+    "man_made": "tower",
+    "ruined": "yes",
+    "tower:construction": "stone",
+    "tower:type": "watchtower"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5315605,
+     44.703258
+    ]
+   },
+   "id": "way/1280586565"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1281928852",
+    "area": "yes",
+    "barrier": "city_wall",
+    "layer": "-1",
+    "name": "Kula Ljubica",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.7844465,
+     44.5387765
+    ]
+   },
+   "id": "way/1281928852"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1285233443",
+    "barrier": "city_wall",
+    "description": "Citadel / Upper Fortress",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0876475,
+     44.7372605
+    ]
+   },
+   "id": "way/1285233443"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1286237260",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5996885,
+     43.399231
+    ]
+   },
+   "id": "way/1286237260"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1299673361",
+    "barrier": "city_wall",
+    "material": "limestone",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3358305,
+     43.9930825
+    ]
+   },
+   "id": "way/1299673361"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1299689975",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.557195,
+     43.2015715
+    ]
+   },
+   "id": "way/1299689975"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1306575464",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.340934,
+     42.7125415
+    ]
+   },
+   "id": "way/1306575464"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1306575465",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3409675,
+     42.7126155
+    ]
+   },
+   "id": "way/1306575465"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1306666576",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.34112,
+     42.7103175
+    ]
+   },
+   "id": "way/1306666576"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1369520748",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.5844255,
+     44.2265265
+    ]
+   },
+   "id": "way/1369520748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1376478778",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9039595,
+     44.2916025
+    ]
+   },
+   "id": "way/1376478778"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1393846534",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3653795,
+     42.710553
+    ]
+   },
+   "id": "way/1393846534"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418863435",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3444435,
+     42.7150085
+    ]
+   },
+   "id": "way/1418863435"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418863436",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3442155,
+     42.7144
+    ]
+   },
+   "id": "way/1418863436"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418863437",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3445065,
+     42.714458
+    ]
+   },
+   "id": "way/1418863437"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1418863438",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3442685,
+     42.7139795
+    ]
+   },
+   "id": "way/1418863438"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1423075809",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes",
+    "wikidata": "Q118502002"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7337935,
+     43.134604
+    ]
+   },
+   "id": "way/1423075809"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1423075810",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes",
+    "wikidata": "Q118502002"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.733776,
+     43.134661
+    ]
+   },
+   "id": "way/1423075810"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1423075818",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.7333955,
+     43.1338425
+    ]
+   },
+   "id": "way/1423075818"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1426466911",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Kula Radetina",
+    "name:sr": "Кула Радетина",
+    "name:sr-Latn": "Kula Radetina",
+    "tower:type": "defensive",
+    "wikidata": "Q61359859",
+    "wikipedia": "bs:Kula Radetina"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.9206995,
+     44.9954975
+    ]
+   },
+   "id": "way/1426466911"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433883502",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.543708,
+     43.1678445
+    ]
+   },
+   "id": "way/1433883502"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433883503",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.5435535,
+     43.1678755
+    ]
+   },
+   "id": "way/1433883503"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433883504",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.543648,
+     43.1678475
+    ]
+   },
+   "id": "way/1433883504"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433883505",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.543441,
+     43.167877
+    ]
+   },
+   "id": "way/1433883505"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1433883506",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.54381,
+     43.167745
+    ]
+   },
+   "id": "way/1433883506"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443280368",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4189675,
+     42.846597
+    ]
+   },
+   "id": "way/1443280368"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443280369",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4189085,
+     42.8464325
+    ]
+   },
+   "id": "way/1443280369"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443532255",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.37636,
+     42.6905585
+    ]
+   },
+   "id": "way/1443532255"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443532256",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.376433,
+     42.6904315
+    ]
+   },
+   "id": "way/1443532256"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443532257",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.376499,
+     42.6908775
+    ]
+   },
+   "id": "way/1443532257"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536526",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.356969,
+     42.692825
+    ]
+   },
+   "id": "way/1443536526"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536527",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3573435,
+     42.692508
+    ]
+   },
+   "id": "way/1443536527"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536528",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3497325,
+     42.6860525
+    ]
+   },
+   "id": "way/1443536528"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536529",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.349564,
+     42.6862405
+    ]
+   },
+   "id": "way/1443536529"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536530",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3152895,
+     42.7208215
+    ]
+   },
+   "id": "way/1443536530"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443536531",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.315035,
+     42.7208985
+    ]
+   },
+   "id": "way/1443536531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548051",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.400519,
+     42.7265185
+    ]
+   },
+   "id": "way/1443548051"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548052",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.400343,
+     42.727249
+    ]
+   },
+   "id": "way/1443548052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548053",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4020735,
+     42.721444
+    ]
+   },
+   "id": "way/1443548053"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548054",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4021755,
+     42.722084
+    ]
+   },
+   "id": "way/1443548054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548056",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4061225,
+     42.7218055
+    ]
+   },
+   "id": "way/1443548056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548057",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4066085,
+     42.7218355
+    ]
+   },
+   "id": "way/1443548057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548058",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.406213,
+     42.7218945
+    ]
+   },
+   "id": "way/1443548058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548059",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4062165,
+     42.721811
+    ]
+   },
+   "id": "way/1443548059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548060",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4065445,
+     42.721857
+    ]
+   },
+   "id": "way/1443548060"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548063",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4020845,
+     42.7219525
+    ]
+   },
+   "id": "way/1443548063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548064",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.406359,
+     42.721868
+    ]
+   },
+   "id": "way/1443548064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548065",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.406442,
+     42.7219545
+    ]
+   },
+   "id": "way/1443548065"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548066",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.406426,
+     42.7219785
+    ]
+   },
+   "id": "way/1443548066"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1443548067",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4063915,
+     42.7218665
+    ]
+   },
+   "id": "way/1443548067"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1448357756",
+    "addr:city": "Trebinje",
+    "building": "yes",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Brankovića Kula",
+    "name:bs": "Brankovića Kula",
+    "name:en": "Brankovic's Tower",
+    "name:pl": "Wieża Brankovica",
+    "name:sr": "Бранковића Кула",
+    "name:sr-Latn": "Brankovića Kula",
+    "ruins": "yes",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "website": "https://gotrebinje.com/destinations/brankovica-kula/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3623465,
+     42.703016
+    ]
+   },
+   "id": "way/1448357756"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1448357759",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3623465,
+     42.703016
+    ]
+   },
+   "id": "way/1448357759"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1449736121",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.235531,
+     42.7593175
+    ]
+   },
+   "id": "way/1449736121"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1449736122",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2356775,
+     42.7595495
+    ]
+   },
+   "id": "way/1449736122"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1449736123",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2355325,
+     42.759598
+    ]
+   },
+   "id": "way/1449736123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1449736125",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "stone",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2355325,
+     42.759598
+    ]
+   },
+   "id": "way/1449736125"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1450444954",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2354175,
+     42.7591805
+    ]
+   },
+   "id": "way/1450444954"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1454238770",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1898545,
+     44.7669765
+    ]
+   },
+   "id": "way/1454238770"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1454842689",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.331881,
+     42.713523
+    ]
+   },
+   "id": "way/1454842689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1479984331",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Kula",
+    "name:sr": "Кула",
+    "tower:construction": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1427165,
+     44.581768
+    ]
+   },
+   "id": "way/1479984331"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1510791770",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3479415,
+     42.709925
+    ]
+   },
+   "id": "way/1510791770"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1512791484",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "historic:civilization": "medieval"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.102523,
+     44.543654
+    ]
+   },
+   "id": "way/1512791484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1512791485",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.10263,
+     44.5437695
+    ]
+   },
+   "id": "way/1512791485"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548101347",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1018005,
+     44.3738205
+    ]
+   },
+   "id": "way/1548101347"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548101348",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1015855,
+     44.374603
+    ]
+   },
+   "id": "way/1548101348"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548101349",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.101572,
+     44.374436
+    ]
+   },
+   "id": "way/1548101349"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1548103282",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.101886,
+     44.3745395
+    ]
+   },
+   "id": "way/1548103282"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169785839",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Kula Širokac",
+    "source": "stari grad",
+    "tourism": "attraction",
+    "wikidata": "Q60534887",
+    "wikimedia_commons": "Category:Širokac kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.437062,
+     43.8623315
+    ]
+   },
+   "id": "way/169785839"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/169851231",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Višegradska kapija",
+    "name:pl": "Brama Wyszogrodzka",
+    "name:zh": "维谢格拉德门",
+    "source": "opština stari grad",
+    "tourism": "attraction",
+    "wikidata": "Q20580505",
+    "wikimedia_commons": "Category:Višegradska kapija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4457625,
+     43.8618825
+    ]
+   },
+   "id": "way/169851231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/180778557",
+    "barrier": "city_wall",
+    "historic:civilization": "medieval",
+    "material": "limestone",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9026415,
+     43.2598535
+    ]
+   },
+   "id": "way/180778557"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184195008",
+    "barrier": "city_wall",
+    "monument": "yes",
+    "name": "Stare Zidine",
+    "name:en": "Old City Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.870583,
+     44.8142015
+    ]
+   },
+   "id": "way/184195008"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/192488894",
+    "barrier": "city_wall",
+    "two_sided": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2690915,
+     44.339638
+    ]
+   },
+   "id": "way/192488894"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/192508339",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Medvjed kula",
+    "name:en": "Bear Tower",
+    "name:pl": "Niedźwiedzia Wieża",
+    "tourism": "attraction",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2681295,
+     44.339296
+    ]
+   },
+   "id": "way/192508339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/192508342",
+    "building": "yes",
+    "castle_type": "towerhouse",
+    "historic": "tower",
+    "name": "Barutana"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.269263,
+     44.340659
+    ]
+   },
+   "id": "way/192508342"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194474955",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3470585,
+     42.7108175
+    ]
+   },
+   "id": "way/194474955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/199529004",
+    "building": "tower",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "tower",
+    "name": "Sahat kula",
+    "name:en": "Clock Tower",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2494",
+    "tourism": "attraction",
+    "tower:construction": "stone",
+    "tower:type": "watchtower",
+    "wikidata": "Q13085049",
+    "wikimedia_commons": "Category:Jajce clock tower",
+    "wikipedia": "bs:Jajačka sahat-kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2694295,
+     44.339917
+    ]
+   },
+   "id": "way/199529004"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/203586377",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem",
+    "name:sr": "Вратнички бедем"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4442375,
+     43.8655555
+    ]
+   },
+   "id": "way/203586377"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232344295",
+    "alt_name": "Kula",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Tabija",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8438555,
+     44.041767
+    ]
+   },
+   "id": "way/232344295"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232344305",
+    "area": "yes",
+    "barrier": "city_wall",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8439445,
+     44.0418935
+    ]
+   },
+   "id": "way/232344305"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232344306",
+    "area": "yes",
+    "barrier": "city_wall",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.844438,
+     44.0420475
+    ]
+   },
+   "id": "way/232344306"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/232344319",
+    "area": "yes",
+    "barrier": "city_wall",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.844164,
+     44.041801
+    ]
+   },
+   "id": "way/232344319"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23723340",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4445525,
+     43.8593005
+    ]
+   },
+   "id": "way/23723340"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23723346",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.437726,
+     43.8614545
+    ]
+   },
+   "id": "way/23723346"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/251774569",
+    "barrier": "city_wall",
+    "heritage": "2",
+    "historic": "citywalls",
+    "material": "limestone",
+    "two_sided": "yes",
+    "wikidata": "Q118502002"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.732435,
+     43.1344215
+    ]
+   },
+   "id": "way/251774569"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/270447693",
+    "building": "yes",
+    "height": "16",
+    "man_made": "tower",
+    "name": "Glavna kula",
+    "ruins": "yes",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=6&lang=1&action=view&id=2976",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.8955215,
+     44.7852755
+    ]
+   },
+   "id": "way/270447693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/288802319",
+    "barrier": "city_wall",
+    "historic": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.031069,
+     45.048296
+    ]
+   },
+   "id": "way/288802319"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294803992",
+    "building": "yes",
+    "historic": "city_gate",
+    "historic:civilization": "medieval"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1021215,
+     44.5437235
+    ]
+   },
+   "id": "way/294803992"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294803993",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1018715,
+     44.5434995
+    ]
+   },
+   "id": "way/294803993"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294803994",
+    "area": "yes",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.10225,
+     44.54365
+    ]
+   },
+   "id": "way/294803994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/294803995",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1023545,
+     44.5435715
+    ]
+   },
+   "id": "way/294803995"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/295647409",
+    "access": "permissive",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Great Northern Bastion",
+    "name:bs": "Veliki sjeverni bastion - tabija",
+    "name:en": "Great Northern Bastion - Tabija",
+    "tourism": "museum",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9039585,
+     44.2917935
+    ]
+   },
+   "id": "way/295647409"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/295647410",
+    "access": "yes",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "historic:civilization": "medieval",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.903908,
+     44.291561
+    ]
+   },
+   "id": "way/295647410"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/344431909",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.989353,
+     44.6137935
+    ]
+   },
+   "id": "way/344431909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/344431910",
+    "building": "yes",
+    "man_made": "tower",
+    "tower": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.989651,
+     44.613955
+    ]
+   },
+   "id": "way/344431910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/344431926",
+    "building": "yes",
+    "man_made": "tower",
+    "tower": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.989288,
+     44.6135605
+    ]
+   },
+   "id": "way/344431926"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/344431929",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.98946,
+     44.613698
+    ]
+   },
+   "id": "way/344431929"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/345864892",
+    "building": "yes",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.426104,
+     44.877585
+    ]
+   },
+   "id": "way/345864892"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841417",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.9369275,
+     44.9051395
+    ]
+   },
+   "id": "way/354841417"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841418",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.9366485,
+     44.90435
+    ]
+   },
+   "id": "way/354841418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841419",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.936679,
+     44.904617
+    ]
+   },
+   "id": "way/354841419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841420",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.937228,
+     44.9060965
+    ]
+   },
+   "id": "way/354841420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841421",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.937254,
+     44.9058675
+    ]
+   },
+   "id": "way/354841421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/354841424",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.937191,
+     44.906049
+    ]
+   },
+   "id": "way/354841424"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/355150449",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.098443,
+     44.9791265
+    ]
+   },
+   "id": "way/355150449"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/355150451",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0985305,
+     44.9788755
+    ]
+   },
+   "id": "way/355150451"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/356357156",
+    "barrier": "city_wall",
+    "monument": "yes",
+    "name": "Stare Zidine",
+    "name:en": "Old City Wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     15.869972,
+     44.8136065
+    ]
+   },
+   "id": "way/356357156"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/357511169",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.06437,
+     44.6254875
+    ]
+   },
+   "id": "way/357511169"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/357511170",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.064514,
+     44.625864
+    ]
+   },
+   "id": "way/357511170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/357511171",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0643705,
+     44.625393
+    ]
+   },
+   "id": "way/357511171"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360909768",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "historic": "castle",
+    "historic:civilization": "medieval,ottoman;ottoman",
+    "image": "https://static.wixstatic.com/media/9a09e8_cb52c89e8d254d61b4b8046d2fcabd80~mv2.jpg/v1/fill/w_317,h_414,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01/9a09e8_cb52c89e8d254d61b4b8046d2fcabd80~mv2.webp",
+    "name": "Stari grad Ostrovica",
+    "name:sr": "Стари град Островица",
+    "ref:kons": "3387",
+    "wikidata": "Q17480886",
+    "wikipedia": "bs:Stari grad Ostrovica"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.08114,
+     44.5580435
+    ]
+   },
+   "id": "way/360909768"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360909769",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.080474,
+     44.55823
+    ]
+   },
+   "id": "way/360909769"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360909770",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0810255,
+     44.558405
+    ]
+   },
+   "id": "way/360909770"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/360909772",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.0810095,
+     44.557758
+    ]
+   },
+   "id": "way/360909772"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/373403619",
+    "building": "tower",
+    "building:levels": "3",
+    "fortification": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula Tara",
+    "tower": "round",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8155585,
+     43.3372415
+    ]
+   },
+   "id": "way/373403619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/374556825",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Pašina tabija",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.732552,
+     43.1334325
+    ]
+   },
+   "id": "way/374556825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/374556827",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tourism": "viewpoint",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.733488,
+     43.135517
+    ]
+   },
+   "id": "way/374556827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417818569",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.896711,
+     43.9614135
+    ]
+   },
+   "id": "way/417818569"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288052",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula IV",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.953792,
+     43.0815625
+    ]
+   },
+   "id": "way/445288052"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288054",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.954103,
+     43.081274
+    ]
+   },
+   "id": "way/445288054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288055",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9561425,
+     43.080675
+    ]
+   },
+   "id": "way/445288055"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288056",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula II",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95465,
+     43.081555
+    ]
+   },
+   "id": "way/445288056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288058",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula I",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9550585,
+     43.081516
+    ]
+   },
+   "id": "way/445288058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288059",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula III",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.954207,
+     43.081644
+    ]
+   },
+   "id": "way/445288059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288063",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.955467,
+     43.0810835
+    ]
+   },
+   "id": "way/445288063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288074",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95493,
+     43.080821
+    ]
+   },
+   "id": "way/445288074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445288088",
+    "barrier": "city_wall",
+    "material": "limestone",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.95456,
+     43.081267
+    ]
+   },
+   "id": "way/445288088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445335545",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4253185,
+     44.8776575
+    ]
+   },
+   "id": "way/445335545"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445335546",
+    "building": "yes",
+    "defensive": "bergfried",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4257785,
+     44.878016
+    ]
+   },
+   "id": "way/445335546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445335547",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425239,
+     44.87778
+    ]
+   },
+   "id": "way/445335547"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445335549",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.425594,
+     44.877736
+    ]
+   },
+   "id": "way/445335549"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/523793399",
+    "access": "yes",
+    "building": "city_wall",
+    "height": "20",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.267027,
+     44.970915
+    ]
+   },
+   "id": "way/523793399"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/523793402",
+    "access": "yes",
+    "building": "city_wall",
+    "height": "195",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.266717,
+     44.9708365
+    ]
+   },
+   "id": "way/523793402"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/523793406",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "height": "8",
+    "historic": "castle_wall",
+    "material": "stone",
+    "start_date": "14th century"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.267302,
+     44.970848
+    ]
+   },
+   "id": "way/523793406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/546141991",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Kula Ploče",
+    "wikidata": "Q13085131",
+    "wikimedia_commons": "Category:Ploče kula"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4365625,
+     43.8631675
+    ]
+   },
+   "id": "way/546141991"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/585983717",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Livanjske zidine",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0160515,
+     43.8221535
+    ]
+   },
+   "id": "way/585983717"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/631223415",
+    "building": "yes",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula Halebija",
+    "name:en": "Halebija Tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8146975,
+     43.3372625
+    ]
+   },
+   "id": "way/631223415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/712555448",
+    "access": "yes",
+    "area": "yes",
+    "barrier": "city_wall",
+    "historic:civilization": "medieval",
+    "material": "limestone",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.902387,
+     43.2599175
+    ]
+   },
+   "id": "way/712555448"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/712555450",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.902642,
+     43.259603
+    ]
+   },
+   "id": "way/712555450"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/712555452",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9022785,
+     43.260053
+    ]
+   },
+   "id": "way/712555452"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/718098108",
+    "building": "yes",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "historic:period": "medieval;ottoman",
+    "kons:decision_number": "06.2-2.3-58/16-7",
+    "kons:inscription_date": "February 2, 2016",
+    "man_made": "tower",
+    "ref:kons": "7057",
+    "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/7057?return=",
+    "tower:type": "defensive",
+    "wikidata": "Q31082638",
+    "wikimedia_commons": "Category:Rmanj Fortress",
+    "wikipedia": "en:Rmanj Fortress"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1414805,
+     44.49076
+    ]
+   },
+   "id": "way/718098108"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/723769007",
+    "barrier": "city_wall",
+    "material": "stone",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.325587,
+     43.992626
+    ]
+   },
+   "id": "way/723769007"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/723769008",
+    "barrier": "city_wall",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.325428,
+     43.993114
+    ]
+   },
+   "id": "way/723769008"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/723769009",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.3251025,
+     43.99374
+    ]
+   },
+   "id": "way/723769009"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/754830546",
+    "building:part": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.294151,
+     43.785309
+    ]
+   },
+   "id": "way/754830546"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/754833691",
+    "building": "yes",
+    "historic": "city_gate",
+    "int_name": "Main gate",
+    "name": "Glavna kapija",
+    "name:hr": "Glavna kapija",
+    "name:sr": "Главна капија",
+    "name:sr-Latn": "Glavna kapija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2935585,
+     43.785384
+    ]
+   },
+   "id": "way/754833691"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/754833693",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2930925,
+     43.78552
+    ]
+   },
+   "id": "way/754833693"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/754833694",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.293663,
+     43.785423
+    ]
+   },
+   "id": "way/754833694"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/754833697",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2940025,
+     43.785578
+    ]
+   },
+   "id": "way/754833697"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/786532920",
+    "alt_name": "Tomaševića grad",
+    "alt_name:bs": "Stari grad Ključ",
+    "archaeological_site": "fortification",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "historic": "castle",
+    "historic:civilization": "medieval",
+    "kons:inscription_date": "20 May 2003",
+    "material": "stone",
+    "name": "Tvrđava Ključ",
+    "name:bs": "Tvrđava Ključ",
+    "name:en": "Ključ Castle",
+    "ref:kons": "1329",
+    "source_ref": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=1329",
+    "wikidata": "Q25554982",
+    "wikipedia": "bs:Ključ na Sani"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.786796,
+     44.5373835
+    ]
+   },
+   "id": "way/786532920"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795274621",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.599688,
+     43.399231
+    ]
+   },
+   "id": "way/795274621"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/795274622",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.599887,
+     43.3991975
+    ]
+   },
+   "id": "way/795274622"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804481149",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.238262,
+     44.1370805
+    ]
+   },
+   "id": "way/804481149"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804481154",
+    "alt_name": "Kula na Visu",
+    "barrier": "city_wall",
+    "historic": "ruins",
+    "man_made": "tower",
+    "name": "Kula Branič",
+    "name:bs": "Sjeverna Branič Kula",
+    "name:en": "North Guard Tower Branič",
+    "name:hr": "Sjeverna kula Branič",
+    "source_ref": "https://www.scribd.com/document/103274822/Sutiska-i-Bobovac-Emir-Nisic",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.2380945,
+     44.138961
+    ]
+   },
+   "id": "way/804481154"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/804481179",
+    "barrier": "gate",
+    "building": "ruins",
+    "historic": "city_gate",
+    "name": "Glavna vrata Donjeg Grada",
+    "name:en": "Main Gate of the Lower Palace"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.23792,
+     44.1357765
+    ]
+   },
+   "id": "way/804481179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/809934064",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.558147,
+     43.20108
+    ]
+   },
+   "id": "way/809934064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816686217",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5579255,
+     43.201409
+    ]
+   },
+   "id": "way/816686217"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/816703228",
+    "historic": "citywalls",
+    "man_made": "courtyard",
+    "name": "Large bailey",
+    "wall": "dry_stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5582625,
+     43.2012795
+    ]
+   },
+   "id": "way/816703228"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258510",
+    "man_made": "tower",
+    "name": "Središnja kula",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.803164,
+     42.9510015
+    ]
+   },
+   "id": "way/819258510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258511",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80356,
+     42.9506765
+    ]
+   },
+   "id": "way/819258511"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258512",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.80381,
+     42.951051
+    ]
+   },
+   "id": "way/819258512"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258513",
+    "man_made": "tower",
+    "name": "Sjeverozapadna kula",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.8029165,
+     42.951101
+    ]
+   },
+   "id": "way/819258513"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258514",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.802853,
+     42.950882
+    ]
+   },
+   "id": "way/819258514"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/819258519",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.803319,
+     42.9509
+    ]
+   },
+   "id": "way/819258519"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833615881",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.355634,
+     42.6774915
+    ]
+   },
+   "id": "way/833615881"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833615882",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.35644,
+     42.676906
+    ]
+   },
+   "id": "way/833615882"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833615883",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3564355,
+     42.676822
+    ]
+   },
+   "id": "way/833615883"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833843096",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.35613,
+     42.677422
+    ]
+   },
+   "id": "way/833843096"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833843097",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.356119,
+     42.677288
+    ]
+   },
+   "id": "way/833843097"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/833843098",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3565065,
+     42.6766515
+    ]
+   },
+   "id": "way/833843098"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/834245400",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3249165,
+     42.693526
+    ]
+   },
+   "id": "way/834245400"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/834245401",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3249385,
+     42.6937035
+    ]
+   },
+   "id": "way/834245401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836464539",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1836765,
+     44.580775
+    ]
+   },
+   "id": "way/836464539"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836464540",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.1836605,
+     44.580564
+    ]
+   },
+   "id": "way/836464540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836464541",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.183874,
+     44.5805815
+    ]
+   },
+   "id": "way/836464541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836464542",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.18374,
+     44.5810535
+    ]
+   },
+   "id": "way/836464542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/836464543",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.18418,
+     44.581371
+    ]
+   },
+   "id": "way/836464543"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/843665531",
+    "building": "yes",
+    "defensive": "donjon",
+    "heritage": "2",
+    "historic": "tower",
+    "layer": "1",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula Gavrankapetanovića",
+    "source": "survey",
+    "tourism": "viewpoint",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.731707,
+     43.135369
+    ]
+   },
+   "id": "way/843665531"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356402",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.100014,
+     44.3744645
+    ]
+   },
+   "id": "way/845356402"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356403",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1000585,
+     44.3734255
+    ]
+   },
+   "id": "way/845356403"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356404",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0987845,
+     44.3743935
+    ]
+   },
+   "id": "way/845356404"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356405",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1016405,
+     44.3724015
+    ]
+   },
+   "id": "way/845356405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356406",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1018695,
+     44.374265
+    ]
+   },
+   "id": "way/845356406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356407",
+    "building": "yes",
+    "historic": "city_gate",
+    "layer": "1",
+    "name": "Градска капија Зворник"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.1016695,
+     44.374286
+    ]
+   },
+   "id": "way/845356407"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/845356408",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.0968575,
+     44.3755195
+    ]
+   },
+   "id": "way/845356408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/850023636",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3448255,
+     42.7139165
+    ]
+   },
+   "id": "way/850023636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/850023637",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3451175,
+     42.714722
+    ]
+   },
+   "id": "way/850023637"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/850023638",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3438705,
+     42.7147645
+    ]
+   },
+   "id": "way/850023638"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/851795425",
+    "building": "yes",
+    "historic": "city_gate",
+    "man_made": "tower",
+    "name": "Ulazna kula",
+    "name:bs": "Ulazna kula",
+    "name:en": "Gate tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9040845,
+     44.2918025
+    ]
+   },
+   "id": "way/851795425"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/860036791",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Kula Kraljevića Marka",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.2861435,
+     43.777069
+    ]
+   },
+   "id": "way/860036791"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/867346641",
+    "addr:housenumber": "79",
+    "addr:street": "Stari Kovači",
+    "building": "house",
+    "man_made": "tower",
+    "name": "Semizova Kula",
+    "tower:construction": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.298376,
+     43.8046285
+    ]
+   },
+   "id": "way/867346641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/867392983",
+    "building": "house",
+    "man_made": "tower",
+    "name": "Hasanbegovića kula",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3007345,
+     43.8029465
+    ]
+   },
+   "id": "way/867392983"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/871893095",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0876145,
+     44.737371
+    ]
+   },
+   "id": "way/871893095"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/886953833",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Gradaščevića kula",
+    "note": "List of National Monuments of Bosnia and Herzegovina",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.570924,
+     44.794856
+    ]
+   },
+   "id": "way/886953833"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062054",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem",
+    "name:sr": "Вратнички бедем"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.446045,
+     43.863186
+    ]
+   },
+   "id": "way/902062054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062056",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4458365,
+     43.8622155
+    ]
+   },
+   "id": "way/902062056"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062062",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.444322,
+     43.8596
+    ]
+   },
+   "id": "way/902062062"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062063",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4446465,
+     43.8596455
+    ]
+   },
+   "id": "way/902062063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062064",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4448185,
+     43.8595545
+    ]
+   },
+   "id": "way/902062064"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062068",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4442605,
+     43.8598465
+    ]
+   },
+   "id": "way/902062068"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062071",
+    "barrier": "city_wall",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.439433,
+     43.86046
+    ]
+   },
+   "id": "way/902062071"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062078",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4370355,
+     43.8624265
+    ]
+   },
+   "id": "way/902062078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062080",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.439634,
+     43.86532
+    ]
+   },
+   "id": "way/902062080"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902062082",
+    "barrier": "city_wall",
+    "height": "3",
+    "material": "stone",
+    "name": "Vratnički bedem",
+    "name:sr": "Вратнички бедем"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4411695,
+     43.866225
+    ]
+   },
+   "id": "way/902062082"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/902408903",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3461915,
+     42.710335
+    ]
+   },
+   "id": "way/902408903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/906623078",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Kapija"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.426031,
+     44.8763145
+    ]
+   },
+   "id": "way/906623078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/912604829",
+    "barrier": "city_wall",
+    "defensive_works": "curtain_wall",
+    "historic": "castle_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694116,
+     43.061075
+    ]
+   },
+   "id": "way/912604829"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913384903",
+    "building": "yes",
+    "castle_type": "watchtower",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.693932,
+     43.061483
+    ]
+   },
+   "id": "way/913384903"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913384906",
+    "building": "ruins",
+    "castle_type": "watchtower",
+    "historic": "tower",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694216,
+     43.0613925
+    ]
+   },
+   "id": "way/913384906"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/913384907",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.694312,
+     43.060874
+    ]
+   },
+   "id": "way/913384907"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914109826",
+    "alt_name": "Bastion I",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Veliki sjeverni bastion",
+    "name:en": "Great Northern Bastion - Tabija",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.269117,
+     44.341074
+    ]
+   },
+   "id": "way/914109826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914109827",
+    "building": "yes",
+    "defensive_works": "bastion",
+    "description": "Papaz Tower and Banja Luka Gatehouse are built side by side, next to each other.",
+    "historic": "city_gate",
+    "historic:civilization": "medieval;ottoman",
+    "historic:era": "medieval",
+    "man_made": "tower",
+    "name": "Papaz kapija",
+    "name:bs": "Papaz kapija",
+    "name:en": "Papaz Tower",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.272323,
+     44.3404755
+    ]
+   },
+   "id": "way/914109827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914109828",
+    "alt_name": "Bastion II",
+    "building": "yes",
+    "historic": "tower",
+    "man_made": "tower",
+    "name": "Veliki južni bastion",
+    "name:en": "Great Southern Bastion",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2692555,
+     44.340367
+    ]
+   },
+   "id": "way/914109828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914114824",
+    "barrier": "city_wall",
+    "material": "stone",
+    "wall": "castle_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3868765,
+     42.7054865
+    ]
+   },
+   "id": "way/914114824"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914114825",
+    "barrier": "city_wall",
+    "fortification_type": "tower",
+    "material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3867235,
+     42.705672
+    ]
+   },
+   "id": "way/914114825"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914114826",
+    "barrier": "gate",
+    "fortification_type": "tower",
+    "material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.386928,
+     42.705632
+    ]
+   },
+   "id": "way/914114826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914114827",
+    "barrier": "city_wall",
+    "fortification_type": "tower",
+    "material": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3870685,
+     42.705532
+    ]
+   },
+   "id": "way/914114827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914114828",
+    "barrier": "city_wall",
+    "fortification_type": "tower",
+    "material": "stone",
+    "tower": "round",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.3871615,
+     42.7054105
+    ]
+   },
+   "id": "way/914114828"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/914258245",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2716615,
+     44.3405385
+    ]
+   },
+   "id": "way/914258245"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/915970774",
+    "building": "gatehouse",
+    "description": "Papaz Tower and Banja Luka Gatehouse are built side by side, next to each other.",
+    "historic": "city_gate",
+    "historic:civilization": "medieval;ottoman",
+    "historic:era": "medieval",
+    "name": "Banjalučka (Papaz) kapija",
+    "name:bs": "Banjalučka (Papaz) kapija",
+    "name:en": "Banja Luka (Papaz) Gatehouse",
+    "wheelchair": "yes",
+    "wikidata": "Q88802276",
+    "wikimedia_commons": "Category:Banja Luka Gate of Walled city of Jajce"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.272421,
+     44.3404
+    ]
+   },
+   "id": "way/915970774"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/947045628",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula V",
+    "tower": "square",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.9540435,
+     43.081244
+    ]
+   },
+   "id": "way/947045628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/947045629",
+    "barrier": "city_wall",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "limestone",
+    "name": "Kula VI",
+    "roof:colour": "grey",
+    "roof:material": "stone",
+    "roof:material:type": "rigid",
+    "roof:shape": "pyramidal",
+    "tower": "square",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.954554,
+     43.0809695
+    ]
+   },
+   "id": "way/947045629"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069157",
+    "barrier": "city_wall",
+    "building": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.26992,
+     44.3409345
+    ]
+   },
+   "id": "way/964069157"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069161",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2703225,
+     44.3409085
+    ]
+   },
+   "id": "way/964069161"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069167",
+    "historic": "city_gate",
+    "name": "Vrata Kaštela",
+    "name:en": "Jajce citadel main portal",
+    "name:sh": "Vrata Kaštela",
+    "wikidata": "Q121295378",
+    "wikimedia_commons": "Category:Jajce Castle main portal"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.268822,
+     44.3405745
+    ]
+   },
+   "id": "way/964069167"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069175",
+    "building": "gatehouse",
+    "historic": "city_gate",
+    "historic:civilization": "medieval;ottoman",
+    "name": "Travnička kapija",
+    "name:bs": "Travnička kapija",
+    "name:en": "Travnik Gatehouse",
+    "wikidata": "Q65034852",
+    "wikimedia_commons": "Category:Travnik Gate of Walled city of Jajce"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2702375,
+     44.338559
+    ]
+   },
+   "id": "way/964069175"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069177",
+    "alt_name:en": "Jajce Fortress",
+    "barrier": "city_wall",
+    "castle_type": "citadel",
+    "heritage": "2",
+    "heritage:operator": "kons",
+    "heritage:website": "kons.gov.ba",
+    "historic": "castle",
+    "historic:civilization": "medieval;ottoman",
+    "kons:inscription_date": "21 January 2003",
+    "name": "Jajačka tvrđava",
+    "name:bs": "Jajačka tvrđava",
+    "name:en": "Citadel of the Walled city of Jajce",
+    "name:fr": "Forteresse de Jajce",
+    "name:mk": "Тврдина Јајце",
+    "name:sr": "Јајачка тврђава",
+    "official_name": "Fortress in Jajce, the architectural ensemble",
+    "ref:kons": "276",
+    "ref:source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=276",
+    "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=276;https://hrcak.srce.hr/file/394579;https://www.agencija-jajce.ba/wp-content/uploads/2017/04/tvrdjava-jajce-2017.jpg",
+    "wikidata": "Q3398816",
+    "wikimedia_commons": "Category:Jajce Castle",
+    "wikipedia": "bs:Jajačka tvrđava"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2692175,
+     44.340736
+    ]
+   },
+   "id": "way/964069177"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/964069179",
+    "defensive_works": "bastion",
+    "man_made": "tower",
+    "name": "Kula Džikovac",
+    "tower:construction": "stone",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2715885,
+     44.3406505
+    ]
+   },
+   "id": "way/964069179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/974994480",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.7718905,
+     44.653794
+    ]
+   },
+   "id": "way/974994480"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/997197059",
+    "area": "yes",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.1764695,
+     43.9769335
+    ]
+   },
+   "id": "way/997197059"
+  }
+ ]
+}

@@ -1,0 +1,2507 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:06:39Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/10091965317",
+    "access": "private",
+    "barrier": "sally_port",
+    "bicycle": "no",
+    "foot": "permissive",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.82364,
+     53.67702
+    ]
+   },
+   "id": "node/10091965317"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13063333402",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.162187,
+     54.096811
+    ]
+   },
+   "id": "node/13063333402"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/1437439461",
+    "access": "private",
+    "barrier": "gate",
+    "historic": "city_gate",
+    "material": "wood"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2828,
+     54.309603
+    ]
+   },
+   "id": "node/1437439461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/2788687758",
+    "historic": "city_gate",
+    "name": "Брама замка (руіны XVIIв.)",
+    "name:be": "Брама замка (руіны XVIIв.)",
+    "name:pl": "Brama zamkowa (ruiny XVIIw.)",
+    "name:ru": "Ворота замка (руины XVIIв.)",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.368101,
+     52.366766
+    ]
+   },
+   "id": "node/2788687758"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/3900296032",
+    "barrier": "sally_port",
+    "foot": "yes",
+    "historic": "city_gate",
+    "image": "https://photos.app.goo.gl/Dc9Ci9dGp3ybi9pBA",
+    "layer": "0"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.302257,
+     53.886994
+    ]
+   },
+   "id": "node/3900296032"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/4851518601",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.282984,
+     54.319745
+    ]
+   },
+   "id": "node/4851518601"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5483276515",
+    "historic": "ruins",
+    "int_name": "Kalodziežnaja vieža",
+    "name": "Калодзежная вежа",
+    "name:be": "Калодзежная вежа",
+    "name:ru": "Колодезная башня",
+    "ruins": "tower",
+    "tower:type": "defensive",
+    "wikipedia": "be:Калодзежная вежа (Навагрудак)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.827908,
+     53.600789
+    ]
+   },
+   "id": "node/5483276515"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5483276519",
+    "alt_name:be": "Шчытовая вежа;Цэнтральная вежа",
+    "historic": "tower",
+    "int_name": "Ščytoŭka",
+    "man_made": "tower",
+    "name": "Шчытоўка",
+    "name:be": "Шчытоўка",
+    "name:ru": "Щитовка",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "wikidata": "Q140306958",
+    "wikipedia": "be:Шчытоўка (вежа)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.828201,
+     53.601601
+    ]
+   },
+   "id": "node/5483276519"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5483276520",
+    "historic": "tower",
+    "int_name": "Kascieĺnaja vieža",
+    "man_made": "tower",
+    "name": "Касцельная вежа",
+    "name:be": "Касцельная вежа",
+    "name:ru": "Костёльная башня",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "wikidata": "Q140313345",
+    "wikipedia": "be:Касцельная вежа"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.828777,
+     53.601451
+    ]
+   },
+   "id": "node/5483276520"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5698804716",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     28.501054,
+     54.240477
+    ]
+   },
+   "id": "node/5698804716"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/5810354189",
+    "historic": "ruins",
+    "int_name": "Mieskaja vieža",
+    "name": "Меская вежа",
+    "name:be": "Меская вежа",
+    "name:ru": "Меская башня",
+    "ruins": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.82722,
+     53.600729
+    ]
+   },
+   "id": "node/5810354189"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/6267599282",
+    "int_name": "vieža",
+    "man_made": "tower",
+    "name": "вежа",
+    "name:be": "вежа",
+    "name:pl": "baszta",
+    "name:ru": "башня",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.884509,
+     53.046608
+    ]
+   },
+   "id": "node/6267599282"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7475576495",
+    "historic": "city_gate",
+    "name": "Брама",
+    "name:be": "Брама",
+    "name:ru": "Ворота"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.154563,
+     54.094594
+    ]
+   },
+   "id": "node/7475576495"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7555572123",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.631934,
+     55.248302
+    ]
+   },
+   "id": "node/7555572123"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7555572124",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.632085,
+     55.248566
+    ]
+   },
+   "id": "node/7555572124"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7555572125",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.632439,
+     55.248498
+    ]
+   },
+   "id": "node/7555572125"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/8199474059",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.283876,
+     54.320563
+    ]
+   },
+   "id": "node/8199474059"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193455",
+    "building": "yes",
+    "building:colour": "red",
+    "building:levels": "4",
+    "building:material": "brick;stone",
+    "height": "37",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "brick",
+    "name": "Княжацкая вежа",
+    "name:be": "Княжацкая вежа",
+    "name:en": "Prince's tower",
+    "name:ru": "Княжеская башня",
+    "roof:colour": "black",
+    "roof:levels": "0",
+    "roof:material": "tar_paper",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.282396,
+     54.3098375
+    ]
+   },
+   "id": "relation/13193455"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193456",
+    "building": "yes",
+    "building:colour": "red",
+    "building:material": "brick;stone",
+    "height": "12",
+    "historic": "citywalls",
+    "roof:colour": "red",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2819385,
+     54.3094305
+    ]
+   },
+   "id": "relation/13193456"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193457",
+    "building": "yes",
+    "historic": "citywalls",
+    "material": "brick",
+    "ruins": "yes",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2825005,
+     54.308721
+    ]
+   },
+   "id": "relation/13193457"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193458",
+    "building": "yes",
+    "building:levels": "1",
+    "building:material": "stone;brick",
+    "historic": "tower",
+    "man_made": "tower",
+    "material": "brick",
+    "name": "Малая вежа",
+    "name:be": "Малая вежа",
+    "name:en": "Small tower",
+    "name:ru": "Малая башня",
+    "ruins": "yes",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2823325,
+     54.3086815
+    ]
+   },
+   "id": "relation/13193458"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193459",
+    "building": "yes",
+    "historic": "citywalls",
+    "material": "brick",
+    "ruins": "yes",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.281908,
+     54.308882
+    ]
+   },
+   "id": "relation/13193459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193461",
+    "building": "yes",
+    "building:colour": "red",
+    "building:material": "brick;stone",
+    "height": "12",
+    "historic": "citywalls",
+    "roof:colour": "red",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "gabled",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2829415,
+     54.3095305
+    ]
+   },
+   "id": "relation/13193461"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/13193462",
+    "building": "yes",
+    "building:colour": "gray",
+    "building:material": "brick;stone",
+    "historic": "citywalls",
+    "material": "brick;stone",
+    "ruins": "yes",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2829065,
+     54.3089595
+    ]
+   },
+   "id": "relation/13193462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/14560689",
+    "building": "tower",
+    "building:architecture": "gothic;renaissance",
+    "building:levels": "1",
+    "building:material": "brick",
+    "description": "Даты строительства / обновления: 2-я половина XVI в. Рейтинг: увидеть обязательно",
+    "description:ru": "Даты строительства / обновления: 2-я половина XVI в. Рейтинг: увидеть обязательно",
+    "historic": "tower",
+    "int_name": "Zamkavaja vieža",
+    "name": "Замкавая вежа",
+    "name:be": "Замкавая вежа",
+    "name:de": "Schlossturm",
+    "name:lt": "Pilies bokštas",
+    "name:pl": "Baszta zamkowa",
+    "name:ru": "Замковая башня",
+    "roof:shape": "pyramidal",
+    "source_ref": "https://globustut.by/nesvizh/index.htm#tower",
+    "start_date": "late C16",
+    "tourism": "attraction",
+    "type": "multipolygon",
+    "wikidata": "Q17043571",
+    "wikipedia": "be:Замкавая вежа (Нясвіж)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.6835685,
+     53.2209635
+    ]
+   },
+   "id": "relation/14560689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5755163",
+    "building:colour": "#da6531",
+    "building:levels": "6",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "image": "https://photos.app.goo.gl/VDtG8PSz2FzbAncC7",
+    "man_made": "tower",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:construction": "brick",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.302356,
+     53.886872
+    ]
+   },
+   "id": "relation/5755163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/5755165",
+    "building:colour": "#da6531",
+    "building:levels": "6",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "image": "https://photos.app.goo.gl/kPm9dT2vRriFiYRK8",
+    "man_made": "tower",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3034415,
+     53.887544
+    ]
+   },
+   "id": "relation/5755165"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1002018229",
+    "building": "yes",
+    "building:levels": "1",
+    "layer": "1",
+    "man_made": "tower",
+    "tower:construction": "wood",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.728225,
+     54.0247045
+    ]
+   },
+   "id": "way/1002018229"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1002018230",
+    "building": "yes",
+    "building:levels": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.7271855,
+     54.024915
+    ]
+   },
+   "id": "way/1002018230"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1002018231",
+    "building": "yes",
+    "building:levels": "1",
+    "layer": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.7268155,
+     54.0253855
+    ]
+   },
+   "id": "way/1002018231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1002018234",
+    "building": "yes",
+    "building:levels": "2",
+    "man_made": "tower",
+    "name": "Вежа-данжон",
+    "name:be": "Вежа-данжон",
+    "name:en": "Donjon tower",
+    "name:ru": "Башня-донжон",
+    "start_date": "2000s",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.7278185,
+     54.0257345
+    ]
+   },
+   "id": "way/1002018234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1002268176",
+    "building": "yes",
+    "building:part": "yes",
+    "height": "0.01",
+    "image": "https://photos.app.goo.gl/Rch24fKodSGMrMXV8",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.822867,
+     53.677006
+    ]
+   },
+   "id": "way/1002268176"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1027411896",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.4598495,
+     52.4027345
+    ]
+   },
+   "id": "way/1027411896"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1040752775",
+    "building": "yes",
+    "building:levels": "2",
+    "colour": "white",
+    "height": "5",
+    "historic": "citywalls",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.068734,
+     53.7518285
+    ]
+   },
+   "id": "way/1040752775"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1070600803",
+    "barrier": "city_wall",
+    "material": "concrete"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.46326,
+     52.400512
+    ]
+   },
+   "id": "way/1070600803"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1092424484",
+    "building:colour": "red",
+    "building:levels": "1",
+    "building:material": "brick",
+    "building:part": "yes",
+    "man_made": "tower",
+    "material": "brick",
+    "roof:colour": "gray",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.000154,
+     53.697674
+    ]
+   },
+   "id": "way/1092424484"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1092424489",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "14",
+    "man_made": "tower",
+    "material": "brick",
+    "roof:colour": "gray",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.000098,
+     53.6977255
+    ]
+   },
+   "id": "way/1092424489"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1092424490",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "14",
+    "man_made": "tower",
+    "material": "brick",
+    "roof:colour": "gray",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.000182,
+     53.6976145
+    ]
+   },
+   "id": "way/1092424490"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1092424491",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "14",
+    "man_made": "tower",
+    "material": "brick",
+    "roof:colour": "gray",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.999924,
+     53.6975485
+    ]
+   },
+   "id": "way/1092424491"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1092424492",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "14",
+    "man_made": "tower",
+    "material": "brick",
+    "roof:colour": "gray",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:shape": "cone",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9998415,
+     53.6976575
+    ]
+   },
+   "id": "way/1092424492"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1102852541",
+    "building": "yes",
+    "image": "https://photos.app.goo.gl/5fFW15Z5EkYcJdbr6",
+    "layer": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.823589,
+     53.6770385
+    ]
+   },
+   "id": "way/1102852541"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115209740",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3661645,
+     52.4146885
+    ]
+   },
+   "id": "way/1115209740"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1115209741",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.3664875,
+     52.414913
+    ]
+   },
+   "id": "way/1115209741"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1255337843",
+    "historic": "city_gate",
+    "mapillary": "992018912922612"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.802926,
+     52.5693995
+    ]
+   },
+   "id": "way/1255337843"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/128273504",
+    "building": "gatehouse",
+    "building:architecture": "baroque",
+    "building:levels": "1",
+    "description": "Даты строительства / обновления: 1690 г. / 1700 г. (1760?) / 1970-е гг. Рейтинг: увидеть обязательно",
+    "description:ru": "Даты строительства / обновления: 1690 г. / 1700 г. (1760?) / 1970-е гг. Рейтинг: увидеть обязательно",
+    "historic": "city_gate",
+    "int_name": "Sluckaja brama",
+    "layer": "-1",
+    "name": "Слуцкая брама",
+    "name:be": "Слуцкая брама",
+    "name:de": "Sluzker Tor",
+    "name:en": "Slutsk Gate",
+    "name:lt": "Slucko vartai",
+    "name:pl": "Brama Słucka",
+    "name:ru": "Слуцкая брама",
+    "source_ref": "https://globustut.by/nesvizh/index2.htm#brama",
+    "start_date": "~1690;C18",
+    "tourism": "museum",
+    "wikidata": "Q5414778",
+    "wikipedia": "be:Слуцкая брама"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.685519,
+     53.2180035
+    ]
+   },
+   "id": "way/128273504"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/140101339",
+    "addr:city": "Дукора",
+    "addr:housenumber": "15А/17",
+    "addr:postcode": "222840",
+    "addr:street": "Школьная вуліца",
+    "building": "yes",
+    "building:levels": "5",
+    "historic": "city_gate",
+    "name": "Брама",
+    "name:be": "Брама",
+    "name:ru": "Брама"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.965283,
+     53.675335
+    ]
+   },
+   "id": "way/140101339"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1427269307",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.4603305,
+     52.4411255
+    ]
+   },
+   "id": "way/1427269307"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1427269308",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.4602005,
+     52.4412295
+    ]
+   },
+   "id": "way/1427269308"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/152255607",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.576114,
+     52.72432
+    ]
+   },
+   "id": "way/152255607"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1526851020",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7594185,
+     52.3921175
+    ]
+   },
+   "id": "way/1526851020"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/203352163",
+    "addr:housenumber": "3А",
+    "addr:street": "Аўтадораўская вуліца",
+    "building": "water_tower",
+    "building:architecture": "eclectic",
+    "building:colour": "red",
+    "building:levels": "3",
+    "building:material": "brick",
+    "heritage": "3",
+    "heritage:operator": "mcrb",
+    "historic": "tower",
+    "man_made": "water_tower",
+    "material": "brick",
+    "mcrb:criteria": "3",
+    "name": "Воданапорная вежа (1910 г.)",
+    "name:be": "Воданапорная вежа (1910 г.)",
+    "name:ru": "Водонапорная башня (1910 г.)",
+    "ref:mcrb": "713Г000007",
+    "roof:colour": "red",
+    "roof:levels": "0",
+    "roof:material": "metal",
+    "roof:orientation": "along",
+    "roof:shape": "hipped",
+    "start_date": "1910",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "wikidata": "Q29390647",
+    "wikipedia": "be:Воданапорная вежа (Мінск)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.5210685,
+     53.876081
+    ]
+   },
+   "id": "way/203352163"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/205519943",
+    "barrier": "city_wall",
+    "name": "Сядзіба «Ластаўчына гняздо»",
+    "name:be": "Сядзіба «Ластаўчына гняздо»",
+    "name:ru": "Усадьба «Ласточкино гнездо»",
+    "name:uk": "Садиба «Ластівчине гніздо»",
+    "phone": "+375 29 1449988, +375 29 8112251",
+    "tourism": "chalet",
+    "website": "http://usadba-minsk.by/"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.576115,
+     54.1932835
+    ]
+   },
+   "id": "way/205519943"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217703508",
+    "barrier": "city_wall",
+    "building": "yes",
+    "building:levels": "1",
+    "material": "brick",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.895394,
+     52.861301
+    ]
+   },
+   "id": "way/217703508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/217703510",
+    "barrier": "city_wall",
+    "building": "yes",
+    "building:levels": "1",
+    "material": "brick",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.896773,
+     52.8612485
+    ]
+   },
+   "id": "way/217703510"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229530949",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "31",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Уязная вежа",
+    "name:be": "Уязная вежа",
+    "name:ru": "Въездная башня",
+    "roof:colour": "#c04100",
+    "roof:height": "9",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.472435,
+     53.4512585
+    ]
+   },
+   "id": "way/229530949"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229530950",
+    "building:colour": "#fffafa",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Паўднёва-ўсходняя вежа",
+    "name:be": "Паўднёва-ўсходняя вежа",
+    "name:ru": "Юго-восточная башня",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.4733025,
+     53.4508705
+    ]
+   },
+   "id": "way/229530950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229530951",
+    "building:colour": "#f3d9bb",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Паўночна-заходняя вежа",
+    "name:be": "Паўночна-заходняя вежа",
+    "name:ru": "Северо-западная башня",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.472574,
+     53.451522
+    ]
+   },
+   "id": "way/229530951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229530952",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Паўднёва-заходняя вежа",
+    "name:be": "Паўднёва-заходняя вежа",
+    "name:ru": "Юго-западная башня",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.472313,
+     53.4509875
+    ]
+   },
+   "id": "way/229530952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229530955",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "30",
+    "man_made": "tower",
+    "min_height": "10",
+    "name": "Паўночна-ўсходняя вежа",
+    "name:be": "Паўночна-ўсходняя вежа",
+    "name:ru": "Северо-восточная башня",
+    "roof:colour": "#c04100",
+    "roof:height": "8",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.473523,
+     53.4514135
+    ]
+   },
+   "id": "way/229530955"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/263470493",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.398858,
+     52.3696615
+    ]
+   },
+   "id": "way/263470493"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308453685",
+    "barrier": "city_wall",
+    "name": "ВБК «Арджанікідзэ»",
+    "name:be": "ВБК «Арджанікідзэ»",
+    "name:ru": "ПСК «Орджоникидзе»",
+    "name:uk": "ПСК «Орджонікідзе»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.80116,
+     53.956152
+    ]
+   },
+   "id": "way/308453685"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308453689",
+    "barrier": "city_wall",
+    "name": "ВБК «Арджанікідзэ»",
+    "name:be": "ВБК «Арджанікідзэ»",
+    "name:ru": "ПСК «Орджоникидзе»",
+    "name:uk": "ПСК «Орджонікідзе»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7983035,
+     53.9600775
+    ]
+   },
+   "id": "way/308453689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/308776854",
+    "barrier": "city_wall",
+    "name": "ВБК «Арджанікідзэ»",
+    "name:be": "ВБК «Арджанікідзэ»",
+    "name:ru": "ПСК «Орджоникидзе»",
+    "name:uk": "ПСК «Орджонікідзе»"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.7984245,
+     53.9601035
+    ]
+   },
+   "id": "way/308776854"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/343129488",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.365512,
+     52.335834
+    ]
+   },
+   "id": "way/343129488"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/353679324",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.896722,
+     52.860176
+    ]
+   },
+   "id": "way/353679324"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/353679325",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.8952775,
+     52.8600155
+    ]
+   },
+   "id": "way/353679325"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361317960",
+    "barrier": "city_wall",
+    "height": "4",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.822125,
+     53.677555
+    ]
+   },
+   "id": "way/361317960"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361317961",
+    "barrier": "city_wall",
+    "height": "4",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.822076,
+     53.677496
+    ]
+   },
+   "id": "way/361317961"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361317962",
+    "barrier": "city_wall",
+    "height": "4",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8222485,
+     53.6775455
+    ]
+   },
+   "id": "way/361317962"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/361317963",
+    "barrier": "city_wall",
+    "height": "4",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8221765,
+     53.6773095
+    ]
+   },
+   "id": "way/361317963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/362197170",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.4872635,
+     53.9286695
+    ]
+   },
+   "id": "way/362197170"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/429743106",
+    "building": "yes",
+    "building:levels": "1",
+    "height": "3",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.7312545,
+     54.0213645
+    ]
+   },
+   "id": "way/429743106"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/474566910",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8033885,
+     53.673889
+    ]
+   },
+   "id": "way/474566910"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/487032309",
+    "building": "yes",
+    "building:levels": "1",
+    "height": "3",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     31.7293065,
+     54.0225205
+    ]
+   },
+   "id": "way/487032309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606419",
+    "building": "yes",
+    "building:colour": "#cd794a",
+    "building:levels": "1",
+    "historic": "ruins",
+    "int_name": "Dazornaja vieža",
+    "name": "Дазорная вежа",
+    "name:be": "Дазорная вежа",
+    "name:ru": "Дозорная башня",
+    "roof:colour": "#cd794a",
+    "roof:shape": "flat",
+    "ruins": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.827292,
+     53.6018615
+    ]
+   },
+   "id": "way/492606419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606420",
+    "barrier": "city_wall",
+    "colour": "#cd794a",
+    "height": "2",
+    "material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8278185,
+     53.6017745
+    ]
+   },
+   "id": "way/492606420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606421",
+    "building": "yes",
+    "building:colour": "#cd794a",
+    "building:levels": "1",
+    "historic": "ruins",
+    "int_name": "Pasadskaja vieža",
+    "name": "Пасадская вежа",
+    "name:be": "Пасадская вежа",
+    "name:ru": "Посадская башня",
+    "roof:colour": "#cd794a",
+    "roof:shape": "flat",
+    "ruins": "tower",
+    "tower:type": "defensive",
+    "wikidata": "Q140319644",
+    "wikipedia": "be:Пасадская вежа (Навагрудак)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.826718,
+     53.6015255
+    ]
+   },
+   "id": "way/492606421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606422",
+    "barrier": "city_wall",
+    "colour": "#BE8075",
+    "height": "2",
+    "material": "stone",
+    "width": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.8269505,
+     53.6017045
+    ]
+   },
+   "id": "way/492606422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606423",
+    "barrier": "city_wall",
+    "colour": "#BE8075",
+    "height": "2",
+    "material": "stone",
+    "width": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.827227,
+     53.601096
+    ]
+   },
+   "id": "way/492606423"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606425",
+    "barrier": "city_wall",
+    "colour": "#BE8075",
+    "height": "2",
+    "material": "stone",
+    "width": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.827661,
+     53.601039
+    ]
+   },
+   "id": "way/492606425"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/492606426",
+    "barrier": "city_wall",
+    "colour": "#BE8075",
+    "height": "2",
+    "material": "stone",
+    "width": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.826854,
+     53.6013705
+    ]
+   },
+   "id": "way/492606426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494778945",
+    "building": "yes",
+    "building:levels": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.268249,
+     52.0477565
+    ]
+   },
+   "id": "way/494778945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494786320",
+    "building": "yes",
+    "building:levels": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.268195,
+     52.0481245
+    ]
+   },
+   "id": "way/494786320"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494786321",
+    "building": "yes",
+    "building:levels": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2684525,
+     52.0483675
+    ]
+   },
+   "id": "way/494786321"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494786326",
+    "building": "yes",
+    "building:levels": "1",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.268999,
+     52.048202
+    ]
+   },
+   "id": "way/494786326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/494786343",
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "city_gate",
+    "name": "Замкавая брама",
+    "name:be": "Замкавая брама",
+    "name:ru": "Замковые ворота"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.267507,
+     52.047515
+    ]
+   },
+   "id": "way/494786343"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533772183",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.958921,
+     52.5335065
+    ]
+   },
+   "id": "way/533772183"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533772185",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.95825,
+     52.5331955
+    ]
+   },
+   "id": "way/533772185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533772187",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.960739,
+     52.533619
+    ]
+   },
+   "id": "way/533772187"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533772188",
+    "building": "collapsed",
+    "building:levels": "2",
+    "historic": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9587205,
+     52.5327035
+    ]
+   },
+   "id": "way/533772188"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533772191",
+    "access": "yes",
+    "building": "yes",
+    "building:levels": "1",
+    "historic": "city_gate",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9590205,
+     52.5327795
+    ]
+   },
+   "id": "way/533772191"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533780418",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.96056,
+     52.5316265
+    ]
+   },
+   "id": "way/533780418"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533780419",
+    "building": "collapsed",
+    "building:levels": "2",
+    "historic": "ruins",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.959919,
+     52.5316255
+    ]
+   },
+   "id": "way/533780419"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533780420",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.959829,
+     52.53171
+    ]
+   },
+   "id": "way/533780420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/533780421",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.959282,
+     52.5327885
+    ]
+   },
+   "id": "way/533780421"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/534581627",
+    "building": "yes",
+    "historic": "city_gate",
+    "name": "Рагачоўскія вароты",
+    "name:be": "Рагачоўскія вароты",
+    "name:ru": "Рогачевские ворота",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.252189,
+     53.1350245
+    ]
+   },
+   "id": "way/534581627"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539015199",
+    "building": "tower",
+    "building:colour": "#fbf4de",
+    "building:levels": "4",
+    "historic": "yes",
+    "man_made": "tower",
+    "name": "Паўднёва-Усходняя Вежа",
+    "name:be": "Паўднёва-Усходняя Вежа",
+    "name:en": "South East Tower",
+    "name:ru": "Юго-Восточная Башня",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0691915,
+     53.75163
+    ]
+   },
+   "id": "way/539015199"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/539015200",
+    "building": "yes",
+    "colour": "white",
+    "height": "0.01",
+    "man_made": "tower",
+    "name": "Паўднёва-Заходняя Надбрамная Вежа",
+    "name:be": "Паўднёва-Заходняя Надбрамная Вежа",
+    "name:en": "Southwestern Gate Tower",
+    "name:ru": "Юго-Западная Надвратная Башня",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0682965,
+     53.752062
+    ]
+   },
+   "id": "way/539015200"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/55689231",
+    "building": "yes",
+    "building:material": "brick",
+    "castle_type": "defensive",
+    "description": "31-метровая оборонно-сторожевая башня была построена между 1276 и 1288 годами «градорубом» Олексой по приказу владимиро-волынского князя Владимира Васильковича. Специалисты называют подобные сооружения донжонами – в Беларуси когда-то такие башни стояли в",
+    "height": "29.4",
+    "historic": "yes",
+    "image": "https://photos.app.goo.gl/DsTWXAVPmkJG2k2Q6",
+    "man_made": "tower",
+    "mapillary": "139726155364924",
+    "name": "Камянецкая вежа",
+    "name:be": "Камянецкая вежа",
+    "name:en": "Tower of Kamyanyets",
+    "name:pl": "Baszta Kamieniecka",
+    "name:ru": "Каменецкая башня",
+    "name:uk": "Кам'янецька вежа",
+    "roof:colour": "#ffdead",
+    "tourism": "attraction",
+    "tower:type": "defensive",
+    "website": "http://belayavezha.kamenets.by/",
+    "wikidata": "Q1710170",
+    "wikipedia": "be:Камянецкая вежа"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8194575,
+     52.4047605
+    ]
+   },
+   "id": "way/55689231"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/581286102",
+    "historic": "city_gate",
+    "name": "Гарадская брама (рэшткі)",
+    "name:be": "Гарадская брама (рэшткі)",
+    "name:ru": "Городские ворота (остатки)",
+    "ruins": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.2927045,
+     54.006569
+    ]
+   },
+   "id": "way/581286102"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/585911790",
+    "building": "yes",
+    "building:levels": "1",
+    "height": "25",
+    "heritage": "2",
+    "heritage:operator": "mcrb",
+    "man_made": "tower",
+    "name": "Вежа замка «Белы Ковель»",
+    "name:be": "Вежа замка «Белы Ковель»",
+    "name:en": "Tower of the castle \"White Kovel\"",
+    "name:ru": "Башня замка «Белый Ковель»",
+    "protected": "yes",
+    "ruins": "yes",
+    "start_date": "C17",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive",
+    "wikidata": "Q15035005",
+    "wikipedia": "be:Смальянскі замак"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.054304,
+     54.601265
+    ]
+   },
+   "id": "way/585911790"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/596936626",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.258177,
+     53.517711
+    ]
+   },
+   "id": "way/596936626"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/596936628",
+    "building": "yes",
+    "building:levels": "2",
+    "historic": "yes",
+    "image": "https://img.tourister.ru/files/2/3/8/0/1/3/6/6/original.jpg",
+    "man_made": "tower",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.258278,
+     53.518356
+    ]
+   },
+   "id": "way/596936628"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/625540742",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.316379,
+     54.1436275
+    ]
+   },
+   "id": "way/625540742"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/635619401",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.321259,
+     54.148535
+    ]
+   },
+   "id": "way/635619401"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/650033733",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.3113885,
+     54.15039
+    ]
+   },
+   "id": "way/650033733"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/666035743",
+    "barrier": "city_wall",
+    "colour": "#BE8075",
+    "height": "2",
+    "material": "stone",
+    "width": "2"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.82826,
+     53.60121
+    ]
+   },
+   "id": "way/666035743"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688990950",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.268314,
+     52.0482415
+    ]
+   },
+   "id": "way/688990950"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688990951",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2688505,
+     52.048269
+    ]
+   },
+   "id": "way/688990951"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688990952",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2681915,
+     52.0479515
+    ]
+   },
+   "id": "way/688990952"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688990953",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.268249,
+     52.0476465
+    ]
+   },
+   "id": "way/688990953"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688991654",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.267367,
+     52.0474815
+    ]
+   },
+   "id": "way/688991654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688991655",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2675785,
+     52.047584
+    ]
+   },
+   "id": "way/688991655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/688991657",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     29.2694175,
+     52.0477535
+    ]
+   },
+   "id": "way/688991657"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/69906564",
+    "3dshapes:note": "https://3dwarehouse.sketchup.com/model/61c66c43-bc7d-4305-9ca3-b8b3ae80d8ac/%D0%9F%D0%BE%D0%B6%D0%B0%D1%80%D0%BD%D0%B0%D1%8F-%D0%BA%D0%B0%D0%BB%D0%B0%D0%BD%D1%87%D0%B0",
+    "addr:housenumber": "19А",
+    "addr:street": "Замкавая вуліца",
+    "building": "yes",
+    "building:colour": "#f6eabe",
+    "building:material": "brick",
+    "height": "5",
+    "heritage": "yes",
+    "historic": "tower",
+    "image": "https://photos.app.goo.gl/nBoEczaJQoaTXdb99",
+    "man_made": "tower",
+    "roof:colour": "#f6eabe",
+    "roof:shape": "flat",
+    "source": "survey",
+    "tourism": "attraction",
+    "tower:construction": "freestanding",
+    "tower:type": "observation",
+    "url": "https://youtu.be/fV17_nSiRTc?si=sWvioZIMLiZqclAX",
+    "wikidata": "Q13029036"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8248495,
+     53.6778285
+    ]
+   },
+   "id": "way/69906564"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/753590814",
+    "building:colour": "white",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "14.5",
+    "man_made": "tower",
+    "name": "Паўночная вежа",
+    "name:be": "Паўночная вежа",
+    "name:en": "North tower",
+    "name:ru": "Северная башня",
+    "roof:colour": "#cb6649",
+    "roof:height": "2.5",
+    "roof:levels": "1",
+    "roof:material": "roof_tiles",
+    "roof:shape": "pyramidal",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.020342,
+     54.2516715
+    ]
+   },
+   "id": "way/753590814"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/809976734",
+    "barrier": "city_wall",
+    "height": "5",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.0685225,
+     53.7523505
+    ]
+   },
+   "id": "way/809976734"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/809976735",
+    "building": "yes",
+    "height": "20",
+    "historic": "yes",
+    "man_made": "tower",
+    "material": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.068805,
+     53.7526025
+    ]
+   },
+   "id": "way/809976735"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/809976736",
+    "barrier": "city_wall",
+    "colour": "#fbf4de",
+    "height": "5",
+    "historic": "citywalls",
+    "material": "brick"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.068728,
+     53.7518225
+    ]
+   },
+   "id": "way/809976736"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/827909416",
+    "building:part": "yes",
+    "historic": "city_gate",
+    "name:signed": "no",
+    "tourism": "attraction"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.89594,
+     52.8599715
+    ]
+   },
+   "id": "way/827909416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/854980818",
+    "building:colour": "#cd794a",
+    "building:material": "brick",
+    "building:part": "yes",
+    "height": "9",
+    "man_made": "tower",
+    "roof:colour": "#cd794a",
+    "ruins": "yes",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.019717,
+     54.251441
+    ]
+   },
+   "id": "way/854980818"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/863487617",
+    "building": "yes",
+    "height": "0.2",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6799685,
+     52.100257
+    ]
+   },
+   "id": "way/863487617"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/979807008",
+    "barrier": "city_wall",
+    "material": "wood"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     27.964206,
+     53.672259
+    ]
+   },
+   "id": "way/979807008"
+  }
+ ]
+}

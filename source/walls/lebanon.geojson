@@ -1,0 +1,183 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:17:10Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/9213700295",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.478658,
+     33.898894
+    ]
+   },
+   "id": "node/9213700295"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/23920015",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2028395,
+     34.007037
+    ]
+   },
+   "id": "way/23920015"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244881412",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2059685,
+     34.005898
+    ]
+   },
+   "id": "way/244881412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244881413",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2049205,
+     34.007572
+    ]
+   },
+   "id": "way/244881413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244881416",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2027875,
+     34.0074435
+    ]
+   },
+   "id": "way/244881416"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244881420",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.204875,
+     34.0060075
+    ]
+   },
+   "id": "way/244881420"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/244881422",
+    "barrier": "city_wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     36.2040025,
+     34.0056285
+    ]
+   },
+   "id": "way/244881422"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/485644747",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.6554985,
+     34.255186
+    ]
+   },
+   "id": "way/485644747"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/485644748",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.655636,
+     34.2542395
+    ]
+   },
+   "id": "way/485644748"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/485644749",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.655798,
+     34.25359
+    ]
+   },
+   "id": "way/485644749"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/740766484",
+    "building": "yes",
+    "height": "9",
+    "man_made": "tower",
+    "name": "برج الفيدار",
+    "name:ar": "برج الفيدار",
+    "name:en": "Fidar Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     35.649673,
+     34.0995225
+    ]
+   },
+   "id": "way/740766484"
+  }
+ ]
+}

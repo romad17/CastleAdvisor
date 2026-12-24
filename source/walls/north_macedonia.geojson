@@ -1,0 +1,1688 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:15:09Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/13974205775",
+    "entrance": "yes",
+    "historic": "city_gate",
+    "int_name": "Dolna Porta",
+    "locked": "no",
+    "name:de": "unteres Stadttor \"Dolna Porta\"",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.797655,
+     41.11205
+    ]
+   },
+   "id": "node/13974205775"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14226963909",
+    "access": "no",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "name": "Јужна Порта",
+    "name:en": "South Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433121,
+     41.99995
+    ]
+   },
+   "id": "node/14226963909"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/14231706034",
+    "access": "no",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "name": "Јужна Порта",
+    "name:en": "South Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432178,
+     42.000125
+    ]
+   },
+   "id": "node/14231706034"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/369750026",
+    "access": "no",
+    "barrier": "entrance",
+    "historic": "city_gate",
+    "name": "Порта на Скопското кале",
+    "name:en": "Skopje Fortress Gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433874,
+     42.00086
+    ]
+   },
+   "id": "node/369750026"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7817956981",
+    "entrance": "yes",
+    "historic": "city_gate",
+    "int_name": "Gorna Porta",
+    "locked": "no",
+    "name": "Долна Порта",
+    "name:en": "Lower Gate",
+    "tourism": "attraction",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.797784,
+     41.112458
+    ]
+   },
+   "id": "node/7817956981"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "node/7817956982",
+    "entrance": "yes",
+    "historic": "city_gate",
+    "int_name": "Gorna Porta",
+    "locked": "no",
+    "name": "Горна Порта",
+    "name:de": "oberes Stadttor \"Gorna Porta\"",
+    "name:en": "Upper Gate",
+    "name:fr": "Porte supérieure",
+    "tourism": "attraction",
+    "wheelchair": "yes"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.794922,
+     41.115025
+    ]
+   },
+   "id": "node/7817956982"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1119188019",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.5490835,
+     41.5146515
+    ]
+   },
+   "id": "way/1119188019"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1127758201",
+    "access": "unknown",
+    "barrier": "city_wall",
+    "castle_type": "fortress",
+    "historic": "castle",
+    "name": "Битолска Тврдина",
+    "name:en": "Fortress of Bitola",
+    "name:mk": "Битолска Тврдина",
+    "wikidata": "Q3078416",
+    "wikipedia": "mk:Битолска тврдина"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3312765,
+     41.0155655
+    ]
+   },
+   "id": "way/1127758201"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1279192719",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.609679,
+     41.620797
+    ]
+   },
+   "id": "way/1279192719"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1279194967",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.794433,
+     41.1155855
+    ]
+   },
+   "id": "way/1279194967"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1279194968",
+    "barrier": "city_wall",
+    "image": "https://photos.app.goo.gl/NzbYTmgVYqW5NECu6"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7952345,
+     41.1148265
+    ]
+   },
+   "id": "way/1279194968"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1279888729",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Пешна",
+    "name:en": "Peshna",
+    "name:mk": "Пешна",
+    "tower:construction": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.252646,
+     41.5477615
+    ]
+   },
+   "id": "way/1279888729"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303719328",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6991885,
+     41.8382775
+    ]
+   },
+   "id": "way/1303719328"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303719329",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.699239,
+     41.838072
+    ]
+   },
+   "id": "way/1303719329"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1303719330",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.6988065,
+     41.838136
+    ]
+   },
+   "id": "way/1303719330"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1485487440",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791346,
+     41.115202
+    ]
+   },
+   "id": "way/1485487440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1492427373",
+    "barrier": "city_wall",
+    "height": "16",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7912755,
+     41.1146325
+    ]
+   },
+   "id": "way/1492427373"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1492427374",
+    "building": "yes",
+    "height": "14",
+    "historic": "city_gate"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.79129,
+     41.1146055
+    ]
+   },
+   "id": "way/1492427374"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1493991392",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7906805,
+     41.115223
+    ]
+   },
+   "id": "way/1493991392"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495463412",
+    "barrier": "city_wall",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791484,
+     41.1155205
+    ]
+   },
+   "id": "way/1495463412"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495463413",
+    "barrier": "city_wall",
+    "height": "16",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.79129,
+     41.1146055
+    ]
+   },
+   "id": "way/1495463413"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495464945",
+    "barrier": "city_wall",
+    "height": "10",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7914675,
+     41.1147295
+    ]
+   },
+   "id": "way/1495464945"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495464946",
+    "barrier": "city_wall",
+    "height": "10",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791028,
+     41.114602
+    ]
+   },
+   "id": "way/1495464946"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495464947",
+    "barrier": "city_wall",
+    "height": "13",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.790839,
+     41.1146045
+    ]
+   },
+   "id": "way/1495464947"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495464948",
+    "barrier": "city_wall",
+    "height": "13",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791604,
+     41.114803
+    ]
+   },
+   "id": "way/1495464948"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495827804",
+    "barrier": "city_wall",
+    "height": "10",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.790711,
+     41.1147075
+    ]
+   },
+   "id": "way/1495827804"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495827805",
+    "barrier": "city_wall",
+    "height": "13",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7905685,
+     41.11479
+    ]
+   },
+   "id": "way/1495827805"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495827806",
+    "barrier": "city_wall",
+    "height": "10",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7916505,
+     41.114947
+    ]
+   },
+   "id": "way/1495827806"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1495827807",
+    "barrier": "city_wall",
+    "height": "13",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791723,
+     41.1150895
+    ]
+   },
+   "id": "way/1495827807"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1500252160",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7949015,
+     41.1149475
+    ]
+   },
+   "id": "way/1500252160"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1500848994",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7958635,
+     41.1146605
+    ]
+   },
+   "id": "way/1500848994"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1517562688",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7976965,
+     41.112163
+    ]
+   },
+   "id": "way/1517562688"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1517562689",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7976965,
+     41.112163
+    ]
+   },
+   "id": "way/1517562689"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1517562690",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7976245,
+     41.111959
+    ]
+   },
+   "id": "way/1517562690"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1522636309",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7974015,
+     41.113432
+    ]
+   },
+   "id": "way/1522636309"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1522636310",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.797706,
+     41.112557
+    ]
+   },
+   "id": "way/1522636310"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1529646204",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7889195,
+     41.1110905
+    ]
+   },
+   "id": "way/1529646204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562208085",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432269,
+     42.0004885
+    ]
+   },
+   "id": "way/1562208085"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562208086",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.43201,
+     42.000967
+    ]
+   },
+   "id": "way/1562208086"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562208087",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4319845,
+     42.000963
+    ]
+   },
+   "id": "way/1562208087"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562208088",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432168,
+     42.000078
+    ]
+   },
+   "id": "way/1562208088"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562495233",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.43201,
+     42.000967
+    ]
+   },
+   "id": "way/1562495233"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562495234",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432269,
+     42.0004885
+    ]
+   },
+   "id": "way/1562495234"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1562527600",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "wikidata": "Q1262367"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432094,
+     42.00108
+    ]
+   },
+   "id": "way/1562527600"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563101333",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4328295,
+     41.9999895
+    ]
+   },
+   "id": "way/1563101333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563106619",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433052,
+     41.999962
+    ]
+   },
+   "id": "way/1563106619"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563106620",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433193,
+     41.9999415
+    ]
+   },
+   "id": "way/1563106620"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563106621",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433529,
+     41.9998735
+    ]
+   },
+   "id": "way/1563106621"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563110276",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.435047,
+     42.000066
+    ]
+   },
+   "id": "way/1563110276"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563505315",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433411,
+     42.0008675
+    ]
+   },
+   "id": "way/1563505315"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563505316",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432796,
+     42.0015115
+    ]
+   },
+   "id": "way/1563505316"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563538826",
+    "area": "yes",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4330685,
+     42.0013175
+    ]
+   },
+   "id": "way/1563538826"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1563538827",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4331615,
+     42.0011655
+    ]
+   },
+   "id": "way/1563538827"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/172158102",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle",
+    "wikidata": "Q1262367"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433874,
+     42.000941
+    ]
+   },
+   "id": "way/172158102"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177144178",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.975632,
+     41.5507845
+    ]
+   },
+   "id": "way/177144178"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177144179",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.973824,
+     41.5511225
+    ]
+   },
+   "id": "way/177144179"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177695162",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.432182,
+     42.00011
+    ]
+   },
+   "id": "way/177695162"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177695165",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.435052,
+     42.000066
+    ]
+   },
+   "id": "way/177695165"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177695166",
+    "barrier": "city_wall",
+    "building:material": "stone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4336335,
+     41.999868
+    ]
+   },
+   "id": "way/177695166"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/177695168",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4348295,
+     42.000051
+    ]
+   },
+   "id": "way/177695168"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184307286",
+    "access": "yes",
+    "building": "yes",
+    "historic": "tower",
+    "int_name": "Srednovekovna Kula",
+    "man_made": "tower",
+    "name": "Средновековна Кула",
+    "name:en": "Medieval Tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.409066,
+     41.921549
+    ]
+   },
+   "id": "way/184307286"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/184313963",
+    "access": "no",
+    "building": "yes",
+    "historic": "tower",
+    "int_name": "Srednovekovna Kula",
+    "man_made": "tower",
+    "name": "Средновековна Кула",
+    "name:en": "Medieval Tower",
+    "tower:type": "defensive",
+    "wikidata": "Q122459539",
+    "wikimedia_commons": "Category:Eastern Tower, Kočani",
+    "wikipedia": "mk:Саат-кула (Кочани)"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.412081,
+     41.9234045
+    ]
+   },
+   "id": "way/184313963"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459366",
+    "building": "yes",
+    "height": "11",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7905685,
+     41.11479
+    ]
+   },
+   "id": "way/194459366"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459374",
+    "building": "yes",
+    "height": "11",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.790839,
+     41.1146045
+    ]
+   },
+   "id": "way/194459374"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459394",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.790328,
+     41.1150485
+    ]
+   },
+   "id": "way/194459394"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459398",
+    "building": "yes",
+    "height": "11",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791604,
+     41.114803
+    ]
+   },
+   "id": "way/194459398"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459408",
+    "barrier": "city_wall",
+    "historic": "citywalls",
+    "material": "limestone"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.790625,
+     41.115119
+    ]
+   },
+   "id": "way/194459408"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194459415",
+    "building": "yes",
+    "height": "11",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.791723,
+     41.1150895
+    ]
+   },
+   "id": "way/194459415"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194640359",
+    "barrier": "city_wall",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.79732,
+     40.9965935
+    ]
+   },
+   "id": "way/194640359"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/222153862",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3142515,
+     41.043332
+    ]
+   },
+   "id": "way/222153862"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229460682",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3143235,
+     41.043277
+    ]
+   },
+   "id": "way/229460682"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/229460683",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3143105,
+     41.0431975
+    ]
+   },
+   "id": "way/229460683"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/242582497",
+    "barrier": "city_wall",
+    "historic": "ruins"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.6324595,
+     41.099882
+    ]
+   },
+   "id": "way/242582497"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305673405",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7885425,
+     41.1110025
+    ]
+   },
+   "id": "way/305673405"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/34321902",
+    "barrier": "city_wall",
+    "building:material": "stone",
+    "castle_type": "defensive",
+    "historic": "castle"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433581,
+     42.0001395
+    ]
+   },
+   "id": "way/34321902"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/411111578",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4328255,
+     41.999981
+    ]
+   },
+   "id": "way/411111578"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/411111604",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433049,
+     41.999944
+    ]
+   },
+   "id": "way/411111604"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/411111605",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.433523,
+     41.9998545
+    ]
+   },
+   "id": "way/411111605"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/411111616",
+    "building": "yes",
+    "building:material": "stone",
+    "historic": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.4331885,
+     41.9999285
+    ]
+   },
+   "id": "way/411111616"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/414261893",
+    "access": "yes",
+    "archaeological_site": "fortification",
+    "barrier": "city_wall",
+    "historic": "archaeological_site",
+    "historic:civilization": "medieval",
+    "name": "Трескавец",
+    "name:en": "Treskavec"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5376685,
+     41.405314
+    ]
+   },
+   "id": "way/414261893"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417361054",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.1862915,
+     41.737471
+    ]
+   },
+   "id": "way/417361054"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417361061",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.1864255,
+     41.7379275
+    ]
+   },
+   "id": "way/417361061"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/417361063",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.186109,
+     41.738444
+    ]
+   },
+   "id": "way/417361063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/422287440",
+    "barrier": "wall",
+    "historic": "citywalls"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.9735965,
+     41.5530795
+    ]
+   },
+   "id": "way/422287440"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445055204",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.536422,
+     41.361748
+    ]
+   },
+   "id": "way/445055204"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445055206",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5374415,
+     41.361332
+    ]
+   },
+   "id": "way/445055206"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445055540",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5377235,
+     41.3610605
+    ]
+   },
+   "id": "way/445055540"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445056551",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5391105,
+     41.360882
+    ]
+   },
+   "id": "way/445056551"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445056552",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5395235,
+     41.3610955
+    ]
+   },
+   "id": "way/445056552"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445056554",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.540121,
+     41.3611335
+    ]
+   },
+   "id": "way/445056554"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445057848",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.539111,
+     41.36227
+    ]
+   },
+   "id": "way/445057848"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/445058737",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.5406455,
+     41.361553
+    ]
+   },
+   "id": "way/445058737"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/602908072",
+    "barrier": "city_wall",
+    "historic": "archaeological_site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2901045,
+     41.799398
+    ]
+   },
+   "id": "way/602908072"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/602908073",
+    "barrier": "city_wall",
+    "historic": "archaeological_site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2891655,
+     41.7996945
+    ]
+   },
+   "id": "way/602908073"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/602908074",
+    "barrier": "city_wall",
+    "historic": "archaeological_site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2893175,
+     41.7997695
+    ]
+   },
+   "id": "way/602908074"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/722996643",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.7918225,
+     41.1154595
+    ]
+   },
+   "id": "way/722996643"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/837643362",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.797759,
+     41.112498
+    ]
+   },
+   "id": "way/837643362"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/837643363",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.797657,
+     41.112119
+    ]
+   },
+   "id": "way/837643363"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/992188624",
+    "amenity": "prison",
+    "building": "yes",
+    "height": "10.95",
+    "man_made": "tower",
+    "name": "Зандан Куле",
+    "name:en": "Zandan Kule",
+    "tower:construction": "stone",
+    "tower:type": "defensive",
+    "wikidata": "Q20567894",
+    "wikipedia": "mk:Зандан куле - Битола"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.3264815,
+     41.027803
+    ]
+   },
+   "id": "way/992188624"
+  }
+ ]
+}

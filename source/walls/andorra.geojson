@@ -1,0 +1,23 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:06:37Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/968862078",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     1.587218,
+     42.539245
+    ]
+   },
+   "id": "way/968862078"
+  }
+ ]
+}

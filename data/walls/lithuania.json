@@ -1,0 +1,23 @@
+[
+{"id":"relation/20288139","lat":54.67747,"lon":25.28577,"name":"Vilniaus siena","type":"wall","cat":"unknown"},
+{"id":"way/134995939","lat":54.89752,"lon":23.88538,"type":"wall","cat":"unknown"},
+{"id":"relation/4515113","lat":54.23638,"lon":25.78138,"type":"tower","cat":"unknown"},
+{"id":"relation/4515114","lat":54.23618,"lon":25.78145,"type":"tower","cat":"unknown"},
+{"id":"relation/4524897","lat":54.94338,"lon":23.78462,"type":"tower","cat":"unknown"},
+{"id":"way/1444341386","lat":55.7058,"lon":21.12812,"type":"tower","cat":"unknown","ruin":true},
+{"id":"way/1444341388","lat":55.70594,"lon":21.12955,"type":"tower","cat":"unknown"},
+{"id":"way/170333259","lat":55.2522,"lon":22.28416,"name":"Fotografijos galerija","type":"tower","cat":"unknown"},
+{"id":"way/221215159","lat":55.82804,"lon":26.21668,"name":"Vergų bokštas","type":"tower","cat":"unknown","file":"Stelmuzes vergu.jpg","address":"Dvaro g. 8, 32295 Stelmužė","tourism":"attraction"},
+{"id":"way/305294731","lat":55.25313,"lon":22.28429,"type":"tower","cat":"unknown"},
+{"id":"way/305294733","lat":55.2527,"lon":22.28504,"type":"tower","cat":"unknown"},
+{"id":"way/348029222","lat":55.09947,"lon":22.98623,"type":"tower","cat":"unknown"},
+{"id":"way/348029603","lat":55.099,"lon":22.98591,"type":"tower","cat":"unknown"},
+{"id":"way/439540832","lat":55.54679,"lon":25.61476,"type":"tower","cat":"unknown"},
+{"id":"way/513024482","lat":55.33275,"lon":24.0225,"name":"Apytalaukio dvaro sodybos bokštas","type":"tower","cat":"unknown","address":"58420"},
+{"id":"way/591907681","lat":55.25263,"lon":22.28341,"type":"tower","cat":"unknown","tourism":"gallery"},
+{"id":"way/638301508","lat":54.43187,"lon":24.01795,"type":"tower","cat":"unknown"},
+{"id":"way/89823077","lat":54.64522,"lon":24.93701,"name":"Meno, kultūros ir laisvalaikio bokštas","others":["Tower of Art, Culture and Leisure","Kunst-, Kultur- und Freizeitturm"],"type":"tower","cat":"unknown"},
+{"id":"way/998338654","lat":54.64591,"lon":24.93599,"name":"Raštijos bokštas","others":["Tower of Scripture","Turm der Schriftkultur"],"type":"tower","cat":"unknown"},
+{"id":"way/998338655","lat":54.6459,"lon":24.93794,"name":"Keramikos bokštas","others":["Tower of Pottery","Keramikturm"],"type":"tower","cat":"unknown"},
+{"id":"way/998338656","lat":54.6467,"lon":24.93677,"name":"Archeologijos bokštas","others":["Tower of Archeology","Archäologieturm"],"type":"tower","cat":"unknown"}
+]

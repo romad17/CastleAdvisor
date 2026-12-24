@@ -1,0 +1,712 @@
+{
+ "type": "FeatureCollection",
+ "generator": "tools/fetch_osm.py, from qlever.dev",
+ "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+ "timestamp": "2026-12-24T16:13:56Z",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/20288139",
+    "historic": "citywalls",
+    "name": "Vilniaus siena",
+    "name:es": "Muro de Vilna",
+    "type": "site"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2857685,
+     54.6774685
+    ]
+   },
+   "id": "relation/20288139"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4515113",
+    "man_made": "tower",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7813835,
+     54.2363845
+    ]
+   },
+   "id": "relation/4515113"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4515114",
+    "man_made": "tower",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.7814535,
+     54.236178
+    ]
+   },
+   "id": "relation/4515114"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "relation/4524897",
+    "man_made": "tower",
+    "tower:type": "defensive",
+    "type": "multipolygon"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.7846225,
+     54.943375
+    ]
+   },
+   "id": "relation/4524897"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/112743078",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.291326,
+     54.675448
+    ]
+   },
+   "id": "way/112743078"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1333223462",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.885221,
+     54.897544
+    ]
+   },
+   "id": "way/1333223462"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1333223463",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.8853835,
+     54.8975185
+    ]
+   },
+   "id": "way/1333223463"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1333223464",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.885512,
+     54.8975005
+    ]
+   },
+   "id": "way/1333223464"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/134995939",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.885459,
+     54.897516
+    ]
+   },
+   "id": "way/134995939"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1386286057",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2924055,
+     54.677092
+    ]
+   },
+   "id": "way/1386286057"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1386286058",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.292933,
+     54.6770765
+    ]
+   },
+   "id": "way/1386286058"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1444341386",
+    "man_made": "tower",
+    "ruins": "yes",
+    "tower:construction": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.1281235,
+     55.705798
+    ]
+   },
+   "id": "way/1444341386"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/1444341388",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:construction": "brick",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     21.129546,
+     55.705943
+    ]
+   },
+   "id": "way/1444341388"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/170333259",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Fotografijos galerija",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2841575,
+     55.252196
+    ]
+   },
+   "id": "way/170333259"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/194601579",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2918075,
+     54.676128
+    ]
+   },
+   "id": "way/194601579"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/204364081",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.986764,
+     55.099264
+    ]
+   },
+   "id": "way/204364081"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/221215159",
+    "addr:city": "Stelmužė",
+    "addr:housenumber": "8",
+    "addr:postcode": "32295",
+    "addr:street": "Dvaro g.",
+    "building": "yes",
+    "description": "Nedidelis akmeninis pastatas, kuriame dvarą valdę vokiečiai Folkerzamai (o vėliau valdė caro dvariškiai Valujevai) kalino baudžiauninkus.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Stelmuzes_vergu.jpg",
+    "man_made": "tower",
+    "name": "Vergų bokštas",
+    "ref:lt:kpd": "15876",
+    "tourism": "attraction",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     26.2166765,
+     55.828041
+    ]
+   },
+   "id": "way/221215159"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/24569542",
+    "addr:city": "Vilnius",
+    "addr:housenumber": "5",
+    "addr:street": "Arsenalo g.",
+    "building": "yes",
+    "email": "pilis@lnm.lt",
+    "fee": "yes",
+    "height": "20",
+    "historic": "castle",
+    "image": "http://www.lnm.lt/wp-content/uploads/2015/12/gedimino-pilis-fot-baltenas.jpg",
+    "man_made": "tower",
+    "museum_type": "national",
+    "name": "Gedimino pilis",
+    "name:be": "Вежа Гедыміна",
+    "name:de": "Gediminas-Turm",
+    "name:en": "Gediminas Tower",
+    "name:es": "Torre de Gediminas",
+    "name:fr": "Tour Gediminas",
+    "name:lt": "Gedimino pilis",
+    "name:pl": "Wieża Giedymina",
+    "name:ru": "Башня Гедимина",
+    "name:uk": "Вежа Гедиміна",
+    "opening_hours": "May 1-Sep 30 10:00-19:00; Oct 1-Apr 30 10:00-17:00",
+    "phone": "+370 5 261 7453",
+    "tourism": "museum",
+    "tower:type": "defensive",
+    "website": "https://www.lnm.lt/",
+    "wheelchair": "yes",
+    "wikidata": "Q1497616",
+    "wikipedia": "lt:Gedimino pilis"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2906845,
+     54.686759
+    ]
+   },
+   "id": "way/24569542"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/29495326",
+    "barrier": "city_wall",
+    "colour": "#A9A9A9",
+    "height": "3 m",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.290925,
+     54.686956
+    ]
+   },
+   "id": "way/29495326"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/29495333",
+    "barrier": "city_wall",
+    "colour": "#A9A9A9",
+    "height": "3 m",
+    "source": "Bing"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.291581,
+     54.6869125
+    ]
+   },
+   "id": "way/29495333"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305294731",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2842855,
+     55.2531295
+    ]
+   },
+   "id": "way/305294731"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/305294733",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.2850375,
+     55.252695
+    ]
+   },
+   "id": "way/305294733"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348029222",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.9862335,
+     55.0994725
+    ]
+   },
+   "id": "way/348029222"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/348029603",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.9859125,
+     55.099003
+    ]
+   },
+   "id": "way/348029603"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/439540832",
+    "building": "yes",
+    "man_made": "tower",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.6147635,
+     55.5467885
+    ]
+   },
+   "id": "way/439540832"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462646185",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2923165,
+     54.677631
+    ]
+   },
+   "id": "way/462646185"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/462646186",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.292135,
+     54.677934
+    ]
+   },
+   "id": "way/462646186"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/513024482",
+    "addr:postcode": "58420",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Apytalaukio dvaro sodybos bokštas",
+    "name:lt": "Apytalaukio dvaro sodybos bokštas",
+    "name:pl": "Baszta pałacu w Opitołokach",
+    "ref:lt:kpd": "25949",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.022503,
+     55.3327485
+    ]
+   },
+   "id": "way/513024482"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/531384459",
+    "barrier": "city_wall",
+    "colour": "#D9C3B7",
+    "height": "5 m"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9339125,
+     54.6523615
+    ]
+   },
+   "id": "way/531384459"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/531384460",
+    "barrier": "city_wall",
+    "colour": "#D9C3B7",
+    "height": "5 m"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9335295,
+     54.6528455
+    ]
+   },
+   "id": "way/531384460"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/58732426",
+    "barrier": "city_wall",
+    "colour": "#D9C3B7",
+    "height": "5 m"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.934123,
+     54.652709
+    ]
+   },
+   "id": "way/58732426"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/591907681",
+    "building": "yes",
+    "man_made": "tower",
+    "tourism": "gallery",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.283412,
+     55.2526295
+    ]
+   },
+   "id": "way/591907681"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/61978406",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.290066,
+     54.674324
+    ]
+   },
+   "id": "way/61978406"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/638301508",
+    "man_made": "tower",
+    "note": "Dekoratyvinis „gynybinis“ bokštas",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.017945,
+     54.431871
+    ]
+   },
+   "id": "way/638301508"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/839374063",
+    "barrier": "city_wall"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     25.2782465,
+     54.680666
+    ]
+   },
+   "id": "way/839374063"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/89823077",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Meno, kultūros ir laisvalaikio bokštas",
+    "name:de": "Kunst-, Kultur- und Freizeitturm",
+    "name:en": "Tower of Art, Culture and Leisure",
+    "name:pl": "Wieża Sztuki, Kultury i Wypoczynku",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9370115,
+     54.645222
+    ]
+   },
+   "id": "way/89823077"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/998338654",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Raštijos bokštas",
+    "name:de": "Turm der Schriftkultur",
+    "name:en": "Tower of Scripture",
+    "name:pl": "Wieża Piśmiennictwa",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9359935,
+     54.6459055
+    ]
+   },
+   "id": "way/998338654"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/998338655",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Keramikos bokštas",
+    "name:de": "Keramikturm",
+    "name:en": "Tower of Pottery",
+    "name:pl": "Wieża Ceramiki",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9379425,
+     54.645899
+    ]
+   },
+   "id": "way/998338655"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "@id": "way/998338656",
+    "building": "yes",
+    "man_made": "tower",
+    "name": "Archeologijos bokštas",
+    "name:de": "Archäologieturm",
+    "name:en": "Tower of Archeology",
+    "name:pl": "Wieża Archeologii",
+    "tower:construction": "freestanding",
+    "tower:type": "defensive"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9367735,
+     54.646705
+    ]
+   },
+   "id": "way/998338656"
+  }
+ ]
+}
