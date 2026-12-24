@@ -1,6 +1,7 @@
 [
 {"name":"Austria","file":"data/austria.json","bounds":[[46.48016,9.57504],[48.97054,17.0672]]},
 {"name":"Israel","file":"data/israel.json","bounds":[[31.20118,34.62166],[33.25267,35.7453]]},
+{"name":"Lebanon","file":"data/lebanon.json","bounds":[[33.08598,35.20928],[34.44989,35.87858]]},
 {"name":"Romania","file":"data/romania.json","bounds":[[43.71896,20.62624],[47.87802,28.83512]]},
 {"name":"Switzerland","file":"data/switzerland.json","bounds":[[45.9258,5.96793],[47.75142,10.45308]]},
 {"name":"United Kingdom","file":"data/uk.json","bounds":[[49.91271,-7.85352],[60.68874,1.70159]]}

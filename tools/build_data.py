@@ -94,7 +94,7 @@ def castle_type(p):
     for part in p.get("castle_type", "").lower().split(";"):
         if part.strip() in TYPES:
             return TYPES[part.strip()]
-    return "fortress" if p.get("historic") == "fortress" else "other"
+    return "fortress" if p.get("historic") in ("fortress", "fort", "citadel") else "other"
 
 
 def access_category(p):
@@ -192,6 +192,7 @@ def convert(feature, country):
     name, others = names(p)
     commons_file, image_url = image(p)
     wiki = re.split(r";(?=[a-z]{2,3}:)", p.get("wikipedia", ""))[0]
+    wiki = re.sub(r"^([a-z-]+:)\1+", r"\1", wiki)  # "ar:ar:Title" -> "ar:Title"
     category = p.get("wikimedia_commons", "")
 
     castle = {

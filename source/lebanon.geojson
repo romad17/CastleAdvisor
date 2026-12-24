@@ -1,0 +1,752 @@
+{
+  "type": "FeatureCollection",
+  "generator": "osmium, from the Geofabrik extract for Lebanon",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-24T00:14:37Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4512691716",
+        "alt_name": "Rashaya Palace",
+        "alt_name:en": "Citadel of Independence",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "Rashaya Citadel",
+        "name:ar": "قصر راشيا",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8414963,
+          33.4997383
+        ]
+      },
+      "id": "node/4512691716"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5646209374",
+        "alt_name": "Niha Fort;Cave of Tyron",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "historic:civilization": "medieval",
+        "name": "Fortress of Niha",
+        "name:en": "Fortress of Niha",
+        "name:fr": "Forteresse de Niha",
+        "wikidata": "Q8564829",
+        "wikipedia": "en:Fortress of Niha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6082635,
+          33.5775268
+        ]
+      },
+      "id": "node/5646209374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6641684485",
+        "historic": "castle",
+        "name": "Testa di leone",
+        "name:en": "Persian fortress",
+        "name:it": "Fortezza persiana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.64808,
+          34.1193333
+        ]
+      },
+      "id": "node/6641684485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7158557485",
+        "historic": "castle",
+        "name:en": "mercure castle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8785836,
+          34.2349373
+        ]
+      },
+      "id": "node/7158557485"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7931624020",
+        "castle_type": "stately",
+        "historic": "castle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.375294,
+          33.0859763
+        ]
+      },
+      "id": "node/7931624020"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/8245813271",
+        "castle_type": "stately",
+        "historic": "castle",
+        "name": "chateau chahine"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8503269,
+          33.8158819
+        ]
+      },
+      "id": "node/8245813271"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12699386704",
+        "addr:region": "Mt Lebanon",
+        "historic": "castle",
+        "name": "Saufar Castle",
+        "name:ar": "قصر صرفر",
+        "name:en": "Saufar Castle",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6837202,
+          33.7979476
+        ]
+      },
+      "id": "node/12699386704"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12699413897",
+        "addr:city": "Tripoli",
+        "addr:region": "Tripoli",
+        "addr:town": "Al Tal",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "Nawfal Palace",
+        "name:ar": "قصر نوفل",
+        "name:en": "Nawfal Palace",
+        "tourism": "attraction"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8374602,
+          34.4370872
+        ]
+      },
+      "id": "node/12699413897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12699482503",
+        "addr:region": "Beqaa",
+        "addr:town": "Kabelias",
+        "historic": "castle",
+        "name": "قلعة فخر الدين الثاني المعني الكبير",
+        "name:ar": "قلعة فخر الدين الثاني المعني الكبير",
+        "name:en": "Fakhr-al-Din al-Maani Castle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8195409,
+          33.7970277
+        ]
+      },
+      "id": "node/12699482503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12703124269",
+        "addr:city": "بيروت",
+        "historic": "castle",
+        "name": "قلعة بيروت البحرية",
+        "name:ar": "قلعة بيروت البحرية",
+        "name:en": "Ancient Tell: Beirut Castle",
+        "tourism": "attraction",
+        "wikidata": "Q64729570",
+        "wikipedia": "ar:قلعة بيروت البحرية"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5070438,
+          33.899528
+        ]
+      },
+      "id": "node/12703124269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/108248588",
+        "building": "yes",
+        "charge": "5000 LBP",
+        "fee": "yes",
+        "historic": "castle",
+        "name": "قلعة طرابلس",
+        "name:ar": "قلعة طرابلس",
+        "name:en": "Qala'at Tarablus",
+        "name:fr": "Citadelle de Raymond de Saint-Gilles",
+        "name:it": "Cittadella di Tripoli",
+        "tourism": "attraction",
+        "wikidata": "Q49977",
+        "wikipedia": "ar:قلعة طرابلس",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8444768,
+          34.4333721
+        ]
+      },
+      "id": "way/108248588"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/165393593",
+        "alt_name": "قلعة شقيف أرنون",
+        "alt_name:ar": "قلعة شقيف أرنون",
+        "alt_name:en": "Qal'at al-Shaqif",
+        "alt_name:fr": "Chaqif Arnoûn",
+        "alt_name:he": "קלעת א-שקיף",
+        "building": "yes",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "قلعة الشقيف",
+        "name:ar": "قلعة الشقيف",
+        "name:de": "Burg Beaufort",
+        "name:en": "Beaufort Castle",
+        "name:fr": "Forteresse de Beaufort",
+        "name:he": "בופור",
+        "name:it": "Castello di Beaufort",
+        "name:pt": "Castelo de Beaufort;Castelo de Belfort",
+        "ruins": "yes",
+        "start_date": "1260",
+        "wikidata": "Q476801",
+        "wikimedia_commons": "File:The ruins of Beaufort Castle in 2022..jpg",
+        "wikipedia": "ar:ar:قلعة الشقيف",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5320327,
+          33.3243597
+        ]
+      },
+      "id": "way/165393593"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/301669700",
+        "building": "yes",
+        "building:architecture": "mamluk",
+        "historic": "castle",
+        "historic:era": "mamluks",
+        "name": "برج السبع",
+        "name:ar": "برج السبع",
+        "name:de": "Löwenturm",
+        "name:en": "Lion Tower",
+        "name:es": "Torre de los leones",
+        "name:fr": "Tour des Lions",
+        "name:it": "Torre dei Leoni",
+        "start_date": "C14..C15",
+        "wikidata": "Q6555454",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8306238,
+          34.4498863
+        ]
+      },
+      "id": "way/301669700"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/348403832",
+        "alt_name": "قلعة تبنين",
+        "area": "yes",
+        "barrier": "wall",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "قلعة تورون",
+        "name:ar": "قلعة تورون",
+        "name:en": "Toron Castle",
+        "name:fr": "Toron des Chevaliers",
+        "name:he": "מצודת טורון",
+        "name:it": "Toron",
+        "wall": "castle_wall",
+        "wikidata": "Q681554",
+        "wikipedia": "ar:قلعة تبنين",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4124098,
+          33.1953842
+        ]
+      },
+      "id": "way/348403832"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/469993793",
+        "building": "yes",
+        "historic": "castle",
+        "name": "Elie Gharzouzi Castle",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5451613,
+          33.8472905
+        ]
+      },
+      "id": "way/469993793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/476186446",
+        "building": "yes",
+        "historic": "castle",
+        "name": "منزل السيدة كوكرين سرسق",
+        "name:ar": "منزل السيدة كوكرين سرسق",
+        "name:de": "Palast von Lady Cochrane-Sursock",
+        "name:en": "Lady Cochrane-Sursock Palace",
+        "name:fr": "Palais Lady Cochrane-Sursock",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5175397,
+          33.893709
+        ]
+      },
+      "id": "way/476186446"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/478645971",
+        "building": "yes",
+        "historic": "castle",
+        "name": "فيلا ليندا سرسق",
+        "name:ar": "فيلا ليندا سرسق",
+        "name:de": "Villa Linda Sursock",
+        "name:en": "Villa Linda Sursock",
+        "name:fr": "Villa Linda Sursock",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5152374,
+          33.8930482
+        ]
+      },
+      "id": "way/478645971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/530548835",
+        "building": "yes",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "Le Palais Mezher",
+        "name:en": "Le Palais Mezher",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.7339824,
+          33.8228633
+        ]
+      },
+      "id": "way/530548835"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/570195220",
+        "area": "yes",
+        "historic": "castle",
+        "historic:civilization": "crusade",
+        "name": "قلعة صيدا البرية",
+        "name:ar": "قلعة صيدا البرية",
+        "name:en": "Sidon Land Castle",
+        "name:fr": "Château Saint-Louis de Sidon",
+        "ruins": "yes",
+        "start_date": "1254",
+        "wikidata": "Q2967982",
+        "wikipedia": "ar:قلعة صيدا البرية",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3705543,
+          33.5604355
+        ]
+      },
+      "id": "way/570195220"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/570498346",
+        "alt_name": "Qalaat al-Msaylḥa;Mseilah Fort",
+        "building": "ruins",
+        "historic": "fort",
+        "name": "Mussaylha Fort",
+        "name:ar": "قلعة المسيلحة",
+        "name:en": "Mussaylha Fort",
+        "name:fr": "Fort de Mseilha",
+        "name:it": "Forte di Mseilha",
+        "tourism": "attraction",
+        "wikipedia": "en:Mseilha Fort",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6897728,
+          34.2737623
+        ]
+      },
+      "id": "way/570498346"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/585168672",
+        "building": "yes",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "قصر الحريري",
+        "name:ar": "قصر الحريري",
+        "name:fr": "Palais Hariri",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4790718,
+          33.8923228
+        ]
+      },
+      "id": "way/585168672"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/804926798",
+        "building": "yes",
+        "castle_type": "stately",
+        "contact:mobile": "+9613625789",
+        "historic": "castle",
+        "name": "Château Rweiss",
+        "name:fr": "Château Rweiss",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.668542,
+          34.0039417
+        ]
+      },
+      "id": "way/804926798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/858417918",
+        "building": "yes",
+        "historic": "castle",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8031696,
+          34.1639181
+        ]
+      },
+      "id": "way/858417918"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/858417928",
+        "building": "yes",
+        "historic": "castle",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8233391,
+          34.1863146
+        ]
+      },
+      "id": "way/858417928"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/913198116",
+        "access": "yes",
+        "building": "ruins",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "قلعة دوبيه",
+        "name:ar": "قلعة دوبيه",
+        "name:en": "Doubay Castle",
+        "name:he": "מבצר דובייה",
+        "wikidata": "Q12233431",
+        "wikipedia": "ar:قلعة دوبية",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.4850001,
+          33.1940593
+        ]
+      },
+      "id": "way/913198116"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/923429645",
+        "building": "yes",
+        "historic": "castle",
+        "name": "قصر",
+        "name:ar": "قصر",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.8205661,
+          34.4262247
+        ]
+      },
+      "id": "way/923429645"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1058339179",
+        "building": "yes",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6880529,
+          34.2175364
+        ]
+      },
+      "id": "way/1058339179"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1563296455",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "قلعة مارون",
+        "name:ar": "قلعة دير كيفا",
+        "name:en": "Maron Castle",
+        "name:fr": "Château de Maron",
+        "name:he": "מבצר מארון",
+        "wall": "castle_wall",
+        "wikidata": "Q12233456",
+        "wikipedia": "ar:قلعة مارون دير كيفا",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3986402,
+          33.2626813
+        ]
+      },
+      "id": "way/1563296455"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1563296457",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "قلعة شمع",
+        "name:ar": "قلعة شمع",
+        "name:en": "Chama Castle",
+        "name:fr": "Château de Chama",
+        "name:he": "מבצר שמע",
+        "wall": "castle_wall",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.2092763,
+          33.1457525
+        ]
+      },
+      "id": "way/1563296457"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/8118592",
+        "alt_name": "قلعة صيدا البحرية",
+        "alt_name:ar": "قلعة صيدا البحرية",
+        "castle_type": "defensive",
+        "historic": "castle",
+        "name": "قلعة صيدا",
+        "name:ar": "قلعة صيدا",
+        "name:el": "Κάστρο της Σιδώνας",
+        "name:en": "Sidon Sea Castle",
+        "name:es": "Castillo de Sidón",
+        "name:fr": "Château de Sidon",
+        "name:it": "Castello del Mare",
+        "ruins": "yes",
+        "type": "site",
+        "wikidata": "Q2918974",
+        "wikipedia": "ar:قلعة صيدا البحرية",
+        "@geometry": "center",
+        "access": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3710097,
+          33.5666714
+        ]
+      },
+      "id": "relation/8118592"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/8211779",
+        "building": "ruins;castle",
+        "castle_type": "defensive",
+        "historic": "castle",
+        "name": "قلعة جبيل",
+        "name:ar": "قلعة جبيل",
+        "name:en": "Byblos Castle",
+        "name:fr": "Château de Gibelet",
+        "name:it": "Castello di Biblio",
+        "ruins": "yes",
+        "source": "GPS",
+        "tourism": "yes",
+        "type": "multipolygon",
+        "wikidata": "Q1619788",
+        "wikipedia": "ar:قلعة جبيل",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6464469,
+          34.1198501
+        ]
+      },
+      "id": "relation/8211779"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/9505606",
+        "building": "yes",
+        "castle_type": "fortress",
+        "historic": "castle",
+        "name": "القلعة الفينيقية",
+        "name:ar": "القلعة الفينيقية",
+        "name:en": "Phoenician Castle",
+        "name:fr": "Château phénicien",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.6571862,
+          34.2554292
+        ]
+      },
+      "id": "relation/9505606"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "relation/7161214",
+        "building": "yes",
+        "castle_type": "palace",
+        "historic": "castle",
+        "name": "قصر بيت الدين",
+        "name:ar": "قصر بيت الدين",
+        "name:de": "Beiteddine Palace",
+        "name:en": "Beiteddine Palace",
+        "name:fr": "Palais de Beiteddine",
+        "type": "multipolygon",
+        "wikidata": "Q814899",
+        "wikipedia": "ar:قصر بيت الدين",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.5796196,
+          33.6959932
+        ]
+      },
+      "id": "relation/7161214"
+    }
+  ]
+}
