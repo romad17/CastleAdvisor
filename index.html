@@ -62,6 +62,10 @@
             border-color: #dc3545;
         }
 
+        .access-hotel {
+            border-color: #1a6fd6;
+        }
+
         .access-unknown {
             border-color: #333;
         }
@@ -408,7 +412,8 @@
             public: 'Public',
             limited: 'Limited',
             private: 'Private',
-            unknown: 'Unknown'
+            unknown: 'Unknown',
+            hotel: 'Hotel' // Any castle to stay in, whatever its access tags say
         };
 
         const FILTERS = [
@@ -656,15 +661,20 @@
 
         function details(castle) {
             const fees = { yes: 'Yes', no: 'Free', donation: 'Donation' };
+            const stays = {
+                hotel: 'Hotel', motel: 'Motel', guest_house: 'Guest house', hostel: 'Hostel',
+                apartment: 'Holiday apartment', chalet: 'Holiday home'
+            };
             const wheelchair = { yes: 'Yes', limited: 'Limited', no: 'No' };
             const heritageBy = castle.heritageBy ? ` (${castle.heritageBy})` : '';
             const rows = [
                 ['Type', TYPES[castle.type].label + (castle.ruin ? ', ruin' : '')],
+                ['Stay', castle.stay && [stays[castle.stay], castle.hotel].filter(Boolean).join(': ')],
                 ['Access', accessText(castle)],
                 ['Hours', castle.hours === '24/7' ? 'Always open' : castle.hours],
                 ['Entry fee', castle.fee && (fees[castle.fee] ?? castle.fee)],
                 ['Wheelchair', castle.wheelchair && (wheelchair[castle.wheelchair] ?? castle.wheelchair)],
-                ['Tourism', castle.tourism && castle.tourism !== 'yes' && plain(castle.tourism)],
+                ['Tourism', castle.tourism && castle.tourism !== 'yes' && !stays[castle.tourism] && plain(castle.tourism)],
                 ['Used as', [castle.amenity, castle.office && `${castle.office} office`].filter(Boolean).map(plain).join(', ')],
                 ['Built', castle.year],
                 ['Style', castle.arch && plain(castle.arch)],
@@ -701,7 +711,7 @@
                 photo,
                 details(castle),
                 castle.summary && el('p', {}, castle.summary),
-                el('div', { className: 'links' }, wikiSlot, link(castle.web, 'Website'),
+                el('div', { className: 'links' }, wikiSlot, link(castle.web, 'Website'), link(castle.hotelWeb, 'Hotel website'),
                     link(castle.blfd && `https://geoportal.bayern.de/denkmalatlas/searchResult.html?${castle.blfd}&top=1`,
                         'Monument record (BLfD)'),
                     copy));

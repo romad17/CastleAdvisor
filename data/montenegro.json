@@ -58,7 +58,7 @@
 {"id":"way/210722592","lat":42.09327,"lon":19.1353,"name":"Stari grad Bar","others":["Old Bar Fortress"],"type":"fortress","cat":"unknown","wiki":"sr:Стари Град Бар","wikidata":"Q12759645","hours":"Mo-Sa 10:00-18:00"},
 {"id":"way/213210983","lat":42.61959,"lon":18.66212,"name":"Fort Dvrsnik","type":"fortress","cat":"unknown"},
 {"id":"way/258614035","lat":42.15056,"lon":19.0313,"name":"Nehaj","type":"fortress","cat":"unknown","ruin":true,"wiki":"sr:Хај-Нехај","wikidata":"Q1561821","wheelchair":"no"},
-{"id":"way/303138707","lat":42.48708,"lon":18.69744,"name":"Palača Smekja","others":["Smekja Palace"],"type":"palace","cat":"unknown","wiki":"sr:Palata Smekija","wikidata":"Q20526465","year":"1936","tourism":"hotel"},
+{"id":"way/303138707","lat":42.48708,"lon":18.69744,"name":"Palača Smekja","others":["Smekja Palace"],"type":"palace","cat":"hotel","wiki":"sr:Palata Smekija","wikidata":"Q20526465","stay":"hotel","year":"1936","tourism":"hotel"},
 {"id":"way/303232231","lat":42.48784,"lon":18.6974,"name":"Palača Zmajević","others":["Zmajević Palace","Biskupija"],"type":"palace","cat":"unknown","wiki":"hr:Palača Zmajević","wikidata":"Q20526481"},
 {"id":"way/305481245","lat":42.42444,"lon":18.7714,"name":"Palata Drago","others":["The Drago Palace","Drago-Palast"],"type":"palace","cat":"unknown","wikidata":"Q136243330","address":"85330 Kotor","year":"C15..C17"},
 {"id":"way/319683747","lat":42.42299,"lon":18.54941,"name":"Guardhouse","type":"fortress","cat":"unknown"},

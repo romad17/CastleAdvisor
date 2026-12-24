@@ -198,7 +198,7 @@
 {"id":"way/1288240241","lat":49.15198,"lon":19.54332,"type":"tower","cat":"unknown"},
 {"id":"way/1321669867","lat":48.70359,"lon":18.91591,"name":"Čierna veža","type":"tower","cat":"unknown"},
 {"id":"way/1339960925","lat":48.34522,"lon":18.55693,"type":"gate","cat":"unknown"},
-{"id":"way/139447663","lat":49.02925,"lon":20.58782,"name":"Boutique hotel a Reštaurácia Pracháreň","type":"tower","cat":"unknown","wikidata":"Q56325697","web":"https://www.pracharen.sk/","address":"Baštová 3143/1A, 05401 Levoča","amenity":"restaurant","tourism":"hotel","hours":"10:00-22:00"},
+{"id":"way/139447663","lat":49.02925,"lon":20.58782,"name":"Boutique hotel a Reštaurácia Pracháreň","type":"tower","cat":"hotel","wikidata":"Q56325697","web":"https://www.pracharen.sk/","address":"Baštová 3143/1A, 05401 Levoča","stay":"hotel","amenity":"restaurant","tourism":"hotel","hours":"10:00-22:00"},
 {"id":"way/139590536","lat":49.10283,"lon":21.10058,"name":"Východná bašta","type":"tower","cat":"unknown","address":"17. novembra 386/69, 08301 Sabinov"},
 {"id":"way/139594407","lat":49.10129,"lon":21.09541,"type":"tower","cat":"unknown"},
 {"id":"way/1414504254","lat":49.06886,"lon":21.44117,"type":"gate","cat":"unknown"},

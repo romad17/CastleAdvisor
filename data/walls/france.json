@@ -4016,7 +4016,7 @@
 {"id":"way/446333883","lat":44.16298,"lon":0.16139,"type":"gate","cat":"unknown","file":"Porte Sud Durance Lot-et-Garonne.JPG"},
 {"id":"way/447030489","lat":43.52783,"lon":3.51971,"type":"gate","cat":"unknown"},
 {"id":"way/447585222","lat":43.86413,"lon":3.31826,"name":"Tour de l'Horloge","type":"gate","cat":"unknown","file":"Le Caylar-Porte de la ville.jpg","year":"C15"},
-{"id":"way/449132551","lat":43.21133,"lon":5.33817,"type":"tower","cat":"unknown","ruin":true},
+{"id":"way/449132551","lat":43.21133,"lon":5.33817,"type":"tower","cat":"hotel","ruin":true,"stay":"hotel"},
 {"id":"way/45064261","lat":48.6991,"lon":6.17759,"name":"Porte Notre-Dame","type":"gate","cat":"unknown"},
 {"id":"way/45064267","lat":48.69917,"lon":6.17787,"name":"Porte Notre-Dame","type":"gate","cat":"unknown"},
 {"id":"way/45103483","lat":43.89231,"lon":-0.499,"name":"Donjon Lacataye","type":"tower","cat":"unknown","wiki":"fr:Donjon Lacataye","wikidata":"Q3036702","heritage":"3","heritageBy":"mhs","wheelchair":"no"},

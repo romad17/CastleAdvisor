@@ -123,7 +123,7 @@
 {"id":"way/1236761985","lat":46.33856,"lon":14.20842,"name":"Grad Podvin","type":"other","cat":"unknown","wiki":"sl:Grad Podvin","wikidata":"Q12790250","address":"Mošnje 1, 4240 Radovljica"},
 {"id":"way/1274661508","lat":46.69643,"lon":15.88945,"name":"Meinlov Grad Nekdaj Freudenau","type":"other","cat":"unknown","address":"Črnci 47, 9253 Apače"},
 {"id":"way/1278285694","lat":45.92824,"lon":13.74362,"name":"Dvorec Mainardi Šempas","type":"other","cat":"unknown","address":"Šempas 125, 5261 Šempas"},
-{"id":"way/1284109931","lat":45.97432,"lon":13.52178,"name":"Hotel Gredič","type":"stately","cat":"unknown","web":"https://www.gredic.si/","address":"Ceglo 9, 5212 Dobrovo v Brdih","tourism":"hotel"},
+{"id":"way/1284109931","lat":45.97432,"lon":13.52178,"name":"Hotel Gredič","type":"stately","cat":"hotel","web":"https://www.gredic.si/","address":"Ceglo 9, 5212 Dobrovo v Brdih","stay":"hotel","tourism":"hotel"},
 {"id":"way/1316015570","lat":46.23066,"lon":15.70056,"name":"Stari grad Rogatec","type":"other","cat":"unknown","ruin":true},
 {"id":"way/1332871524","lat":45.51881,"lon":15.15939,"name":"Grad Turn","type":"other","cat":"unknown","ruin":true},
 {"id":"way/1424456276","lat":46.17075,"lon":14.57043,"name":"Ravbarjev grad","others":["Zgornji grad"],"type":"other","cat":"unknown","wikidata":"Q60355312","address":"Prešernova cesta 33, 1234 Mengeš"},

@@ -5,6 +5,7 @@ Usage:  python tools/build_data.py
 Reads   source/<country>.geojson        castles
         source/walls/<country>.geojson  city walls, gates and towers
         source/blfd.json        pages in the Bavarian Monument Atlas
+        source/hotels.json      hotels inside castles
 Writes  data/<country>.json    castles of one country, only the fields shown
         data/walls/<country>.json  the same for walls, gates and towers
         data/countries.json    list of available countries and their bounds
@@ -51,6 +52,8 @@ TYPES = {
     "mansion": "manor",
     "maison": "manor",
 }
+
+STAY = ("hotel", "guest_house", "hostel", "motel", "apartment", "chalet")
 
 WALL_TYPES = ("wall", "gate", "tower")
 
@@ -116,6 +119,16 @@ def only_building(p):
         and "castle_type" not in p
         and p.get("ruins") not in historic
     )
+
+
+def stay(p):
+    """The kind of accommodation, if the castle itself is one."""
+    if "yes" in (p.get("disused"), p.get("abandoned")):
+        return ""
+    for kind in p.get("tourism", "").split(";"):
+        if kind.strip() in STAY:
+            return kind.strip()
+    return "hotel" if p.get("building") == "hotel" else ""
 
 
 def access_category(p):
@@ -201,12 +214,13 @@ def address(p):
     return ", ".join(x for x in (line1, line2) if x)
 
 
-def load_blfd():
-    path = SOURCE / "blfd.json"
+def load(name):
+    path = SOURCE / name
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
-BLFD = load_blfd()  # from tools/link_blfd.py
+BLFD = load("blfd.json")  # from tools/link_blfd.py
+HOTELS = load("hotels.json")  # from tools/find_hotels.py
 
 
 def blfd_page(place_id):
@@ -251,6 +265,14 @@ def convert(feature, country):
         "address": address(p),
     }
     castle["blfd"] = blfd_page(castle["id"])
+    castle["stay"] = stay(p)
+    if not castle["stay"] and castle["id"] in HOTELS:
+        hotel = HOTELS[castle["id"]]
+        castle["stay"] = hotel["kind"]
+        castle["hotel"] = hotel.get("name", "")
+        castle["hotelWeb"] = website({"website": hotel.get("web", "")})
+    if castle["stay"]:
+        castle["cat"] = "hotel"
     castle.update({key: p.get(tag) for key, tag in COPIED.items()})
     return {k: v for k, v in castle.items() if v}, p.get("addr:city", "")
 

@@ -768,7 +768,7 @@
 {"id":"way/376823433","lat":51.66381,"lon":16.08863,"type":"tower","cat":"unknown","web":"https://polska-org.pl/7936355,Glogow,Baszta_i_mury_miejskie.html"},
 {"id":"way/378550937","lat":54.00423,"lon":15.9921,"type":"gate","cat":"unknown"},
 {"id":"way/381698417","lat":50.61129,"lon":16.67424,"type":"tower","cat":"unknown"},
-{"id":"way/382373360","lat":53.91744,"lon":15.20015,"name":"Brama Kamienna","others":["Steintor","Trzebiatowska"],"type":"gate","cat":"unknown","address":"Kamienna Brama 1A","year":"C14","arch":"gothic","heritage":"2","heritageBy":"NID","tourism":"hotel"},
+{"id":"way/382373360","lat":53.91744,"lon":15.20015,"name":"Brama Kamienna","others":["Steintor","Trzebiatowska"],"type":"gate","cat":"hotel","address":"Kamienna Brama 1A","stay":"hotel","year":"C14","arch":"gothic","heritage":"2","heritageBy":"NID","tourism":"hotel"},
 {"id":"way/382374047","lat":53.91714,"lon":15.20212,"name":"Baszta Prochowa","others":["Powder Tower","Pulverturm"],"type":"tower","cat":"public","wiki":"pl:Baszta Prochowa w Gryficach","wikidata":"Q9373787","year":"~1400","heritage":"2","tourism":"attraction","access":"yes","hours":"Tu-Fr 10:00-18:00; Sa 09:00-17:00","fee":"no","wheelchair":"no"},
 {"id":"way/382381930","lat":53.91164,"lon":15.19729,"name":"Brama Wysoka","others":["Hohes Tor"],"type":"gate","cat":"unknown","web":"https://gryfice.eu/punkt-informacji-turystycznej.html","address":"Wysoka Brama 3, 72-300 Gryfice","year":"C15","arch":"gothic;renaissance","heritage":"2","heritageBy":"NID","amenity":"arts_centre","tourism":"attraction","hours":"Mo closed; Tu-Sa 09:00-17:00; Su closed"},
 {"id":"way/382740796","lat":53.00307,"lon":18.62297,"type":"tower","cat":"unknown"},

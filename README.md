@@ -22,7 +22,11 @@ These are separate files, which the site only loads when a visitor turns them on
 
 `python tools/link_blfd.py` finds the official page of each place in Bavaria and saves the page numbers in `source/blfd.json`. It only looks up places that are not in that file. If the links stop working, delete the file and run it again; this takes about half an hour.
 
-After either script, run `python tools/build_data.py`.
+## Hotels
+
+A castle counts as a hotel when OpenStreetMap tags it as one. `python tools/find_hotels.py` also finds hotels that are mapped as a separate place inside a castle, and saves them in `source/hotels.json`.
+
+After any of these scripts, run `python tools/build_data.py`.
 
 ## Run it locally
 

@@ -79,7 +79,7 @@
 {"id":"node/6405254145","lat":49.3815,"lon":27.61888,"name":"Летичівський замок","type":"other","cat":"unknown","wiki":"uk:Летичівський замок","wikidata":"Q6533891","tourism":"attraction"},
 {"id":"node/6551656095","lat":48.60277,"lon":34.43795,"name":"Дача Архітектора Миколи Хляпатури","type":"other","cat":"unknown","tourism":"attraction"},
 {"id":"node/6591714587","lat":44.59282,"lon":33.80072,"name":"Palace","others":["Дворец"],"type":"other","cat":"unknown"},
-{"id":"node/6681778685","lat":47.82825,"lon":32.83841,"name":"Sanek Ssob","type":"other","cat":"unknown","address":"Березнева вулиця 23","tourism":"guest_house","hours":"24/7"},
+{"id":"node/6681778685","lat":47.82825,"lon":32.83841,"name":"Sanek Ssob","type":"other","cat":"hotel","address":"Березнева вулиця 23","stay":"guest_house","tourism":"guest_house","hours":"24/7"},
 {"id":"node/6873213387","lat":50.58692,"lon":30.13816,"type":"other","cat":"unknown"},
 {"id":"node/6939842116","lat":50.421,"lon":25.74713,"name":"Вежа Беатка","type":"other","cat":"unknown","ruin":true},
 {"id":"node/6953874486","lat":44.98816,"lon":34.4029,"name":"Kaynaut","others":["Замок Славича, Кайнаут"],"type":"other","cat":"unknown","address":"Речная улица"},

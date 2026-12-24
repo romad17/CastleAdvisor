@@ -79,7 +79,7 @@
 {"id":"way/322438655","lat":38.44455,"lon":-7.38091,"name":"Baluarte do Poço do Rei","type":"wall","cat":"unknown"},
 {"id":"way/322438656","lat":38.44669,"lon":-7.37875,"name":"Forte de São Bento","type":"wall","cat":"unknown"},
 {"id":"way/33079120","lat":39.41487,"lon":-7.45145,"name":"Forte de São Roque","type":"wall","cat":"unknown","wiki":"pt:Forte de São Roque","wikidata":"Q10284056","year":"1705"},
-{"id":"way/342531975","lat":38.53157,"lon":-28.62633,"name":"Pousada da Horta - Forte de Santa Cruz","type":"wall","cat":"unknown","address":"Rua Vasco da Gama, 9900-017 Horta (Angústias)","tourism":"hotel"},
+{"id":"way/342531975","lat":38.53157,"lon":-28.62633,"name":"Pousada da Horta - Forte de Santa Cruz","type":"wall","cat":"hotel","address":"Rua Vasco da Gama, 9900-017 Horta (Angústias)","stay":"hotel","tourism":"hotel"},
 {"id":"way/400544957","lat":39.41719,"lon":-8.82147,"name":"Castelo de Alcanede","others":["Ruínas do castelo de Alcanede"],"type":"wall","cat":"unknown","wiki":"pt:Castelo de Alcanede","wikidata":"Q5049733","heritage":"2","heritageBy":"dgpc"},
 {"id":"way/407747550","lat":40.16755,"lon":-7.16797,"name":"Muralha do Castelo de Penamacor","type":"wall","cat":"unknown"},
 {"id":"way/429611340","lat":38.70275,"lon":-9.19862,"name":"Unidade de Segurança e Honras de Estado","type":"wall","cat":"unknown"},

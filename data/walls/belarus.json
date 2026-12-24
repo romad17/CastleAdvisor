@@ -1,5 +1,5 @@
 [
-{"id":"way/205519943","lat":54.19328,"lon":27.57612,"name":"Сядзіба «Ластаўчына гняздо»","type":"wall","cat":"unknown","web":"http://usadba-minsk.by/","tourism":"chalet"},
+{"id":"way/205519943","lat":54.19328,"lon":27.57612,"name":"Сядзіба «Ластаўчына гняздо»","type":"wall","cat":"hotel","web":"http://usadba-minsk.by/","stay":"chalet","tourism":"chalet"},
 {"id":"way/308776854","lat":53.9601,"lon":27.79842,"name":"ВБК «Арджанікідзэ»","type":"wall","cat":"unknown"},
 {"id":"way/1070600803","lat":52.40273,"lon":23.45985,"type":"wall","cat":"unknown"},
 {"id":"way/1115209741","lat":52.41491,"lon":23.36649,"type":"wall","cat":"unknown"},
