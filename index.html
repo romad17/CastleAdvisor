@@ -419,17 +419,18 @@
         const FILTERS = [
             {
                 title: 'Type',
-                valueOf: castle => castle.type,
+                valuesOf: castle => [castle.type],
                 options: Object.entries(TYPES).map(([value, t]) => ({ value, ...t }))
             },
             {
                 title: 'Access',
-                valueOf: castle => castle.cat,
+                // A hotel can also be public or private, and shows up under both
+                valuesOf: castle => castle.cat2 ? [castle.cat, castle.cat2] : [castle.cat],
                 options: Object.entries(ACCESS).map(([value, label]) => ({ value, label, swatch: `access-${value}` }))
             },
             {
                 title: 'Condition',
-                valueOf: castle => castle.ruin ? 'ruin' : 'intact',
+                valuesOf: castle => [castle.ruin ? 'ruin' : 'intact'],
                 options: [
                     { value: 'ruin', label: 'Ruin', swatch: 'ruin' },
                     { value: 'intact', label: 'Intact', swatch: 'intact' }
@@ -468,7 +469,7 @@
         setFiltersOpen(window.matchMedia('(min-width: 700px)').matches);
 
         function passesFilters(castle) {
-            return FILTERS.every(filter => filter.boxes[filter.valueOf(castle)].checked);
+            return FILTERS.every(filter => filter.valuesOf(castle).some(value => filter.boxes[value].checked));
         }
 
         // ── Map ─────────────────────────────────────────────────────────────
@@ -869,7 +870,10 @@
                 const castle = castles.get(id);
 
                 // Turn on any filter that hides this castle
-                for (const filter of FILTERS) filter.boxes[filter.valueOf(castle)].checked = true;
+                for (const filter of FILTERS) {
+                    const boxes = filter.valuesOf(castle).map(value => filter.boxes[value]);
+                    if (!boxes.some(box => box.checked)) boxes[0].checked = true;
+                }
                 clearTimeout(updateTimer);
                 updateClusters();
 

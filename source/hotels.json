@@ -1,0 +1,3403 @@
+{
+"relation/10161095": {
+"kind": "hotel",
+"name": "Palazzo dei Pavoni",
+"web": "https://www.palazzodeipavoni.it"
+},
+"relation/10161096": {
+"kind": "guest_house",
+"name": "B&B Aspetta Primavera"
+},
+"relation/10218258": {
+"kind": "hotel",
+"name": "Burghotel",
+"web": "https://www.gnandstein.de/burghotel-gnandstein/"
+},
+"relation/10437481": {
+"kind": "hotel",
+"name": "Černý slon"
+},
+"relation/10686319": {
+"kind": "guest_house",
+"name": "Palazzo Diamante",
+"web": "https://palazzodiamante-roccacalascio.it"
+},
+"relation/10885025": {
+"kind": "hotel",
+"name": "Castle Mandawa Hotel"
+},
+"relation/11068294": {
+"kind": "hotel",
+"name": "Casa Baroni Cappa"
+},
+"relation/11093478": {
+"kind": "guest_house",
+"name": "B&B Casa Rosati"
+},
+"relation/11534854": {
+"kind": "hotel",
+"name": "Hôtel Napoléon",
+"web": "https://hotel-ile-aix.com/"
+},
+"relation/12483562": {
+"kind": "guest_house",
+"name": "Schloß Frankleben (Pilgerherberge)"
+},
+"relation/13411665": {
+"kind": "hotel",
+"name": "Hilton Garden Inn Bucharest Old Town",
+"web": "https://www.hilton.com/en/hotels/buhgigi-hilton-garden-inn-bucharest-old-town"
+},
+"relation/1343383": {
+"kind": "hotel",
+"name": "Burg Feistritz",
+"web": "https://www.burgfeistritz.com/"
+},
+"relation/13447813": {
+"kind": "hotel",
+"name": "Huszárvár Kastélyszálló",
+"web": "http://www.varhotel.hu"
+},
+"relation/13454935": {
+"kind": "guest_house",
+"name": "Hospedería Rural \"Palacio de los Guzmanes\"",
+"web": "https://palacioguzmanes.com"
+},
+"relation/1351926": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Colditz",
+"web": "https://www.jugendherberge.de/jugendherbergen/colditz-schloss/"
+},
+"relation/13991951": {
+"kind": "hotel",
+"name": "Parkhotel Terezín",
+"web": "https://hotelterezin.cz/"
+},
+"relation/1435420": {
+"kind": "hotel",
+"name": "Наука"
+},
+"relation/1450089": {
+"kind": "hotel",
+"name": "Goldenes Kreuz"
+},
+"relation/14560856": {
+"kind": "hotel",
+"name": "Палац",
+"web": "http://palacehotel.by/"
+},
+"relation/14599675": {
+"kind": "hostel",
+"name": "Herberge"
+},
+"relation/14878828": {
+"kind": "guest_house",
+"name": "'t Rest",
+"web": "https://www.t-rest.be"
+},
+"relation/150038": {
+"kind": "hotel",
+"name": "Palais Hotel Pertschy",
+"web": "https://www.pertschy.com/"
+},
+"relation/1518185": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Diez",
+"web": "https://www.diejugendherbergen.de/die-jugendherbergen-auf-einen-blick/diez/portrait"
+},
+"relation/15318507": {
+"kind": "hotel",
+"name": "Landgoed Altenbroek",
+"web": "https://www.altenbroek.com/"
+},
+"relation/15662465": {
+"kind": "hotel",
+"name": "Burghotel Deutschlandsberg",
+"web": "https://www.burg-deutschlandsberg.at"
+},
+"relation/1579104": {
+"kind": "hotel",
+"name": "Мірскі замак",
+"web": "https://mirzamak.by/rooms"
+},
+"relation/1584083": {
+"kind": "hostel",
+"name": "Zamek Golubski"
+},
+"relation/15882465": {
+"kind": "hotel",
+"name": "Mercer Hotel Barcelona",
+"web": "https://www.mercerbarcelona.com/"
+},
+"relation/1593472": {
+"kind": "hotel",
+"name": "Zámocký hotel Galicia Nueva",
+"web": "https://galicianueva.sk/"
+},
+"relation/16202671": {
+"kind": "hotel",
+"name": "Hotel Schloss Waldeck",
+"web": "http://www.hotel-schloss-waldeck.de/"
+},
+"relation/1622785": {
+"kind": "hostel",
+"name": "Hostel Suomenlinna",
+"web": "https://www.hostelhelsinki.fi/fi"
+},
+"relation/1626899": {
+"kind": "hotel",
+"name": "Schloss Mondsee",
+"web": "https://www.schlossmondsee.at/"
+},
+"relation/16894039": {
+"kind": "hotel"
+},
+"relation/1697341": {
+"kind": "hotel",
+"name": "Romantik Hotel Schloss Rheinfels",
+"web": "http://www.schloss-rheinfels.de/"
+},
+"relation/1702442": {
+"kind": "hotel",
+"name": "Parador Nacional de Jarandilla de la Vera",
+"web": "https://www.parador.es/es/paradores/parador-de-jarandilla-de-la-vera"
+},
+"relation/17038924": {
+"kind": "hotel",
+"name": "聚翠园"
+},
+"relation/1707442": {
+"kind": "hotel",
+"name": "Бип",
+"web": "https://bip-hotel.ru/"
+},
+"relation/1722268": {
+"kind": "guest_house",
+"name": "Château des Marcilly Talaru",
+"web": "https://www.chateau-chalmazel.com/"
+},
+"relation/1774336": {
+"kind": "hotel",
+"name": "Zur Haynsburg",
+"web": "https://www.zur-haynsburg.com"
+},
+"relation/1774729": {
+"kind": "hotel",
+"name": "Ēdoles pils",
+"web": "https://www.edolespils.lv"
+},
+"relation/17808450": {
+"kind": "hotel",
+"name": "Burg Katzenstein",
+"web": "https://www.burgkatzenstein.de/burg-gastro-uebernachtung/uebernachtung.html"
+},
+"relation/1841240": {
+"kind": "hotel",
+"name": "Hotel Zum Oberjäger"
+},
+"relation/19445817": {
+"kind": "hotel",
+"name": "Hotel na Zámku"
+},
+"relation/196203": {
+"kind": "hotel",
+"name": "Zámecký hotel Třešť",
+"web": "https://www.zamek-trest.cz/"
+},
+"relation/19785026": {
+"kind": "hostel",
+"name": "Dom Rekolekcyjny",
+"web": "http://dom-rekolekcyjny.pl"
+},
+"relation/20126739": {
+"kind": "guest_house",
+"name": "Affittacamere Residenza Ducale"
+},
+"relation/20420547": {
+"kind": "hotel",
+"name": "Parador Nacional Duques de Feria"
+},
+"relation/207553": {
+"kind": "hotel",
+"name": "PALACE apartments",
+"web": "https://www.palaceapartments.sk/sk/"
+},
+"relation/2101561": {
+"kind": "hotel",
+"name": "Parkhotel Wasserburg Anholt"
+},
+"relation/21657722": {
+"kind": "hotel",
+"name": "Khách sạn Thành Nội"
+},
+"relation/2194672": {
+"kind": "hotel",
+"name": "Château de Rochegude",
+"web": "https://www.chateauderochegude.com/"
+},
+"relation/2257196": {
+"kind": "hotel",
+"name": "Hapimag Resort Dresden",
+"web": "https://www.hapimag.com/de/dresden.html"
+},
+"relation/2266591": {
+"kind": "hotel"
+},
+"relation/2426441": {
+"kind": "hotel",
+"name": "Schloss Weitenburg",
+"web": "https://schloss-weitenburg.de/"
+},
+"relation/2447761": {
+"kind": "hotel",
+"name": "Relais San Vigilio al Castello"
+},
+"relation/2595305": {
+"kind": "hotel",
+"name": "Zamek Gniew Hotel"
+},
+"relation/2607486": {
+"kind": "hotel",
+"name": "Hotel Schloss Zeilitzheim",
+"web": "https://barockschloss.de/"
+},
+"relation/2607828": {
+"kind": "hotel",
+"name": "Hotel Ristorante Viscontea"
+},
+"relation/2677548": {
+"kind": "guest_house",
+"name": "Grad Goričko"
+},
+"relation/2677802": {
+"kind": "hotel",
+"name": "Гостиный Двор"
+},
+"relation/2692039": {
+"kind": "hotel",
+"name": "Hotel Regina"
+},
+"relation/2753427": {
+"kind": "hotel",
+"name": "Schlosshotel Mailberg",
+"web": "https://www.schlosshotel-mailberg.at/"
+},
+"relation/2755788": {
+"kind": "hotel",
+"name": "Burg Plankenstein",
+"web": "https://www.burgplankenstein.at/"
+},
+"relation/2873377": {
+"kind": "hotel",
+"name": "Weingut & Kulturerlebnis Schloss Gamlitz",
+"web": "https://www.melcher.at/"
+},
+"relation/296360": {
+"kind": "hotel",
+"name": "Zámek Zbiroh",
+"web": "http://www.hotel-chateau-zbiroh.cz/"
+},
+"relation/3027727": {
+"kind": "guest_house",
+"name": "Carlstens Soldathotell",
+"web": "https://carlstenssoldathotell.se"
+},
+"relation/3076821": {
+"kind": "hotel",
+"name": "Parador Nacional Castillo de Sigüenza",
+"web": "http://www.parador.es/es/paradores/parador-de-siguenza"
+},
+"relation/3117417": {
+"kind": "hotel",
+"name": "Parador de Alcañiz",
+"web": "http://www.parador.es"
+},
+"relation/3232743": {
+"kind": "hotel",
+"name": "Zamek Kliczków",
+"web": "https://kliczkow.com.pl/"
+},
+"relation/3359316": {
+"kind": "hotel",
+"name": "Πλάτανος στο Κάστρο"
+},
+"relation/3365396": {
+"kind": "hotel"
+},
+"relation/3409469": {
+"kind": "hotel",
+"name": "Castillo de Ateca"
+},
+"relation/3539111": {
+"kind": "hotel",
+"name": "Schlosshotel Hugenpoet",
+"web": "https://www.hugenpoet.de/"
+},
+"relation/3559767": {
+"kind": "hotel",
+"name": "Schlosshotel Horneck",
+"web": "https://schlosshotel-horneck.de/"
+},
+"relation/3608812": {
+"kind": "hotel",
+"name": "Komnaty Zamkowe"
+},
+"relation/361027": {
+"kind": "hostel",
+"name": "Albergue Municipal de Peregrinos",
+"web": "https://www.gronze.com/castilla-y-leon/leon/grajal-campos/albergue-municipal-grajal-campos"
+},
+"relation/3642380": {
+"kind": "hotel",
+"name": "Hotel Schloss Weikersdorf Residenz & Spa",
+"web": "https://www.gerstner-hotels.at/hotel-schloss-weikersdorf/index.html"
+},
+"relation/3653291": {
+"kind": "hotel",
+"name": "Zamek Królewski w Rydzynie",
+"web": "https://zamek-rydzyna.com.pl/"
+},
+"relation/3686740": {
+"kind": "hotel",
+"name": "De Schinvelderhoeve",
+"web": "https://schinvelderhoeve.nl/"
+},
+"relation/3735419": {
+"kind": "hotel",
+"name": "Nafplio Palace"
+},
+"relation/3810124": {
+"kind": "hostel",
+"name": "Stayokay Heemskerk"
+},
+"relation/381233": {
+"kind": "hotel",
+"name": "Château des Ducs de Joyeuse",
+"web": "https://www.chateau-des-ducs.com/en/hotel-restaurant-carcassonne"
+},
+"relation/3922836": {
+"kind": "hostel",
+"name": "Jugendherberge Wewelsburg",
+"web": "http://www.djh-wl.de/wewelsburg"
+},
+"relation/406220": {
+"kind": "guest_house",
+"name": "Penzion Zámeček Grohmann"
+},
+"relation/4243639": {
+"kind": "hotel",
+"name": "Uroczysko Siedmiu Stawów",
+"web": "http://www.uroczysko7stawow.pl/"
+},
+"relation/4284883": {
+"kind": "hotel",
+"name": "Hotel Burg Arras",
+"web": "https://www.arras.de/"
+},
+"relation/4502079": {
+"kind": "hotel",
+"name": "Zamek Korzkiew",
+"web": "https://zamek.com.pl/"
+},
+"relation/5424594": {
+"kind": "hotel",
+"name": "Casa da Companhia",
+"web": "https://www.casadacompanhia.com/"
+},
+"relation/5472490": {
+"kind": "hotel",
+"name": "Albergo dell'Agenzia",
+"web": "https://albergoagenzia.it"
+},
+"relation/549874": {
+"kind": "hotel",
+"name": "Domäne Walberberg",
+"web": "https://domaene-walberberg.de/"
+},
+"relation/5509373": {
+"kind": "hotel",
+"name": "Chateau Clara Futura"
+},
+"relation/5580924": {
+"kind": "hotel",
+"name": "Pałac Krobielowice",
+"web": "https://palackrobielowice.com/"
+},
+"relation/558198": {
+"kind": "hotel",
+"name": "Palace Art Hotel",
+"web": "https://palacearthotel.sk/sk/"
+},
+"relation/6002889": {
+"kind": "hotel",
+"name": "Hotel Schloss Stubenberg"
+},
+"relation/6020303": {
+"kind": "hotel",
+"name": "Schlosshotel Rothenbuch",
+"web": "http://www.schloss-rothenbuch.de/index.html"
+},
+"relation/6065937": {
+"kind": "hostel",
+"name": "Ostello Hospital del Cammino"
+},
+"relation/6135494": {
+"kind": "hotel",
+"name": "Zamek Wojnowice",
+"web": "https://zamekwojnowice.com.pl/hotel/pokoje"
+},
+"relation/6310890": {
+"kind": "hotel",
+"name": "Hotel - Suite de Charme Castello Castriota Scanderbeg st"
+},
+"relation/6528362": {
+"kind": "hotel",
+"name": "Palais Hansen Kempinski Vienna",
+"web": "https://www.kempinski.com/en/vienna/palais-hansen"
+},
+"relation/6531652": {
+"kind": "hotel",
+"name": "Pałac Popielów w Kurozwękach"
+},
+"relation/6699": {
+"kind": "hotel",
+"name": "Bäckaskog slott",
+"web": "https://backaskogslott.se/"
+},
+"relation/71484": {
+"kind": "hotel",
+"name": "Pachtuv Palace Hotel Prague",
+"web": "http://pachtuvpalace.com"
+},
+"relation/7286289": {
+"kind": "guest_house",
+"name": "B&B Celestino V"
+},
+"relation/7286290": {
+"kind": "guest_house",
+"name": "B&B Palazzo Cappa",
+"web": "https://bbpalazzocappa.it/"
+},
+"relation/7286628": {
+"kind": "guest_house",
+"name": "Il Vicoletto B&B",
+"web": "https://www.ilvicolettolaquila.it/"
+},
+"relation/7327619": {
+"kind": "hotel",
+"name": "Дом на погребах",
+"web": "https://domnapogrebah.ru/"
+},
+"relation/7346033": {
+"kind": "hotel",
+"name": "Parador de Olite",
+"web": "http://www.parador.es/es/paradores/parador-de-olite"
+},
+"relation/7347696": {
+"kind": "guest_house",
+"name": "Palazzo Rustici B&B"
+},
+"relation/7357488": {
+"kind": "guest_house",
+"name": "The Sound of Silence"
+},
+"relation/7430340": {
+"kind": "hotel",
+"name": "Номерной фонд"
+},
+"relation/7449587": {
+"kind": "hotel",
+"name": "István Király Szálloda",
+"web": "https://www.pecsvaradivar.hu/"
+},
+"relation/7483186": {
+"kind": "hostel",
+"name": "Stations de Plein Air Liégeoises",
+"web": "http://www.chateaudehollogne.be/"
+},
+"relation/7516709": {
+"kind": "guest_house",
+"name": "B&B Bone Novelle"
+},
+"relation/7783092": {
+"kind": "hotel",
+"name": "Петровский путевой дворец",
+"web": "https://ru.petroffpalacehotel.ru"
+},
+"relation/86057": {
+"kind": "hostel",
+"name": "ubytovací zařízení Akademie můzických umění"
+},
+"relation/8842676": {
+"kind": "hotel",
+"name": "Parador de Monforte de Lemos",
+"web": "https://paradores.es/es/parador-de-monforte-de-lemos"
+},
+"relation/8858073": {
+"kind": "hotel",
+"name": "Dimora Manieri",
+"web": "https://www.dimoramanieri.it/"
+},
+"relation/8955952": {
+"kind": "hotel",
+"name": "Schloss Schönau Jagdhaus"
+},
+"relation/9351678": {
+"kind": "guest_house"
+},
+"relation/9446342": {
+"kind": "hotel",
+"name": "Zamkowy"
+},
+"relation/9448437": {
+"kind": "hotel",
+"name": "ჯინო ველნეს რაბათი"
+},
+"way/1000854822": {
+"kind": "hotel",
+"name": "Posada Real de Santa Quiteria"
+},
+"way/100269149": {
+"kind": "hotel",
+"name": "Villa Madruzzo",
+"web": "https://www.villamadruzzo.com/"
+},
+"way/1004072520": {
+"kind": "guest_house",
+"name": "Hospedería Rural \"Palacio de los Guzmanes\"",
+"web": "https://palacioguzmanes.com"
+},
+"way/1005349644": {
+"kind": "hotel",
+"name": "Sziráki Kastélyszálló"
+},
+"way/100832845": {
+"kind": "hotel",
+"name": "Comwell Bygholm Park"
+},
+"way/1008781285": {
+"kind": "hotel",
+"name": "Alila Fort Bishangarh"
+},
+"way/1017746650": {
+"kind": "hotel",
+"name": "Martin's Château du Lac",
+"web": "https://www.martinshotels.com/en/page/martins-chateau-du-lac/martins-chateau-du-lac-5-hotel-genval-official-website.11057.html"
+},
+"way/1017803230": {
+"kind": "hotel",
+"name": "Life palace",
+"web": "https://www.hotel-lifepalace.hr/"
+},
+"way/1019432526": {
+"kind": "hotel",
+"name": "Le château de Limont",
+"web": "https://www.chateaulimont.be/chambres/"
+},
+"way/102018061": {
+"kind": "hotel",
+"name": "Schachtenburg-Hotel"
+},
+"way/1022500730": {
+"kind": "hotel",
+"name": "Jan Brito",
+"web": "https://www.janbrito.com/"
+},
+"way/102360050": {
+"kind": "hostel",
+"name": "Jugendherberge Leibertingen-Wildenstein",
+"web": "http://www.jugendherberge-burg-wildenstein.de"
+},
+"way/1024878452": {
+"kind": "hotel",
+"name": "Hotel Veltheimsburg",
+"web": "https://www.veltheimsburg.info"
+},
+"way/1033209388": {
+"kind": "guest_house",
+"name": "Pension Wunsch",
+"web": "http://www.pension-wunsch.cz/"
+},
+"way/103436043": {
+"kind": "guest_house",
+"name": "Hof Zevenbergen",
+"web": "https://www.hofzevenbergen.com/verblijf"
+},
+"way/104015909": {
+"kind": "hotel",
+"name": "Hotel Schloss Reinach",
+"web": "https://www.schlossreinach.de"
+},
+"way/1041389006": {
+"kind": "guest_house"
+},
+"way/105075563": {
+"kind": "hotel",
+"name": "Hôtel du Château",
+"web": "https://www.au-chateau.fr/lhotel/"
+},
+"way/105504530": {
+"kind": "guest_house",
+"name": "Traquair House",
+"web": "https://www.traquair.co.uk/"
+},
+"way/1056314862": {
+"kind": "hotel",
+"name": "Schloss Altenhausen",
+"web": "https://www.schloss-altenhausen.de/hotel/"
+},
+"way/1056603355": {
+"kind": "hotel",
+"name": "Ducale hotel"
+},
+"way/105775764": {
+"kind": "hostel",
+"name": "Castello di Santa Severa",
+"web": "http://www.castellodisantasevera.it"
+},
+"way/106617291": {
+"kind": "hotel",
+"name": "Burgschenke Harburg",
+"web": "https://burgschaenke-harburg.de/"
+},
+"way/106685528": {
+"kind": "hotel",
+"name": "Hotel zámek Wichterle",
+"web": "https://zamekwichterle.cz/hotel/"
+},
+"way/107373508": {
+"kind": "hotel",
+"name": "Castello di San Giuseppe",
+"web": "https://www.castellosangiuseppe.com/"
+},
+"way/1076539123": {
+"kind": "hotel",
+"name": "Šlokenbekas muiža",
+"web": "https://slokenbeka.lv/"
+},
+"way/1077774420": {
+"kind": "hotel",
+"name": "B&B Palazzo Aldovini Mezzanotte"
+},
+"way/107961071": {
+"kind": "hotel"
+},
+"way/1081191647": {
+"kind": "hotel",
+"name": "Six Senses Fort Barwara"
+},
+"way/108157606": {
+"kind": "hotel",
+"name": "Hôtel la Citadelle"
+},
+"way/108383128": {
+"kind": "hostel",
+"name": "Jugendherberge Schloss Ortenberg",
+"web": "http://www.jugendherberge-schloss-ortenberg.de"
+},
+"way/1086618074": {
+"kind": "hostel",
+"name": "Ten Berg",
+"web": "https://tenberg.be/nl/"
+},
+"way/1088733148": {
+"kind": "guest_house",
+"name": "Château de la Saône"
+},
+"way/1096398751": {
+"kind": "guest_house",
+"name": "Chez Marie"
+},
+"way/109659843": {
+"kind": "guest_house",
+"name": "Gîte Le Pigeonnier"
+},
+"way/1105898725": {
+"kind": "hotel",
+"name": "Wasserburg zu Gommern",
+"web": "https://wasserburg-gommern.com/"
+},
+"way/110592179": {
+"kind": "hotel",
+"name": "Parador de Carmona"
+},
+"way/1110123099": {
+"kind": "guest_house",
+"name": "Camere del Castello"
+},
+"way/112502339": {
+"kind": "guest_house",
+"name": "An der Wasserburg"
+},
+"way/113028704": {
+"kind": "guest_house",
+"name": "Château de Fourcès"
+},
+"way/1130661067": {
+"kind": "guest_house",
+"name": "Château d'Aon",
+"web": "https://www.chateau-aon.com/"
+},
+"way/113739805": {
+"kind": "hotel",
+"name": "Schloß Burgellern",
+"web": "https://www.burgellern.de/"
+},
+"way/1147430346": {
+"kind": "hostel",
+"name": "Bildungs- u. Begegnungsstätte der Deutschen Pfadfinderschaft St. Georg",
+"web": "https://www.dpsg.info/ebersberg/"
+},
+"way/115092313": {
+"kind": "hotel"
+},
+"way/1154487208": {
+"kind": "hotel",
+"name": "Van der Valk Sélys",
+"web": "https://www.hotelselys.be"
+},
+"way/117120890": {
+"kind": "hotel",
+"name": "Schlosshotel Brunnegg",
+"web": "https://www.schloss-brunnegg.ch/schlosshotel.html"
+},
+"way/118147936": {
+"kind": "hotel"
+},
+"way/118205277": {
+"kind": "hotel",
+"name": "Schloss Kaarz",
+"web": "https://www.schlosskaarz.de/schlosshotel-schloss-kaarz.html"
+},
+"way/118651185": {
+"kind": "hotel",
+"name": "Hotel Schloss Westerholt",
+"web": "http://www.schlosshotelwesterholt.de/anreise.html"
+},
+"way/119569195": {
+"kind": "hotel",
+"name": "Los seises sevilla"
+},
+"way/120336169": {
+"kind": "guest_house",
+"name": "Cheateau des Salles"
+},
+"way/121129455": {
+"kind": "hotel",
+"name": "Schlossvlla Derenburg",
+"web": "https://www.schlossvilla-derenburg.de/de/"
+},
+"way/121542619": {
+"kind": "hotel",
+"name": "Palais Coburg",
+"web": "https://www.palais-coburg.com"
+},
+"way/121602503": {
+"kind": "hotel",
+"name": "Château d'Ayres"
+},
+"way/122115157": {
+"kind": "hotel",
+"name": "Schloss Beichlingen",
+"web": "https://schloss-beichlingen.de/"
+},
+"way/1230128214": {
+"kind": "guest_house",
+"name": "Haupthaus",
+"web": "http://SchlossBirkenfeld.de"
+},
+"way/123123471": {
+"kind": "hostel",
+"name": "Jugend- und Familiengästehaus Schloß Röthelstein",
+"web": "https://www.jufa.eu/hotel/roethelstein/"
+},
+"way/1242762760": {
+"kind": "hotel",
+"name": "Hotel Schloss Romrod",
+"web": "https://schloss-romrod.com/"
+},
+"way/1248905607": {
+"kind": "hotel",
+"name": "Kurşa Pansiyon"
+},
+"way/1255446533": {
+"kind": "hotel",
+"name": "Új-Ebergényi Kastélyszálló",
+"web": "https://kastelyszallo.hu"
+},
+"way/125680131": {
+"kind": "guest_house",
+"name": "Château de Chaussy"
+},
+"way/126392859": {
+"kind": "hotel",
+"name": "MTDC Resort",
+"web": "https://www.maharashtratourism.gov.in/mtdc/HTML/MaharashtraTourism/PlanYourTrip/resortshotels.aspx"
+},
+"way/126998141": {
+"kind": "hotel",
+"name": "Lallgarh Palace",
+"web": "https://lallgarhpalace.com/"
+},
+"way/1274022278": {
+"kind": "hotel"
+},
+"way/127570739": {
+"kind": "hotel",
+"name": "Hotel Schloss Moosburg",
+"web": "https://www.schloss-moosburg.at/"
+},
+"way/128034984": {
+"kind": "hotel",
+"name": "Maison D'Hôtes Cité Portugaise"
+},
+"way/128231482": {
+"kind": "guest_house",
+"name": "Risinge Herregaard",
+"web": "https://www.risinge.dk/"
+},
+"way/128498919": {
+"kind": "hostel",
+"name": "Jugendherberge Bilstein, Burg",
+"web": "https://www.jugendherberge.de/jugendherbergen/bilstein-burg-349/portraet"
+},
+"way/129148422": {
+"kind": "hotel",
+"name": "Burg Liebenstein"
+},
+"way/1291762081": {
+"kind": "hotel",
+"name": "Burghotel Scharfenstein",
+"web": "http://www.burghotel-scharfenstein.de/"
+},
+"way/129247548": {
+"kind": "hotel",
+"name": "Schlosshotel Gedern",
+"web": "https://www.schlosshotel-gedern.de/"
+},
+"way/129693227": {
+"kind": "hotel"
+},
+"way/1298596711": {
+"kind": "guest_house",
+"name": "Schloss Marienthal",
+"web": "http://www.schloss-marienthal.de/index.htm"
+},
+"way/129862582": {
+"kind": "guest_house",
+"name": "Gîte rural du Château du Cayla",
+"web": "http://www.lecayla.fr/"
+},
+"way/130414889": {
+"kind": "hotel",
+"name": "Hvedholm Slotshotel"
+},
+"way/130659019": {
+"kind": "hotel",
+"name": "Zamek Dzięgielów",
+"web": "https://zamek-dziegielow.pl/"
+},
+"way/1307417443": {
+"kind": "guest_house",
+"name": "Tolštejn",
+"web": "http://www.restaurace-tolstejn.cz/"
+},
+"way/131120783": {
+"kind": "hostel",
+"name": "Schloss Gnadental",
+"web": "http://www.gnadenthal.de/"
+},
+"way/131382926": {
+"kind": "guest_house",
+"name": "Wasserburg Turow",
+"web": "https://wasserburg-turow.de"
+},
+"way/1314877925": {
+"kind": "hostel",
+"name": "Fästningens vandrarhem",
+"web": "https://www.fastningensvandrarhem.se/"
+},
+"way/131488637": {
+"kind": "guest_house",
+"name": "Domaine du Peyron",
+"web": "http://www.lepeyron.fr/"
+},
+"way/1316915464": {
+"kind": "guest_house"
+},
+"way/1322651436": {
+"kind": "hotel",
+"name": "Octant - Hotel Palácio da Lousã",
+"web": "https://lousa.octanthotels.com/"
+},
+"way/1329470087": {
+"kind": "hotel",
+"web": "http://www.hotelewam.pl/631-zamek-czocha-sucha.html"
+},
+"way/1329471940": {
+"kind": "hotel",
+"name": "Zamek Joannitów",
+"web": "https://www.zamek-lagow.com/pl/"
+},
+"way/1329743957": {
+"kind": "hotel",
+"name": "Dom Polonii"
+},
+"way/134436764": {
+"kind": "guest_house",
+"name": "Le Monastère"
+},
+"way/1345277750": {
+"kind": "guest_house",
+"name": "Castello di Corcolle",
+"web": "https://www.castellodicorcolle.it/"
+},
+"way/134915833": {
+"kind": "guest_house",
+"name": "Château le Fresne"
+},
+"way/1355567578": {
+"kind": "guest_house",
+"name": "Bocage Fleuri",
+"web": "https://bnblebocagefleuri.hotelmons.org/"
+},
+"way/135580615": {
+"kind": "hotel",
+"name": "Château de Latour",
+"web": "https://www.chateaudelatour.be/hotel.htm"
+},
+"way/135779066": {
+"kind": "hotel",
+"name": "Verte",
+"web": "https://www.marriott.com/en-us/hotels/wawak-hotel-verte-warsaw-autograph-collection/overview/"
+},
+"way/1360479632": {
+"kind": "hotel",
+"name": "Pousada do Castelo de Palmela"
+},
+"way/136068974": {
+"kind": "hotel",
+"name": "De Postiljon",
+"web": "https://www.kasteel-van-nieuwland.be/"
+},
+"way/137882452": {
+"kind": "hostel",
+"name": "Jugendherberge Sils im Domleschg",
+"web": "https://www.youthhostel.ch/de/hostels/sils-im-domleschg/"
+},
+"way/138745819": {
+"kind": "hotel",
+"name": "Schloss Oppurg",
+"web": "https://schloss-oppurg.de/"
+},
+"way/138894926": {
+"kind": "hotel",
+"name": "Palazzo Valmarana Braga"
+},
+"way/1389323877": {
+"kind": "guest_house",
+"name": "Il Chiostro",
+"web": "http://www.ilchiostrobnb.it/"
+},
+"way/139415542": {
+"kind": "guest_house",
+"name": "Château Haute Roche",
+"web": "https://www.chateauhauteroche.com/"
+},
+"way/1395438543": {
+"kind": "hostel",
+"name": "Jugendburg Ludwigstein",
+"web": "https://www.burgludwigstein.de"
+},
+"way/141085674": {
+"kind": "hotel",
+"name": "Château Louise de La Vallière",
+"web": "https://www.chateaulouise.com/"
+},
+"way/141679061": {
+"kind": "hotel",
+"name": "Palais Chotek",
+"web": "https://www.est-hotels.com/de/hotel-palais-chotek/"
+},
+"way/142277836": {
+"kind": "guest_house",
+"name": "Agritur Ciastel",
+"web": "http://agriturciastel.it/"
+},
+"way/143732323": {
+"kind": "hotel",
+"name": "Hotel & Restaurant Weißenburg",
+"web": "https://www.burgweissen.com"
+},
+"way/144799985": {
+"kind": "guest_house"
+},
+"way/145587524": {
+"kind": "hotel",
+"name": "Schlosshotel",
+"web": "https://www.schlosshotel-neckarbischofsheim.com"
+},
+"way/1456390102": {
+"kind": "hotel",
+"name": "The Marmorosch Bucharest, Autograph Collection",
+"web": "https://www.marmorosch.com"
+},
+"way/1470860975": {
+"kind": "hotel",
+"name": "Hotel-Schloßgasthof Rösch",
+"web": "https://www.schlossgasthof-roesch.de/"
+},
+"way/1475208194": {
+"kind": "guest_house",
+"name": "Là-Haut",
+"web": "https://restaurant-lahaut.fr/index.php/chambres-d-hotes"
+},
+"way/148311512": {
+"kind": "guest_house",
+"name": "Pokoje Gościnne BPN"
+},
+"way/150067798": {
+"kind": "hotel",
+"name": "Hotel Jagdschloss Kranichstein",
+"web": "https://www.hotel-jagdschloss-kranichstein.de/"
+},
+"way/150114688": {
+"kind": "hotel",
+"name": "Pousada Rainha Santa Isabel",
+"web": "https://www.pousadas.pt/pt/hotel/pousada-estremoz"
+},
+"way/1512893460": {
+"kind": "hotel",
+"name": "Hrad Vildštejn",
+"web": "https://www.vildstejn.cz/"
+},
+"way/152497285": {
+"kind": "guest_house",
+"name": "zámek Skalice",
+"web": "http://www.zamekskalice.cz"
+},
+"way/152795360": {
+"kind": "hotel",
+"name": "Леополд I",
+"web": "https://www.leopoldns.com/"
+},
+"way/153959891": {
+"kind": "hotel",
+"name": "Château d'Agneaux"
+},
+"way/1543349693": {
+"kind": "guest_house",
+"name": "Wanderheim Burg Teck"
+},
+"way/1544805811": {
+"kind": "hotel"
+},
+"way/154909400": {
+"kind": "hotel",
+"name": "Ksar Ouled Dabbab",
+"web": "https://www.facebook.com/ksar.ouled.debbab"
+},
+"way/1550234049": {
+"kind": "guest_house",
+"name": "大阪迎賓館"
+},
+"way/1559050106": {
+"kind": "hotel",
+"name": "Zamek w Tykocinie",
+"web": "https://www.zamekwtykocinie.pl/"
+},
+"way/1561352182": {
+"kind": "hotel",
+"name": "Zamek Arcybiskupów Gnieźnieńskich - hotel i centrum konferencyjne"
+},
+"way/1562031573": {
+"kind": "hotel",
+"name": "Zamek Gostynin",
+"web": "http://www.zamek-gostynin.eu/"
+},
+"way/1565226387": {
+"kind": "hotel",
+"name": "Ristorante Castello di Pavone"
+},
+"way/1568346787": {
+"kind": "hotel",
+"name": "Zamek Topacz Resort & Art Spa",
+"web": "https://www.zamektopacz.pl/"
+},
+"way/156973349": {
+"kind": "hotel",
+"name": "Hotel Melczer Várkastély"
+},
+"way/157046234": {
+"kind": "hotel",
+"name": "Burg Boetzelaer",
+"web": "https://www.burgboetzelaer.de"
+},
+"way/158749534": {
+"kind": "hostel",
+"name": "HI Oeiras - Pousada de Juventude",
+"web": "https://www.pousadasjuventude.pt/pt/pousadas/pousada-da-oeiras/"
+},
+"way/159297242": {
+"kind": "hostel",
+"name": "DJH Jugendherberge \"Wasserburg\" Heldrungen",
+"web": "https://www.jugendherberge.de/jugendherbergen/heldrungen/"
+},
+"way/159628504": {
+"kind": "guest_house",
+"name": "Burg Stavenow",
+"web": "https://www.burg-stavenow.de"
+},
+"way/159712391": {
+"kind": "hostel",
+"name": "Ferienhaus Burg Lutter",
+"web": "http://www.burg-lutter.de/mehr_tagungshaus.html"
+},
+"way/160571912": {
+"kind": "hotel",
+"name": "Zámek Hrádek, s. r. o.",
+"web": "https://zamekhradek.cz"
+},
+"way/160661500": {
+"kind": "hotel",
+"name": "Hotel Schloss Edesheim"
+},
+"way/161242114": {
+"kind": "hotel",
+"name": "Château de Montcaud",
+"web": "https://www.chateaudemontcaud.com/"
+},
+"way/161898124": {
+"kind": "hotel",
+"name": "Schlosshotel Rosenegg",
+"web": "http://schlosshotel-rosenegg.com/"
+},
+"way/162622523": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Starkenburg",
+"web": "https://starkenburg.jugendherberge.de/"
+},
+"way/163304380": {
+"kind": "hostel",
+"name": "Schloss Dreilützow",
+"web": "https://www.schloss-dreiluetzow.de/"
+},
+"way/164985575": {
+"kind": "hotel",
+"name": "Zamek Rzucewo",
+"web": "https://zamekrzucewo.pl/"
+},
+"way/165389713": {
+"kind": "hotel",
+"name": "Astoria"
+},
+"way/165763697": {
+"kind": "hotel",
+"name": "Domaine Château Ermenonville"
+},
+"way/166829010": {
+"kind": "hotel",
+"name": "Zamek Dunajec",
+"web": "https://zamek-w-niedzicy.pl/nocleg-na-zamku"
+},
+"way/167050930": {
+"kind": "hotel",
+"name": "B&B Château de Denens",
+"web": "https://chateaudedenens.ch/bed-breakfast/"
+},
+"way/167148182": {
+"kind": "guest_house",
+"name": "Château de Verdalle",
+"web": "https://www.chateaudeverdalle.fr"
+},
+"way/167841121": {
+"kind": "hostel",
+"name": "Walter-Cappel-Haus",
+"web": "https://www.burgwilenstein.de/"
+},
+"way/167877225": {
+"kind": "hotel",
+"name": "Pałac w Śmiłowicach",
+"web": "http://palacsmilowice.com/"
+},
+"way/168109104": {
+"kind": "hotel",
+"web": "www.palac-jastrowiec.com.pl"
+},
+"way/168136373": {
+"kind": "guest_house",
+"name": "Château de Pâquier"
+},
+"way/169090774": {
+"kind": "guest_house",
+"web": "https://www.bainsmanufactureroyale.eu/hebergements.html"
+},
+"way/169934890": {
+"kind": "hotel",
+"name": "Manoir de Ponsay"
+},
+"way/172346176": {
+"kind": "hotel"
+},
+"way/173306282": {
+"kind": "hotel",
+"name": "Vesting Hotel Naarden"
+},
+"way/173944987": {
+"kind": "hotel",
+"name": "Pakat City Hotel",
+"web": "https://clima-cityhotel.viennaaustrohotel.com"
+},
+"way/175708511": {
+"kind": "guest_house",
+"web": "https://www.chateaudupin.fr/"
+},
+"way/176869156": {
+"kind": "hotel",
+"name": "Hôtel Le Château Fort de Sedan",
+"web": "https://www.hotel-lechateaufort.fr/"
+},
+"way/177296610": {
+"kind": "hotel",
+"name": "Les Manoirs des Portes de Deauville",
+"web": "https://www.portesdedeauville.com/"
+},
+"way/177563765": {
+"kind": "hotel",
+"name": "Lerchenborg Bed & Breakfast",
+"web": "http://www.lerchenborg.dk/"
+},
+"way/178662291": {
+"kind": "hotel",
+"name": "Castelo de Maceda"
+},
+"way/178672468": {
+"kind": "hotel",
+"name": "Castel Brando",
+"web": "https://www.hotelcastelbrando.com/"
+},
+"way/180288932": {
+"kind": "hostel",
+"name": "Ostello di Corniglio"
+},
+"way/180680893": {
+"kind": "hotel",
+"name": "Hotel Kaštel Motovun",
+"web": "https://www.hotel-kastel-motovun.hr/"
+},
+"way/181045887": {
+"kind": "guest_house",
+"name": "Manoir de Val en Sel"
+},
+"way/181485418": {
+"kind": "guest_house",
+"name": "Château des Faugs",
+"web": "https://www.chateau-des-faugs.fr/accueil"
+},
+"way/181674994": {
+"kind": "guest_house",
+"name": "Schloß Lodersleben"
+},
+"way/182823961": {
+"kind": "guest_house",
+"name": "Le Château d'Ingrandes"
+},
+"way/183437583": {
+"kind": "hotel"
+},
+"way/183552969": {
+"kind": "hostel",
+"name": "Twierdza Srebrna Góra",
+"web": "https://hostel.forty.pl/"
+},
+"way/184617199": {
+"kind": "hotel",
+"name": "Zamek Królewski",
+"web": "http://www.zamekkrolewski.wschowa.net.pl/"
+},
+"way/185501396": {
+"kind": "hotel",
+"name": "Kurfürstliches Amtshaus",
+"web": "https://www.daunerburg.de/"
+},
+"way/185597708": {
+"kind": "hotel",
+"name": "Teleki-Wattay Kastélyszálló",
+"web": "http://www.telekikastelyszallo.hu"
+},
+"way/189932139": {
+"kind": "hotel",
+"name": "Hoftaferne",
+"web": "https://www.hoftaferne-neuburg.de"
+},
+"way/190440305": {
+"kind": "guest_house",
+"name": "Château de Rochetaillée",
+"web": "https://www.chateauderochetaillee.com/"
+},
+"way/190563653": {
+"kind": "hotel",
+"name": "Burg Waldenstein",
+"web": "https://burg-waldenstein.de/"
+},
+"way/190719950": {
+"kind": "guest_house",
+"name": "Le Château d’Arvieu",
+"web": "https://www.chateau-arvieu.fr/"
+},
+"way/190725153": {
+"kind": "hotel",
+"name": "Schlosshotel und Restaurant Tribeli",
+"web": "https://www.schlossromanshorn.ch/"
+},
+"way/190904373": {
+"kind": "hotel",
+"name": "Schloss Herrenbreitungen",
+"web": "http://schloss-herrenbreitungen.de/"
+},
+"way/192947510": {
+"kind": "hostel",
+"name": "Élet Háza",
+"web": "https://elethaza.hu"
+},
+"way/198106990": {
+"kind": "hotel",
+"name": "Hôtel restaurant Château Chapeau Cornu",
+"web": "https://www.chateau-chapeau-cornu.fr/"
+},
+"way/198217676": {
+"kind": "guest_house",
+"name": "Burg Großfurra",
+"web": "http://www.burg-grossfurra.de"
+},
+"way/199104846": {
+"kind": "guest_house",
+"name": "Château du Rondon",
+"web": "https://chateaudurondon.fr/"
+},
+"way/199535591": {
+"kind": "hotel"
+},
+"way/200243716": {
+"kind": "guest_house",
+"name": "Château des Roises",
+"web": "https://vicquery.wixsite.com/chateaudesroises"
+},
+"way/201189277": {
+"kind": "guest_house",
+"name": "Château d'Autignac"
+},
+"way/201283216": {
+"kind": "hotel",
+"name": "Huskvarna Hotel"
+},
+"way/202261777": {
+"kind": "hotel",
+"name": "Château de la Motte Fénelon",
+"web": "https://www.cambrai-chateau-motte-fenelon.com/"
+},
+"way/202432872": {
+"kind": "guest_house",
+"name": "Palazzo K B&B",
+"web": "https://www.palazzok.com/"
+},
+"way/202611496": {
+"kind": "hotel",
+"name": "Schlosshotel Neustadt-Glewe",
+"web": "http://www.schlosshotel-neustadt-glewe.de/"
+},
+"way/203204253": {
+"kind": "guest_house",
+"name": "B&B Il Baluardo",
+"web": "https://www.ilbaluardobedandbreakfast.it"
+},
+"way/203861102": {
+"kind": "guest_house",
+"name": "Elsenerhaus"
+},
+"way/203926505": {
+"kind": "hotel",
+"name": "Burghotel Scharfenstein",
+"web": "http://www.burghotel-scharfenstein.de/"
+},
+"way/204234667": {
+"kind": "hotel",
+"name": "Hotel Wachsenburg",
+"web": "http://www.veste-wachsenburg.de/"
+},
+"way/204275458": {
+"kind": "hotel",
+"name": "Schloss Hopferau",
+"web": "https://www.schloss-hopferau.com/"
+},
+"way/204364802": {
+"kind": "hotel",
+"name": "Hotel “Graues Schloss”",
+"web": "https://www.graues-schloss.de/"
+},
+"way/204534598": {
+"kind": "hotel",
+"name": "Hotel Schloss Wespenstein",
+"web": "https://www.schloss-wespenstein.de/w-ferien.html"
+},
+"way/205211606": {
+"kind": "hotel",
+"name": "Parador de Alarcón",
+"web": "https://www.parador.es/es/paradores/parador-de-alarcon"
+},
+"way/20649684": {
+"kind": "hotel",
+"name": "Hotel Burg Wegberg",
+"web": "https://www.burg-wegberg.de/"
+},
+"way/206636696": {
+"kind": "guest_house",
+"name": "Casa Diletta al Palagio"
+},
+"way/208238002": {
+"kind": "hotel",
+"name": "Burgherberge",
+"web": "http://www.burg-egeln.de"
+},
+"way/210552183": {
+"kind": "hotel",
+"name": "Taymouth Castle"
+},
+"way/214882627": {
+"kind": "hotel",
+"name": "Pałac Wąsowo",
+"web": "https://wasowo.pl/"
+},
+"way/215200000": {
+"kind": "hostel",
+"name": "Schloss Balgstädt"
+},
+"way/217307828": {
+"kind": "hotel",
+"name": "Hotel Schloss Triestewitz",
+"web": "https://www.schloss-triestewitz.de/"
+},
+"way/218160629": {
+"kind": "guest_house",
+"name": "Gîte des 7 Merlettes"
+},
+"way/218667263": {
+"kind": "hotel",
+"name": "Domplatz Residenz",
+"web": "https://domplatz-residenz-apartment.saxonyhotelsweb.com/de/"
+},
+"way/219145778": {
+"kind": "hotel",
+"name": "Antico Borgo"
+},
+"way/219186416": {
+"kind": "hotel",
+"name": "Schloß Eggersberg"
+},
+"way/219378505": {
+"kind": "hostel",
+"name": "St Briavels Castle",
+"web": "https://www.yha.org.uk/hostel/yha-st-briavels-castle"
+},
+"way/219764270": {
+"kind": "hotel",
+"name": "Begegnungsstätte Schloss Craheim",
+"web": "https://www.craheim.de/"
+},
+"way/219805469": {
+"kind": "guest_house",
+"name": "Le Petit Château des Cèdres",
+"web": "https://www.chateaudescedres.com"
+},
+"way/220068063": {
+"kind": "hotel",
+"name": "Dvorac Gjalski",
+"web": "https://dvoracgjalski.com/smjestaj/"
+},
+"way/220336057": {
+"kind": "hotel",
+"name": "Schloss Spangenberg",
+"web": "https://www.schloss-spangenberg.eu"
+},
+"way/220602663": {
+"kind": "guest_house",
+"name": "Manoir du Chatenet"
+},
+"way/220822560": {
+"kind": "hotel",
+"name": "Zamek Sarny",
+"web": "https://zameksarny.pl/"
+},
+"way/221064185": {
+"kind": "hotel",
+"name": "Lallgarh Palace",
+"web": "https://lallgarhpalace.com/"
+},
+"way/221064186": {
+"kind": "hotel",
+"name": "Laxmi Niwas Palace",
+"web": "https://laxminiwaspalace.com/"
+},
+"way/221451078": {
+"kind": "guest_house",
+"name": "Château de Sanilhac"
+},
+"way/221471869": {
+"kind": "hotel",
+"name": "Gościniec",
+"web": "http://www.zamek.otmuchow.pl/index.php/gosciniec.html"
+},
+"way/221905176": {
+"kind": "hotel",
+"name": "Kastélyhotel Sasvár",
+"web": "https://www.khs.hu/"
+},
+"way/222272320": {
+"kind": "guest_house",
+"name": "Bed en Breakfast Vesting Bourtange",
+"web": "https://www.bedenbreakfast-bourtange.nl"
+},
+"way/222745483": {
+"kind": "hotel",
+"name": "Schloss Münchenwiler",
+"web": "https://www.schloss-muenchenwiler.ch/"
+},
+"way/223099274": {
+"kind": "guest_house"
+},
+"way/223587926": {
+"kind": "hotel",
+"name": "Biały Dwór",
+"web": "https://bialy-dwor.com/"
+},
+"way/223700314": {
+"kind": "hotel",
+"name": "Pałac Pawłowice",
+"web": "https://www.palacpawlowice.pl/"
+},
+"way/223849210": {
+"kind": "hotel",
+"name": "Schlosshotel Burg Schlitz",
+"web": "https://www.burg-schlitz.de/"
+},
+"way/223887390": {
+"kind": "guest_house",
+"name": "Fabiargues",
+"web": "https://chateaudefabiargues.fr/"
+},
+"way/224857439": {
+"kind": "hotel",
+"name": "Schloss Hotel Wehrburg - Hotel Castello Wehrburg",
+"web": "https://www.wehrburg.com/"
+},
+"way/225543667": {
+"kind": "guest_house"
+},
+"way/225943921": {
+"kind": "guest_house",
+"name": "Chateau Armand Heitz",
+"web": "https://armandheitz.com/en/pages/le-chateau-armand-heitz"
+},
+"way/226151379": {
+"kind": "guest_house",
+"name": "B&B Het Domherenhuis",
+"web": "https://hetdomherenhuis.be/"
+},
+"way/229105202": {
+"kind": "hotel",
+"name": "Schloss Herberge Hohenerxleben",
+"web": "https://schloss-hohenerxleben.de/"
+},
+"way/22947630": {
+"kind": "hotel",
+"name": "Pousada de Cascais",
+"web": "https://www.pestana.com/"
+},
+"way/229665745": {
+"kind": "guest_house",
+"name": "Castello Malicas"
+},
+"way/22968143": {
+"kind": "guest_house",
+"name": "Ferienwohnungen \"Zum Büchsenmacher\"",
+"web": "https://ferienwohnungen-zum-buechsenmacher.de"
+},
+"way/230364130": {
+"kind": "hotel",
+"name": "Señorío de Olmillos"
+},
+"way/230851242": {
+"kind": "hotel",
+"name": "Schlosshotel Stecklenberg",
+"web": "https://www.schloss-stecklenberg.de/"
+},
+"way/232571480": {
+"kind": "hotel",
+"name": "La Posada de Pradorey",
+"web": "https://www.pradorey.es/posada/"
+},
+"way/233078770": {
+"kind": "hotel",
+"name": "Bursztynowy Pałac",
+"web": "https://bursztynowypalac.pl/"
+},
+"way/233797364": {
+"kind": "hotel",
+"name": "Château de la Huberdière",
+"web": "https://www.chateaudelahuberdiere.com"
+},
+"way/235180337": {
+"kind": "hotel",
+"name": "Le Château de Briançon"
+},
+"way/235678435": {
+"kind": "hotel",
+"name": "Château des Briottières",
+"web": "https://www.briottieres.com/"
+},
+"way/235742419": {
+"kind": "hotel",
+"name": "Hotel Brasserie L'O de Vie"
+},
+"way/236564229": {
+"kind": "hotel",
+"name": "Auberge du Château"
+},
+"way/236840148": {
+"kind": "guest_house"
+},
+"way/237100113": {
+"kind": "hotel",
+"name": "Hotel Della Fortezza",
+"web": "https://hoteldellafortezza.com"
+},
+"way/237400532": {
+"kind": "hotel",
+"name": "Hotel Seebode"
+},
+"way/237971717": {
+"kind": "hotel",
+"name": "Natur Hotel Schloss Kassegg",
+"web": "https://www.hotel-kassegg.at/"
+},
+"way/238898538": {
+"kind": "hotel",
+"name": "Pałac Zdrojowy",
+"web": "https://palac-zdrojowy.pl/"
+},
+"way/238944908": {
+"kind": "hotel"
+},
+"way/239019293": {
+"kind": "hotel",
+"name": "Zamek Podewils",
+"web": "https://www.podewils.pl/"
+},
+"way/239232858": {
+"kind": "guest_house",
+"name": "Zámek Libouň - restaurace, ubytování"
+},
+"way/239645702": {
+"kind": "hotel",
+"name": "Château de Jalesne"
+},
+"way/239869428": {
+"kind": "hotel",
+"name": "Schloss Schweinsburg",
+"web": "https://www.schloss-schweinsburg.com/"
+},
+"way/239971171": {
+"kind": "hotel",
+"name": "Schloss Kapfenstein",
+"web": "http://www.winkler-hermaden.at/deutsch/schloss/schloss.chronik.php"
+},
+"way/240205212": {
+"kind": "guest_house",
+"name": "Château Saint-Martin",
+"web": "https://www.gites-de-france-charme.com/Chateau_Saint-martin-Voiteur-g39_G4071.html"
+},
+"way/240349142": {
+"kind": "hotel"
+},
+"way/240772670": {
+"kind": "hotel",
+"name": "Pałac Suchary",
+"web": "https://www.palacsuchary.pl"
+},
+"way/240810360": {
+"kind": "hotel",
+"name": "Граф Пуслоўскі",
+"web": "https://zamok-kossovo.by/posetitelyam/pitanie-i-prozhivanie/otel-puslovskikh/"
+},
+"way/241338363": {
+"kind": "guest_house",
+"name": "Château d'Autigny La Tour",
+"web": "https://www.chateau-autigny.com/"
+},
+"way/241676272": {
+"kind": "hotel",
+"name": "Hotel Castell d'Empordà",
+"web": "https://www.hotelcastellemporda.com/"
+},
+"way/241917530": {
+"kind": "hotel",
+"name": "Hotel Medieval",
+"web": "https://www.hotel-medieval.ro/"
+},
+"way/24237045": {
+"kind": "hotel",
+"name": "Schlosshotel Beuggen",
+"web": "http://www.schloss-beuggen.de/hotel.html"
+},
+"way/244173319": {
+"kind": "hotel",
+"name": "Wasserburg Rindern",
+"web": "https://www.wasserburg-rindern.de/zimmer-buchen"
+},
+"way/244345814": {
+"kind": "guest_house",
+"name": "La Feuillaie"
+},
+"way/244890487": {
+"kind": "hotel",
+"name": "Tandem Palacio Alfama Suites",
+"web": "https://www.eurostarshotels.com.pt/tandem-palacio-alfama-suites.html"
+},
+"way/245171732": {
+"kind": "hostel",
+"name": "Johnny's place",
+"web": "http://johniesplace.com"
+},
+"way/24520628": {
+"kind": "hotel",
+"name": "Schloss Scharfenberg",
+"web": "https://www.schloss-scharfenberg.de/"
+},
+"way/246694341": {
+"kind": "hotel",
+"name": "Hostellerie Château Bellecroix",
+"web": "https://www.chateau-bellecroix.com/"
+},
+"way/247450551": {
+"kind": "guest_house"
+},
+"way/249454568": {
+"kind": "hotel",
+"name": "Hotel Schloss Hornberg",
+"web": "https://www.schloss-hornberg.de"
+},
+"way/251271424": {
+"kind": "hotel",
+"name": "Lough Rynn Castle Estate & Gardens",
+"web": "https://www.loughrynn.ie/"
+},
+"way/252604952": {
+"kind": "hotel",
+"name": "Umaid Bhawan Palace",
+"web": "https://www.tajhotels.com/en-in/hotels/umaid-bhawan-palace-jodhpur"
+},
+"way/252673566": {
+"kind": "hotel",
+"name": "Relais Castello Bevilacqua"
+},
+"way/25298141": {
+"kind": "hotel",
+"name": "Hotel Schloss Eckberg",
+"web": "https://www.schloss-eckberg.de"
+},
+"way/253353969": {
+"kind": "hotel",
+"name": "Zamek na Skale",
+"web": "https://www.zameknaskale.com.pl/"
+},
+"way/254011435": {
+"kind": "guest_house",
+"name": "Gospodarstwo Agroturystyczne Dwór i Stajnia Dębogóra",
+"web": "https://debogora.pl/"
+},
+"way/254508736": {
+"kind": "hotel",
+"name": "Hotel Zamek Lubliniec",
+"web": "https://www.zameklubliniec.pl/"
+},
+"way/255253241": {
+"kind": "guest_house",
+"name": "Pałac Kietlin",
+"web": "http://www.palac-kietlin.com"
+},
+"way/255580396": {
+"kind": "hotel",
+"name": "Schlosshotel Hohenstein",
+"web": "https://www.schlosshotel-hohenstein.de/"
+},
+"way/256194384": {
+"kind": "hotel",
+"name": "ibis Styles Dijon Sud Domaine de Beauregard",
+"web": "https://all.accor.com/hotel/B7R6/index.fr.shtml"
+},
+"way/256202841": {
+"kind": "hotel",
+"name": "Hotel Schloss Spyker",
+"web": "https://schloss-spyker.de/"
+},
+"way/256768497": {
+"kind": "hotel",
+"name": "Pałac Gruszów",
+"web": "https://www.palac-gruszow.pl/"
+},
+"way/257950646": {
+"kind": "guest_house",
+"name": "Château Grand'Cour",
+"web": "https://chateaugrandcour.com/"
+},
+"way/258171708": {
+"kind": "hotel",
+"name": "Château de Mirwart",
+"web": "https://fr.chateaudemirwart.com/"
+},
+"way/258815975": {
+"kind": "hotel",
+"name": "Hotel Zámek Štiřín",
+"web": "http://www.stirin.cz/"
+},
+"way/258922031": {
+"kind": "hotel",
+"name": "Burg Wassenberg",
+"web": "https://www.burg-wassenberg.de"
+},
+"way/26184736": {
+"kind": "hotel",
+"name": "L'impérial"
+},
+"way/26254980": {
+"kind": "hotel",
+"name": "Austria Trend Hotel Schloss Wilhelminenberg",
+"web": "https://www.austria-trend.at/de/hotels/schloss-wilhelminenberg"
+},
+"way/263994936": {
+"kind": "guest_house",
+"name": "Château de Cop-Choux",
+"web": "https://www.chateau-cop-choux.com/"
+},
+"way/264100604": {
+"kind": "hotel",
+"name": "Ośrodek Szkoleniowo-Rekreacyjny Pałac Racot",
+"web": "https://www.racot.pl/"
+},
+"way/264105952": {
+"kind": "hotel",
+"web": "https://www.zamekwielkopolski.pl/asp/baza-noclegowa,161"
+},
+"way/264496033": {
+"kind": "guest_house",
+"name": "Château de Liviers",
+"web": "http://www.chateau-de-liviers.com/chambres.html"
+},
+"way/264740921": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Windischleuba",
+"web": "www.jugendherberge.de/95"
+},
+"way/264834787": {
+"kind": "hotel",
+"name": "Schlosshotel Schkopau",
+"web": "https://www.schlosshotel-schkopau.de"
+},
+"way/266056248": {
+"kind": "hotel",
+"name": "Pałac Mojęcice",
+"web": "https://palacmojecice.pl"
+},
+"way/266278552": {
+"kind": "guest_house",
+"name": "Château de Crocq"
+},
+"way/26771793": {
+"kind": "hotel",
+"name": "Schloss Ziethen Hotel",
+"web": "https://www.schlossziethen.de/"
+},
+"way/272241963": {
+"kind": "guest_house",
+"name": "Huis Overcingel",
+"web": "https://huisovercingel.nl/"
+},
+"way/273037390": {
+"kind": "guest_house",
+"name": "De Braak",
+"web": "http://www.landgoeddebraak.nl/"
+},
+"way/274187069": {
+"kind": "hotel",
+"name": "Hotel Kasteel Bloemendal",
+"web": "https://www.hotelbloemendal.nl/"
+},
+"way/275925199": {
+"kind": "hotel",
+"name": "Hotel Kasteel Coevorden",
+"web": "https://kasteelcoevorden.nl"
+},
+"way/276584845": {
+"kind": "hotel",
+"name": "Kasteel Vaeshartelt"
+},
+"way/27662323": {
+"kind": "hostel",
+"name": "Jugendherberge Passau",
+"web": "https://www.jugendherberge.de/jugendherbergen/passau-258/portraet/"
+},
+"way/277008569": {
+"kind": "guest_house",
+"name": "Landgoed Nederhoven"
+},
+"way/277281958": {
+"kind": "guest_house",
+"name": "Château de Moussoulens",
+"web": "https://chateau-de-moussoulens.com/"
+},
+"way/278919160": {
+"kind": "hostel",
+"name": "Stayokay Domburg",
+"web": "https://www.stayokay.com/domburg"
+},
+"way/279411310": {
+"kind": "hotel",
+"name": "Zamek Reszel Hotel",
+"web": "https://www.zamekreszel.pl/"
+},
+"way/280275262": {
+"kind": "hotel",
+"name": "Kasteel TerWorm",
+"web": "https://www.terworm.nl/"
+},
+"way/280742355": {
+"kind": "guest_house",
+"name": "Château de Villarlong",
+"web": "https://chateauvillarlong.com/fr/accommodation/"
+},
+"way/281530407": {
+"kind": "hotel",
+"name": "Schloss Hotel Wolfsbrunnen",
+"web": "https://schlosshotel-wolfsbrunnen.de/"
+},
+"way/281635831": {
+"kind": "hotel",
+"name": "Essenburgh",
+"web": "https://kasteelessenburgh.com/en/"
+},
+"way/282397160": {
+"kind": "guest_house",
+"name": "Château de Blomac",
+"web": "https://chateau-blomac.com/"
+},
+"way/28264492": {
+"kind": "hotel",
+"name": "Hotel Burg Abenberg",
+"web": "http://www.burgabenberg.de/"
+},
+"way/282652194": {
+"kind": "guest_house",
+"name": "Zámeček"
+},
+"way/28306514": {
+"kind": "hotel",
+"name": "Hotel Zámek Bílé Poličany",
+"web": "https://www.bilepolicany.cz/zamek"
+},
+"way/28468056": {
+"kind": "hotel",
+"name": "DAS KEHRS",
+"web": "https://www.hotel-daskehrs.de/"
+},
+"way/28528350": {
+"kind": "hotel",
+"name": "Peffermill House"
+},
+"way/285431350": {
+"kind": "guest_house",
+"name": "Chambres d'hôtes Château d'Ozenay"
+},
+"way/285862902": {
+"kind": "hotel",
+"name": "Schloss Hotel Wallhausen",
+"web": "https://schlosswallhausen.de/"
+},
+"way/286112224": {
+"kind": "hotel",
+"name": "Kasteel De Vanenburg",
+"web": "https://www.vanenburg.nl/"
+},
+"way/286181796": {
+"kind": "hotel",
+"name": "Kasteel Steenenburg",
+"web": "https://www.kasteelsteenenburg.nl/"
+},
+"way/286906191": {
+"kind": "hotel",
+"name": "Slot Oostende",
+"web": "https://www.slotoostende.nl/overnachten/"
+},
+"way/287286812": {
+"kind": "hotel",
+"name": "Le Château d'Igé",
+"web": "https://www.chateaudige.com/"
+},
+"way/290182142": {
+"kind": "hostel",
+"name": "Üszögi Batthyány Kastély"
+},
+"way/290225001": {
+"kind": "hotel",
+"name": "The Cloud One Hotel Lisboa",
+"web": "https://www.the-cloud-one.com/hotels/lissabon/hotel-lissabon"
+},
+"way/290454673": {
+"kind": "hostel",
+"name": "Herrgård De Luxe",
+"web": "https://herrgarddeluxe.stay.at/"
+},
+"way/290976715": {
+"kind": "hotel",
+"name": "Bilderberg Château Holtmühle",
+"web": "https://www.bilderberg.nl/en/tegelen/chateau-holtmuhle"
+},
+"way/291263540": {
+"kind": "hostel",
+"name": "Jugendherberge Veitsburg Ravensburg",
+"web": "http://www.jugendherberge-ravensburg.de"
+},
+"way/292413489": {
+"kind": "hotel",
+"name": "Batthyány Kastélyszálló",
+"web": "https://wellnesskastely.hu/"
+},
+"way/29272422": {
+"kind": "hotel",
+"name": "Chateau Goldenstein - Zámek Kolštejn",
+"web": "https://chateaugoldenstein.com/"
+},
+"way/29459471": {
+"kind": "hotel",
+"name": "Burg Blomberg",
+"web": "https://www.burghotel-blomberg.de/"
+},
+"way/295937454": {
+"kind": "guest_house",
+"web": "https://www.facebook.com/Chambres-dh%C3%B4te-ch%C3%A2teau-darcis-1044250375706431/"
+},
+"way/295968246": {
+"kind": "guest_house"
+},
+"way/296239549": {
+"kind": "hotel",
+"name": "Groepsaccommodatie Kasteel de Berckt",
+"web": "https://www.denieuweklasse.nl/kasteel-de-berckt/home"
+},
+"way/296267659": {
+"kind": "hotel",
+"name": "Fletcher Hotel Château De Raay",
+"web": "https://www.hotelderaay.nl/nl/"
+},
+"way/297363247": {
+"kind": "guest_house",
+"name": "Château de Vernières",
+"web": "https://www.chateau-vernieres.fr"
+},
+"way/297517948": {
+"kind": "hotel",
+"name": "Hôtel Château Salavaux"
+},
+"way/297707487": {
+"kind": "hostel",
+"name": "Jugendherberge Schloss Augustusburg",
+"web": "http://www.jh-augustusburg.de/"
+},
+"way/298607168": {
+"kind": "hotel",
+"name": "Zámek Berštejn",
+"web": "https://www.berstejn.com"
+},
+"way/299847525": {
+"kind": "hotel",
+"name": "Hotel Pałac Cieleśnica",
+"web": "https://cielesnica.com/"
+},
+"way/300499961": {
+"kind": "hotel",
+"name": "Botaniq Turai Kastély",
+"web": "https://botaniqkastely.hu/"
+},
+"way/301358779": {
+"kind": "hotel",
+"name": "Schloss Sennfeld",
+"web": "https://schloss-sennfeld.de"
+},
+"way/301589324": {
+"kind": "guest_house",
+"name": "Château de Volhac",
+"web": "https://www.volhac.com/"
+},
+"way/303138707": {
+"kind": "hotel",
+"name": "Heritage Grand Perast"
+},
+"way/305053818": {
+"kind": "hostel",
+"name": "Gîte Lo Castel"
+},
+"way/305177602": {
+"kind": "guest_house",
+"name": "Le Château De Busqueilles",
+"web": "https://lechateaudebusqueilles.com"
+},
+"way/30621924": {
+"kind": "guest_house",
+"name": "Pension Karlova",
+"web": "http://www.pensionkarlova.com/"
+},
+"way/308894569": {
+"kind": "hotel",
+"name": "Hotel Monumento Pazo de Orbán e Sangro",
+"web": "http://www.pazodeorban.es/"
+},
+"way/309198346": {
+"kind": "guest_house",
+"name": "Château de la Reine Margot",
+"web": "https://www.airbnb.fr/rooms/1407376448492623100"
+},
+"way/310544901": {
+"kind": "hotel",
+"name": "Les Empreintes",
+"web": "https://www.hotel-charme-bretagne.com"
+},
+"way/311452680": {
+"kind": "guest_house",
+"name": "Commanderie de la Romagne",
+"web": "https://www.romagne.com/"
+},
+"way/312111867": {
+"kind": "guest_house",
+"name": "Château de la Vère",
+"web": "http://www.chateau-de-la-vere.fr"
+},
+"way/312417109": {
+"kind": "guest_house",
+"name": "Suite Royale - Château de Belcastel",
+"web": "https://www.chateaubelcastel.com/suite"
+},
+"way/312678126": {
+"kind": "guest_house"
+},
+"way/315360216": {
+"kind": "hotel",
+"name": "Palácio José do Canto"
+},
+"way/31614017": {
+"kind": "hotel",
+"name": "Garh Jaisal Haveli Jaisalmer"
+},
+"way/31746671": {
+"kind": "hotel",
+"name": "Hotel Castillo de Castellar",
+"web": "https://www.tugasa.com/hotel-castillo-de-castellar"
+},
+"way/31831854": {
+"kind": "hotel",
+"name": "Fateh Prakash Palace"
+},
+"way/318431326": {
+"kind": "hotel",
+"name": "Roosendaelhof",
+"web": "https://www.roosendaelhof.be"
+},
+"way/318883173": {
+"kind": "hostel",
+"name": "Zámek Nečtiny"
+},
+"way/32120662": {
+"kind": "hotel",
+"name": "Hotel Schloss Frankenberg",
+"web": "https://schloss-frankenberg.de/"
+},
+"way/321892586": {
+"kind": "hotel",
+"name": "Rånäs Slott",
+"web": "https://www.ranasslott.se/"
+},
+"way/323160182": {
+"kind": "guest_house",
+"name": "Château de Ménessaire",
+"web": "http://www.chateaudemenessaire.com/"
+},
+"way/32335381": {
+"kind": "hotel",
+"name": "NF Hotel"
+},
+"way/324866762": {
+"kind": "guest_house",
+"name": "Herrenhaus Libnow",
+"web": "https://www.herrenhaus-libnow.de/"
+},
+"way/327051536": {
+"kind": "hotel",
+"name": "LA PETITE IVY"
+},
+"way/327329691": {
+"kind": "hotel",
+"name": "Château Fombrauge"
+},
+"way/327965980": {
+"kind": "hotel",
+"name": "Zamek Dubiecko",
+"web": "https://www.zamek.dubiecko.com/"
+},
+"way/32820932": {
+"kind": "hotel",
+"name": "Bellotto",
+"web": "https://www.hotelbellotto.pl/en-home"
+},
+"way/329265467": {
+"kind": "guest_house",
+"name": "Bél Mátyás Vendégház"
+},
+"way/330754825": {
+"kind": "hotel",
+"name": "Hotel-Restaurant Château des Monthairons",
+"web": "https://chateaudesmonthairons.fr/"
+},
+"way/331311974": {
+"kind": "hostel",
+"name": "Freie Jugendherberge Schloss Martinfeld",
+"web": "http://www.schloss-martinfeld.de/"
+},
+"way/33140960": {
+"kind": "hostel",
+"name": "Wanderheim Burg Derneck"
+},
+"way/331729434": {
+"kind": "guest_house",
+"name": "Dworek Szczere Pole",
+"web": "https://www.szczerepole.eu"
+},
+"way/331784877": {
+"kind": "hotel",
+"name": "Pałac Siemczyno",
+"web": "https://palacsiemczyno.pl/"
+},
+"way/331789383": {
+"kind": "guest_house"
+},
+"way/331926392": {
+"kind": "hotel",
+"name": "Relais Cattedrale"
+},
+"way/332540593": {
+"kind": "hotel",
+"name": "Château du Poët-célard",
+"web": "https://scicpoetcelard.org/"
+},
+"way/332747638": {
+"kind": "hotel",
+"name": "Schlosshotel Rosenau"
+},
+"way/334024633": {
+"kind": "hotel",
+"name": "Castillo Rojo",
+"web": "https://www.castillorojohotel.com/"
+},
+"way/334756679": {
+"kind": "hotel",
+"name": "Hotel Astoreca"
+},
+"way/336623061": {
+"kind": "hotel",
+"name": "Hotel Luna Convento"
+},
+"way/337511742": {
+"kind": "hotel",
+"name": "崇宁堡宾馆"
+},
+"way/337636197": {
+"kind": "hotel",
+"name": "Dwór w Uninie"
+},
+"way/339984694": {
+"kind": "hotel",
+"name": "Palóc Panzió",
+"web": "http://diakfogado.hu/"
+},
+"way/34115649": {
+"kind": "hotel",
+"name": "Schlosshotel Wiesenthau",
+"web": "https://www.schlosshotel-wiesenthau.de/"
+},
+"way/341847120": {
+"kind": "hotel",
+"name": "Château de Tilly"
+},
+"way/342700297": {
+"kind": "hotel",
+"name": "Hotel Rhédey"
+},
+"way/344418183": {
+"kind": "guest_house",
+"name": "Castello Bonetti"
+},
+"way/34626648": {
+"kind": "hostel",
+"name": "Burg Husen",
+"web": "http://vcp-westfalen.de/zeltplatz-haeuser/burg-husen"
+},
+"way/348536937": {
+"kind": "hotel"
+},
+"way/350953726": {
+"kind": "hotel",
+"name": "Hotel Schloss Obermayerhofen",
+"web": "https://www.obermayerhofen.at/"
+},
+"way/351453650": {
+"kind": "hotel"
+},
+"way/352517519": {
+"kind": "hotel",
+"name": "Pałac Domaniowski"
+},
+"way/356635652": {
+"kind": "guest_house",
+"name": "Pałac Myśliwski Orle"
+},
+"way/356752512": {
+"kind": "hotel",
+"name": "Zamek Tuczno",
+"web": "http://www.zamektuczno.pl/"
+},
+"way/358295633": {
+"kind": "hotel"
+},
+"way/358505772": {
+"kind": "hotel",
+"name": "Park Hotel",
+"web": "http://parkhoteldobrodzien.pl/"
+},
+"way/360717768": {
+"kind": "hotel",
+"name": "松濤館"
+},
+"way/36132400": {
+"kind": "hotel",
+"name": "Hotel zámek Berchtold",
+"web": "https://www.zamekberchtold.cz/hotel/"
+},
+"way/361883239": {
+"kind": "guest_house",
+"name": "B&B Château de St Michel de Lanès"
+},
+"way/364201927": {
+"kind": "hotel",
+"name": "دار بيرم",
+"web": "https://palaisbayram.com/"
+},
+"way/365010421": {
+"kind": "hotel",
+"name": "La Contessa Kastélyhotel Wellness****",
+"web": "https://www.lacontessa.hu/"
+},
+"way/365569837": {
+"kind": "hotel",
+"name": "Pałac Zegrzyński",
+"web": "https://www.palac-zegrzynski.pl/"
+},
+"way/367972151": {
+"kind": "hotel",
+"name": "Pałac Spiż",
+"web": "https://palac.spiz.pl/"
+},
+"way/36831362": {
+"kind": "hotel",
+"name": "Schloss Schadau",
+"web": "https://www.schloss-schadau.ch/"
+},
+"way/369154039": {
+"kind": "guest_house",
+"name": "Le Nid du Sanglier"
+},
+"way/372315493": {
+"kind": "hostel",
+"name": "Château de Savonnières",
+"web": "https://chateaudesavonnieres.com/"
+},
+"way/381782380": {
+"kind": "guest_house",
+"name": "Pałac Paprotno",
+"web": "https://paac-paprotno.business.site"
+},
+"way/382372870": {
+"kind": "hotel",
+"name": "Pałac Ptaszynka Rybokarty",
+"web": "http://www.rybokarty.pl"
+},
+"way/383363176": {
+"kind": "hotel",
+"name": "Hotel Castello di Santa Vittoria",
+"web": "https://www.hotelsantavittoria.com/"
+},
+"way/383507159": {
+"kind": "hostel",
+"name": "CVJM Burg Wernfels",
+"web": "https://www.burg-wernfels.de/"
+},
+"way/38378609": {
+"kind": "hotel",
+"name": "Rosersbergs slottshotell",
+"web": "http://www.rosersbergsslott.se"
+},
+"way/384223810": {
+"kind": "hotel",
+"name": "CduC",
+"web": "https://www.cducestates.com"
+},
+"way/384225121": {
+"kind": "hotel",
+"name": "Château de la Chesnaye"
+},
+"way/384897611": {
+"kind": "guest_house",
+"web": "https://www.carrigeencastle.com/"
+},
+"way/386447447": {
+"kind": "hotel",
+"name": "Hotel Brunów"
+},
+"way/387109336": {
+"kind": "hotel",
+"name": "Отель «Башня»",
+"web": "http://www.btower.ru/about_hotel.php"
+},
+"way/387662989": {
+"kind": "hotel",
+"name": "Hotel Prinsenhof",
+"web": "https://www.prinsenhof-groningen.nl"
+},
+"way/38936111": {
+"kind": "hostel",
+"name": "Ev. Familienferien- und Bildungsstätte Ebernburg",
+"web": "http://www.ebernburg.de/"
+},
+"way/389531152": {
+"kind": "hotel",
+"name": "Kasper Suski",
+"web": "https://www.kaspersuski.pl/"
+},
+"way/39437345": {
+"kind": "hotel",
+"name": "JUFA Hotel Kronach - Festung Rosenberg",
+"web": "https://www.jufahotels.com/hotel/kronach/"
+},
+"way/395166287": {
+"kind": "hotel",
+"name": "Zamek Janów Podlaski ****",
+"web": "https://www.zamekjanowpodlaski.pl/"
+},
+"way/396209334": {
+"kind": "hotel",
+"name": "Dwór Boratyn",
+"web": "https://www.dworboratyn.pl/"
+},
+"way/396426572": {
+"kind": "hotel",
+"name": "Krasny Dwór"
+},
+"way/396473758": {
+"kind": "hotel",
+"name": "Pałac Wiejce"
+},
+"way/396782045": {
+"kind": "guest_house",
+"name": "Le Château du Vergier",
+"web": "http://www.lechateauduvergier.fr/"
+},
+"way/397640814": {
+"kind": "hotel",
+"name": "Forte São João"
+},
+"way/400556967": {
+"kind": "hotel",
+"name": "Schloss Geisa",
+"web": "https://schlossgeisa.de/uebernachten-im-schloss-geisa/"
+},
+"way/400990556": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Burg Stahleck",
+"web": "https://www.diejugendherbergen.de/jugendherbergen/bacharach/portrait/"
+},
+"way/40350893": {
+"kind": "hotel",
+"name": "Свяцкі Палац",
+"web": "https://ozerny.by/ru/sviatsk/gostinica/"
+},
+"way/403726312": {
+"kind": "guest_house",
+"name": "Casa Rural Pazo da Cruz"
+},
+"way/404348505": {
+"kind": "hotel",
+"name": "Dwór Zbożenna"
+},
+"way/406615639": {
+"kind": "hotel",
+"name": "Château St Pierre de Serjac"
+},
+"way/408662524": {
+"kind": "hotel"
+},
+"way/412291817": {
+"kind": "hotel",
+"name": "Forster Vadászkastélyban",
+"web": "http://hu.forsterkastely.hu/elerhetosegeink"
+},
+"way/414254936": {
+"kind": "hotel",
+"name": "Hotel Belcredi",
+"web": "http://www.hotelbelcredi.cz/"
+},
+"way/416797220": {
+"kind": "hotel",
+"name": "Schlössli Sax",
+"web": "https://www.schloesslisax.com/"
+},
+"way/419518318": {
+"kind": "hotel"
+},
+"way/421364038": {
+"kind": "hotel",
+"name": "Castello Conti Filo",
+"web": "https://castellocontifiloresort.it"
+},
+"way/424299679": {
+"kind": "hotel",
+"name": "Castello di Petroia"
+},
+"way/428710357": {
+"kind": "hotel",
+"name": "Zamek Nowęcin",
+"web": "https://zameknowecin.com/"
+},
+"way/428805841": {
+"kind": "hotel",
+"name": "Eventlocation & Hotel Schloss Neuburg",
+"web": "https://www.eventhotel-schloss-neuburg.de/"
+},
+"way/432612946": {
+"kind": "hotel",
+"name": "Hotel Svijany",
+"web": "https://www.hotelzameksvijany.cz/"
+},
+"way/435588871": {
+"kind": "hotel",
+"name": "Taj Falaknuma Palace"
+},
+"way/437029869": {
+"kind": "hotel",
+"name": "Soho Boutique Castillo de Santa Catalina",
+"web": "https://www.hotelcastillosantacatalina.com"
+},
+"way/441254302": {
+"kind": "hotel",
+"name": "Relais des Landes",
+"web": "https://www.relaisdeslandes.com/"
+},
+"way/441959338": {
+"kind": "hotel",
+"name": "Hapimag"
+},
+"way/444184303": {
+"kind": "hotel",
+"name": "Schlosshotel Rued",
+"web": "https://www.szrued.ch/"
+},
+"way/44445826": {
+"kind": "hotel",
+"name": "Modlin Palace"
+},
+"way/446624788": {
+"kind": "hostel",
+"name": "حاج علی منصوری و فرزندان"
+},
+"way/447574861": {
+"kind": "guest_house",
+"name": "Château_de_Pégairolles-de-l'Escalette",
+"web": "https://www.chambres-hotes.fr/chambres-hotes_chateau-de-pegairolles-de-l-escalette_pegairolles-de-l-escalette_31931.htm"
+},
+"way/447864922": {
+"kind": "hostel",
+"name": "Vitéz Dinnyés Zsigmond Református Konferenciatelep",
+"web": "http://www.refdunantul.hu/turisztika/informacio/mutat/24/"
+},
+"way/448441382": {
+"kind": "guest_house"
+},
+"way/448488349": {
+"kind": "hostel",
+"name": "Casa del Pellegrino"
+},
+"way/44875081": {
+"kind": "hotel",
+"name": "Schlosshotel Bensberg"
+},
+"way/450190726": {
+"kind": "guest_house",
+"name": "penzion V kapli",
+"web": "https://www.kaple.cz/"
+},
+"way/458293212": {
+"kind": "hotel",
+"name": "Les Hauts de Sancerre",
+"web": "https://hautsdesancerre.com/fr/"
+},
+"way/460382313": {
+"kind": "hotel",
+"name": "Il Mastio di Spedaletto",
+"web": "https://www.ilmastiodispedaletto.it/"
+},
+"way/467629170": {
+"kind": "hotel",
+"name": "Hotel Manor House SPA - Pałac Odrowążów",
+"web": "https://www.manorhouse.pl/"
+},
+"way/468668641": {
+"kind": "hotel",
+"name": "Seminarhotel Schloss Gabelhofen",
+"web": "https://www.gabelhofen.at/"
+},
+"way/47276262": {
+"kind": "hotel",
+"name": "Hôtel Château de Pourtalès",
+"web": "https://www.destination-pourtales.fr/"
+},
+"way/482498467": {
+"kind": "guest_house",
+"name": "Château du Prada",
+"web": "https://www.chateauduprada.fr/"
+},
+"way/487220750": {
+"kind": "hotel",
+"name": "Pillows Grand Hotel Reylof",
+"web": "https://www.pillowshotels.com/ghent/"
+},
+"way/48825861": {
+"kind": "hotel",
+"name": "Kasteel Pietersheim",
+"web": "https://eventmanagementgroup.nl/kasteel-pietersheim/"
+},
+"way/49024833": {
+"kind": "hostel",
+"name": "Jugendherberge Schloss Burgdorf",
+"web": "https://www.youthhostel.ch/burgdorf"
+},
+"way/491815391": {
+"kind": "hotel",
+"name": "Village Club Miléade La Ferté-Imbault",
+"web": "https://www.mileade.com/destinations/campagne/la-ferte-imbault/"
+},
+"way/491819772": {
+"kind": "hotel",
+"name": "Schloss Benkhausen"
+},
+"way/491875702": {
+"kind": "guest_house",
+"name": "Haus 5",
+"web": "https://burg-hohnstein.info/"
+},
+"way/49589320": {
+"kind": "hotel",
+"name": "zámek Dobříš",
+"web": "https://www.zamekdobris.cz/hotel/"
+},
+"way/499888801": {
+"kind": "hotel"
+},
+"way/501400084": {
+"kind": "hotel",
+"name": "Schloss Otting",
+"web": "http://www.schloss-otting.de/"
+},
+"way/502495376": {
+"kind": "hotel",
+"name": "Хотел Каштел Ечка"
+},
+"way/50660190": {
+"kind": "hotel",
+"name": "Parkhotel Wasserburg Anholt"
+},
+"way/510565282": {
+"kind": "hotel",
+"name": "Auberge de Jeunesse \"La Hulotte\"",
+"web": "https://www.musees-montreuilsurmer.fr/"
+},
+"way/511343110": {
+"kind": "hotel",
+"name": "Park Manor"
+},
+"way/51360419": {
+"kind": "hotel",
+"name": "Schloss Hotel Thun",
+"web": "https://www.schlosshotelthun.ch/"
+},
+"way/52769802": {
+"kind": "hotel",
+"name": "Hotel Restaurant Ekenstein",
+"web": "https://www.ekenstein.com"
+},
+"way/528216951": {
+"kind": "hotel",
+"name": "Lough Eske Castle Hotel"
+},
+"way/531759329": {
+"kind": "hotel",
+"name": "Hôtel Château du Rey",
+"web": "https://www.hotelchateaudurey.com"
+},
+"way/536730024": {
+"kind": "hotel",
+"name": "L'Hostellerie du Château",
+"web": "https://www.lechateaudebricquebec.com/"
+},
+"way/541503051": {
+"kind": "guest_house",
+"name": "Meyana",
+"web": "http://www.meyanalakemanor.com/"
+},
+"way/542298637": {
+"kind": "guest_house",
+"name": "Ndalem Ngabean Guest House"
+},
+"way/54540344": {
+"kind": "hotel",
+"name": "Château de Vaumarcus SA",
+"web": "https://caiv.ch/"
+},
+"way/545625565": {
+"kind": "hotel",
+"name": "The Albatross Hotel"
+},
+"way/548754376": {
+"kind": "guest_house"
+},
+"way/550738196": {
+"kind": "hotel",
+"name": "Torre della Botonta"
+},
+"way/552906365": {
+"kind": "hotel",
+"name": "Castillo de Segura"
+},
+"way/555618398": {
+"kind": "hotel",
+"name": "Conacul Apafi"
+},
+"way/55589733": {
+"kind": "hostel",
+"name": "Jugendherberge Mariastein",
+"web": "https://www.youthhostel.ch/de/hostels/jugendherberge-mariastein"
+},
+"way/561645385": {
+"kind": "hotel"
+},
+"way/562433394": {
+"kind": "hotel",
+"name": "Castle Bijaipur",
+"web": "https://www.castlebijaipur.co.in/"
+},
+"way/562493411": {
+"kind": "hotel",
+"name": "Tordi Garh",
+"web": "https://www.tordigarh.com/"
+},
+"way/563171886": {
+"kind": "hotel",
+"name": "Hotel José Nogueira"
+},
+"way/565857745": {
+"kind": "guest_house",
+"name": "K Chateau Thermes de Cugnon"
+},
+"way/56943542": {
+"kind": "hotel",
+"name": "Burghotel Staufenberg",
+"web": "https://www.burg-hotel-staufenberg.com/"
+},
+"way/576687954": {
+"kind": "guest_house",
+"name": "Skärva Herrgård B&B",
+"web": "https://skarvaherrgard.com"
+},
+"way/57747554": {
+"kind": "guest_house",
+"name": "Landgoed Heerlijkheid Loenen",
+"web": "https://www.deheerlijkheidloenen.nl/"
+},
+"way/584457864": {
+"kind": "hotel",
+"name": "Burghotel Stargard",
+"web": "https://www.burghotel-stargard.com/"
+},
+"way/586323505": {
+"kind": "hotel",
+"name": "Parador Nacional de Turisme de Tortosa",
+"web": "https://paradores.es/de/parador-de-tortosa"
+},
+"way/58683327": {
+"kind": "hotel",
+"name": "Hotel Schloss Leyenburg"
+},
+"way/587572419": {
+"kind": "guest_house",
+"name": "B&B Castello di Coazzolo",
+"web": "https://www.coazzolo.com/"
+},
+"way/587908563": {
+"kind": "hotel",
+"name": "Hotel Das Stachelburg",
+"web": "https://www.hotel-stachelburg.com/"
+},
+"way/58899684": {
+"kind": "guest_house",
+"name": "U Dobré Hraběnky",
+"web": "http://www.udobrehrabenky.cz/"
+},
+"way/58900428": {
+"kind": "hotel",
+"name": "Zámek Jeseník nad Odrou"
+},
+"way/589470871": {
+"kind": "hotel",
+"name": "Podesteria di Gombola"
+},
+"way/58989072": {
+"kind": "hotel",
+"name": "Hotel Schloss Thurnstein",
+"web": "https://www.thurnstein.it/"
+},
+"way/604027864": {
+"kind": "hotel",
+"name": "Château d'Augerville",
+"web": "https://www.chateau-augerville.com/"
+},
+"way/605060035": {
+"kind": "guest_house",
+"name": "Castel Vasio",
+"web": "https://www.castelvasio.net/"
+},
+"way/606577018": {
+"kind": "hotel"
+},
+"way/607136377": {
+"kind": "hotel",
+"name": "Parador de Ibiza",
+"web": "https://paradores.es/en/parador-de-ibiza"
+},
+"way/609660128": {
+"kind": "guest_house",
+"name": "Château d'Hordenne - Bed & Breakfast"
+},
+"way/610228443": {
+"kind": "hotel",
+"name": "Kinnettles Castle"
+},
+"way/61229872": {
+"kind": "hotel",
+"name": "Zámek Křtiny",
+"web": "https://www.zamek-krtiny.cz/"
+},
+"way/613314244": {
+"kind": "guest_house",
+"name": "Château du Fréchou",
+"web": "http://www.chateaudufrechou.com"
+},
+"way/62029007": {
+"kind": "hostel",
+"name": "Auberge de Jeunesse de Saverne",
+"web": "https://auberge-jeunesse-saverne.fr/"
+},
+"way/62067239": {
+"kind": "hotel",
+"name": "Pokoje Zamkowe",
+"web": "http://www.zamekkrokowa.pl/"
+},
+"way/622902272": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Altena, Burg",
+"web": "http://www.jugendherberge.de/de-de/jugendherbergen/altena%20burg343/portraet"
+},
+"way/62422591": {
+"kind": "guest_house",
+"name": "Maison Forte de Chabanolles",
+"web": "https://maisonfortedechabanolles.fr"
+},
+"way/626133498": {
+"kind": "hotel",
+"name": "Castillo de Monda",
+"web": "https://castillodemonda.com/"
+},
+"way/627435050": {
+"kind": "hotel"
+},
+"way/631640091": {
+"kind": "guest_house",
+"name": "Le Manoir de Thorembais",
+"web": "https://www.manoir-de-thorembais.be/"
+},
+"way/633742649": {
+"kind": "guest_house",
+"name": "Schloss Thorn",
+"web": "https://schloss-thorn.de/"
+},
+"way/634352861": {
+"kind": "hotel",
+"name": "Гостиниця для священнослужителів"
+},
+"way/635808683": {
+"kind": "guest_house",
+"name": "Haus Till E.",
+"web": "https://haus-till-e.com"
+},
+"way/638886635": {
+"kind": "hotel",
+"name": "Schloss Wartegg",
+"web": "https://wartegg.ch/"
+},
+"way/643156721": {
+"kind": "hotel",
+"web": "https://schlossbinningen.ch/"
+},
+"way/64619569": {
+"kind": "guest_house",
+"name": "Le Château du Bois de la Noë",
+"web": "https://www.chateau-boisdelanoe.com/"
+},
+"way/658556277": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Festung Ehrenbreitstein",
+"web": "https://www.jugendherberge.de/410"
+},
+"way/662117349": {
+"kind": "guest_house"
+},
+"way/673503487": {
+"kind": "hostel",
+"name": "De Karmel",
+"web": "https://www.chirohuizen.be/huis/de-karmel"
+},
+"way/675045128": {
+"kind": "guest_house"
+},
+"way/675703502": {
+"kind": "hotel",
+"name": "Hotel Restaurant Dragonerbau",
+"web": "https://dragonerbau.de/"
+},
+"way/678260767": {
+"kind": "hotel",
+"name": "Hart van Weesp",
+"web": "https://www.hartvanweesp.nl/nl/"
+},
+"way/680075819": {
+"kind": "hotel",
+"name": "Castello Costaguti",
+"web": "http://it.castellocostaguti.it/"
+},
+"way/693747418": {
+"kind": "hotel",
+"name": "Court Park",
+"web": "https://www.courtpark.pl/"
+},
+"way/697576265": {
+"kind": "guest_house",
+"name": "Tower House B&B",
+"web": "https://www.thetowerhousebnb.com/"
+},
+"way/70026244": {
+"kind": "hotel",
+"name": "Art Hotel"
+},
+"way/70029429": {
+"kind": "guest_house",
+"name": "Montgouverne"
+},
+"way/715325530": {
+"kind": "guest_house",
+"name": "Chambre d'hôtes Château de Bort",
+"web": "https://www.domainedebort.fr/"
+},
+"way/716681280": {
+"kind": "hostel",
+"name": "Jugendherberge Burg Schwaneck",
+"web": "https://www.burgschwaneck.de/jugendherberge/"
+},
+"way/72236120": {
+"kind": "hotel",
+"name": "Hindsgavl Slot",
+"web": "https://hindsgavl.dk/"
+},
+"way/722671018": {
+"kind": "hotel",
+"name": "Caza Maria"
+},
+"way/72580376": {
+"kind": "hotel",
+"name": "Château Brachet",
+"web": "https://www.chateaubrachet.com/"
+},
+"way/727329304": {
+"kind": "guest_house",
+"name": "Domaine Saint Roch",
+"web": "https://www.domainesaintroch.be/"
+},
+"way/737383577": {
+"kind": "hotel",
+"name": "Castello di Montaldo",
+"web": "https://www.castellomontaldotorino.it/"
+},
+"way/73839515": {
+"kind": "hotel",
+"name": "Domaine de Montjoie",
+"web": "https://www.ledomainedemontjoie.com/"
+},
+"way/74204548": {
+"kind": "guest_house",
+"name": "Logis de Pierre Levée"
+},
+"way/74340876": {
+"kind": "guest_house"
+},
+"way/752026242": {
+"kind": "guest_house",
+"name": "Château de Puxe",
+"web": "https://www.chateau-puxe.com/"
+},
+"way/754900724": {
+"kind": "hotel",
+"name": "Hospedería Palacio Iglesuela del Cid",
+"web": "https://palaciomatutanodauden.com/"
+},
+"way/757975558": {
+"kind": "guest_house",
+"name": "Burg Pension Bruch",
+"web": "https://burg-bruch.de/"
+},
+"way/758410083": {
+"kind": "hotel",
+"name": "Hotel Podklasztorze",
+"web": "https://www.hotelpodklasztorze.pl/"
+},
+"way/769669984": {
+"kind": "hotel",
+"name": "Le Manoir de Montesquiou",
+"web": "https://www.manoir-montesquiou.com/"
+},
+"way/76979665": {
+"kind": "hotel",
+"name": "Burghotel Staufeneck",
+"web": "https://www.burg-staufeneck.de/"
+},
+"way/770071422": {
+"kind": "hotel",
+"name": "The Grand Vígľaš",
+"web": "https://www.grandviglas.com/"
+},
+"way/776604378": {
+"kind": "hotel",
+"name": "Altes Gutshaus Schwiessel"
+},
+"way/77914770": {
+"kind": "hotel",
+"name": "Château de Dissay Hôtel",
+"web": "https://chateaudedissay.com/"
+},
+"way/793841002": {
+"kind": "hotel",
+"name": "Château du Maréchal de Saxe",
+"web": "https://www.chateaudumarechaldesaxe.fr/"
+},
+"way/794218126": {
+"kind": "hostel",
+"name": "Zámecký penzion"
+},
+"way/80424113": {
+"kind": "hotel",
+"name": "Parador Castillo de Lorca"
+},
+"way/809271128": {
+"kind": "hotel",
+"name": "Schlosshotel Wasserschloss Klaffenbach",
+"web": "https://schlosshotel-chemnitz.de/"
+},
+"way/810229864": {
+"kind": "guest_house",
+"name": "Wörners Schloss",
+"web": "https://www.woerners-schloss.de/"
+},
+"way/81082385": {
+"kind": "hostel",
+"name": "Gîte d'étape Le Château de Rustrel",
+"web": "https://gitelechateau.pagesperso-orange.fr/"
+},
+"way/81120265": {
+"kind": "hotel",
+"name": "Château du Theil",
+"web": "https://www.chateaudutheil.com"
+},
+"way/81554000": {
+"kind": "hotel",
+"name": "Schlosshotel Gaußig",
+"web": "http://www.schloss-gaussig.de"
+},
+"way/81767999": {
+"kind": "guest_house",
+"name": "Château de la Ballue",
+"web": "https://www.la-ballue.com/"
+},
+"way/821498726": {
+"kind": "hotel",
+"name": "Petit Palace Boquería Garden",
+"web": "https://www.petitpalace.com/en/hotels/petit-palace-boqueria-garden/"
+},
+"way/822208332": {
+"kind": "hostel",
+"name": "CDPA La Roseraie"
+},
+"way/822455025": {
+"kind": "hotel"
+},
+"way/83052164": {
+"kind": "hotel",
+"name": "Старый бастион",
+"web": "http://bastion-pmr.com/"
+},
+"way/832921535": {
+"kind": "hotel",
+"name": "Residenza d'epoca Torre Almonte",
+"web": "https://torrealmonte.com"
+},
+"way/835591912": {
+"kind": "hotel",
+"name": "Aldourie Castle",
+"web": "https://wildland.scot/properties/aldourie/"
+},
+"way/837124918": {
+"kind": "guest_house",
+"name": "Ansitz Goldegg"
+},
+"way/837124920": {
+"kind": "guest_house",
+"name": "Ansitz Helmsdorf - Maso Helmsdorf",
+"web": "https://www.ansitz-helmsdorf.com/"
+},
+"way/837632594": {
+"kind": "hotel",
+"name": "Szidónia Kastélyszálloda",
+"web": "https://szidonia.hu/"
+},
+"way/839023195": {
+"kind": "hotel",
+"name": "B&B Domein Leegendael"
+},
+"way/84273088": {
+"kind": "hotel",
+"web": "http://www.en.schlosshotel-zdikov.de"
+},
+"way/84665680": {
+"kind": "hotel",
+"name": "Domaine les Crayères",
+"web": "https://www.lescrayeres.com/"
+},
+"way/848578313": {
+"kind": "guest_house",
+"name": "B&B Oud Woudrichem"
+},
+"way/849578871": {
+"kind": "hostel",
+"name": "Jugendherberge Burg Breuberg",
+"web": "http://www.djh-hessen.de/jugendherbergen/burg_breuberg/"
+},
+"way/85388188": {
+"kind": "hotel",
+"name": "Burghotel Schönburg",
+"web": "http://www.burghotel-schoenburg.de/"
+},
+"way/87182747": {
+"kind": "hotel",
+"name": "Chateau De La Gaude",
+"web": "https://chateaudelagaude.com/?ved=2ahUKEwjSyPm19oqSAxU8AvsDHTaUOygQgU96BQiWARAE"
+},
+"way/879047970": {
+"kind": "hotel",
+"name": "Hôtel Château des Herbeys",
+"web": "https://hotel-restaurant-chauffayer.fr/"
+},
+"way/89025899": {
+"kind": "hostel",
+"name": "Bike & Bed"
+},
+"way/89080134": {
+"kind": "hotel",
+"name": "Pałac Kłanino",
+"web": "https://klanino.pl/"
+},
+"way/90057471": {
+"kind": "hotel",
+"name": "Seminarhotel Springer-Schlössl",
+"web": "http://www.springer-schloessl.at/"
+},
+"way/913572602": {
+"kind": "hotel",
+"name": "Schloss Hornhausen"
+},
+"way/914122145": {
+"kind": "hotel",
+"name": "Burg Maienluft"
+},
+"way/92034596": {
+"kind": "hotel",
+"name": "Schlosshotel am Hainich"
+},
+"way/92039111": {
+"kind": "hotel",
+"name": "Hotel–Restaurant Knappenstöckl",
+"web": "https://www.restaurant-wieser.at/"
+},
+"way/92039113": {
+"kind": "hotel",
+"name": "Knappenstöckl",
+"web": "https://cms.restaurant-wieser.at/"
+},
+"way/92528618": {
+"kind": "hotel",
+"name": "Parador de San Francisco"
+},
+"way/932450076": {
+"kind": "guest_house",
+"name": "Ballaghmore Castle",
+"web": "http://www.castleballaghmore.com/"
+},
+"way/94677328": {
+"kind": "hotel",
+"name": "Château Hôtel du Colombier"
+},
+"way/949705345": {
+"kind": "guest_house",
+"name": "Pension Heinzelberge"
+},
+"way/952158379": {
+"kind": "hotel",
+"name": "Van Rossum Stadshotel",
+"web": "https://vanrossumwoerden.nl/en/"
+},
+"way/952275900": {
+"kind": "hotel",
+"name": "In den Verdwaalde Koogel",
+"web": "https://koogelheusden.nl"
+},
+"way/954217740": {
+"kind": "hotel",
+"name": "Fletcher Hotel-Restaurant De Zalm",
+"web": "https://www.hoteldezalm.nl/"
+},
+"way/954414259": {
+"kind": "hotel",
+"name": "De Oude Smidse",
+"web": "https://www.deoudesmidsesteenwijk.nl/overnachten"
+},
+"way/954423940": {
+"kind": "hotel",
+"name": "Hanze Hotel Zwolle",
+"web": "https://www.hotelzwolle.com/"
+},
+"way/95626680": {
+"kind": "hotel",
+"name": "Pałac Lubostroń",
+"web": "https://palac-lubostron.pl/"
+},
+"way/957698058": {
+"kind": "hotel",
+"name": "Wapen van Willemstad",
+"web": "https://www.wapenvanwillemstad.nl"
+},
+"way/959119996": {
+"kind": "guest_house",
+"name": "B&B In de Oude Smederij"
+},
+"way/960073274": {
+"kind": "hotel",
+"name": "Hotel Tholen",
+"web": "https://www.hoteltholen.nl"
+},
+"way/960096657": {
+"kind": "guest_house",
+"name": "'t Tolhuys",
+"web": "https://tolhuys.com/"
+},
+"way/96432120": {
+"kind": "hotel",
+"name": "Chateau Herálec",
+"web": "https://www.chateauheralec.cz/"
+},
+"way/96919072": {
+"kind": "hotel",
+"name": "Domaine de Biar"
+},
+"way/97032418": {
+"kind": "hotel",
+"name": "Palace Chiado",
+"web": "https://dearlisbon.com/palace/"
+},
+"way/97075428": {
+"kind": "hotel",
+"name": "Schlosshotel Kronberg",
+"web": "http://www.schlosshotel-kronberg.de/"
+},
+"way/972697617": {
+"kind": "hotel",
+"name": "Le Bon 'Apart",
+"web": "https://www.lebonapart.nl"
+},
+"way/973173186": {
+"kind": "hostel",
+"name": "DJH Jugendherberge Blankenheim - Burg Blankenheim",
+"web": "https://burg-blankenheim.jugendherberge.de"
+},
+"way/975814236": {
+"kind": "hotel",
+"name": "Burg Wanzleben",
+"web": "https://burgwanzleben.com/"
+},
+"way/978756836": {
+"kind": "guest_house",
+"name": "Castello di Marano sul Panaro"
+},
+"way/98463679": {
+"kind": "guest_house",
+"name": "Domaine du Buc, Chambres d'hôtes, Gîte",
+"web": "https://www.domainedubuc.com/"
+},
+"way/989234168": {
+"kind": "hotel",
+"name": "De Korenbeurs",
+"web": "https://www.dekorenbeurs-hulst.nl/"
+},
+"way/99397401": {
+"kind": "hotel",
+"name": "Ô Château",
+"web": "https://www.ochateau57.com"
+},
+"way/996836409": {
+"kind": "hotel",
+"name": "King Krešimir Heritage Hotel"
+},
+"way/99750022": {
+"kind": "hotel",
+"name": "Burghotel Trendelburg",
+"web": "https://www.burg-hotel-trendelburg.com/"
+}
+}

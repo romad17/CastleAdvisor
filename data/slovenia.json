@@ -72,7 +72,7 @@
 {"id":"relation/21374923","lat":45.83012,"lon":14.9291,"name":"Grad Žužemberk","type":"other","cat":"unknown"},
 {"id":"relation/2233620","lat":46.56079,"lon":15.64876,"name":"Grad Maribor","others":["Maribor Castle","Mestni grad"],"type":"other","cat":"unknown","wiki":"sl:Mariborski grad","wikidata":"Q9386678"},
 {"id":"relation/2316548","lat":46.45239,"lon":15.6791,"name":"Rački grad","type":"other","cat":"unknown","address":"Grajski trg, 2327 Rače"},
-{"id":"relation/2677548","lat":46.8002,"lon":16.09624,"name":"Grad pri Gradu","others":["Grad Castle","Grad Grad na Goričkem"],"type":"other","cat":"unknown","wiki":"sl:Grad (grad)","wikidata":"Q18396720","web":"https://grad-goricko.si/","address":"Grad 191, 9264 Grad","fee":"yes","wheelchair":"no"},
+{"id":"relation/2677548","lat":46.8002,"lon":16.09624,"name":"Grad pri Gradu","others":["Grad Castle","Grad Grad na Goričkem"],"type":"other","cat":"hotel","wiki":"sl:Grad (grad)","wikidata":"Q18396720","web":"https://grad-goricko.si/","address":"Grad 191, 9264 Grad","stay":"guest_house","hotel":"Grad Goričko","fee":"yes","wheelchair":"no"},
 {"id":"relation/3233292","lat":46.70549,"lon":15.78692,"name":"Grad Cmurek","others":["Cmurek Castle","Schloss Mureck"],"type":"other","cat":"unknown","wiki":"sl:Grad Cmurek","wikidata":"Q12790218","address":"Trate 7, 2213 Zgornja Velka"},
 {"id":"relation/3243866","lat":46.47617,"lon":15.64634,"name":"Slivniški Grad","others":["Haus am Bacher","Pohorski dvor"],"type":"other","cat":"unknown"},
 {"id":"relation/3658333","lat":46.56842,"lon":15.65227,"name":"Piramida","type":"other","cat":"unknown","ruin":true},

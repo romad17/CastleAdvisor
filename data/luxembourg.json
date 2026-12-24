@@ -57,7 +57,7 @@
 {"id":"way/480065004","lat":49.78379,"lon":6.21804,"name":"Verluerekascht","type":"stately","cat":"unknown"},
 {"id":"way/522465725","lat":49.69186,"lon":6.18502,"name":"Eesebuerer Schlass","others":["Eisenborn Castle","Eisenborner Schloss"],"type":"manor","cat":"unknown","wiki":"lb:Eesebuerer Schlass","wikidata":"Q66759401","address":"Rue de la Forêt 1, 6196 Eisenborn"},
 {"id":"way/525620798","lat":49.73286,"lon":6.20816,"name":"Château de Koedange","type":"manor","cat":"unknown","wiki":"lb:Schlass Kéideng","wikidata":"Q62422415","address":"Château de Koedange, 6155 Koedange"},
-{"id":"way/574539449","lat":50.07551,"lon":6.04556,"name":"Schlass Ischpelt","others":["Château d'Urspelt"],"type":"other","cat":"hotel","wiki":"lb:Schlass Ischpelt","web":"http://www.chateau-urspelt.lu","address":"Am Schlass 1, 9774 Urspelt","stay":"hotel","tourism":"hotel","access":"customers"},
+{"id":"way/574539449","lat":50.07551,"lon":6.04556,"name":"Schlass Ischpelt","others":["Château d'Urspelt"],"type":"other","cat":"hotel","wiki":"lb:Schlass Ischpelt","web":"http://www.chateau-urspelt.lu","address":"Am Schlass 1, 9774 Urspelt","stay":"hotel","cat2":"public","tourism":"hotel","access":"customers"},
 {"id":"way/733861479","lat":49.60416,"lon":6.07919,"name":"Château Helfent","type":"manor","cat":"unknown"},
 {"id":"way/804231645","lat":49.71214,"lon":6.05151,"type":"other","cat":"unknown","wiki":"lb:Buerg Huelmes","wikidata":"Q1012473"},
 {"id":"way/820507048","lat":49.9602,"lon":5.97419,"type":"other","cat":"unknown"},

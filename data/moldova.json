@@ -10,5 +10,5 @@
 {"id":"way/705157271","lat":46.88436,"lon":28.41029,"name":"Curtea Domnească „Lăpușna”","type":"stately","cat":"unknown"},
 {"id":"way/742478606","lat":47.45902,"lon":28.66416,"type":"other","cat":"unknown"},
 {"id":"way/775341701","lat":47.03901,"lon":28.70966,"name":"Castelul Familiei Stati","type":"palace","cat":"private","access":"private"},
-{"id":"way/83052164","lat":46.83725,"lon":29.48553,"name":"Bendery Fortress","others":["Бендерская крепость","Festung Bendery"],"type":"fortress","cat":"unknown","wiki":"ru:Бендерская крепость","wikidata":"Q1968281"}
+{"id":"way/83052164","lat":46.83725,"lon":29.48553,"name":"Bendery Fortress","others":["Бендерская крепость","Festung Bendery"],"type":"fortress","cat":"hotel","wiki":"ru:Бендерская крепость","wikidata":"Q1968281","stay":"hotel","hotel":"Старый бастион","hotelWeb":"http://bastion-pmr.com/"}
 ]

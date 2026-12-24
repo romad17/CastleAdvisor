@@ -80,7 +80,7 @@
 {"id":"way/1005839575","lat":42.58227,"lon":18.22702,"type":"defensive","cat":"unknown"},
 {"id":"way/101185039","lat":45.81427,"lon":15.97993,"name":"Nadbiskupski dvor","type":"palace","cat":"unknown","wikidata":"Q83297472","category":"Category:Archbishop's Palace, Zagreb","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/101597252","lat":45.37134,"lon":14.46065,"name":"Grad Grobnik","type":"fortress","cat":"unknown","wiki":"hr:Kaštel Grobnik","wikidata":"Q12634373","heritage":"3","heritageBy":"uzkb"},
-{"id":"way/1017803230","lat":43.7352,"lon":15.89063,"name":"Palača Marenci","type":"palace","cat":"unknown"},
+{"id":"way/1017803230","lat":43.7352,"lon":15.89063,"name":"Palača Marenci","type":"palace","cat":"hotel","stay":"hotel","hotel":"Life palace","hotelWeb":"https://www.hotel-lifepalace.hr/"},
 {"id":"way/1017814403","lat":43.73538,"lon":15.89151,"name":"Palača Draganić","type":"palace","cat":"unknown"},
 {"id":"way/1017818483","lat":43.73513,"lon":15.89123,"name":"Palača Galbiani","type":"palace","cat":"unknown"},
 {"id":"way/1025707470","lat":42.90575,"lon":17.53535,"type":"fortress","cat":"unknown"},
@@ -148,7 +148,7 @@
 {"id":"way/180282867","lat":46.50096,"lon":16.27417,"name":"Kurija Banfi","others":["Dvorac Banfi"],"type":"manor","cat":"unknown","wiki":"en:Banfi Manor","wikidata":"Q515354","address":"Banfi 181, Štrigova"},
 {"id":"way/180284809","lat":46.49553,"lon":16.26376,"name":"Kurija Tkalec","others":["Dvorac Tkalec"],"type":"manor","cat":"unknown","wiki":"en:Tkalec Manor","wikidata":"Q7810665","address":"Robadje 90, Štrigova"},
 {"id":"way/180367431","lat":42.83692,"lon":17.69677,"name":"Veliki Kaštio","type":"fortress","cat":"unknown"},
-{"id":"way/180680893","lat":45.33629,"lon":13.82838,"name":"Palača Polesini","others":["Polesini Palace","Polesini-Palast"],"type":"palace","cat":"unknown"},
+{"id":"way/180680893","lat":45.33629,"lon":13.82838,"name":"Palača Polesini","others":["Polesini Palace","Polesini-Palast"],"type":"palace","cat":"hotel","stay":"hotel","hotel":"Hotel Kaštel Motovun","hotelWeb":"https://www.hotel-kastel-motovun.hr/"},
 {"id":"way/180680894","lat":45.33684,"lon":13.82823,"name":"Komunalna palača","others":["Communal Palace","Kommunalpalast"],"type":"palace","cat":"unknown","category":"Category:Communal Palace, Motovun"},
 {"id":"way/180714935","lat":43.02855,"lon":17.60684,"name":"Kula Norinska","type":"defensive","cat":"unknown","ruin":true,"wiki":"hr:Kula Norinska (utvrda)","wikidata":"Q12635023"},
 {"id":"way/183898607","lat":45.74884,"lon":15.70667,"name":"Okić grad","type":"other","cat":"unknown","ruin":true,"wiki":"hr:Okić-grad","wikidata":"Q48106100","heritage":"3","heritageBy":"uzkb"},
@@ -160,7 +160,7 @@
 {"id":"way/216648647","lat":45.52656,"lon":19.06417,"name":"Erdutska utvrda","others":["Erdut Castle"],"type":"other","cat":"unknown","ruin":true,"wiki":"en:Erdut Castle","wikidata":"Q105942806","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/216881784","lat":45.61438,"lon":15.47074,"name":"Stari grad Ozalj","type":"stately","cat":"unknown","wiki":"hr:Stari grad Ozalj","wikidata":"Q1434773","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/219564780","lat":45.91678,"lon":15.90454,"name":"Dvorac Oršić","type":"stately","cat":"unknown","wiki":"hr:Dvorac Oršić u Gornjoj Bistri","wikidata":"Q12630305","address":"Bolnička ulica 21, 10298 Gornja Bistra","year":"1775","heritage":"3","heritageBy":"uzkb"},
-{"id":"way/220068063","lat":46.01508,"lon":15.87325,"name":"Dvorac Gredice","others":["Dvorac Gjalski","Dvorac Đalski"],"type":"manor","cat":"unknown","wiki":"hr:Dvorac Gredice","wikidata":"Q121636660","address":"Gredice Zabočke 7","heritage":"3","heritageBy":"uzkb"},
+{"id":"way/220068063","lat":46.01508,"lon":15.87325,"name":"Dvorac Gredice","others":["Dvorac Gjalski","Dvorac Đalski"],"type":"manor","cat":"hotel","wiki":"hr:Dvorac Gredice","wikidata":"Q121636660","address":"Gredice Zabočke 7","stay":"hotel","hotel":"Dvorac Gjalski","hotelWeb":"https://dvoracgjalski.com/smjestaj/","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/220072407","lat":46.15466,"lon":15.65152,"name":"Veliki Tabor","type":"other","cat":"unknown","wiki":"hr:Veliki Tabor","wikidata":"Q606233","web":"https://www.veliki-tabor.hr/","year":"1502","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/220381976","lat":45.98467,"lon":16.01664,"name":"Dvorac Oršić","type":"stately","cat":"unknown","wiki":"hr:Dvorac Oršić u Gornjoj Stubici","wikidata":"Q1562965"},
 {"id":"way/223692964","lat":45.4506,"lon":13.65297,"name":"Kaštel","type":"other","cat":"unknown"},
@@ -344,5 +344,5 @@
 {"id":"way/977596893","lat":42.64544,"lon":18.13523,"name":"Utvrda Dolić","type":"fortress","cat":"unknown","ruin":true},
 {"id":"way/990299378","lat":46.07742,"lon":15.65941,"name":"Kurija Erdody Razvor","type":"manor","cat":"unknown","wiki":"hr:Dvorac Razvor","wikidata":"Q108810730","address":"Razvor 36","heritage":"3","heritageBy":"uzkb"},
 {"id":"way/992541579","lat":45.10012,"lon":14.62971,"name":"Kaštel Gradec","type":"defensive","cat":"unknown","ruin":true,"tourism":"attraction"},
-{"id":"way/996836409","lat":43.73502,"lon":15.89077,"name":"Palača Divnić","others":["Kuća Kečkemet"],"type":"palace","cat":"unknown","address":"Dobrić 2"}
+{"id":"way/996836409","lat":43.73502,"lon":15.89077,"name":"Palača Divnić","others":["Kuća Kečkemet"],"type":"palace","cat":"hotel","address":"Dobrić 2","stay":"hotel","hotel":"King Krešimir Heritage Hotel"}
 ]

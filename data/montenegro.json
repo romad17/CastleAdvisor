@@ -45,7 +45,7 @@
 {"id":"way/1502279736","lat":42.58996,"lon":18.65963,"name":"Ostfort Jankov vrh","type":"fortress","cat":"unknown"},
 {"id":"way/161896444","lat":42.27705,"lon":18.83826,"name":"Citadela","type":"other","cat":"unknown","wikidata":"Q65055472"},
 {"id":"way/164382485","lat":42.48794,"lon":18.69566,"name":"Palata Bujovic","others":["Bujović Palace"],"type":"palace","cat":"unknown","wiki":"hr:Palača Bujović","wikidata":"Q20526458","year":"1694","hours":"Mo-Su 10:00-18:00"},
-{"id":"way/165389713","lat":42.42422,"lon":18.77042,"name":"Palata Buča","others":["The Buca palace"],"type":"palace","cat":"unknown","address":"Trg Od Brašna, 85330 Kotor"},
+{"id":"way/165389713","lat":42.42422,"lon":18.77042,"name":"Palata Buča","others":["The Buca palace"],"type":"palace","cat":"hotel","address":"Trg Od Brašna, 85330 Kotor","stay":"hotel","hotel":"Astoria"},
 {"id":"way/175500962","lat":42.43798,"lon":19.25026,"name":"Dvorac Kralja Nikole","type":"stately","cat":"unknown","address":"Džona Džeksona","tourism":"attraction"},
 {"id":"way/197926358","lat":42.42455,"lon":18.77048,"name":"Palata Bizanti","others":["The Palace Bizanti"],"type":"palace","cat":"unknown","address":"Trg od Oružja, 85330 Kotor"},
 {"id":"way/197926362","lat":42.42428,"lon":18.77078,"name":"Palata Pima","others":["The Pima Palace"],"type":"palace","cat":"unknown","wikidata":"Q136243291","address":"Trg od Brašna, 85330 Kotor"},

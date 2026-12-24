@@ -272,6 +272,8 @@ def convert(feature, country):
         castle["hotel"] = hotel.get("name", "")
         castle["hotelWeb"] = website({"website": hotel.get("web", "")})
     if castle["stay"]:
+        # A hotel can also be open to visitors, so keep that as well
+        castle["cat2"] = castle["cat"] if castle["cat"] != "unknown" else ""
         castle["cat"] = "hotel"
     castle.update({key: p.get(tag) for key, tag in COPIED.items()})
     return {k: v for k, v in castle.items() if v}, p.get("addr:city", "")

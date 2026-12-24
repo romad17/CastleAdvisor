@@ -399,7 +399,7 @@
 {"id":"way/1420447240","lat":51.77767,"lon":-3.37973,"name":"North Tower","type":"tower","cat":"unknown","ruin":true},
 {"id":"way/1421775834","lat":50.39997,"lon":-4.23761,"type":"gate","cat":"unknown"},
 {"id":"way/1423483072","lat":56.62879,"lon":-4.01642,"type":"tower","cat":"unknown"},
-{"id":"way/142638251","lat":52.13755,"lon":1.59778,"name":"Martello Tower CC","type":"tower","cat":"hotel","wikidata":"Q17546462","stay":"chalet","heritage":"2","heritageBy":"he","tourism":"chalet","access":"private"},
+{"id":"way/142638251","lat":52.13755,"lon":1.59778,"name":"Martello Tower CC","type":"tower","cat":"hotel","wikidata":"Q17546462","stay":"chalet","cat2":"private","heritage":"2","heritageBy":"he","tourism":"chalet","access":"private"},
 {"id":"way/1427936061","lat":53.23473,"lon":-0.53307,"type":"tower","cat":"unknown","address":"LN2 4AA Lincoln"},
 {"id":"way/1427936062","lat":53.23452,"lon":-0.53212,"type":"tower","cat":"unknown"},
 {"id":"way/1429901794","lat":51.08253,"lon":1.08461,"type":"tower","cat":"unknown"},
